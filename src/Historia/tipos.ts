@@ -26,6 +26,7 @@ export type Estado = {
 
 type Pos = { x: number; y: number; w: number };
 export type ElementoUI =
+  | (Pos & { tipo: "etiqueta"; en: En; texto: string })
   | (Pos & {
       tipo: "tel_vistas";
       en: En;
@@ -102,6 +103,7 @@ export type DatosHistoria = {
   slug: string;
   serie: string;
   parte: number;
+  etiqueta?: string;
   usuario: string;
   total: number;
   escenas: EscenaHistoria[];

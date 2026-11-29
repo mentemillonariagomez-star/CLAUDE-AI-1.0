@@ -765,6 +765,28 @@ export const PiezaUI = ({
         </Pop>
       );
     }
+    case "etiqueta":
+      return (
+        <Pop en={m(e.en)} x={e.x} y={e.y} w={e.w} giro={-3}>
+          <div
+            style={{
+              display: "inline-block",
+              backgroundColor: "#ff7a1a",
+              color: "white",
+              border: "5px solid #1d1530",
+              borderRadius: 18,
+              padding: "8px 22px",
+              fontFamily: FUENTE,
+              fontWeight: 900,
+              fontSize: 40,
+              letterSpacing: 2,
+              boxShadow: SOMBRA,
+            }}
+          >
+            {e.texto}
+          </div>
+        </Pop>
+      );
     case "burbuja":
       return (
         <Pop en={m(e.en)} x={e.x} y={e.y} w={e.w} giro={-2}>

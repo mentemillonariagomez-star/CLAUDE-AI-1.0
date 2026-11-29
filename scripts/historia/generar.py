@@ -54,7 +54,7 @@ sf.write(f"{carpeta}/narracion.wav", voz, SR)
 from sonido import generar_sonido
 generar_sonido(ep, escenas, [(st, st + len(a) / SR) for st, a in clips], TOTAL, f"{carpeta}/musica.wav")
 
-datos = {k2: ep[k2] for k2 in ("slug", "serie", "parte", "usuario")}
+datos = {k2: ep[k2] for k2 in ("slug", "serie", "parte", "usuario", "etiqueta") if k2 in ep}
 datos.update({"total": TOTAL, "escenas": escenas, "palabras": palabras})
 with open(f"{proj}/src/Historia/videos/{slug}.ts", "w") as f:
     f.write(f"// Generado por scripts/historia/generar.py desde scripts/historia/{slug}.json: no editar a mano.\n")

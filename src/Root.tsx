@@ -17,6 +17,7 @@ import { HISTORIA as POV7 } from "./Historia/videos/pov7";
 import { HISTORIA as POV8 } from "./Historia/videos/pov8";
 import { HISTORIA as POV9 } from "./Historia/videos/pov9";
 import { HISTORIA as POV10 } from "./Historia/videos/pov10";
+import { HISTORIA as RESUMEN1 } from "./Historia/videos/resumen1";
 import { Explicador } from "./Explicador/Explicador";
 import { VIDEO as ERRORES } from "./Explicador/videos/errores";
 import { VIDEO as SEGUIDORES } from "./Explicador/videos/seguidores";
@@ -82,20 +83,30 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="Historias">
-        {[POV1, POV2, POV3, POV4, POV5, POV6, POV7, POV8, POV9, POV10].map(
-          (h) => (
-            <Composition
-              key={h.slug}
-              id={`Historia-${h.slug}`}
-              component={Historia}
-              defaultProps={{ datos: h }}
-              durationInFrames={h.total}
-              fps={30}
-              width={1080}
-              height={1920}
-            />
-          ),
-        )}
+        {[
+          POV1,
+          POV2,
+          POV3,
+          POV4,
+          POV5,
+          POV6,
+          POV7,
+          POV8,
+          POV9,
+          POV10,
+          RESUMEN1,
+        ].map((h) => (
+          <Composition
+            key={h.slug}
+            id={`Historia-${h.slug}`}
+            component={Historia}
+            defaultProps={{ datos: h }}
+            durationInFrames={h.total}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+        ))}
       </Folder>
       <Folder name="Explicadores">
         {[

@@ -259,7 +259,7 @@ export const Historia = ({
           color: "#111",
         }}
       >
-        PARTE {datos.parte}
+        {datos.etiqueta ?? `PARTE ${datos.parte}`}
       </div>
     </div>
     {conVoz ? (
