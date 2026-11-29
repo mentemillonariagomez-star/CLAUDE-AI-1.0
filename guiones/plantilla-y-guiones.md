@@ -64,6 +64,32 @@
 
 ---
 
+## Guion 4: Claude + Notion
+**Gancho visual:** logo de Claude + logo de Notion = 🔥
+
+> Esto, sinceramente, debería costar dinero. Mira, te lo enseño. Paso uno: abre Claude, entra en "Customize" y luego en "Connectors". Busca Notion, pulsa "Connect" y dale a "Allow". Y ya está. Tu Notion está conectado a Claude. Ahora copia este megaprompt y pégalo en Claude. A partir de ahí, te pregunta tus objetivos y te construye él solo tu sistema completo en Notion: un panel de tareas, un calendario de contenido, un control de gastos y un seguimiento de hábitos, todo conectado entre sí. Lo que a otros les lleva un fin de semana, tú lo tienes en dos minutos. Y es tuyo, gratis. ¿Quieres el megaprompt? Te lo dejo en la descripción.
+
+**Qué se ve en cada parte:**
+- Pasos: Customize → Connectors → buscar "Notion" → Connect → ventana de permisos → Allow → sello CONNECTED.
+- "Te pregunta tus objetivos": Claude hace 3 preguntas cortas y aparecen respuestas.
+- "Te construye tu sistema": página de Notion "Mi sistema" que se arma bloque a bloque.
+- Cada elemento aparece cuando se nombra: panel de tareas, calendario de contenido, control de gastos, hábitos.
+- "Todo conectado": líneas que unen los cuatro bloques.
+- "Un fin de semana / dos minutos": reloj que pasa de "48 h" a "2 min".
+- "Gratis": etiqueta "$0".
+
+**Megaprompt para la descripción:**
+> Actúa como experto en productividad y en Notion. Antes de empezar, hazme 5 preguntas cortas sobre mis objetivos, mi trabajo y mi rutina. Con mis respuestas, crea en mi Notion una página llamada "Mi sistema" con:
+> 1) Un panel de tareas (base de datos con estado, prioridad y fecha) y vistas de Hoy, Esta semana y Hecho.
+> 2) Un calendario de contenido (idea, formato, red social, fecha de publicación y estado).
+> 3) Un control de gastos (concepto, categoría, monto y mes) con el total del mes.
+> 4) Un seguimiento de hábitos diario con casillas para mis 5 hábitos clave.
+> Relaciona las bases de datos entre sí cuando tenga sentido y añade arriba un resumen con enlaces a cada sección. Al terminar, explícame en 5 pasos cómo usarlo cada día.
+
+**Texto final en pantalla:** MEGA PROMPT / en la descripción 👇
+
+---
+
 ## Antes de grabar
 - Graba la pantalla haciendo los pasos de verdad y ajusta el texto a los nombres exactos de los botones que veas (pueden cambiar).
 - Ten listo el megaprompt para la descripción; la promesa del video depende de él.
