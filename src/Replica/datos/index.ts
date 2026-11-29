@@ -3,8 +3,9 @@ import type { DatosVideo } from "../tipos";
 import d0 from "./ahorro1000.json";
 import d1 from "./cvia.json";
 import d2 from "./ia-correos.json";
-import d3 from "./ia-ingles.json";
-import d4 from "./ia-presupuesto.json";
-import d5 from "./supermercado.json";
+import d3 from "./ia-entrevista.json";
+import d4 from "./ia-ingles.json";
+import d5 from "./ia-presupuesto.json";
+import d6 from "./supermercado.json";
 
-export const VIDEOS = [d0, d1, d2, d3, d4, d5] as unknown as DatosVideo[];
+export const VIDEOS = [d0, d1, d2, d3, d4, d5, d6] as unknown as DatosVideo[];
