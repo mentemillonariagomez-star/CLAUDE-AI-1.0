@@ -195,7 +195,7 @@ const Pasos = ({ p, m }: Props) => {
           width: 1080,
           textAlign: "center",
           fontFamily: TITULO,
-          fontSize: 150,
+          fontSize: Math.min(150, 960 / (txt(p.titulo, "5 PASOS").replace(/\*/g, "").length * 0.5)),
           lineHeight: 1,
           color: C.tinta,
           letterSpacing: `${(1 - tt) * 0.4}em`,
@@ -211,7 +211,7 @@ const Pasos = ({ p, m }: Props) => {
         const x = ultimo ? 290 : i % 2 === 0 ? 64 : 566;
         const y = 700 + Math.floor(i / 2) * 134;
         if (f < en) return null;
-        const destaca = ultimo && Boolean(p.destacar ?? true);
+        const destaca = i === items.length - 1 && Boolean(p.destacar ?? true);
         return (
           <Tarjeta
             key={i}

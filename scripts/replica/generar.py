@@ -52,6 +52,40 @@ def tts(texto, voz, cache):
     return d
 
 
+def kokoro(texto, voz, cache, destino):
+    """Voz de borrador local y gratuita (Kokoro). Tiempos por palabra estimados dentro de cada frase."""
+    clave = hashlib.sha1(json.dumps([texto, voz], sort_keys=True).encode()).hexdigest()[:12]
+    ruta = os.path.join(cache, f"kokoro-{clave}")
+    if not os.path.exists(ruta + ".json"):
+        from kokoro_onnx import Kokoro
+        modelos = os.environ.get("KOKORO_MODELOS", os.path.join(RAIZ, "..", "kokoro", "models"))
+        k = Kokoro(os.path.join(modelos, "kokoro-v1.0.onnx"), os.path.join(modelos, "voices-v1.0.bin"))
+        mezcla = voz.get("kokoro", "em_alex:0.5,am_michael:0.5")
+        estilo = sum(k.get_voice_style(n) * float(w) for n, w in (q.split(":") for q in mezcla.split(",")))
+        sr, t, trozos, pals = 24000, 0.15, [], []
+        pausa = {".": 0.32, ",": 0.14, ":": 0.24, "?": 0.32, "!": 0.32}
+        for frase in [f for f in re.split(r"(?<=[.,:?!])\s+", texto) if f]:
+            a, sr = k.create(frase, voice=estilo, speed=voz.get("velocidad", 1.08), lang="es")
+            idx = np.where(np.abs(a) > 0.012)[0]
+            a = a[max(idx[0] - 150, 0):idx[-1] + 600]
+            dur = len(a) / sr
+            pal = frase.split()
+            pesos = np.array([len(re.sub(r"[^\w]", "", w)) + 1.5 for w in pal], float)
+            b_ = np.concatenate([[0], np.cumsum(pesos)]) / pesos.sum() * dur
+            for i, w in enumerate(pal):
+                pals.append((w, t + b_[i], t + b_[i + 1]))
+            trozos.append((t, a))
+            t += dur + pausa.get(frase[-1], 0.18)
+        x = np.zeros(int((t + 0.3) * sr))
+        for t0, a in trozos:
+            i = int(t0 * sr); x[i:i + len(a)] += a
+        os.makedirs(cache, exist_ok=True)
+        sf.write(ruta + ".wav", x / (np.max(np.abs(x)) + 1e-9) * 0.95, sr)
+        json.dump(pals, open(ruta + ".json", "w"))
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", ruta + ".wav", "-b:a", "128k", destino], check=True)
+    return [tuple(p) for p in json.load(open(ruta + ".json"))]
+
+
 def alinear(audio, texto, cache):
     """Alinea un MP3 propio con el guion (ElevenLabs forced alignment) -> [(palabra, inicio_s, fin_s)]."""
     clave = hashlib.sha1(open(audio, "rb").read() + texto.encode()).hexdigest()[:12]
@@ -216,6 +250,8 @@ def main():
         audio = os.path.join(os.path.dirname(os.path.abspath(guion_path)), g["audio"])
         shutil.copyfile(audio, os.path.join(pub, "voz.mp3"))
         pals = alinear(audio, texto, cache)
+    elif g["voz"].get("motor") == "kokoro":
+        pals = kokoro(texto, g["voz"], cache, os.path.join(pub, "voz.mp3"))
     else:
         d = tts(texto, g["voz"], cache)
         open(os.path.join(pub, "voz.mp3"), "wb").write(base64.b64decode(d["audio_base64"]))
