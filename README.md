@@ -34,6 +34,27 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 | `Replica-ahorro1000` | 9:16 · 48 s | [src/Replica](src/Replica) | [scripts/replica/ahorro1000](scripts/replica/ahorro1000) · [public/replica/ahorro1000](public/replica/ahorro1000) |
 | `Replica-cvia` | 9:16 · 49 s | [src/Replica](src/Replica) | [scripts/replica/cvia](scripts/replica/cvia) · [public/replica/cvia](public/replica/cvia) |
 | `Replica-supermercado` | 9:16 · 45 s | [src/Replica](src/Replica) | [scripts/replica/supermercado](scripts/replica/supermercado) · [public/replica/supermercado](public/replica/supermercado) |
+| **Serie IA paso a paso + Psicología del dinero (borradores, voz Kokoro)** | | | |
+| `Replica-din-2x1` | 9:16 · 33 s | [src/Replica](src/Replica) | [scripts/replica/din-2x1](scripts/replica/din-2x1) |
+| `Replica-din-black-friday` | 9:16 · 31 s | [src/Replica](src/Replica) | [scripts/replica/din-black-friday](scripts/replica/din-black-friday) |
+| `Replica-din-cuotas` | 9:16 · 35 s | [src/Replica](src/Replica) | [scripts/replica/din-cuotas](scripts/replica/din-cuotas) |
+| `Replica-din-delivery` | 9:16 · 32 s | [src/Replica](src/Replica) | [scripts/replica/din-delivery](scripts/replica/din-delivery) |
+| `Replica-din-envio-gratis` | 9:16 · 36 s | [src/Replica](src/Replica) | [scripts/replica/din-envio-gratis](scripts/replica/din-envio-gratis) |
+| `Replica-din-escasez` | 9:16 · 31 s | [src/Replica](src/Replica) | [scripts/replica/din-escasez](scripts/replica/din-escasez) |
+| `Replica-din-restaurante` | 9:16 · 34 s | [src/Replica](src/Replica) | [scripts/replica/din-restaurante](scripts/replica/din-restaurante) |
+| `Replica-din-sueldo` | 9:16 · 35 s | [src/Replica](src/Replica) | [scripts/replica/din-sueldo](scripts/replica/din-sueldo) |
+| `Replica-din-suscripciones` | 9:16 · 31 s | [src/Replica](src/Replica) | [scripts/replica/din-suscripciones](scripts/replica/din-suscripciones) |
+| `Replica-din-tarjeta` | 9:16 · 33 s | [src/Replica](src/Replica) | [scripts/replica/din-tarjeta](scripts/replica/din-tarjeta) |
+| `Replica-ia-correos` | 9:16 · 35 s | [src/Replica](src/Replica) | [scripts/replica/ia-correos](scripts/replica/ia-correos) |
+| `Replica-ia-entrevista` | 9:16 · 34 s | [src/Replica](src/Replica) | [scripts/replica/ia-entrevista](scripts/replica/ia-entrevista) |
+| `Replica-ia-estafas` | 9:16 · 37 s | [src/Replica](src/Replica) | [scripts/replica/ia-estafas](scripts/replica/ia-estafas) |
+| `Replica-ia-foto-excel` | 9:16 · 33 s | [src/Replica](src/Replica) | [scripts/replica/ia-foto-excel](scripts/replica/ia-foto-excel) |
+| `Replica-ia-ideas` | 9:16 · 31 s | [src/Replica](src/Replica) | [scripts/replica/ia-ideas](scripts/replica/ia-ideas) |
+| `Replica-ia-ingles` | 9:16 · 36 s | [src/Replica](src/Replica) | [scripts/replica/ia-ingles](scripts/replica/ia-ingles) |
+| `Replica-ia-pdf` | 9:16 · 33 s | [src/Replica](src/Replica) | [scripts/replica/ia-pdf](scripts/replica/ia-pdf) |
+| `Replica-ia-presupuesto` | 9:16 · 38 s | [src/Replica](src/Replica) | [scripts/replica/ia-presupuesto](scripts/replica/ia-presupuesto) |
+| `Replica-ia-semana` | 9:16 · 34 s | [src/Replica](src/Replica) | [scripts/replica/ia-semana](scripts/replica/ia-semana) |
+| `Replica-ia-viaje` | 9:16 · 35 s | [src/Replica](src/Replica) | [scripts/replica/ia-viaje](scripts/replica/ia-viaje) |
 | **Fotos de perfil (PNG)** | | | |
 | `PerfilNegroOro` · `PerfilAmarillo` · `PerfilNeon` | 1080×1080 | [src/Perfil/Perfil.tsx](src/Perfil/Perfil.tsx) | — |
 
