@@ -1,5 +1,6 @@
 {
   "slug": "ia-ideas",
+  "audio": "voz.mp3",
   "voz": {
     "motor": "kokoro",
     "velocidad": 1.08
