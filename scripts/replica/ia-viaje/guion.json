@@ -1,0 +1,300 @@
+{
+  "slug": "ia-viaje",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Planear un *viaje* te lleva días de buscar. La IA te arma el plan, con *presupuesto,* en minutos.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Viaje",
+        "saldo": "800 $",
+        "izq": {
+          "pie": "agencia",
+          "valor": "1.400 $"
+        },
+        "der": {
+          "pie": "con IA",
+          "valor": "800 $"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "planear",
+        "der": "viaje",
+        "chip": "días"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "plan",
+          "texto": "¿CÓMO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "presupuesto",
+          "texto": "¿800 $?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Destino y dinero",
+            "s": "y cuántos días"
+          },
+          {
+            "t": "Plan por día",
+            "s": "lo gratis primero"
+          },
+          {
+            "t": "Muévete barato",
+            "s": "tren, bus o a pie"
+          },
+          {
+            "t": "Comprueba precios",
+            "s": "en webs oficiales"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · los datos",
+      "texto": "Uno, dile destino, días y *presupuesto.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "DESTINO Y *DINERO*",
+        "num": 1,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Lisboa, 4 días, 800 $",
+        "contador": {
+          "desde": 0,
+          "hasta": 4,
+          "etiqueta": "DÍAS"
+        }
+      },
+      "marcas": {
+        "escribe": "dile",
+        "reloj": "días"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · el plan",
+      "texto": "Dos, pide un plan por día, con lo *gratis* primero.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "PLAN POR *DÍA*",
+        "num": 2,
+        "sobre": "día a día"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Lisboa · 4 días",
+        "etiqueta": "GRATIS",
+        "filas": [
+          {
+            "icono": "1",
+            "color": "#16a34a",
+            "t": "Día 1",
+            "s": "barrio de Alfama",
+            "v": "0 $",
+            "fuga": true
+          },
+          {
+            "icono": "2",
+            "color": "#2f6fe4",
+            "t": "Día 2",
+            "s": "museo y tranvía",
+            "v": "15 $"
+          },
+          {
+            "icono": "3",
+            "color": "#16a34a",
+            "t": "Día 3",
+            "s": "miradores",
+            "v": "0 $",
+            "fuga": true
+          },
+          {
+            "icono": "4",
+            "color": "#2f6fe4",
+            "t": "Día 4",
+            "s": "playa en tren",
+            "v": "5 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pide",
+        "f1": "plan",
+        "f2": "día",
+        "f3": "lo",
+        "resaltar": "primero"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el transporte",
+      "texto": "Tres, pregúntale cómo moverte más *barato:* tren, bus o a pie.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "MUÉVETE *BARATO*",
+        "num": 3,
+        "sobre": "compáralo"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Comparando transporte…",
+        "filas": [
+          {
+            "t": "Tren",
+            "icono": "T"
+          },
+          {
+            "t": "Bus",
+            "icono": "B"
+          },
+          {
+            "t": "A pie",
+            "icono": "P"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "tren",
+        "f1": "bus",
+        "f2": "pie"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · los precios",
+      "texto": "Cuatro, comprueba los precios en las webs *oficiales,* que la IA puede estar desactualizada.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "COMPRUEBA *PRECIOS*",
+        "num": 4,
+        "sobre": "antes de reservar"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 800,
+        "cuenta": "Tu viaje",
+        "sufijo": "$",
+        "meta": "dentro del presupuesto",
+        "desde": "plan",
+        "hasta": "reservado"
+      },
+      "marcas": {
+        "inicio": "comprueba",
+        "fin": "desactualizada"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "desactualizada+4",
+          "texto": "VERIFICADO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 80
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *un viaje.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *1 VIAJE*",
+        "items": [
+          {
+            "t": "Destino y dinero",
+            "s": "y cuántos días"
+          },
+          {
+            "t": "Plan por día",
+            "s": "lo gratis primero"
+          },
+          {
+            "t": "Muévete barato",
+            "s": "tren, bus o a pie"
+          },
+          {
+            "t": "Comprueba precios",
+            "s": "en webs oficiales"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "viaje"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

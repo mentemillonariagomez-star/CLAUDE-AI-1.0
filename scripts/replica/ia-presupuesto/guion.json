@@ -1,0 +1,318 @@
+{
+  "slug": "ia-presupuesto",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Llegas a fin de mes sin saber en qué se fue tu *dinero.* La IA te hace el presupuesto en *dos minutos.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Este mes",
+        "saldo": "−120 $",
+        "izq": {
+          "pie": "sin plan",
+          "valor": "−120 $"
+        },
+        "der": {
+          "pie": "con plan",
+          "valor": "+200 $"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "llegas",
+        "der": "mes",
+        "chip": "ia"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "dinero",
+          "texto": "¿CÓMO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "dos",
+          "texto": "¿2 MIN?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Exporta tus gastos",
+            "s": "desde tu banco"
+          },
+          {
+            "t": "Por categorías",
+            "s": "comida, casa, ocio"
+          },
+          {
+            "t": "Regla 50/30/20",
+            "s": "necesidad, gusto, ahorro"
+          },
+          {
+            "t": "Sigue el plan",
+            "s": "cada domingo"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · los gastos",
+      "texto": "Uno, descarga los movimientos del mes desde tu *banco.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EXPORTA TUS *GASTOS*",
+        "num": 1,
+        "sobre": "en tu banco"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Tu banco · Movimientos",
+        "principal": "Noviembre",
+        "saldo": "86 movs.",
+        "boton": "↓ Descargar",
+        "modal": "Exportar",
+        "campo": "Formato",
+        "placeholder": "Elige formato…",
+        "texto": "Excel (.xlsx)",
+        "crear": "Descargar",
+        "inicial": "listo"
+      },
+      "marcas": {
+        "clic": "descarga",
+        "escribe": "movimientos",
+        "crear": "banco"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · categorías",
+      "texto": "Dos, pásalos a la IA y pídele: agrúpalos por *categorías.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "POR *CATEGORÍAS*",
+        "num": 2,
+        "sobre": "pídeselo a la IA"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Gastos de noviembre",
+        "etiqueta": "MUCHO",
+        "filas": [
+          {
+            "icono": "C",
+            "color": "#ea580c",
+            "t": "Comida",
+            "s": "34 compras",
+            "v": "−410 $",
+            "fuga": true
+          },
+          {
+            "icono": "V",
+            "color": "#64748b",
+            "t": "Vivienda",
+            "s": "alquiler y luz",
+            "v": "−650 $"
+          },
+          {
+            "icono": "O",
+            "color": "#7c3aed",
+            "t": "Ocio",
+            "s": "salidas",
+            "v": "−230 $",
+            "fuga": true
+          },
+          {
+            "icono": "T",
+            "color": "#2f6fe4",
+            "t": "Transporte",
+            "s": "gasolina",
+            "v": "−120 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pásalos",
+        "f1": "ia",
+        "f2": "pídele",
+        "f3": "agrúpalos",
+        "resaltar": "categorías"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · la regla",
+      "texto": "Tres, dile que use la regla *cincuenta, treinta, veinte:* necesidades, gustos y ahorro.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "REGLA *50/30/20*",
+        "num": 3,
+        "sobre": "tu plan"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Calculando tu plan…",
+        "filas": [
+          {
+            "t": "50 % necesidades",
+            "icono": "N"
+          },
+          {
+            "t": "30 % gustos",
+            "icono": "G"
+          },
+          {
+            "t": "20 % ahorro",
+            "icono": "A"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "necesidades",
+        "f1": "gustos",
+        "f2": "ahorro"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "ahorro+6",
+          "texto": "TU PLAN",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · el plan",
+      "texto": "Cuatro, revisa el plan cada domingo. En un mes, verás cuánto *ahorras.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "SIGUE EL *PLAN*",
+        "num": 4,
+        "sobre": "cada domingo"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 200,
+        "cuenta": "Ahorrado este mes",
+        "sufijo": "$",
+        "meta": "plan cumplido",
+        "desde": "semana 1",
+        "hasta": "semana 4"
+      },
+      "marcas": {
+        "inicio": "revisa",
+        "fin": "ahorras"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "ahorras"
+        },
+        {
+          "accion": "sello",
+          "en": "ahorras+8",
+          "texto": "AHORRO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 110
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *dos minutos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *2 MIN*",
+        "items": [
+          {
+            "t": "Exporta tus gastos",
+            "s": "desde tu banco"
+          },
+          {
+            "t": "Por categorías",
+            "s": "comida, casa, ocio"
+          },
+          {
+            "t": "Regla 50/30/20",
+            "s": "necesidad, gusto, ahorro"
+          },
+          {
+            "t": "Sigue el plan",
+            "s": "cada domingo"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "minutos"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "slug": "din-envio-gratis",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Te faltaban cinco dólares para el envío *gratis,* así que añadiste algo que no *necesitabas.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu carrito",
+        "saldo": "45,00 $",
+        "izq": {
+          "pie": "lo que querías",
+          "valor": "45 $"
+        },
+        "der": {
+          "pie": "lo que pagaste",
+          "valor": "58 $"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "faltaban",
+        "der": "gratis",
+        "chip": "añadiste"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "envío",
+          "texto": "¿GRATIS?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "necesitabas",
+          "texto": "TRAMPA",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trampas, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRAMPAS + *1*",
+        "items": [
+          {
+            "t": "El mínimo",
+            "s": "justo encima de ti"
+          },
+          {
+            "t": "Lo que añades",
+            "s": "para llegar"
+          },
+          {
+            "t": "La cuenta real",
+            "s": "pierdes 8 $"
+          },
+          {
+            "t": "Paga el envío",
+            "s": "sale más barato"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "trampa 1 · el mínimo",
+      "texto": "Uno, el mínimo está puesto justo encima de lo que *sueles* gastar.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EL *MÍNIMO*",
+        "num": 1,
+        "sobre": "envío gratis desde 50 $"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 50,
+        "cuenta": "Para envío gratis",
+        "sufijo": "$",
+        "meta": "envío gratis",
+        "desde": "tu carrito",
+        "hasta": "el mínimo"
+      },
+      "marcas": {
+        "inicio": "mínimo",
+        "fin": "gastar"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "trampa 2 · lo que añades",
+      "texto": "Dos, para llegar, añades algo de *trece* dólares. Más caro que el envío.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "LO QUE *AÑADES*",
+        "num": 2,
+        "sobre": "para llegar"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Tu carrito",
+        "etiqueta": "DE MÁS",
+        "filas": [
+          {
+            "icono": "Z",
+            "color": "#64748b",
+            "t": "Zapatillas",
+            "s": "lo que querías",
+            "v": "45,00 $"
+          },
+          {
+            "icono": "C",
+            "color": "#e0322c",
+            "t": "Calcetines",
+            "s": "para llegar",
+            "v": "8,00 $",
+            "fuga": true
+          },
+          {
+            "icono": "F",
+            "color": "#e0322c",
+            "t": "Funda",
+            "s": "para llegar",
+            "v": "5,00 $",
+            "fuga": true
+          },
+          {
+            "icono": "E",
+            "color": "#16a34a",
+            "t": "Envío",
+            "s": "gratis",
+            "v": "0,00 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "llegar",
+        "f1": "añades",
+        "f2": "algo",
+        "f3": "trece",
+        "resaltar": "caro"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "trampa 3 · la cuenta",
+      "texto": "Tres, el envío costaba *cinco.* Gastaste trece para ahorrarte cinco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "LA CUENTA *REAL*",
+        "num": 3,
+        "sobre": "hazla tú"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Haciendo la cuenta…",
+        "filas": [
+          {
+            "t": "Envío: 5 $",
+            "icono": "E"
+          },
+          {
+            "t": "Añadido: 13 $",
+            "icono": "A"
+          },
+          {
+            "t": "Pierdes: 8 $",
+            "icono": "P"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "envío",
+        "f1": "gastaste",
+        "f2": "ahorrarte"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "cinco#2",
+          "texto": "−8 $",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · paga el envío",
+      "texto": "Tu defensa: si no lo necesitas, paga el *envío.* Sale más barato.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PAGA EL *ENVÍO*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Tu carrito…",
+        "texto": "Zapatillas + envío: 50 $",
+        "contador": {
+          "desde": 58,
+          "hasta": 50,
+          "etiqueta": "DÓLARES"
+        }
+      },
+      "marcas": {
+        "escribe": "defensa",
+        "reloj": "paga"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "barato",
+          "texto": "AHORRAS",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trampas, *una cuenta.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRAMPAS, *1 CUENTA*",
+        "items": [
+          {
+            "t": "El mínimo",
+            "s": "justo encima de ti"
+          },
+          {
+            "t": "Lo que añades",
+            "s": "para llegar"
+          },
+          {
+            "t": "La cuenta real",
+            "s": "pierdes 8 $"
+          },
+          {
+            "t": "Paga el envío",
+            "s": "sale más barato"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trampas+0",
+        "c1": "trampas+5",
+        "c2": "trampas+10",
+        "c3": "cuenta"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

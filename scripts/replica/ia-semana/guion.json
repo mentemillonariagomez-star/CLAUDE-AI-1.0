@@ -1,0 +1,304 @@
+{
+  "slug": "ia-semana",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Empiezas el lunes con mil *pendientes,* y el viernes no hiciste ni la mitad. La IA te organiza la *semana.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Pendientes",
+        "saldo": "27 tareas",
+        "izq": {
+          "pie": "sin plan",
+          "valor": "caos"
+        },
+        "der": {
+          "pie": "con plan",
+          "valor": "hecho"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "empiezas",
+        "der": "pendientes",
+        "chip": "viernes"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "organiza",
+          "texto": "¿CÓMO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "semana",
+          "texto": "¿TODO?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Vuelca todo",
+            "s": "sin orden"
+          },
+          {
+            "t": "Por urgencia",
+            "s": "e importancia"
+          },
+          {
+            "t": "Reparte en días",
+            "s": "con descansos"
+          },
+          {
+            "t": "Marca cada noche",
+            "s": "lo que hiciste"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · vuelca todo",
+      "texto": "Uno, escribe todo lo que tienes pendiente, sin *orden.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "VUELCA *TODO*",
+        "num": 1,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Llamar al banco, gimnasio, informe…",
+        "contador": {
+          "desde": 0,
+          "hasta": 27,
+          "etiqueta": "TAREAS"
+        }
+      },
+      "marcas": {
+        "escribe": "escribe",
+        "reloj": "pendiente"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · prioriza",
+      "texto": "Dos, pídele que lo ordene por *urgencia* e importancia.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "ORDENA POR *URGENCIA*",
+        "num": 2,
+        "sobre": "pídeselo"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Tus tareas",
+        "etiqueta": "HOY",
+        "filas": [
+          {
+            "icono": "I",
+            "color": "#e0322c",
+            "t": "Informe",
+            "s": "entrega el martes",
+            "v": "alta",
+            "fuga": true
+          },
+          {
+            "icono": "B",
+            "color": "#e0322c",
+            "t": "Llamar al banco",
+            "s": "5 minutos",
+            "v": "alta",
+            "fuga": true
+          },
+          {
+            "icono": "G",
+            "color": "#2f6fe4",
+            "t": "Gimnasio",
+            "s": "3 veces",
+            "v": "media"
+          },
+          {
+            "icono": "A",
+            "color": "#64748b",
+            "t": "Ordenar armario",
+            "s": "cuando puedas",
+            "v": "baja"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pídele",
+        "f1": "que",
+        "f2": "ordene",
+        "f3": "urgencia",
+        "resaltar": "importancia"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · reparte",
+      "texto": "Tres, que lo reparta en tus días, con *descansos.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "REPARTE EN *DÍAS*",
+        "num": 3,
+        "sobre": "lunes a viernes"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Creando tu semana…",
+        "filas": [
+          {
+            "t": "Lunes",
+            "icono": "L"
+          },
+          {
+            "t": "Miércoles",
+            "icono": "X"
+          },
+          {
+            "t": "Viernes",
+            "icono": "V"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "reparta",
+        "f1": "días",
+        "f2": "descansos"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · cada noche",
+      "texto": "Cuatro, cada noche, marca lo que hiciste. El viernes, llegas con todo *hecho.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "MARCA LO *HECHO*",
+        "num": 4,
+        "sobre": "cada noche"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 27,
+        "cuenta": "Tareas hechas",
+        "sufijo": "✓",
+        "meta": "semana completa",
+        "desde": "lunes",
+        "hasta": "viernes"
+      },
+      "marcas": {
+        "inicio": "marca",
+        "fin": "hecho"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "hecho"
+        },
+        {
+          "accion": "sello",
+          "en": "hecho+8",
+          "texto": "HECHO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cero caos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *0 CAOS*",
+        "items": [
+          {
+            "t": "Vuelca todo",
+            "s": "sin orden"
+          },
+          {
+            "t": "Por urgencia",
+            "s": "e importancia"
+          },
+          {
+            "t": "Reparte en días",
+            "s": "con descansos"
+          },
+          {
+            "t": "Marca cada noche",
+            "s": "lo que hiciste"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "caos"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

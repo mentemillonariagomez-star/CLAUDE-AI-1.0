@@ -1,0 +1,297 @@
+{
+  "slug": "din-delivery",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "La hamburguesa cuesta *diez.* Pero en la app terminas pagando *dieciocho.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu pedido",
+        "saldo": "18,40 $",
+        "izq": {
+          "pie": "en el local",
+          "valor": "10 $"
+        },
+        "der": {
+          "pie": "en la app",
+          "valor": "18 $"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "hamburguesa",
+        "der": "diez",
+        "chip": "app"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "terminas",
+          "texto": "¿18 $?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "dieciocho",
+          "texto": "+84 %",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trucos, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRUCOS + *1*",
+        "items": [
+          {
+            "t": "Precio inflado",
+            "s": "el mismo plato"
+          },
+          {
+            "t": "Las tarifas",
+            "s": "servicio y envío"
+          },
+          {
+            "t": "La propina",
+            "s": "ya marcada"
+          },
+          {
+            "t": "Recógelo tú",
+            "s": "en el local"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "truco 1 · el precio",
+      "texto": "Uno, muchos platos cuestan *más* en la app que en el local.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "PRECIO *INFLADO*",
+        "num": 1,
+        "sobre": "app vs local"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Hamburguesa clásica",
+        "etiqueta": "+2 $",
+        "filas": [
+          {
+            "icono": "L",
+            "color": "#16a34a",
+            "t": "En el local",
+            "s": "",
+            "v": "10,00 $"
+          },
+          {
+            "icono": "A",
+            "color": "#e0322c",
+            "t": "En la app",
+            "s": "mismo plato",
+            "v": "12,00 $",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "platos",
+        "f1": "cuestan",
+        "resaltar": "local"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "truco 2 · las tarifas",
+      "texto": "Dos, la tarifa de *servicio,* y la de envío.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "LAS *TARIFAS*",
+        "num": 2,
+        "sobre": "al final"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Sumando tarifas…",
+        "filas": [
+          {
+            "t": "Servicio 1,61 $",
+            "icono": "S"
+          },
+          {
+            "t": "Envío 2,99 $",
+            "icono": "E"
+          },
+          {
+            "t": "Total 16,60 $",
+            "icono": "="
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "tarifa",
+        "f1": "servicio",
+        "f2": "envío"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "truco 3 · la propina",
+      "texto": "Tres, la propina ya viene *marcada.* Y casi nadie la cambia.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PROPINA *MARCADA*",
+        "num": 3,
+        "sobre": "sugerida"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Propina…",
+        "texto": "Propina: 15 % · 1,80 $",
+        "contador": {
+          "desde": 0,
+          "hasta": 15,
+          "etiqueta": "% PROPINA"
+        }
+      },
+      "marcas": {
+        "escribe": "propina",
+        "reloj": "marcada"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "cambia",
+          "texto": "SIN PREGUNTAR",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 72
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · recógelo",
+      "texto": "Tu defensa: pide en la web del local, o pasa a *recogerlo.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "RECÓGELO *TÚ*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 10,
+        "cuenta": "Pagas recogiendo",
+        "sufijo": "$",
+        "meta": "8 $ de ahorro",
+        "desde": "app",
+        "hasta": "local"
+      },
+      "marcas": {
+        "inicio": "pide",
+        "fin": "recogerlo"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "recogerlo"
+        },
+        {
+          "accion": "sello",
+          "en": "recogerlo+8",
+          "texto": "−8 $",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trucos, *ocho dólares.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRUCOS, *8 $*",
+        "items": [
+          {
+            "t": "Precio inflado",
+            "s": "el mismo plato"
+          },
+          {
+            "t": "Las tarifas",
+            "s": "servicio y envío"
+          },
+          {
+            "t": "La propina",
+            "s": "ya marcada"
+          },
+          {
+            "t": "Recógelo tú",
+            "s": "en el local"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trucos+0",
+        "c1": "trucos+5",
+        "c2": "trucos+10",
+        "c3": "dólares"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

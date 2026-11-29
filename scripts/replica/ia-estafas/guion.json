@@ -1,0 +1,304 @@
+{
+  "slug": "ia-estafas",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Te llega un *mensaje* de tu banco. Parece real. Antes de tocar nada, pregúntale a la *IA.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Mensajes",
+        "saldo": "1 nuevo",
+        "izq": {
+          "pie": "real",
+          "valor": "banco"
+        },
+        "der": {
+          "pie": "estafa",
+          "valor": "b4nco"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "llega",
+        "der": "banco",
+        "chip": "parece"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "nada",
+          "texto": "¿ES REAL?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "ia",
+          "texto": "¡NO TOQUES!",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Copia, no abras",
+            "s": "con el enlace"
+          },
+          {
+            "t": "Pregúntale",
+            "s": "¿es una estafa?"
+          },
+          {
+            "t": "Las señales",
+            "s": "prisa, enlace, datos"
+          },
+          {
+            "t": "Llama tú",
+            "s": "al número oficial"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el mensaje",
+      "texto": "Uno, copia el mensaje *completo,* con el enlace, pero no lo abras.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "COPIA, *NO ABRAS*",
+        "num": 1,
+        "sobre": "sin tocar el enlace"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Mensajes",
+        "etiqueta": "SOSPECHOSO",
+        "filas": [
+          {
+            "icono": "B",
+            "color": "#e0322c",
+            "t": "Banco",
+            "s": "Tu cuenta será bloqueada",
+            "v": "ahora",
+            "fuga": true
+          },
+          {
+            "icono": "M",
+            "color": "#16a34a",
+            "t": "Mamá",
+            "s": "¿Vienes el domingo?",
+            "v": "ayer"
+          },
+          {
+            "icono": "P",
+            "color": "#e0322c",
+            "t": "Paquetería",
+            "s": "Paga 1,99 de envío",
+            "v": "ayer",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "copia",
+        "f1": "mensaje",
+        "f2": "completo",
+        "resaltar": "abras"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · pregunta",
+      "texto": "Dos, pregúntale: ¿esto es una *estafa?* ¿qué señales ves?",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PREGÚNTALE A LA *IA*",
+        "num": 2,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "¿Esto es una estafa? ¿Qué señales ves?",
+        "contador": {
+          "desde": 0,
+          "hasta": 3,
+          "etiqueta": "SEÑALES"
+        }
+      },
+      "marcas": {
+        "escribe": "pregúntale",
+        "reloj": "señales"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · las señales",
+      "texto": "Tres, las señales de siempre: *prisa,* un enlace raro, y te piden datos.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "LAS *SEÑALES*",
+        "num": 3,
+        "sobre": "las de siempre"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Analizando el mensaje…",
+        "filas": [
+          {
+            "t": "Prisa",
+            "icono": "!"
+          },
+          {
+            "t": "Enlace raro",
+            "icono": "@"
+          },
+          {
+            "t": "Piden datos",
+            "icono": "?"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "prisa",
+        "f1": "enlace",
+        "f2": "datos"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "datos+8",
+          "texto": "ESTAFA",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 110
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · llama tú",
+      "texto": "Cuatro, si dudas, llama tú al número *oficial.* Nunca al del mensaje.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "LLAMA *TÚ*",
+        "num": 4,
+        "sobre": "si dudas"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Teléfono",
+        "principal": "Número del mensaje",
+        "saldo": "bloqueado",
+        "boton": "☎ Número oficial",
+        "modal": "Llamar",
+        "campo": "Número",
+        "placeholder": "Búscalo en la web oficial…",
+        "texto": "Banco · línea oficial",
+        "crear": "Llamar",
+        "inicial": "seguro"
+      },
+      "marcas": {
+        "clic": "dudas",
+        "escribe": "llama",
+        "crear": "oficial"
+      },
+      "eventos": [
+        {
+          "accion": "chip",
+          "en": "nunca",
+          "texto": "nunca el del mensaje",
+          "sub": "búscalo tú"
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cero sustos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *0 SUSTOS*",
+        "items": [
+          {
+            "t": "Copia, no abras",
+            "s": "con el enlace"
+          },
+          {
+            "t": "Pregúntale",
+            "s": "¿es una estafa?"
+          },
+          {
+            "t": "Las señales",
+            "s": "prisa, enlace, datos"
+          },
+          {
+            "t": "Llama tú",
+            "s": "al número oficial"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "sustos"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

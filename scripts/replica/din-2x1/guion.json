@@ -1,0 +1,304 @@
+{
+  "slug": "din-2x1",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Viste *dos por uno,* y te llevaste dos. Aunque solo *necesitabas* uno.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu compra",
+        "saldo": "2 × 4,50 $",
+        "izq": {
+          "pie": "necesitabas",
+          "valor": "1"
+        },
+        "der": {
+          "pie": "compraste",
+          "valor": "2"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "viste",
+        "der": "uno",
+        "chip": "aunque"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "llevaste",
+          "texto": "¿2 X 1?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "necesitabas",
+          "texto": "¿OFERTA?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trampas, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRAMPAS + *1*",
+        "items": [
+          {
+            "t": "El precio sube",
+            "s": "antes de la oferta"
+          },
+          {
+            "t": "Se caduca",
+            "s": "el segundo"
+          },
+          {
+            "t": "Gastas más",
+            "s": "aunque ahorres"
+          },
+          {
+            "t": "Pregúntate",
+            "s": "¿sin la oferta?"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "trampa 1 · el precio",
+      "texto": "Uno, a veces el precio *unitario* sube antes de la oferta.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EL PRECIO *SUBE*",
+        "num": 1,
+        "sobre": "precio por unidad"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Precio unitario",
+        "etiqueta": "SUBIÓ",
+        "filas": [
+          {
+            "icono": "S",
+            "color": "#64748b",
+            "t": "Semana pasada",
+            "s": "1 unidad",
+            "v": "3,20 $"
+          },
+          {
+            "icono": "O",
+            "color": "#e0322c",
+            "t": "Con la oferta",
+            "s": "precio de 1",
+            "v": "4,50 $",
+            "fuga": true
+          },
+          {
+            "icono": "R",
+            "color": "#16a34a",
+            "t": "Real por unidad",
+            "s": "en el 2x1",
+            "v": "2,25 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "precio",
+        "f1": "unitario",
+        "f2": "sube",
+        "resaltar": "oferta"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "trampa 2 · se caduca",
+      "texto": "Dos, el segundo se te *caduca,* o lo usas sin necesitarlo.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "SE *CADUCA*",
+        "num": 2,
+        "sobre": "en tu nevera"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "En tu nevera…",
+        "filas": [
+          {
+            "t": "Yogur 1",
+            "icono": "1",
+            "dur": 20
+          },
+          {
+            "t": "Yogur 2",
+            "icono": "2",
+            "dur": 30
+          },
+          {
+            "t": "Caducado",
+            "icono": "✕",
+            "dur": 30
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "segundo",
+        "f1": "caduca",
+        "f2": "usas"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "necesitarlo",
+          "texto": "TIRADO",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 110
+        }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "trampa 3 · el ticket",
+      "texto": "Tres, el ticket sube. Ahorras por unidad, pero gastas *más.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "GASTAS *MÁS*",
+        "num": 3,
+        "sobre": "tu ticket"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 9,
+        "cuenta": "Tu ticket",
+        "sufijo": "$",
+        "meta": "doble gasto",
+        "desde": "1 unidad",
+        "hasta": "2x1"
+      },
+      "marcas": {
+        "inicio": "ticket",
+        "fin": "más"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · la pregunta",
+      "texto": "Tu defensa: pregúntate, ¿lo compraría *sin* la oferta?",
+      "pose": "explica",
+      "titulo": {
+        "texto": "¿SIN LA *OFERTA*?",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Antes de comprar…",
+        "texto": "¿Lo compraría sin la oferta?",
+        "contador": {
+          "desde": 2,
+          "hasta": 1,
+          "etiqueta": "UNIDAD"
+        }
+      },
+      "marcas": {
+        "escribe": "pregúntate",
+        "reloj": "compraría"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "oferta",
+          "texto": "SOLO UNO",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trampas, *una pregunta.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRAMPAS, *1 PREGUNTA*",
+        "items": [
+          {
+            "t": "El precio sube",
+            "s": "antes de la oferta"
+          },
+          {
+            "t": "Se caduca",
+            "s": "el segundo"
+          },
+          {
+            "t": "Gastas más",
+            "s": "aunque ahorres"
+          },
+          {
+            "t": "Pregúntate",
+            "s": "¿sin la oferta?"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trampas+0",
+        "c1": "trampas+5",
+        "c2": "trampas+10",
+        "c3": "pregunta"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

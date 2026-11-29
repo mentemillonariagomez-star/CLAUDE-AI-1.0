@@ -1,0 +1,317 @@
+{
+  "slug": "din-suscripciones",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Te apuntaste a una prueba *gratis,* y tres meses después sigues *pagando.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Suscripciones",
+        "saldo": "−38,97 $",
+        "izq": {
+          "pie": "prueba",
+          "valor": "0 $"
+        },
+        "der": {
+          "pie": "3 meses",
+          "valor": "−117 $"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "apuntaste",
+        "der": "gratis",
+        "chip": "meses"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "prueba",
+          "texto": "¿GRATIS?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "pagando",
+          "texto": "SIGUES PAGANDO",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trucos, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRUCOS + *1*",
+        "items": [
+          {
+            "t": "Tu tarjeta",
+            "s": "antes de empezar"
+          },
+          {
+            "t": "Tu olvido",
+            "s": "cuentan con él"
+          },
+          {
+            "t": "Cancelar, escondido",
+            "s": "a cinco clics"
+          },
+          {
+            "t": "Pon una alarma",
+            "s": "el mismo día"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "truco 1 · la tarjeta",
+      "texto": "Uno, te piden la tarjeta *antes,* aunque sea gratis.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "TU *TARJETA*",
+        "num": 1,
+        "sobre": "aunque sea gratis"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Prueba gratis",
+        "principal": "Plan Premium",
+        "saldo": "0 $ · 7 días",
+        "boton": "Empezar gratis",
+        "modal": "Datos de pago",
+        "campo": "Tarjeta",
+        "placeholder": "Número de tarjeta…",
+        "texto": "•••• 4821",
+        "crear": "Aceptar",
+        "inicial": "se renueva"
+      },
+      "marcas": {
+        "clic": "piden",
+        "escribe": "tarjeta",
+        "crear": "gratis"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "truco 2 · el olvido",
+      "texto": "Dos, cuentan con que te *olvides* de cancelar.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "CUENTAN CON TU *OLVIDO*",
+        "num": 2,
+        "sobre": "7 días de prueba"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Días de prueba…",
+        "filas": [
+          {
+            "t": "Día 1",
+            "icono": "1",
+            "dur": 20
+          },
+          {
+            "t": "Día 7",
+            "icono": "7",
+            "dur": 26
+          },
+          {
+            "t": "Cobro",
+            "icono": "$",
+            "dur": 30
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "cuentan",
+        "f1": "olvides",
+        "f2": "cancelar"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "cancelar+8",
+          "texto": "COBRADO",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "truco 3 · cancelar",
+      "texto": "Tres, cancelar está *escondido,* a cinco clics.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "CANCELAR, *ESCONDIDO*",
+        "num": 3,
+        "sobre": "en los ajustes"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Ajustes · Cuenta",
+        "etiqueta": "AQUÍ",
+        "filas": [
+          {
+            "icono": "P",
+            "color": "#64748b",
+            "t": "Perfil",
+            "s": "",
+            "v": "›"
+          },
+          {
+            "icono": "N",
+            "color": "#64748b",
+            "t": "Notificaciones",
+            "s": "",
+            "v": "›"
+          },
+          {
+            "icono": "A",
+            "color": "#64748b",
+            "t": "Ayuda",
+            "s": "",
+            "v": "›"
+          },
+          {
+            "icono": "G",
+            "color": "#e0322c",
+            "t": "Gestionar plan",
+            "s": "al fondo",
+            "v": "›",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "cancelar",
+        "f1": "está",
+        "f2": "escondido",
+        "f3": "cinco",
+        "resaltar": "clics"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · la alarma",
+      "texto": "Tu defensa: el día que te apuntas, pon una *alarma* para cancelar.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PON UNA *ALARMA*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Nueva alarma…",
+        "texto": "Cancelar prueba · día 6",
+        "contador": {
+          "desde": 7,
+          "hasta": 1,
+          "etiqueta": "DÍAS"
+        }
+      },
+      "marcas": {
+        "escribe": "apuntas",
+        "reloj": "alarma"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "cancelar",
+          "texto": "CANCELADO",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trucos, *una alarma.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRUCOS, *1 ALARMA*",
+        "items": [
+          {
+            "t": "Tu tarjeta",
+            "s": "antes de empezar"
+          },
+          {
+            "t": "Tu olvido",
+            "s": "cuentan con él"
+          },
+          {
+            "t": "Cancelar, escondido",
+            "s": "a cinco clics"
+          },
+          {
+            "t": "Pon una alarma",
+            "s": "el mismo día"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trucos+0",
+        "c1": "trucos+5",
+        "c2": "trucos+10",
+        "c3": "alarma"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

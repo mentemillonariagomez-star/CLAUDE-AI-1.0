@@ -1,0 +1,315 @@
+{
+  "slug": "ia-ideas",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "¿No sabes qué *publicar?* La IA te da treinta ideas en un *minuto.* Pero hay un truco.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Ideas",
+        "saldo": "0 ideas",
+        "izq": {
+          "pie": "sin IA",
+          "valor": "bloqueo"
+        },
+        "der": {
+          "pie": "con IA",
+          "valor": "30 ideas"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "sabes",
+        "der": "publicar",
+        "chip": "ia"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "truco",
+          "texto": "EL TRUCO",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "treinta",
+          "texto": "¿30?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Tu tema",
+            "s": "y a quién hablas"
+          },
+          {
+            "t": "Pide ganchos",
+            "s": "no ideas"
+          },
+          {
+            "t": "Elige tres",
+            "s": "los que tú verías"
+          },
+          {
+            "t": "Uno por día",
+            "s": "todo el mes"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el tema",
+      "texto": "Uno, dile tu tema y a quién le *hablas.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "TU *TEMA*",
+        "num": 1,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Finanzas para jóvenes de 20 años",
+        "contador": {
+          "desde": 0,
+          "hasta": 6,
+          "etiqueta": "PALABRAS"
+        }
+      },
+      "marcas": {
+        "escribe": "dile",
+        "reloj": "quién"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · los ganchos",
+      "texto": "Dos, no pidas ideas: pide *ganchos,* la primera frase del video.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "PIDE *GANCHOS*",
+        "num": 2,
+        "sobre": "el truco"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Generando 30 ganchos…",
+        "filas": [
+          {
+            "t": "Curiosidad",
+            "icono": "?"
+          },
+          {
+            "t": "Error común",
+            "icono": "!"
+          },
+          {
+            "t": "Paso a paso",
+            "icono": "#"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pidas",
+        "f1": "ganchos",
+        "f2": "frase"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "video",
+          "texto": "EL TRUCO",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · elige",
+      "texto": "Tres, elige solo los tres que tú *verías.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "ELIGE *TRES*",
+        "num": 3,
+        "sobre": "los mejores"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "30 ganchos",
+        "etiqueta": "ELEGIDO",
+        "filas": [
+          {
+            "icono": "1",
+            "color": "#e0322c",
+            "t": "Nadie te dice esto del sueldo",
+            "s": "curiosidad",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "2",
+            "color": "#64748b",
+            "t": "Consejos para ahorrar",
+            "s": "genérico",
+            "v": ""
+          },
+          {
+            "icono": "3",
+            "color": "#e0322c",
+            "t": "El error que te deja sin dinero",
+            "s": "error común",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "4",
+            "color": "#e0322c",
+            "t": "Ahorra 100 $ en 4 pasos",
+            "s": "paso a paso",
+            "v": "",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "elige",
+        "f1": "solo",
+        "f2": "tres#2",
+        "f3": "tú",
+        "resaltar": "verías"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · publica",
+      "texto": "Cuatro, uno por día. Y ya tienes contenido para todo el *mes.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "UNO POR *DÍA*",
+        "num": 4,
+        "sobre": "uno por día"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 30,
+        "cuenta": "Ideas listas",
+        "sufijo": "",
+        "meta": "mes cubierto",
+        "desde": "día 1",
+        "hasta": "día 30"
+      },
+      "marcas": {
+        "inicio": "uno",
+        "fin": "mes"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "mes"
+        },
+        {
+          "accion": "sello",
+          "en": "mes+6",
+          "texto": "UN MES",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 110
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *un mes.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *30 IDEAS*",
+        "items": [
+          {
+            "t": "Tu tema",
+            "s": "y a quién hablas"
+          },
+          {
+            "t": "Pide ganchos",
+            "s": "no ideas"
+          },
+          {
+            "t": "Elige tres",
+            "s": "los que tú verías"
+          },
+          {
+            "t": "Uno por día",
+            "s": "todo el mes"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "mes"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

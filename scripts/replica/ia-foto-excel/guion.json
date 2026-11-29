@@ -1,0 +1,308 @@
+{
+  "slug": "ia-foto-excel",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "¿Copiar una *tabla* a mano, número por número? La IA lo hace desde una *foto.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tabla impresa",
+        "saldo": "120 celdas",
+        "izq": {
+          "pie": "a mano",
+          "valor": "40 min"
+        },
+        "der": {
+          "pie": "con IA",
+          "valor": "30 s"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "copiar",
+        "der": "tabla",
+        "chip": "número"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "foto",
+          "texto": "¿UNA FOTO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "ia",
+          "texto": "¿EN SERIO?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Haz la foto",
+            "s": "recta y con luz"
+          },
+          {
+            "t": "Pídela en Excel",
+            "s": "una línea"
+          },
+          {
+            "t": "Revisa números",
+            "s": "puede leer mal"
+          },
+          {
+            "t": "Copia y pega",
+            "s": "en tu hoja"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · la foto",
+      "texto": "Uno, hazle una foto a la tabla, recta y con buena *luz.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "HAZ LA *FOTO*",
+        "num": 1,
+        "sobre": "con tu móvil"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Cámara",
+        "principal": "Tabla impresa",
+        "saldo": "1 hoja",
+        "boton": "◉ Hacer foto",
+        "modal": "Guardar foto",
+        "campo": "Nombre",
+        "placeholder": "Nombre…",
+        "texto": "ventas.jpg",
+        "crear": "Guardar",
+        "inicial": "lista"
+      },
+      "marcas": {
+        "clic": "hazle",
+        "escribe": "tabla",
+        "crear": "luz"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · el pedido",
+      "texto": "Dos, súbela y pide: pásala a una tabla para *Excel.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PÍDELA EN *EXCEL*",
+        "num": 2,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Pásala a una tabla para Excel",
+        "contador": {
+          "desde": 0,
+          "hasta": 120,
+          "etiqueta": "CELDAS"
+        }
+      },
+      "marcas": {
+        "escribe": "súbela",
+        "reloj": "pide"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · revisa",
+      "texto": "Tres, revisa los números: la IA a veces lee mal un *siete.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "REVISA LOS *NÚMEROS*",
+        "num": 3,
+        "sobre": "antes de usarla"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "ventas.xlsx",
+        "etiqueta": "REVISAR",
+        "filas": [
+          {
+            "icono": "E",
+            "color": "#16a34a",
+            "t": "Enero",
+            "s": "ventas",
+            "v": "1.240"
+          },
+          {
+            "icono": "F",
+            "color": "#16a34a",
+            "t": "Febrero",
+            "s": "ventas",
+            "v": "1.150"
+          },
+          {
+            "icono": "M",
+            "color": "#e0322c",
+            "t": "Marzo",
+            "s": "ventas",
+            "v": "1.1?0",
+            "fuga": true
+          },
+          {
+            "icono": "A",
+            "color": "#16a34a",
+            "t": "Abril",
+            "s": "ventas",
+            "v": "1.380"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "revisa",
+        "f1": "números",
+        "f2": "ia",
+        "f3": "veces",
+        "resaltar": "siete"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "siete+6",
+          "texto": "OJO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · pega",
+      "texto": "Cuatro, copia y pega en tu hoja. Cuarenta minutos, en *treinta segundos.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "COPIA Y *PEGA*",
+        "num": 4,
+        "sobre": "en tu hoja"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 120,
+        "cuenta": "Celdas copiadas",
+        "sufijo": "",
+        "meta": "hoja lista",
+        "desde": "0 s",
+        "hasta": "30 s"
+      },
+      "marcas": {
+        "inicio": "copia",
+        "fin": "segundos"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "segundos"
+        },
+        {
+          "accion": "sello",
+          "en": "segundos+6",
+          "texto": "LISTO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cero teclear.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *0 TECLEAR*",
+        "items": [
+          {
+            "t": "Haz la foto",
+            "s": "recta y con luz"
+          },
+          {
+            "t": "Pídela en Excel",
+            "s": "una línea"
+          },
+          {
+            "t": "Revisa números",
+            "s": "puede leer mal"
+          },
+          {
+            "t": "Copia y pega",
+            "s": "en tu hoja"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "teclear"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

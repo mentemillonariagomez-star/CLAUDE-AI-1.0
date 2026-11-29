@@ -1,0 +1,314 @@
+{
+  "slug": "din-restaurante",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "El *menú* de un restaurante está pensado para que pidas lo que más les *conviene.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu cuenta",
+        "saldo": "64,00 $",
+        "izq": {
+          "pie": "pensabas",
+          "valor": "35 $"
+        },
+        "der": {
+          "pie": "pagaste",
+          "valor": "64 $"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "menú",
+        "der": "restaurante",
+        "chip": "pensado"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "pidas",
+          "texto": "¿EL MENÚ?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "conviene",
+          "texto": "DISEÑADO",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trucos, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRUCOS + *1*",
+        "items": [
+          {
+            "t": "Sin símbolo",
+            "s": "duele menos"
+          },
+          {
+            "t": "El plato ancla",
+            "s": "carísimo arriba"
+          },
+          {
+            "t": "Donde miras",
+            "s": "arriba a la derecha"
+          },
+          {
+            "t": "Decide antes",
+            "s": "mira la carta en casa"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "truco 1 · sin símbolo",
+      "texto": "Uno, los precios sin el *símbolo* de dinero. Duelen menos.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "SIN *SÍMBOLO*",
+        "num": 1,
+        "sobre": "en la carta"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Carta",
+        "etiqueta": "SIN $",
+        "filas": [
+          {
+            "icono": "P",
+            "color": "#64748b",
+            "t": "Pasta",
+            "s": "",
+            "v": "18",
+            "fuga": true
+          },
+          {
+            "icono": "S",
+            "color": "#64748b",
+            "t": "Salmón",
+            "s": "",
+            "v": "26",
+            "fuga": true
+          },
+          {
+            "icono": "H",
+            "color": "#64748b",
+            "t": "Hamburguesa",
+            "s": "",
+            "v": "16",
+            "fuga": true
+          },
+          {
+            "icono": "E",
+            "color": "#64748b",
+            "t": "Ensalada",
+            "s": "",
+            "v": "12"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "precios",
+        "f1": "sin",
+        "f2": "símbolo",
+        "f3": "dinero",
+        "resaltar": "duelen"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "truco 2 · el ancla",
+      "texto": "Dos, un plato *carísimo* arriba, para que el resto parezca barato.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EL PLATO *ANCLA*",
+        "num": 2,
+        "sobre": "arriba de la carta"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 89,
+        "cuenta": "Chuletón premium",
+        "sufijo": "$",
+        "meta": "el ancla",
+        "desde": "",
+        "hasta": ""
+      },
+      "marcas": {
+        "inicio": "plato",
+        "fin": "arriba"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "barato",
+          "texto": "ANCLA",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "truco 3 · donde miras",
+      "texto": "Tres, lo que más les deja lo ponen arriba a la *derecha,* donde miras primero.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "DONDE *MIRAS*",
+        "num": 3,
+        "sobre": "tus ojos"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Tus ojos en la carta…",
+        "filas": [
+          {
+            "t": "Arriba derecha",
+            "icono": "1",
+            "dur": 18
+          },
+          {
+            "t": "Centro",
+            "icono": "2",
+            "dur": 28
+          },
+          {
+            "t": "Abajo",
+            "icono": "3",
+            "dur": 34
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "deja",
+        "f1": "derecha",
+        "f2": "miras"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · decide antes",
+      "texto": "Tu defensa: mira la carta en la web, y decide antes de *llegar.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "DECIDE *ANTES*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Tu pedido…",
+        "texto": "Pasta y agua: 20 $",
+        "contador": {
+          "desde": 64,
+          "hasta": 20,
+          "etiqueta": "DÓLARES"
+        }
+      },
+      "marcas": {
+        "escribe": "mira",
+        "reloj": "decide"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "llegar",
+          "texto": "DECIDIDO",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trucos, *una decisión.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRUCOS, *1 DECISIÓN*",
+        "items": [
+          {
+            "t": "Sin símbolo",
+            "s": "duele menos"
+          },
+          {
+            "t": "El plato ancla",
+            "s": "carísimo arriba"
+          },
+          {
+            "t": "Donde miras",
+            "s": "arriba a la derecha"
+          },
+          {
+            "t": "Decide antes",
+            "s": "mira la carta en casa"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trucos+0",
+        "c1": "trucos+5",
+        "c2": "trucos+10",
+        "c3": "decisión"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

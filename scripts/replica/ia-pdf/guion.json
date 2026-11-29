@@ -1,0 +1,305 @@
+{
+  "slug": "ia-pdf",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Ese *PDF* de cincuenta páginas que nunca lees. La IA te lo explica en *dos minutos.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Documento",
+        "saldo": "50 páginas",
+        "izq": {
+          "pie": "leerlo",
+          "valor": "2 horas"
+        },
+        "der": {
+          "pie": "con IA",
+          "valor": "2 min"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "pdf",
+        "der": "páginas",
+        "chip": "nunca"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "explica",
+          "texto": "¿CÓMO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "minutos",
+          "texto": "¿2 MIN?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Sube el PDF",
+            "s": "al chat"
+          },
+          {
+            "t": "Resumen en 5 puntos",
+            "s": "para no expertos"
+          },
+          {
+            "t": "Letra pequeña",
+            "s": "lo que te perjudica"
+          },
+          {
+            "t": "Pregunta todo",
+            "s": "sin miedo"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el archivo",
+      "texto": "Uno, sube el archivo al chat de tu *IA.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "SUBE EL *PDF*",
+        "num": 1,
+        "sobre": "en tu IA"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Chat IA",
+        "principal": "Chat nuevo",
+        "saldo": "vacío",
+        "boton": "+ Adjuntar",
+        "modal": "Adjuntar archivo",
+        "campo": "Archivo",
+        "placeholder": "Elige un archivo…",
+        "texto": "contrato.pdf",
+        "crear": "Subir",
+        "inicial": "50 pág."
+      },
+      "marcas": {
+        "clic": "sube",
+        "escribe": "archivo",
+        "crear": "ia"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · el resumen",
+      "texto": "Dos, pídele: resúmelo en cinco puntos, para alguien que no sabe del *tema.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "EN *5 PUNTOS*",
+        "num": 2,
+        "sobre": "pídelo así"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Leyendo 50 páginas…",
+        "filas": [
+          {
+            "t": "Leyendo",
+            "icono": "L"
+          },
+          {
+            "t": "Resumiendo",
+            "icono": "R"
+          },
+          {
+            "t": "5 puntos",
+            "icono": "5"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pídele",
+        "f1": "resúmelo",
+        "f2": "puntos"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · la letra pequeña",
+      "texto": "Tres, pregunta: ¿hay algo que me pueda *perjudicar?*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "LA LETRA *PEQUEÑA*",
+        "num": 3,
+        "sobre": "pregúntale"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Contrato · Cláusulas",
+        "etiqueta": "OJO",
+        "filas": [
+          {
+            "icono": "1",
+            "color": "#64748b",
+            "t": "Duración",
+            "s": "12 meses",
+            "v": "ok"
+          },
+          {
+            "icono": "2",
+            "color": "#e0322c",
+            "t": "Penalización",
+            "s": "si sales antes",
+            "v": "2 meses",
+            "fuga": true
+          },
+          {
+            "icono": "3",
+            "color": "#e0322c",
+            "t": "Renovación",
+            "s": "automática",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "4",
+            "color": "#64748b",
+            "t": "Fianza",
+            "s": "1 mes",
+            "v": "ok"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pregunta",
+        "f1": "hay",
+        "f2": "algo",
+        "f3": "pueda",
+        "resaltar": "perjudicar"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · pregunta",
+      "texto": "Cuatro, pregunta lo que no entiendas. Sin miedo: no se *cansa.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PREGUNTA *TODO*",
+        "num": 4,
+        "sobre": "sin miedo"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Pregunta…",
+        "texto": "¿Qué significa renovación automática?",
+        "contador": {
+          "desde": 50,
+          "hasta": 0,
+          "etiqueta": "PÁGINAS"
+        }
+      },
+      "marcas": {
+        "escribe": "pregunta",
+        "reloj": "miedo"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "cansa",
+          "texto": "ENTENDIDO",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *dos minutos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *2 MIN*",
+        "items": [
+          {
+            "t": "Sube el PDF",
+            "s": "al chat"
+          },
+          {
+            "t": "Resumen en 5 puntos",
+            "s": "para no expertos"
+          },
+          {
+            "t": "Letra pequeña",
+            "s": "lo que te perjudica"
+          },
+          {
+            "t": "Pregunta todo",
+            "s": "sin miedo"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "minutos"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

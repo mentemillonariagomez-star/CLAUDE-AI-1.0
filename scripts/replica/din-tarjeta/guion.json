@@ -1,0 +1,314 @@
+{
+  "slug": "din-tarjeta",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Pagar con *tarjeta* no duele. Y por eso gastas *más* que con efectivo.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Este mes",
+        "saldo": "−640 $",
+        "izq": {
+          "pie": "efectivo",
+          "valor": "duele"
+        },
+        "der": {
+          "pie": "tarjeta",
+          "valor": "no duele"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "pagar",
+        "der": "tarjeta",
+        "chip": "duele"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "más",
+          "texto": "¿MÁS?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "efectivo",
+          "texto": "¿POR QUÉ?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres razones, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 RAZONES + *1*",
+        "items": [
+          {
+            "t": "No lo ves",
+            "s": "solo un número"
+          },
+          {
+            "t": "Los pequeños",
+            "s": "se suman"
+          },
+          {
+            "t": "Un toque",
+            "s": "sin pensarlo"
+          },
+          {
+            "t": "Efectivo",
+            "s": "para caprichos"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "razón 1 · no lo ves",
+      "texto": "Uno, no ves el dinero *salir.* Es solo un número.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "NO LO *VES*",
+        "num": 1,
+        "sobre": "el dinero invisible"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 640,
+        "cuenta": "Gastado este mes",
+        "sufijo": "$",
+        "meta": "sin darte cuenta",
+        "desde": "día 1",
+        "hasta": "día 30"
+      },
+      "marcas": {
+        "inicio": "ves",
+        "fin": "número"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "razón 2 · los pequeños",
+      "texto": "Dos, los pagos *pequeños* no se sienten, pero se suman.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "LOS *PEQUEÑOS*",
+        "num": 2,
+        "sobre": "esta semana"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Movimientos",
+        "etiqueta": "SE SUMA",
+        "filas": [
+          {
+            "icono": "C",
+            "color": "#a16207",
+            "t": "Café",
+            "s": "lunes",
+            "v": "−3,50 $",
+            "fuga": true
+          },
+          {
+            "icono": "S",
+            "color": "#ea580c",
+            "t": "Snack",
+            "s": "martes",
+            "v": "−2,00 $",
+            "fuga": true
+          },
+          {
+            "icono": "A",
+            "color": "#7c3aed",
+            "t": "App",
+            "s": "miércoles",
+            "v": "−4,99 $",
+            "fuga": true
+          },
+          {
+            "icono": "T",
+            "color": "#141414",
+            "t": "Total",
+            "s": "esta semana",
+            "v": "−73 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pagos",
+        "f1": "pequeños",
+        "f2": "sienten",
+        "f3": "pero",
+        "resaltar": "suman"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "razón 3 · un toque",
+      "texto": "Tres, con un *toque,* no tienes tiempo de pensarlo.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "UN *TOQUE*",
+        "num": 3,
+        "sobre": "con el móvil"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Pagando…",
+        "filas": [
+          {
+            "t": "Acercas el móvil",
+            "icono": "M",
+            "dur": 14
+          },
+          {
+            "t": "Pago aprobado",
+            "icono": "✓",
+            "dur": 14
+          },
+          {
+            "t": "¿Lo necesitabas?",
+            "icono": "?",
+            "dur": 36
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "toque",
+        "f1": "tienes",
+        "f2": "pensarlo"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "pensarlo+6",
+          "texto": "PAGADO",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 110
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · el efectivo",
+      "texto": "Tu defensa: saca en *efectivo* lo de tus caprichos. Cuando se acaba, se acaba.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "EFECTIVO PARA *CAPRICHOS*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Presupuesto…",
+        "texto": "Caprichos de la semana: 40 $",
+        "contador": {
+          "desde": 40,
+          "hasta": 0,
+          "etiqueta": "DÓLARES"
+        }
+      },
+      "marcas": {
+        "escribe": "saca",
+        "reloj": "cuando"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "acaba#2",
+          "texto": "SE ACABÓ",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres razones, *un límite.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 RAZONES, *1 LÍMITE*",
+        "items": [
+          {
+            "t": "No lo ves",
+            "s": "solo un número"
+          },
+          {
+            "t": "Los pequeños",
+            "s": "se suman"
+          },
+          {
+            "t": "Un toque",
+            "s": "sin pensarlo"
+          },
+          {
+            "t": "Efectivo",
+            "s": "para caprichos"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "razones+0",
+        "c1": "razones+5",
+        "c2": "razones+10",
+        "c3": "límite"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

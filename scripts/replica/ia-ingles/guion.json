@@ -1,0 +1,302 @@
+{
+  "slug": "ia-ingles",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Llevas años queriendo hablar *inglés.* La IA puede ser tu profesor, gratis y a cualquier *hora.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu inglés",
+        "saldo": "Nivel A1",
+        "izq": {
+          "pie": "en clase",
+          "valor": "1 h/sem"
+        },
+        "der": {
+          "pie": "con IA",
+          "valor": "15 min/día"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "llevas",
+        "der": "inglés",
+        "chip": "profesor"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "gratis",
+          "texto": "¿GRATIS?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "hora",
+          "texto": "¿A LAS 3 AM?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Dale un papel",
+            "s": "profesor paciente"
+          },
+          {
+            "t": "Habla de tu día",
+            "s": "aunque falles"
+          },
+          {
+            "t": "Entiende el error",
+            "s": "con un ejemplo"
+          },
+          {
+            "t": "15 min al día",
+            "s": "todos los días"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el papel",
+      "texto": "Uno, dile: eres mi profesor de inglés, *paciente,* y corriges mis errores.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "DALE UN *PAPEL*",
+        "num": 1,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Eres mi profesor de inglés paciente",
+        "contador": {
+          "desde": 0,
+          "hasta": 6,
+          "etiqueta": "PALABRAS"
+        }
+      },
+      "marcas": {
+        "escribe": "dile",
+        "reloj": "corriges"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · conversa",
+      "texto": "Dos, habla de tu día, en inglés. Aunque te *equivoques.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "HABLA DE TU *DÍA*",
+        "num": 2,
+        "sobre": "en inglés"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Chat · English",
+        "etiqueta": "ERROR",
+        "filas": [
+          {
+            "icono": "T",
+            "color": "#2f6fe4",
+            "t": "I goed to work",
+            "s": "tú",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "P",
+            "color": "#16a34a",
+            "t": "I went to work",
+            "s": "profesor",
+            "v": "✓"
+          },
+          {
+            "icono": "T",
+            "color": "#2f6fe4",
+            "t": "It was fun",
+            "s": "tú",
+            "v": "✓"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "habla",
+        "f1": "día",
+        "f2": "inglés",
+        "resaltar": "equivoques"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el error",
+      "texto": "Tres, pide que te explique cada error *fácil,* con un ejemplo.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "ENTIENDE EL *ERROR*",
+        "num": 3,
+        "sobre": "pídelo así"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Corrigiendo…",
+        "filas": [
+          {
+            "t": "Error",
+            "icono": "!"
+          },
+          {
+            "t": "Explicación",
+            "icono": "?"
+          },
+          {
+            "t": "Ejemplo",
+            "icono": "E"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pide",
+        "f1": "explique",
+        "f2": "ejemplo"
+      },
+      "eventos": [
+        {
+          "accion": "chip",
+          "en": "fácil",
+          "texto": "go → went",
+          "sub": "pasado irregular"
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · la racha",
+      "texto": "Cuatro, quince minutos cada día. En un mes, notarás la *diferencia.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "15 MIN *AL DÍA*",
+        "num": 4,
+        "sobre": "cada día"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 30,
+        "cuenta": "Días practicando",
+        "sufijo": "días",
+        "meta": "racha de 30",
+        "desde": "día 1",
+        "hasta": "día 30"
+      },
+      "marcas": {
+        "inicio": "quince",
+        "fin": "diferencia"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "diferencia"
+        },
+        {
+          "accion": "sello",
+          "en": "diferencia+8",
+          "texto": "RACHA",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 110
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cero excusas.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *0 EXCUSAS*",
+        "items": [
+          {
+            "t": "Dale un papel",
+            "s": "profesor paciente"
+          },
+          {
+            "t": "Habla de tu día",
+            "s": "aunque falles"
+          },
+          {
+            "t": "Entiende el error",
+            "s": "con un ejemplo"
+          },
+          {
+            "t": "15 min al día",
+            "s": "todos los días"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "excusas"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

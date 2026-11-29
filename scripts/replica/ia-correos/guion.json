@@ -1,0 +1,321 @@
+{
+  "slug": "ia-correos",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Pasas una hora al día con el *correo.* Con IA, lo haces en *un minuto.* Te enseño cómo.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Bandeja de entrada",
+        "saldo": "48 sin leer",
+        "izq": {
+          "pie": "sin IA",
+          "valor": "1 hora"
+        },
+        "der": {
+          "pie": "con IA",
+          "valor": "1 min"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "pasas",
+        "der": "correo",
+        "chip": "ia"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "minuto",
+          "texto": "¿CÓMO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "enseño",
+          "texto": "¿1 MIN?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Copia el correo",
+            "s": "el que te cuesta"
+          },
+          {
+            "t": "Pide la respuesta",
+            "s": "amable y breve"
+          },
+          {
+            "t": "Ajusta el tono",
+            "s": "formal o cercano"
+          },
+          {
+            "t": "Revisa y envía",
+            "s": "siempre tú"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el correo",
+      "texto": "Uno, copia el correo que no sabes cómo *contestar.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "COPIA EL *CORREO*",
+        "num": 1,
+        "sobre": "en tu bandeja"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Bandeja de entrada",
+        "etiqueta": "PENDIENTE",
+        "filas": [
+          {
+            "icono": "J",
+            "color": "#e0322c",
+            "t": "Jefe",
+            "s": "Reunión del lunes",
+            "v": "9:02",
+            "fuga": true
+          },
+          {
+            "icono": "B",
+            "color": "#64748b",
+            "t": "Banco",
+            "s": "Tu extracto",
+            "v": "8:40"
+          },
+          {
+            "icono": "C",
+            "color": "#2f6fe4",
+            "t": "Cliente",
+            "s": "¿Y mi pedido?",
+            "v": "8:15",
+            "fuga": true
+          },
+          {
+            "icono": "N",
+            "color": "#a16207",
+            "t": "Newsletter",
+            "s": "Ofertas",
+            "v": "7:30"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "copia",
+        "f1": "correo",
+        "f2": "que",
+        "f3": "sabes",
+        "resaltar": "contestar"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · el pedido",
+      "texto": "Dos, pégalo en la IA y escribe: responde *amable y breve.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PÉGALO Y *PIDE*",
+        "num": 2,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Responde amable y breve a este correo",
+        "contador": {
+          "desde": 0,
+          "hasta": 7,
+          "etiqueta": "PALABRAS"
+        }
+      },
+      "marcas": {
+        "escribe": "pégalo",
+        "reloj": "escribe"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "breve",
+          "texto": "1 LÍNEA",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el tono",
+      "texto": "Tres, si no suena a ti, dile: más *cercano,* o más *formal.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "AJUSTA EL *TONO*",
+        "num": 3,
+        "sobre": "si no suena a ti"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Reescribiendo…",
+        "filas": [
+          {
+            "t": "Tono",
+            "icono": "T"
+          },
+          {
+            "t": "Longitud",
+            "icono": "L"
+          },
+          {
+            "t": "Saludo",
+            "icono": "S"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "suena",
+        "f1": "dile",
+        "f2": "cercano"
+      },
+      "eventos": [
+        {
+          "accion": "chip",
+          "en": "formal",
+          "texto": "tú decides",
+          "sub": "la IA propone"
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · envía",
+      "texto": "Cuatro, léelo una vez, y envíalo. Lo que te llevaba una hora, ahora es un *minuto.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "REVISA Y *ENVÍA*",
+        "num": 4,
+        "sobre": "léelo una vez"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 48,
+        "cuenta": "Correos respondidos",
+        "sufijo": "",
+        "meta": "bandeja a cero",
+        "desde": "9:00",
+        "hasta": "9:48"
+      },
+      "marcas": {
+        "inicio": "léelo",
+        "fin": "minuto"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "minuto"
+        },
+        {
+          "accion": "sello",
+          "en": "minuto+8",
+          "texto": "BANDEJA 0",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *un minuto.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *1 MIN*",
+        "items": [
+          {
+            "t": "Copia el correo",
+            "s": "el que te cuesta"
+          },
+          {
+            "t": "Pide la respuesta",
+            "s": "amable y breve"
+          },
+          {
+            "t": "Ajusta el tono",
+            "s": "formal o cercano"
+          },
+          {
+            "t": "Revisa y envía",
+            "s": "siempre tú"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "minuto"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

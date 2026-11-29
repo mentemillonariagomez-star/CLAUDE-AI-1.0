@@ -1,0 +1,297 @@
+{
+  "slug": "din-sueldo",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Te subieron el *sueldo,* y a fin de mes sigues *igual.* No es casualidad.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu cuenta",
+        "saldo": "0,00 $",
+        "izq": {
+          "pie": "antes",
+          "valor": "1.000 $"
+        },
+        "der": {
+          "pie": "ahora",
+          "valor": "1.300 $"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "subieron",
+        "der": "sueldo",
+        "chip": "mes"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "casualidad",
+          "texto": "¿Y EL AUMENTO?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "igual",
+          "texto": "¿IGUAL?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trampas, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRAMPAS + *1*",
+        "items": [
+          {
+            "t": "Gastos que suben",
+            "s": "sin que lo notes"
+          },
+          {
+            "t": "Mejoras pequeñas",
+            "s": "café, plan, coche"
+          },
+          {
+            "t": "Tu nuevo normal",
+            "s": "en dos meses"
+          },
+          {
+            "t": "Ahorra la mitad",
+            "s": "del aumento"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "trampa 1 · los gastos",
+      "texto": "Uno, cuando ganas más, tus gastos *suben* sin que lo notes.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "LOS GASTOS *SUBEN*",
+        "num": 1,
+        "sobre": "cada mes"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 1300,
+        "cuenta": "Gastos del mes",
+        "sufijo": "$",
+        "meta": "todo gastado",
+        "desde": "antes",
+        "hasta": "ahora"
+      },
+      "marcas": {
+        "inicio": "ganas",
+        "fin": "notes"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "trampa 2 · las mejoras",
+      "texto": "Dos, mejoras *pequeñas:* el café caro, el plan premium, el coche nuevo.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "MEJORAS *PEQUEÑAS*",
+        "num": 2,
+        "sobre": "nuevos gastos"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Nuevos gastos",
+        "etiqueta": "NUEVO",
+        "filas": [
+          {
+            "icono": "C",
+            "color": "#a16207",
+            "t": "Café de especialidad",
+            "s": "",
+            "v": "+60 $",
+            "fuga": true
+          },
+          {
+            "icono": "P",
+            "color": "#7c3aed",
+            "t": "Plan premium",
+            "s": "",
+            "v": "+25 $",
+            "fuga": true
+          },
+          {
+            "icono": "X",
+            "color": "#2f6fe4",
+            "t": "Cuota del coche",
+            "s": "",
+            "v": "+215 $",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "mejoras",
+        "f1": "café",
+        "f2": "plan",
+        "resaltar": "coche"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "trampa 3 · lo normal",
+      "texto": "Tres, a los dos meses, eso ya es tu *normal.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "TU NUEVO *NORMAL*",
+        "num": 3,
+        "sobre": "costumbre"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Acostumbrándote…",
+        "filas": [
+          {
+            "t": "Mes 1: capricho",
+            "icono": "1"
+          },
+          {
+            "t": "Mes 2: costumbre",
+            "icono": "2"
+          },
+          {
+            "t": "Mes 3: necesidad",
+            "icono": "3"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "meses",
+        "f1": "eso",
+        "f2": "normal"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "normal+8",
+          "texto": "NECESIDAD",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · la mitad",
+      "texto": "Tu defensa: el día que te suben el sueldo, manda la mitad del aumento a *ahorro.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "AHORRA LA *MITAD*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Tu banco · Transferencias",
+        "principal": "Cuenta principal",
+        "saldo": "1.300 $",
+        "boton": "+ Programar",
+        "modal": "Transferencia mensual",
+        "campo": "Cantidad",
+        "placeholder": "¿Cuánto?",
+        "texto": "150 $ → Ahorro",
+        "crear": "Programar",
+        "inicial": "cada mes"
+      },
+      "marcas": {
+        "clic": "día",
+        "escribe": "mitad",
+        "crear": "ahorro"
+      },
+      "eventos": []
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trampas, *una transferencia.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRAMPAS, *1 TRANSFERENCIA*",
+        "items": [
+          {
+            "t": "Gastos que suben",
+            "s": "sin que lo notes"
+          },
+          {
+            "t": "Mejoras pequeñas",
+            "s": "café, plan, coche"
+          },
+          {
+            "t": "Tu nuevo normal",
+            "s": "en dos meses"
+          },
+          {
+            "t": "Ahorra la mitad",
+            "s": "del aumento"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trampas+0",
+        "c1": "trampas+5",
+        "c2": "trampas+10",
+        "c3": "transferencia"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

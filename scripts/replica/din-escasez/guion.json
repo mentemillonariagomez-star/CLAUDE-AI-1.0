@@ -1,0 +1,302 @@
+{
+  "slug": "din-escasez",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "*Solo quedan dos.* Doce personas lo están *viendo.* Y compras sin pensar.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tienda online",
+        "saldo": "Quedan 2",
+        "izq": {
+          "pie": "sin prisa",
+          "valor": "piensas"
+        },
+        "der": {
+          "pie": "con prisa",
+          "valor": "compras"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "quedan",
+        "der": "personas",
+        "chip": "viendo"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "doce",
+          "texto": "¿DOCE?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "pensar",
+          "texto": "PRISA",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trucos, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRUCOS + *1*",
+        "items": [
+          {
+            "t": "Poco stock",
+            "s": "miedo a perderlo"
+          },
+          {
+            "t": "Otros lo miran",
+            "s": "lo quieres más"
+          },
+          {
+            "t": "Cuenta atrás",
+            "s": "no te deja comparar"
+          },
+          {
+            "t": "Espera un día",
+            "s": "seguirá ahí"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "truco 1 · el stock",
+      "texto": "Uno, el poco *stock* te hace sentir que lo pierdes.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "POCO *STOCK*",
+        "num": 1,
+        "sobre": "en la página"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Producto",
+        "etiqueta": "PRESIÓN",
+        "filas": [
+          {
+            "icono": "S",
+            "color": "#e0322c",
+            "t": "Stock",
+            "s": "",
+            "v": "quedan 2",
+            "fuga": true
+          },
+          {
+            "icono": "V",
+            "color": "#e0322c",
+            "t": "Viendo ahora",
+            "s": "",
+            "v": "12",
+            "fuga": true
+          },
+          {
+            "icono": "E",
+            "color": "#64748b",
+            "t": "Envío",
+            "s": "",
+            "v": "mañana"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "poco",
+        "f1": "stock",
+        "f2": "sentir",
+        "resaltar": "pierdes"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "truco 2 · los demás",
+      "texto": "Dos, ver que *otros* lo miran te hace quererlo más.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "OTROS LO *MIRAN*",
+        "num": 2,
+        "sobre": "personas viendo"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Personas viendo…",
+        "filas": [
+          {
+            "t": "3 personas",
+            "icono": "3"
+          },
+          {
+            "t": "8 personas",
+            "icono": "8"
+          },
+          {
+            "t": "12 personas",
+            "icono": "+"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "ver",
+        "f1": "otros",
+        "f2": "quererlo"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "truco 3 · la cuenta atrás",
+      "texto": "Tres, la cuenta *atrás* no te deja comparar.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "CUENTA *ATRÁS*",
+        "num": 3,
+        "sobre": "el reloj"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "La oferta termina en…",
+        "texto": "La oferta termina en…",
+        "contador": {
+          "desde": 15,
+          "hasta": 0,
+          "etiqueta": "MINUTOS"
+        }
+      },
+      "marcas": {
+        "escribe": "cuenta",
+        "reloj": "atrás"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "comparar",
+          "texto": "NO COMPARES",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 80
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · espera",
+      "texto": "Tu defensa: si de verdad lo quieres, mañana *seguirá* ahí. Casi siempre.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "ESPERA UN *DÍA*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 24,
+        "cuenta": "Horas esperando",
+        "sufijo": "h",
+        "meta": "sigue ahí",
+        "desde": "hoy",
+        "hasta": "mañana"
+      },
+      "marcas": {
+        "inicio": "verdad",
+        "fin": "siempre"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "siempre",
+          "texto": "SIGUE AHÍ",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trucos, *un día.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRUCOS, *1 DÍA*",
+        "items": [
+          {
+            "t": "Poco stock",
+            "s": "miedo a perderlo"
+          },
+          {
+            "t": "Otros lo miran",
+            "s": "lo quieres más"
+          },
+          {
+            "t": "Cuenta atrás",
+            "s": "no te deja comparar"
+          },
+          {
+            "t": "Espera un día",
+            "s": "seguirá ahí"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trucos+0",
+        "c1": "trucos+5",
+        "c2": "trucos+10",
+        "c3": "día"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

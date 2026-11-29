@@ -1,0 +1,312 @@
+{
+  "slug": "ia-entrevista",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Los nervios de una *entrevista* se van cuando ya la has *practicado.* Y la IA puede entrevistarte.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Entrevista",
+        "saldo": "Mañana 9:00",
+        "izq": {
+          "pie": "sin practicar",
+          "valor": "nervios"
+        },
+        "der": {
+          "pie": "practicando",
+          "valor": "seguro"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "nervios",
+        "der": "entrevista",
+        "chip": "practicado"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "entrevistarte",
+          "texto": "¿CÓMO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        },
+        {
+          "accion": "nota",
+          "en": "ia",
+          "texto": "¿LA IA?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Pega la oferta",
+            "s": "y pide la entrevista"
+          },
+          {
+            "t": "En voz alta",
+            "s": "como si fuera real"
+          },
+          {
+            "t": "Pide feedback",
+            "s": "qué mejorar"
+          },
+          {
+            "t": "Repite",
+            "s": "hasta que fluya"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · la oferta",
+      "texto": "Uno, pega la oferta y dile: entrevístame para este *puesto.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PEGA LA *OFERTA*",
+        "num": 1,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Entrevístame para este puesto",
+        "contador": {
+          "desde": 0,
+          "hasta": 10,
+          "etiqueta": "PREGUNTAS"
+        }
+      },
+      "marcas": {
+        "escribe": "pega",
+        "reloj": "dile"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · responde",
+      "texto": "Dos, responde cada pregunta en voz *alta,* como si fuera real.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EN VOZ *ALTA*",
+        "num": 2,
+        "sobre": "cada pregunta"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Entrevista · Preguntas",
+        "etiqueta": "DIFÍCIL",
+        "filas": [
+          {
+            "icono": "1",
+            "color": "#16a34a",
+            "t": "Háblame de ti",
+            "s": "pregunta 1",
+            "v": "✓"
+          },
+          {
+            "icono": "2",
+            "color": "#e0322c",
+            "t": "¿Tu mayor defecto?",
+            "s": "pregunta 2",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "3",
+            "color": "#e0322c",
+            "t": "¿Por qué tú?",
+            "s": "pregunta 3",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "4",
+            "color": "#e0322c",
+            "t": "¿Cuánto quieres ganar?",
+            "s": "pregunta 4",
+            "v": "",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "responde",
+        "f1": "cada",
+        "f2": "pregunta",
+        "f3": "voz",
+        "resaltar": "real"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el feedback",
+      "texto": "Tres, pídele una nota y qué *mejorar* en cada respuesta.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "PIDE *FEEDBACK*",
+        "num": 3,
+        "sobre": "nota y consejos"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Evaluando tus respuestas…",
+        "filas": [
+          {
+            "t": "Claridad",
+            "icono": "C"
+          },
+          {
+            "t": "Ejemplos",
+            "icono": "E"
+          },
+          {
+            "t": "Seguridad",
+            "icono": "S"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pídele",
+        "f1": "nota",
+        "f2": "mejorar"
+      },
+      "eventos": [
+        {
+          "accion": "chip",
+          "en": "respuesta",
+          "texto": "nota: 7/10",
+          "sub": "añade un ejemplo real"
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · repite",
+      "texto": "Cuatro, repite hasta que te salga *natural.* Llegarás con todo ensayado.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "REPITE *Y LISTO*",
+        "num": 4,
+        "sobre": "hasta que fluya"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 10,
+        "cuenta": "Nota de tu entrevista",
+        "sufijo": "/10",
+        "meta": "preparado",
+        "desde": "intento 1",
+        "hasta": "intento 5"
+      },
+      "marcas": {
+        "inicio": "repite",
+        "fin": "ensayado"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "ensayado"
+        },
+        {
+          "accion": "sello",
+          "en": "ensayado+6",
+          "texto": "PREPARADO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cero nervios.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *0 NERVIOS*",
+        "items": [
+          {
+            "t": "Pega la oferta",
+            "s": "y pide la entrevista"
+          },
+          {
+            "t": "En voz alta",
+            "s": "como si fuera real"
+          },
+          {
+            "t": "Pide feedback",
+            "s": "qué mejorar"
+          },
+          {
+            "t": "Repite",
+            "s": "hasta que fluya"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "nervios"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "TU CV CON IA",
+          "CORREOS EN 1 MIN",
+          "PDF EN 2 MIN"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

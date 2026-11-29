@@ -1,0 +1,319 @@
+{
+  "slug": "din-cuotas",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Solo nueve noventa y nueve al *mes.* Suena a poco. Hasta que haces la *cuenta.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tus cuotas",
+        "saldo": "9,99 $/mes",
+        "izq": {
+          "pie": "parece",
+          "valor": "9,99 $"
+        },
+        "der": {
+          "pie": "en realidad",
+          "valor": "359 $"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "solo",
+        "der": "mes",
+        "chip": "suena"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "noventa",
+          "texto": "¿9,99?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "cuenta",
+          "texto": "¿POCO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trucos, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRUCOS + *1*",
+        "items": [
+          {
+            "t": "Precio partido",
+            "s": "parece pequeño"
+          },
+          {
+            "t": "Se suman",
+            "s": "todas juntas"
+          },
+          {
+            "t": "Letra pequeña",
+            "s": "intereses"
+          },
+          {
+            "t": "Multiplica",
+            "s": "cuota por meses"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "truco 1 · el precio partido",
+      "texto": "Uno, partir el precio lo hace *pequeño.* Tu cerebro ve nueve, no trescientos.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "PRECIO *PARTIDO*",
+        "num": 1,
+        "sobre": "en 36 cuotas"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 359,
+        "cuenta": "Precio total",
+        "sufijo": "$",
+        "meta": "36 cuotas",
+        "desde": "1 cuota",
+        "hasta": "36 cuotas"
+      },
+      "marcas": {
+        "inicio": "partir",
+        "fin": "trescientos"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "truco 2 · se suman",
+      "texto": "Dos, una cuota no pesa. Pero cinco *cuotas* juntas, sí.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "SE *SUMAN*",
+        "num": 2,
+        "sobre": "tus cuotas"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Tus cuotas",
+        "etiqueta": "CUOTA",
+        "filas": [
+          {
+            "icono": "M",
+            "color": "#2f6fe4",
+            "t": "Móvil",
+            "s": "",
+            "v": "29 $",
+            "fuga": true
+          },
+          {
+            "icono": "T",
+            "color": "#7c3aed",
+            "t": "Tele",
+            "s": "",
+            "v": "19 $",
+            "fuga": true
+          },
+          {
+            "icono": "G",
+            "color": "#16a34a",
+            "t": "Gimnasio",
+            "s": "",
+            "v": "35 $",
+            "fuga": true
+          },
+          {
+            "icono": "S",
+            "color": "#a16207",
+            "t": "Sofá",
+            "s": "",
+            "v": "45 $",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "cuota",
+        "f1": "pesa",
+        "f2": "cinco",
+        "f3": "cuotas",
+        "resaltar": "juntas"
+      },
+      "eventos": [
+        {
+          "accion": "chip",
+          "en": "sí",
+          "texto": "128 $ al mes",
+          "sub": "en cuotas"
+        }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "truco 3 · la letra pequeña",
+      "texto": "Tres, a veces llevan *intereses* en la letra pequeña.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "LETRA *PEQUEÑA*",
+        "num": 3,
+        "sobre": "en el contrato"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Leyendo el contrato…",
+        "filas": [
+          {
+            "t": "Cuota",
+            "icono": "C"
+          },
+          {
+            "t": "Comisión",
+            "icono": "C"
+          },
+          {
+            "t": "Intereses",
+            "icono": "I"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "veces",
+        "f1": "intereses",
+        "f2": "letra"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "pequeña",
+          "texto": "OJO",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · multiplica",
+      "texto": "Tu defensa: multiplica la cuota por los *meses,* siempre.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "MULTIPLICA *SIEMPRE*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Calculadora…",
+        "texto": "9,99 × 36 = 359,64 $",
+        "contador": {
+          "desde": 0,
+          "hasta": 359,
+          "etiqueta": "DÓLARES"
+        }
+      },
+      "marcas": {
+        "escribe": "multiplica",
+        "reloj": "meses"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "siempre",
+          "texto": "LA CUENTA",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trucos, *una cuenta.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRUCOS, *1 CUENTA*",
+        "items": [
+          {
+            "t": "Precio partido",
+            "s": "parece pequeño"
+          },
+          {
+            "t": "Se suman",
+            "s": "todas juntas"
+          },
+          {
+            "t": "Letra pequeña",
+            "s": "intereses"
+          },
+          {
+            "t": "Multiplica",
+            "s": "cuota por meses"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trucos+0",
+        "c1": "trucos+5",
+        "c2": "trucos+10",
+        "c3": "cuenta"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "slug": "din-black-friday",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "¿Setenta por ciento de *descuento?* A veces, el precio subió la semana *antes.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Black Friday",
+        "saldo": "−70 %",
+        "izq": {
+          "pie": "octubre",
+          "valor": "99 $"
+        },
+        "der": {
+          "pie": "Black Friday",
+          "valor": "99 $"
+        },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": {
+        "izq": "setenta",
+        "der": "descuento",
+        "chip": "veces"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "ciento",
+          "texto": "¿−70 %?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "antes",
+          "texto": "¿DESCUENTO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son tres trucos, y una *defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "3 TRUCOS + *1*",
+        "items": [
+          {
+            "t": "Suben antes",
+            "s": "y luego bajan"
+          },
+          {
+            "t": "El tachado",
+            "s": "lo eligen ellos"
+          },
+          {
+            "t": "Solo hoy",
+            "s": "para que no compares"
+          },
+          {
+            "t": "El historial",
+            "s": "antes de comprar"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "defensa"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "truco 1 · suben antes",
+      "texto": "Uno, suben el precio en *noviembre,* y luego lo bajan.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "SUBEN *ANTES*",
+        "num": 1,
+        "sobre": "historial de precio"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Historial de precio…",
+        "filas": [
+          {
+            "t": "Octubre: 99 $",
+            "icono": "O"
+          },
+          {
+            "t": "Noviembre: 199 $",
+            "icono": "N"
+          },
+          {
+            "t": "Black Friday: 99 $",
+            "icono": "B"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "suben",
+        "f1": "noviembre",
+        "f2": "bajan"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "bajan+6",
+          "texto": "MISMO PRECIO",
+          "x": 340,
+          "y": 1160,
+          "rot": -6,
+          "tam": 76
+        }
+      ]
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "truco 2 · el tachado",
+      "texto": "Dos, el precio *tachado* es el que ellos eligen.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EL *TACHADO*",
+        "num": 2,
+        "sobre": "en la etiqueta"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Producto",
+        "etiqueta": "INVENTADO",
+        "filas": [
+          {
+            "icono": "A",
+            "color": "#e0322c",
+            "t": "Antes",
+            "s": "precio tachado",
+            "v": "199 $",
+            "fuga": true
+          },
+          {
+            "icono": "H",
+            "color": "#16a34a",
+            "t": "Ahora",
+            "s": "con descuento",
+            "v": "99 $"
+          },
+          {
+            "icono": "R",
+            "color": "#64748b",
+            "t": "Real en octubre",
+            "s": "",
+            "v": "99 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "precio",
+        "f1": "tachado",
+        "f2": "ellos",
+        "resaltar": "eligen"
+      },
+      "eventos": [
+        {
+          "accion": "tachar",
+          "en": "eligen"
+        }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "truco 3 · solo hoy",
+      "texto": "Tres, el reloj de *solo hoy,* para que no compares.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "SOLO *HOY*",
+        "num": 3,
+        "sobre": "la cuenta atrás"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "La oferta termina en…",
+        "texto": "La oferta termina en…",
+        "contador": {
+          "desde": 59,
+          "hasta": 0,
+          "etiqueta": "MINUTOS"
+        }
+      },
+      "marcas": {
+        "escribe": "reloj",
+        "reloj": "solo"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "compares",
+          "texto": "PRISA",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "tu defensa · el historial",
+      "texto": "Tu defensa: busca el *historial* de precios antes de comprar.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "MIRA EL *HISTORIAL*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 99,
+        "cuenta": "Precio real",
+        "sufijo": "$",
+        "meta": "sin sorpresas",
+        "desde": "octubre",
+        "hasta": "hoy"
+      },
+      "marcas": {
+        "inicio": "busca",
+        "fin": "comprar"
+      },
+      "eventos": []
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Tres trucos, *un historial.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "3 TRUCOS, *1 HISTORIAL*",
+        "items": [
+          {
+            "t": "Suben antes",
+            "s": "y luego bajan"
+          },
+          {
+            "t": "El tachado",
+            "s": "lo eligen ellos"
+          },
+          {
+            "t": "Solo hoy",
+            "s": "para que no compares"
+          },
+          {
+            "t": "El historial",
+            "s": "antes de comprar"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "trucos+0",
+        "c1": "trucos+5",
+        "c2": "trucos+10",
+        "c3": "historial"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "sígueme · más trucos",
+      "texto": "*Guárdalo,* y sígueme para no caer en el próximo truco.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · sígueme →",
+        "miniaturas": [
+          "EL SUPERMERCADO",
+          "PRECIO 9,99",
+          "EFECTO SEÑUELO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}
