@@ -1,0 +1,179 @@
+{
+  "slug": "supermercado",
+  "voz": { "id": "TX3LPaxmHKxFdv7VOQHJ", "modelo": "eleven_multilingual_v2", "velocidad": 1.08 },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Entras al súper a por *leche,* y sales con veinte cosas. No es mala suerte. Está *diseñado.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu ticket",
+        "saldo": "87,40 $",
+        "izq": { "pie": "lo que querías", "valor": "1,20 $" },
+        "der": { "pie": "lo que pagaste", "valor": "87,40 $" },
+        "chip": "psicología del *dinero*"
+      },
+      "marcas": { "izq": "leche", "der": "veinte", "chip": "suerte" },
+      "eventos": [
+        { "accion": "nota", "en": "veinte", "texto": "¿20 COSAS?", "x": 70, "y": 1040, "rot": -6 },
+        { "accion": "sello", "en": "diseñado", "texto": "DISEÑADO", "x": 540, "y": 820, "rot": -8, "tam": 120 }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro trucos, y *una defensa.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 TRUCOS + *1*",
+        "items": [
+          { "t": "Carro grande", "s": "parece vacío" },
+          { "t": "Leche al fondo", "s": "recorres todo" },
+          { "t": "Música lenta", "s": "caminas despacio" },
+          { "t": "A tu altura", "s": "lo más caro" },
+          { "t": "Tu defensa", "s": "la lista" }
+        ]
+      },
+      "marcas": { "i0": "son+4", "i1": "son+9", "i2": "son+14", "i3": "son+19", "i4": "defensa" }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "truco 1 · el carro",
+      "texto": "Uno, el carro *grande.* Cuanto más espacio vacío ves, más ganas tienes de *llenarlo.*",
+      "pose": "apunta",
+      "titulo": { "texto": "EL CARRO *GRANDE*", "num": 1, "sobre": "en la entrada" },
+      "widget": {
+        "tipo": "contador",
+        "valor": 20,
+        "cuenta": "Cosas en tu carro",
+        "sufijo": "uds",
+        "meta": "carro lleno",
+        "desde": "entrada",
+        "hasta": "caja"
+      },
+      "marcas": { "inicio": "cuanto", "fin": "llenarlo" },
+      "eventos": [
+        { "accion": "chip", "en": "espacio", "texto": "espacio vacío", "sub": "pide ser llenado" }
+      ]
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "truco 2 · el recorrido",
+      "texto": "Dos, la *leche* siempre está al fondo. Para llegar, pasas por todas las *tentaciones.*",
+      "pose": "apunta",
+      "titulo": { "texto": "LECHE AL *FONDO*", "num": 2, "sobre": "el recorrido" },
+      "widget": {
+        "tipo": "lista",
+        "app": "Tu recorrido",
+        "etiqueta": "TENTACIÓN",
+        "filas": [
+          { "icono": "E", "color": "#64748b", "t": "Entrada", "s": "flores y ofertas", "v": "" },
+          { "icono": "S", "color": "#ea580c", "t": "Snacks", "s": "pasillo 3", "v": "+3,90 $", "fuga": true },
+          { "icono": "B", "color": "#7c3aed", "t": "Bebidas", "s": "pasillo 6", "v": "+5,20 $", "fuga": true },
+          { "icono": "L", "color": "#16a34a", "t": "Leche", "s": "al fondo", "v": "1,20 $" }
+        ]
+      },
+      "marcas": { "f0": "leche", "f1": "siempre", "f2": "está", "f3": "fondo", "resaltar": "pasas" },
+      "eventos": [
+        { "accion": "titulo", "en": "tentaciones", "texto": "TODO ES *TENTACIÓN*" }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "truco 3 · la música",
+      "texto": "Tres, la música *lenta.* Sin darte cuenta caminas más despacio, y cuanto más tiempo estás, más *compras.*",
+      "pose": "arriba",
+      "titulo": { "texto": "MÚSICA *LENTA*", "num": 3, "sobre": "lo que suena" },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Dentro del súper…",
+        "filas": [
+          { "t": "Música lenta", "icono": "♪", "dur": 26 },
+          { "t": "Tu paso", "icono": "↓", "dur": 30 },
+          { "t": "Tiempo dentro", "icono": "⏱", "dur": 34 }
+        ]
+      },
+      "marcas": { "f0": "lenta", "f1": "caminas", "f2": "tiempo" },
+      "eventos": [
+        { "accion": "sello", "en": "compras", "texto": "MÁS TIEMPO", "x": 340, "y": 1160, "rot": -6, "tam": 84 }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "truco 4 · la altura",
+      "texto": "Cuatro, lo más *caro* está a la altura de tus ojos. Lo barato, *abajo.*",
+      "pose": "apunta",
+      "titulo": { "texto": "A TU *ALTURA*", "num": 4, "sobre": "en la estantería" },
+      "widget": {
+        "tipo": "lista",
+        "app": "Estantería · Arroz 1 kg",
+        "etiqueta": "LO MÁS CARO",
+        "filas": [
+          { "icono": "↑", "color": "#64748b", "t": "Arriba", "s": "marca gourmet", "v": "2,10 $" },
+          { "icono": "◉", "color": "#e0322c", "t": "Altura de tus ojos", "s": "marca famosa", "v": "2,90 $", "fuga": true },
+          { "icono": "↓", "color": "#16a34a", "t": "Abajo", "s": "marca blanca", "v": "0,95 $" }
+        ]
+      },
+      "marcas": { "f0": "cuatro", "f1": "más", "f2": "caro", "resaltar": "ojos" },
+      "eventos": [
+        { "accion": "titulo", "en": "barato", "texto": "MIRA *ABAJO*" },
+        { "accion": "sello", "en": "abajo+4", "texto": "−67 %", "x": 640, "y": 1060, "rot": -8, "tam": 120 }
+      ]
+    },
+    {
+      "id": "paso5",
+      "etiqueta": "tu defensa · la lista",
+      "texto": "Y tu defensa: una *lista.* Escríbela en casa, y compra solo lo que pone. Nada *más.*",
+      "pose": "explica",
+      "titulo": { "texto": "LLEVA UNA *LISTA*", "num": 5, "sobre": "tu defensa" },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Lista de la compra…",
+        "texto": "Leche, pan, huevos.",
+        "contador": { "desde": 20, "hasta": 3, "etiqueta": "COSAS" }
+      },
+      "marcas": { "escribe": "escríbela", "reloj": "compra" },
+      "eventos": [
+        { "accion": "sello", "en": "más", "texto": "SOLO ESO", "x": 690, "y": 1080, "rot": -7, "tam": 100 }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el súper entero",
+      "texto": "Cuatro trucos, *una lista.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 TRUCOS, *1 LISTA*",
+        "items": [
+          { "t": "Carro grande", "s": "parece vacío" },
+          { "t": "Leche al fondo", "s": "recorres todo" },
+          { "t": "Música lenta", "s": "caminas despacio" },
+          { "t": "A tu altura", "s": "lo más caro" },
+          { "t": "Tu defensa", "s": "la lista" }
+        ]
+      },
+      "marcas": { "c0": "trucos", "c1": "trucos+5", "c2": "trucos+10", "c3": "trucos+15", "c4": "lista" }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "parte 2 · sígueme",
+      "texto": "*Guárdalo,* y sígueme para la parte dos.",
+      "pose": "arriba",
+      "titulo": { "texto": "*GUÁRDALO* Y SÍGUEME", "sobre": "en mi perfil" },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Psicología del dinero · parte 2 →",
+        "miniaturas": ["PRECIO 9,99", "EFECTO SEÑUELO", "EL ANCLA"]
+      },
+      "marcas": { "bio": "guárdalo", "seguir": "sígueme" }
+    }
+  ]
+}

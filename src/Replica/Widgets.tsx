@@ -307,7 +307,7 @@ const Lista = ({ p, m }: Props) => {
                 </div>
                 {marcada ? (
                   <div style={{ fontFamily: TITULO, fontSize: 26, color: "white", background: C.rojo, padding: "4px 12px", borderRadius: 8, scale: String(resorte(f, res + k * 8 + 2)) }}>
-                    FUGA
+                    {txt(p.etiqueta, "FUGA")}
                   </div>
                 ) : null}
                 <div style={{ fontFamily: SANS, fontWeight: 800, fontSize: 32, color: marcada ? C.rojo : C.tinta, minWidth: 150, textAlign: "right" }}>

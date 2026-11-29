@@ -32,6 +32,8 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 | `MiPrimerVideo` | 16:9 · 8 s | [src/MiPrimerVideo](src/MiPrimerVideo) | — |
 | **Replicador (estilo de referencia)** | | | |
 | `Replica-ahorro1000` | 9:16 · 48 s | [src/Replica](src/Replica) | [scripts/replica/ahorro1000](scripts/replica/ahorro1000) · [public/replica/ahorro1000](public/replica/ahorro1000) |
+| `Replica-cvia` | 9:16 · 53 s | [src/Replica](src/Replica) | [scripts/replica/cvia](scripts/replica/cvia) · [public/replica/cvia](public/replica/cvia) |
+| `Replica-supermercado` | 9:16 · 45 s | [src/Replica](src/Replica) | [scripts/replica/supermercado](scripts/replica/supermercado) · [public/replica/supermercado](public/replica/supermercado) |
 | **Fotos de perfil (PNG)** | | | |
 | `PerfilNegroOro` · `PerfilAmarillo` · `PerfilNeon` | 1080×1080 | [src/Perfil/Perfil.tsx](src/Perfil/Perfil.tsx) | — |
 

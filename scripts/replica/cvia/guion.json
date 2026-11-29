@@ -1,0 +1,184 @@
+{
+  "slug": "cvia",
+  "voz": { "id": "TX3LPaxmHKxFdv7VOQHJ", "modelo": "eleven_multilingual_v2", "velocidad": 1.08 },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Todo el mundo usa la *IA,* pero casi nadie la usa para conseguir *trabajo.* Te enseño a hacer tu currículum en *cinco minutos.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Respuestas a tu CV",
+        "saldo": "0 de 40",
+        "izq": { "pie": "CV de siempre", "valor": "0 resp." },
+        "der": { "pie": "CV con IA", "valor": "entrevista" },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": { "izq": "mundo", "der": "ia", "chip": "nadie" },
+      "eventos": [
+        { "accion": "sello", "en": "trabajo", "texto": "¿CÓMO?", "x": 540, "y": 820, "rot": -8, "tam": 140 },
+        { "accion": "nota", "en": "cinco", "texto": "¿5 MIN?", "x": 70, "y": 1040, "rot": -6 }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cinco pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "5 *PASOS*",
+        "items": [
+          { "t": "Nuevo chat", "s": "cualquier IA" },
+          { "t": "Tu experiencia", "s": "pégala tal cual" },
+          { "t": "Formato ATS", "s": "el que leen los filtros" },
+          { "t": "La oferta", "s": "sus palabras clave" },
+          { "t": "Revisa", "s": "y envía" }
+        ]
+      },
+      "marcas": { "i0": "son+4", "i1": "son+9", "i2": "son+14", "i3": "son+19", "i4": "apúntalos" }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el chat",
+      "texto": "Uno, abre un *chat nuevo* en tu IA favorita y llámalo *Mi CV.*",
+      "pose": "apunta",
+      "titulo": { "texto": "ABRE UN *CHAT*", "num": 1, "sobre": "en tu IA" },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Chat IA · Conversaciones",
+        "principal": "Receta de lasaña",
+        "saldo": "ayer",
+        "boton": "+ Nuevo chat",
+        "modal": "Nuevo chat",
+        "campo": "Nombre",
+        "placeholder": "Ponle un nombre…",
+        "texto": "Mi CV 2027",
+        "crear": "Crear",
+        "inicial": "nuevo"
+      },
+      "marcas": { "clic": "abre", "escribe": "llámalo", "crear": "cv+6" },
+      "eventos": [
+        { "accion": "chip", "en": "favorita", "texto": "+ Nuevo chat", "sub": "uno solo para tu CV" }
+      ]
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · la experiencia",
+      "texto": "Dos, pega tu *experiencia* tal cual: trabajos, estudios y lo que sabes hacer. No hace falta que esté *bonito.*",
+      "pose": "explica",
+      "titulo": { "texto": "PEGA TU *EXPERIENCIA*", "num": 2, "sobre": "en el chat" },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Cajero 3 años, Excel, inglés básico, atención al cliente…",
+        "contador": { "desde": 0, "hasta": 120, "etiqueta": "PALABRAS" }
+      },
+      "marcas": { "escribe": "pega", "reloj": "trabajos" },
+      "eventos": [
+        { "accion": "sello", "en": "bonito", "texto": "SIN FORMATO", "x": 690, "y": 1080, "rot": -7, "tam": 76 }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · formato ATS",
+      "texto": "Tres, pídele formato *ATS.* Es el que leen los filtros automáticos de las empresas, antes que una *persona.*",
+      "pose": "arriba",
+      "titulo": { "texto": "FORMATO *ATS*", "num": 3, "sobre": "pídeselo así" },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Generando tu CV…",
+        "filas": [
+          { "t": "Resumen", "icono": "R", "dur": 24 },
+          { "t": "Experiencia", "icono": "E", "dur": 30 },
+          { "t": "Habilidades", "icono": "H", "dur": 26 }
+        ]
+      },
+      "marcas": { "f0": "pídele", "f1": "leen", "f2": "automáticos" },
+      "eventos": [
+        { "accion": "sello", "en": "persona", "texto": "PASA EL FILTRO", "x": 380, "y": 1160, "rot": -6, "tam": 74 }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · la oferta",
+      "texto": "Cuatro, pega la *oferta* de trabajo y dile: usa sus *palabras clave.* Así tu CV encaja con lo que buscan.",
+      "pose": "apunta",
+      "titulo": { "texto": "PEGA LA *OFERTA*", "num": 4, "sobre": "la que quieres" },
+      "widget": {
+        "tipo": "lista",
+        "app": "Oferta · Palabras clave",
+        "etiqueta": "FALTA",
+        "filas": [
+          { "icono": "A", "color": "#16a34a", "t": "Atención al cliente", "s": "en tu CV", "v": "✓" },
+          { "icono": "C", "color": "#2f6fe4", "t": "Caja y cobros", "s": "no aparece", "v": "añadir", "fuga": true },
+          { "icono": "T", "color": "#7c3aed", "t": "Trabajo en equipo", "s": "no aparece", "v": "añadir", "fuga": true },
+          { "icono": "I", "color": "#ea580c", "t": "Inventario", "s": "no aparece", "v": "añadir", "fuga": true }
+        ]
+      },
+      "marcas": { "f0": "oferta", "f1": "trabajo", "f2": "dile", "f3": "usa", "resaltar": "palabras" },
+      "eventos": [
+        { "accion": "titulo", "en": "así", "texto": "USA SUS *PALABRAS*" },
+        { "accion": "sello", "en": "buscan", "texto": "ENCAJA", "x": 560, "y": 1000, "rot": -7, "tam": 120 }
+      ]
+    },
+    {
+      "id": "paso5",
+      "etiqueta": "paso 5 · revisa",
+      "texto": "Cinco, *revisa* que todo sea verdad, y envíalo. Tu CV pasa de genérico a hecho para esa *oferta.*",
+      "pose": "apunta",
+      "titulo": { "texto": "REVISA Y *ENVÍA*", "num": 5, "sobre": "siempre tú" },
+      "widget": {
+        "tipo": "contador",
+        "valor": 100,
+        "cuenta": "Encaje con la oferta",
+        "sufijo": "%",
+        "meta": "listo para enviar",
+        "desde": "genérico",
+        "hasta": "a medida"
+      },
+      "marcas": { "inicio": "genérico", "fin": "oferta" },
+      "eventos": [
+        { "accion": "chip", "en": "verdad", "texto": "nada inventado", "sub": "solo lo que sabes hacer" },
+        { "accion": "confeti", "en": "oferta" },
+        { "accion": "sello", "en": "oferta+8", "texto": "ENVIADO", "x": 760, "y": 1150, "rot": -8, "tam": 110 }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cinco pasos, *cinco minutos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "5 PASOS, *5 MIN*",
+        "items": [
+          { "t": "Nuevo chat", "s": "cualquier IA" },
+          { "t": "Tu experiencia", "s": "pégala tal cual" },
+          { "t": "Formato ATS", "s": "el que leen los filtros" },
+          { "t": "La oferta", "s": "sus palabras clave" },
+          { "t": "Revisa", "s": "y envía" }
+        ]
+      },
+      "marcas": { "c0": "pasos", "c1": "pasos+5", "c2": "pasos+10", "c3": "pasos+15", "c4": "minutos" }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": { "texto": "*GUÁRDALO* Y SÍGUEME", "sobre": "en mi perfil" },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": ["TU CV CON IA", "CORREOS EN 1 MIN", "IA QUE AHORRA TIEMPO"]
+      },
+      "marcas": { "bio": "guárdalo", "seguir": "sígueme" }
+    }
+  ]
+}
