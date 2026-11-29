@@ -1,0 +1,140 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; }
+    .cg {
+      position: absolute; left: 0; right: 0; top: 1060px; text-align: center; opacity: 0; overflow: visible;
+    }
+    .cg span {
+      display: inline-block; color: #fff; font: 900 88px "Montserrat", sans-serif; letter-spacing: -0.01em;
+      text-shadow: 0 0 2px #000, 0 6px 0 rgba(0,0,0,.55), 0 10px 30px rgba(0,0,0,.85);
+      -webkit-text-stroke: 3px rgba(0,0,0,0.65); paint-order: stroke fill;
+    }
+    .cg.key span { color: #ffd23f; }
+  </style>
+  <div id="root" data-composition-id="subtitulos" data-width="1080" data-height="1920">
+    <div id="cg0" class="cg"><span>Esto</span></div>
+    <div id="cg1" class="cg"><span>sinceramente</span></div>
+    <div id="cg2" class="cg"><span>va a</span></div>
+    <div id="cg3" class="cg"><span>dejar sin</span></div>
+    <div id="cg4" class="cg"><span>trabajo a</span></div>
+    <div id="cg5" class="cg key"><span>medio Instagram</span></div>
+    <div id="cg6" class="cg"><span>Mira</span></div>
+    <div id="cg7" class="cg"><span>te lo</span></div>
+    <div id="cg8" class="cg"><span>enseño</span></div>
+    <div id="cg9" class="cg"><span>Paso uno</span></div>
+    <div id="cg10" class="cg key"><span>abre Claude</span></div>
+    <div id="cg11" class="cg"><span>entra en</span></div>
+    <div id="cg12" class="cg key"><span>Customize</span></div>
+    <div id="cg13" class="cg"><span>y luego</span></div>
+    <div id="cg14" class="cg key"><span>en Connectors</span></div>
+    <div id="cg15" class="cg key"><span>Busca Canva</span></div>
+    <div id="cg16" class="cg key"><span>pulsa Connect</span></div>
+    <div id="cg17" class="cg"><span>y dale</span></div>
+    <div id="cg18" class="cg key"><span>a Allow</span></div>
+    <div id="cg19" class="cg"><span>Y ya</span></div>
+    <div id="cg20" class="cg"><span>está</span></div>
+    <div id="cg21" class="cg key"><span>Tu Canva</span></div>
+    <div id="cg22" class="cg"><span>está conectado</span></div>
+    <div id="cg23" class="cg key"><span>a Claude</span></div>
+    <div id="cg24" class="cg"><span>Ahora copia</span></div>
+    <div id="cg25" class="cg key"><span>este megaprompt</span></div>
+    <div id="cg26" class="cg"><span>y pégalo</span></div>
+    <div id="cg27" class="cg key"><span>en Claude</span></div>
+    <div id="cg28" class="cg"><span>A partir</span></div>
+    <div id="cg29" class="cg"><span>de ahí</span></div>
+    <div id="cg30" class="cg"><span>estudia tu</span></div>
+    <div id="cg31" class="cg key"><span>marca él</span></div>
+    <div id="cg32" class="cg"><span>solo</span></div>
+    <div id="cg33" class="cg"><span>escribe las</span></div>
+    <div id="cg34" class="cg"><span>ideas de</span></div>
+    <div id="cg35" class="cg"><span>toda la</span></div>
+    <div id="cg36" class="cg"><span>semana y</span></div>
+    <div id="cg37" class="cg"><span>te diseña</span></div>
+    <div id="cg38" class="cg"><span>los posts</span></div>
+    <div id="cg39" class="cg"><span>directamente en</span></div>
+    <div id="cg40" class="cg key"><span>tu Canva</span></div>
+    <div id="cg41" class="cg key"><span>Portadas</span></div>
+    <div id="cg42" class="cg key"><span>carruseles y</span></div>
+    <div id="cg43" class="cg key"><span>frases</span></div>
+    <div id="cg44" class="cg"><span>con tus</span></div>
+    <div id="cg45" class="cg key"><span>colores y</span></div>
+    <div id="cg46" class="cg key"><span>tu tipografía</span></div>
+    <div id="cg47" class="cg"><span>Tú solo</span></div>
+    <div id="cg48" class="cg key"><span>abres Canva</span></div>
+    <div id="cg49" class="cg"><span>y ya</span></div>
+    <div id="cg50" class="cg"><span>están ahí</span></div>
+    <div id="cg51" class="cg"><span>listos para</span></div>
+    <div id="cg52" class="cg key"><span>descargar</span></div>
+    <div id="cg53" class="cg key"><span>7 días</span></div>
+    <div id="cg54" class="cg"><span>de contenido</span></div>
+    <div id="cg55" class="cg"><span>en 5</span></div>
+    <div id="cg56" class="cg"><span>minutos</span></div>
+  </div>
+  <script>
+  const tl = gsap.timeline({ paused: true });
+  function cap(sel, start, end) {
+    const s = document.querySelector(sel + " span");
+    tl.set(sel, { opacity: 1, visibility: "visible" }, start);
+    tl.fromTo(s, { scale: 0.8, y: 10 }, { scale: 1, y: 0, duration: 0.14, ease: "back.out(3)" }, start);
+    tl.set(sel, { opacity: 0, visibility: "hidden" }, end);
+  }
+  cap("#cg0", 0.10, 0.53);
+  cap("#cg1", 0.53, 1.47);
+  cap("#cg2", 1.47, 1.65);
+  cap("#cg3", 1.65, 2.11);
+  cap("#cg4", 2.11, 2.67);
+  cap("#cg5", 2.67, 3.67);
+  cap("#cg6", 3.91, 4.29);
+  cap("#cg7", 4.37, 4.53);
+  cap("#cg8", 4.53, 5.11);
+  cap("#cg9", 5.39, 6.13);
+  cap("#cg10", 6.39, 7.13);
+  cap("#cg11", 7.27, 7.67);
+  cap("#cg12", 7.67, 8.45);
+  cap("#cg13", 8.45, 8.85);
+  cap("#cg14", 8.85, 9.85);
+  cap("#cg15", 10.07, 11.01);
+  cap("#cg16", 11.17, 12.07);
+  cap("#cg17", 12.07, 12.45);
+  cap("#cg18", 12.45, 13.21);
+  cap("#cg19", 13.43, 13.65);
+  cap("#cg20", 13.65, 14.09);
+  cap("#cg21", 14.23, 14.87);
+  cap("#cg22", 14.87, 15.69);
+  cap("#cg23", 15.69, 16.27);
+  cap("#cg24", 16.43, 17.15);
+  cap("#cg25", 17.15, 18.05);
+  cap("#cg26", 18.05, 18.51);
+  cap("#cg27", 18.51, 19.13);
+  cap("#cg28", 19.31, 19.71);
+  cap("#cg29", 19.71, 20.19);
+  cap("#cg30", 20.21, 20.77);
+  cap("#cg31", 20.77, 21.43);
+  cap("#cg32", 21.43, 21.87);
+  cap("#cg33", 21.95, 22.51);
+  cap("#cg34", 22.51, 23.07);
+  cap("#cg35", 23.07, 23.41);
+  cap("#cg36", 23.41, 24.01);
+  cap("#cg37", 24.01, 24.51);
+  cap("#cg38", 24.51, 25.13);
+  cap("#cg39", 25.13, 25.95);
+  cap("#cg40", 25.95, 26.61);
+  cap("#cg41", 26.71, 27.43);
+  cap("#cg42", 27.43, 28.19);
+  cap("#cg43", 28.19, 28.77);
+  cap("#cg44", 28.77, 29.11);
+  cap("#cg45", 29.11, 29.73);
+  cap("#cg46", 29.73, 30.69);
+  cap("#cg47", 31.19, 31.59);
+  cap("#cg48", 31.59, 32.29);
+  cap("#cg49", 32.29, 32.49);
+  cap("#cg50", 32.49, 33.11);
+  cap("#cg51", 33.17, 33.79);
+  cap("#cg52", 33.79, 34.49);
+  cap("#cg53", 34.67, 35.27);
+  cap("#cg54", 35.27, 36.05);
+  cap("#cg55", 36.05, 36.61);
+  cap("#cg56", 36.61, 37.27);
+            window.__timelines["subtitulos"] = tl;
+  </script>
+</template>

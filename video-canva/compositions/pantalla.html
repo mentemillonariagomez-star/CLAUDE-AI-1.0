@@ -1,0 +1,284 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; }
+    #p-rig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-lid { position: absolute; left: 44px; top: 520px; width: 992px; height: 650px; background: #0d0d0f; border-radius: 30px; padding: 16px; box-shadow: 0 0 0 2px #2a2a2e, 0 40px 90px rgba(0, 0, 0, 0.7); }
+    #p-screen { position: relative; width: 100%; height: 100%; border-radius: 16px; overflow: hidden; background: #000; }
+    #p-base { position: absolute; left: 14px; top: 1170px; width: 1052px; height: 34px; background: linear-gradient(180deg, #b9b9bf, #6d6d73); border-radius: 0 0 26px 26px; }
+    #p-keys { position: absolute; left: 70px; top: 1220px; width: 940px; height: 520px; border-radius: 22px; background-color: #121214; background-image: linear-gradient(90deg, transparent 0 6px, #1d1d20 6px 72px, transparent 72px); background-size: 78px 78px; opacity: 0.85; box-shadow: inset 0 0 0 2px #1f1f22; }
+    #p-keys-fade { position: absolute; left: 0; top: 1200px; width: 1080px; height: 720px; background: linear-gradient(180deg, rgba(11,8,6,0) 0%, rgba(11,8,6,0.55) 40%, #050403 100%); }
+
+    .scr { position: absolute; inset: 0; background: #f6f4ef; color: #2b2a27; }
+    #s-off { background: radial-gradient(ellipse at 30% 20%, #1c1c20, #050506 70%); }
+    .side { position: absolute; left: 0; top: 0; bottom: 0; width: 210px; background: #efece4; border-right: 1px solid #e2ddd2; padding: 26px 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; font: 700 26px "EB Garamond", serif; margin-bottom: 26px; }
+    .spark { color: #d97757; font-size: 28px; }
+    .nav { font: 500 19px "Inter"; color: #57544d; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+    .nav.on { background: #2b2a27; color: #fff; }
+    .main { position: absolute; left: 210px; right: 0; top: 0; bottom: 0; padding: 34px 40px; }
+    .h1 { font: 500 40px "EB Garamond", serif; color: #2b2a27; }
+    .tabs { display: flex; gap: 26px; margin-top: 16px; font: 500 19px "Inter"; color: #8a867c; }
+    .tabs span.on { color: #2b2a27; border-bottom: 3px solid #d97757; padding-bottom: 6px; }
+    .card { background: #fff; border: 1px solid #e4dfd4; border-radius: 14px; }
+    .bar { height: 10px; border-radius: 5px; background: #e7e2d8; }
+    .btn { display: inline-block; background: #d97757; color: #fff; font: 700 20px "Inter"; padding: 12px 24px; border-radius: 12px; }
+    .arrow { position: absolute; width: 150px; height: 120px; z-index: 20; }
+    .ring { position: absolute; width: 70px; height: 70px; border-radius: 50%; border: 5px solid #e5392f; z-index: 21; opacity: 0; }
+    .pill { font: 700 17px "Inter"; color: #1e8e3e; background: #e6f4ea; padding: 6px 14px; border-radius: 20px; }
+    .cv { width: 52px; height: 52px; border-radius: 50%; background: linear-gradient(135deg, #00c4cc, #5a32fa 60%, #7d2ae8); color: #fff; font: italic 900 32px "Poppins"; display: flex; align-items: center; justify-content: center; }
+
+    #home-greet { position: absolute; left: 210px; right: 0; top: 190px; text-align: center; font: 500 46px "EB Garamond", serif; }
+    #home-input { position: absolute; left: 300px; right: 90px; top: 290px; height: 110px; padding: 22px; font: 400 20px "Inter"; color: #9a958a; }
+
+    #conn-search { margin-top: 26px; height: 60px; display: flex; align-items: center; gap: 12px; padding: 0 20px; font: 500 22px "Inter"; }
+    #conn-search .lt { opacity: 0; }
+    #conn-row { margin-top: 18px; height: 96px; display: flex; align-items: center; gap: 18px; padding: 0 22px; opacity: 0; }
+    .slot { position: relative; width: 150px; height: 46px; }
+    .slot > * { position: absolute; right: 0; }
+    .slot .btn { top: 0; }
+    .slot .pill { opacity: 0; top: 8px; }
+    .modal { position: absolute; left: 260px; right: 120px; top: 120px; height: 330px; background: #fff; border-radius: 22px; border: 1px solid #dadce0; box-shadow: 0 30px 80px rgba(0,0,0,.25); padding: 30px 38px; opacity: 0; z-index: 10; }
+    .modal .t { font: 500 28px "Inter"; color: #202124; }
+    .modal .perm { display: flex; gap: 12px; align-items: center; margin-top: 14px; font: 400 19px "Inter"; color: #3c4043; }
+    .modal .perm b { width: 28px; height: 28px; border-radius: 50%; background: #efe9ff; color: #5a32fa; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+    .allow { position: absolute; right: 34px; bottom: 28px; background: #5a32fa; color: #fff; font: 700 21px "Inter"; padding: 14px 30px; border-radius: 22px; }
+    #ok-stamp { position: absolute; right: 60px; bottom: 60px; z-index: 30; font: 900 64px "Montserrat"; color: #1f9d4c; border: 8px solid #1f9d4c; border-radius: 18px; padding: 8px 26px; background: rgba(255,255,255,0.92); opacity: 0; }
+
+    .chatbox { position: absolute; left: 260px; right: 60px; bottom: 44px; height: 150px; padding: 18px 22px; }
+    .chip { display: inline-flex; align-items: center; gap: 10px; background: #f3efe6; border: 1px solid #e4dfd4; border-radius: 10px; padding: 10px 16px; font: 600 19px "Inter"; }
+    .connected { position: absolute; left: 260px; top: 40px; display: flex; gap: 10px; }
+    .ubub { position: absolute; right: 60px; background: #ebe6db; border-radius: 18px; padding: 16px 22px; font: 500 21px "Inter"; max-width: 560px; }
+    .ttl { display: flex; align-items: center; gap: 12px; font: 600 22px "Inter"; }
+
+    /* brand */
+    #brand-card { margin-top: 18px; padding: 26px 30px; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 28px; }
+    .bk h4 { font: 700 16px "Inter"; color: #8a867c; letter-spacing: .06em; margin-bottom: 14px; }
+    .sw { display: flex; gap: 10px; }
+    .sw i { width: 54px; height: 54px; border-radius: 12px; display: block; opacity: 0; }
+    #bk-font { font: 800 64px "Poppins"; color: #1b1b2f; opacity: 0; line-height: 1; }
+    #bk-font small { display: block; font: 600 18px "Poppins"; color: #8a867c; margin-top: 8px; }
+    #bk-logo { width: 96px; height: 96px; border-radius: 24px; background: #5a32fa; color: #ffcf4a; font: 900 48px "Poppins"; display: flex; align-items: center; justify-content: center; opacity: 0; }
+
+    /* ideas */
+    .idea { display: flex; align-items: center; gap: 16px; height: 50px; padding: 0 18px; margin-top: 8px; opacity: 0; }
+    .idea b { width: 60px; font: 800 18px "Inter"; color: #5a32fa; }
+    .idea span { font: 500 18px "Inter"; color: #3c3a35; }
+
+    /* designs */
+    #grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 14px; }
+    .ds { height: 222px; border-radius: 14px; padding: 16px; position: relative; overflow: hidden; opacity: 0; }
+    .ds .lab { position: absolute; left: 10px; bottom: 10px; font: 800 13px "Inter"; background: rgba(255,255,255,.92); color: #1b1b2f; padding: 4px 10px; border-radius: 10px; }
+    .ds .big { font: 800 26px "Poppins"; line-height: 1.1; }
+    .ds .dots { position: absolute; right: 12px; bottom: 14px; display: flex; gap: 5px; }
+    .ds .dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,.7); display: block; }
+    .ds .ring2 { position: absolute; inset: 0; border: 5px solid #ffcf4a; border-radius: 14px; opacity: 0; }
+    .p1 { background: #5a32fa; color: #fff; } .p2 { background: #1b1b2f; color: #ffcf4a; } .p3 { background: #00c4cc; color: #1b1b2f; } .p4 { background: #ffcf4a; color: #1b1b2f; }
+    #brandchips { position: absolute; right: 30px; top: 22px; display: flex; gap: 8px; opacity: 0; }
+    #brandchips span { font: 700 15px "Inter"; background: #efe9ff; color: #5a32fa; padding: 6px 12px; border-radius: 14px; }
+
+    /* folder */
+    #s-folder { background: #f2f3f5; }
+    .cvbar { height: 64px; background: linear-gradient(90deg, #00c4cc, #5a32fa); display: flex; align-items: center; padding: 0 24px; gap: 14px; color: #fff; font: 800 24px "Poppins"; }
+    #fold { display: grid; grid-template-columns: repeat(7, 1fr); gap: 10px; padding: 24px; }
+    .th { height: 170px; border-radius: 10px; opacity: 0; }
+    #dl { position: absolute; right: 30px; top: 330px; background: #5a32fa; color: #fff; font: 800 22px "Inter"; padding: 14px 30px; border-radius: 12px; }
+    #dl-ok { position: absolute; right: 30px; top: 400px; font: 800 20px "Inter"; color: #1f9d4c; opacity: 0; }
+
+    /* count */
+    #s-count { background: #1b1b2f; }
+    #cnt-7 { position: absolute; left: 0; right: 0; top: 70px; text-align: center; color: #ffcf4a; font: 900 190px "Montserrat"; line-height: 1; opacity: 0; }
+    #cnt-7 small { display: block; color: #fff; font: 800 44px "Montserrat"; margin-top: 6px; }
+    #cnt-5 { position: absolute; left: 0; right: 0; top: 400px; text-align: center; color: #00c4cc; font: 900 70px "Montserrat"; opacity: 0; }
+  </style>
+
+  <div id="root" data-composition-id="pantalla" data-width="1080" data-height="1920">
+    <div id="p-rig">
+      <div id="p-keys"></div>
+      <div id="p-keys-fade"></div>
+      <div id="p-base"></div>
+      <div id="p-lid">
+        <div id="p-screen">
+
+          <div id="s-off" class="scr clip" data-start="0" data-duration="4.0"></div>
+
+          <div id="s-home" class="scr clip" data-start="4.0" data-duration="3.3">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div></div>
+            <div id="home-greet"><span class="spark">✳</span> Buenas tardes</div>
+            <div id="home-input" class="card">¿En qué te ayudo hoy?</div>
+          </div>
+
+          <div id="s-custom" class="scr clip" data-start="7.3" data-duration="2.8">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div id="cu-nav" class="nav">Customize</div></div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span id="cu-skills" class="on">Skills</span><span id="cu-conn">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div class="card" style="margin-top:26px;padding:22px"><div style="font:600 20px Inter;margin-bottom:14px">Brand voice</div><div class="bar" style="width:70%"></div></div>
+              <div class="card" style="margin-top:16px;padding:22px"><div style="font:600 20px Inter;margin-bottom:14px">Landing copy</div><div class="bar" style="width:55%"></div></div>
+            </div>
+            <svg id="cu-arrow1" class="arrow" style="left:150px;top:300px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg id="cu-arrow2" class="arrow" style="left:420px;top:20px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <div id="s-conn" class="scr clip" data-start="10.1" data-duration="6.3">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav on">Customize</div></div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span>Skills</span><span class="on">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div id="conn-search" class="card"><span style="color:#9a958a">⌕</span><span style="display:inline"><span class="lt">C</span><span class="lt">a</span><span class="lt">n</span><span class="lt">v</span><span class="lt">a</span></span></div>
+              <div id="conn-row" class="card">
+                <div class="cv">C</div>
+                <div style="flex:1"><div style="font:700 23px Inter">Canva</div><div style="font:400 17px Inter;color:#8a867c">Crea y edita diseños</div></div>
+                <div class="slot"><span id="cv-btn" class="btn">Connect</span><span id="cv-ok" class="pill">● Connected</span></div>
+              </div>
+            </div>
+            <div id="ring-cv" class="ring" style="left:810px;top:266px"></div>
+            <div id="modal-cv" class="modal" data-layout-allow-overlap>
+              <div class="t">Claude quiere acceder a tu cuenta de Canva</div>
+              <div class="perm"><b>✓</b>Ver tus diseños y tu kit de marca</div><div class="perm"><b>✓</b>Crear diseños nuevos</div>
+              <div id="allow-cv" class="allow">Allow</div>
+            </div>
+            <div id="ok-stamp" data-layout-allow-overlap>CONNECTED</div>
+          </div>
+
+          <div id="s-chat" class="scr clip" data-start="16.4" data-duration="2.9">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav on">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div></div>
+            <div class="connected"><span class="pill">● Canva conectado</span></div>
+            <div id="ch-bub" class="ubub" style="top:110px">📎 Megaprompt · Mi semana de contenido</div>
+            <div class="chatbox card">
+              <span id="ch-chip" class="chip">📋 Texto pegado · MEGAPROMPT</span>
+              <div style="font:400 18px Inter;color:#9a958a;margin-top:16px">Responde a Claude…</div>
+            </div>
+          </div>
+
+          <div id="s-brand" class="scr clip" data-start="19.3" data-duration="2.6">
+            <div class="main" style="left:0;padding:28px 36px">
+              <div class="ttl"><span class="spark">✳</span>Estudiando tu marca en Canva</div>
+              <div id="brand-card" class="card">
+                <div class="bk"><h4>COLORES</h4><div class="sw"><i style="background:#5a32fa"></i><i style="background:#00c4cc"></i><i style="background:#ffcf4a"></i><i style="background:#1b1b2f"></i></div></div>
+                <div class="bk"><h4>TIPOGRAFÍA</h4><div id="bk-font">Aa<small>Poppins</small></div></div>
+                <div class="bk"><h4>LOGO</h4><div id="bk-logo">Z</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="s-ideas" class="scr clip" data-start="21.9" data-duration="2.2">
+            <div class="main" style="left:0;padding:22px 36px">
+              <div class="ttl"><span class="spark">✳</span>Ideas de la semana</div>
+              <div class="idea card"><b>Lun</b><span>3 herramientas de IA que nadie te cuenta</span></div>
+              <div class="idea card"><b>Mar</b><span>Antes y después: mi semana con IA</span></div>
+              <div class="idea card"><b>Mié</b><span>El prompt que más uso</span></div>
+              <div class="idea card"><b>Jue</b><span>Errores al empezar con IA</span></div>
+              <div class="idea card"><b>Vie</b><span>Frase de la semana</span></div>
+              <div class="idea card"><b>Sáb</b><span>Mi rutina de contenido en 5 pasos</span></div>
+              <div class="idea card"><b>Dom</b><span>Pregunta a la comunidad</span></div>
+            </div>
+          </div>
+
+          <div id="s-designs" class="scr clip" data-start="24.1" data-duration="7.1">
+            <div class="main" style="left:0;padding:22px 30px">
+              <div class="ttl"><span class="spark">✳</span>Diseñando en tu Canva</div>
+              <div id="brandchips"><span>🎨 Tus colores</span><span>Aa Tu tipografía</span></div>
+              <div id="grid">
+                <div class="ds p1 portada"><div class="big">3 IA que nadie te cuenta</div><div class="lab">Portada</div><div class="ring2"></div></div>
+                <div class="ds p2 carrusel"><div class="big">Antes y después</div><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><div class="lab">Carrusel</div><div class="ring2"></div></div>
+                <div class="ds p3 portada"><div class="big">El prompt que más uso</div><div class="lab">Portada</div><div class="ring2"></div></div>
+                <div class="ds p4 carrusel"><div class="big">Errores al empezar</div><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><div class="lab">Carrusel</div><div class="ring2"></div></div>
+                <div class="ds p2 frase"><div class="big">“Hecho es mejor que perfecto”</div><div class="lab">Frase</div><div class="ring2"></div></div>
+                <div class="ds p1 carrusel"><div class="big">Rutina en 5 pasos</div><div class="dots"><i></i><i></i><i></i><i></i><i></i></div><div class="lab">Carrusel</div><div class="ring2"></div></div>
+                <div class="ds p3 frase"><div class="big">“¿Y tú qué opinas?”</div><div class="lab">Frase</div><div class="ring2"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="s-folder" class="scr clip" data-start="31.2" data-duration="3.4">
+            <div class="cvbar"><span class="cv" style="width:40px;height:40px;font-size:24px;background:#fff;color:#5a32fa">C</span>Canva · Semana del 1 al 7</div>
+            <div id="fold">
+              <div class="th" style="background:#5a32fa"></div><div class="th" style="background:#1b1b2f"></div><div class="th" style="background:#00c4cc"></div><div class="th" style="background:#ffcf4a"></div><div class="th" style="background:#1b1b2f"></div><div class="th" style="background:#5a32fa"></div><div class="th" style="background:#00c4cc"></div>
+            </div>
+            <div style="position:absolute;left:24px;top:270px;font:700 22px Inter;color:#3c3a35">7 diseños · listos</div>
+            <div id="dl">Descargar</div>
+            <div id="dl-ring" class="ring" style="left:780px;top:320px"></div>
+            <div id="dl-ok" data-layout-allow-overlap>✓ Descargados</div>
+          </div>
+
+          <div id="s-count" class="scr clip" data-start="34.6" data-duration="3.1">
+            <div id="cnt-7">7 días<small>de contenido</small></div>
+            <div id="cnt-5">en 5 minutos ⏱️</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const pop = (sel, t) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.6)" }, t);
+    const ring = (sel, t) => tl.fromTo(sel, { scale: 0.4, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+    const drawIn = (sel, t) => tl.fromTo(sel, { opacity: 0, x: 24, y: -18 }, { opacity: 1, x: 0, y: 0, duration: 0.28, ease: "power3.out" }, t);
+    const press = (sel, t) => tl.to(sel, { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, t);
+
+    tl.fromTo("#p-lid", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.05);
+    tl.fromTo("#home-greet", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 4.1);
+    tl.fromTo("#home-input", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 4.25);
+    tl.to("#home-input", { borderColor: "#d97757", duration: 0.2 }, 6.45);
+
+    // Customize -> Connectors
+    tl.to("#p-rig", { scale: 1.12, transformOrigin: "20% 40%", duration: 0.4, ease: "power3.inOut" }, 7.3);
+    drawIn("#cu-arrow1", 7.55);
+    tl.set("#cu-nav", { backgroundColor: "#2b2a27", color: "#ffffff" }, 7.9);
+    tl.to("#cu-arrow1", { opacity: 0, duration: 0.15 }, 8.5);
+    drawIn("#cu-arrow2", 8.9);
+    tl.set("#cu-skills", { color: "#8a867c", borderBottomWidth: 0 }, 9.2);
+    tl.set("#cu-conn", { color: "#2b2a27", borderBottom: "3px solid #d97757", paddingBottom: 6 }, 9.2);
+    tl.to("#p-rig", { scale: 1, duration: 0.45, ease: "power3.inOut" }, 9.6);
+
+    // Canva connect
+    tl.to("#conn-search .lt", { opacity: 1, duration: 0.01, stagger: 0.08 }, 10.3);
+    tl.fromTo("#conn-row", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 10.8);
+    press("#cv-btn", 11.5); ring("#ring-cv", 11.5);
+    tl.fromTo("#modal-cv", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.25 }, 11.8);
+    press("#allow-cv", 12.62);
+    tl.to("#modal-cv", { opacity: 0, duration: 0.2 }, 12.85);
+    tl.to("#cv-btn", { opacity: 0, duration: 0.1 }, 13.0);
+    pop("#cv-ok", 13.05);
+    tl.fromTo("#ok-stamp", { scale: 2.4, rotation: -14, opacity: 0 }, { scale: 1, rotation: -8, opacity: 1, duration: 0.3, ease: "power4.in" }, 13.45);
+    tl.to("#p-rig", { x: 8, duration: 0.05, yoyo: true, repeat: 3 }, 13.75);
+
+    // megaprompt
+    pop("#ch-chip", 17.4);
+    tl.to("#ch-chip", { opacity: 0, duration: 0.15 }, 18.65);
+    tl.fromTo("#ch-bub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 18.55);
+
+    // brand
+    tl.fromTo("#brand-card", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 19.4);
+    tl.fromTo("#brand-card .sw i", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.25, stagger: 0.1, ease: "back.out(2.6)" }, 20.25);
+    tl.fromTo("#bk-font", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 20.75);
+    pop("#bk-logo", 21.05);
+
+    // ideas
+    tl.fromTo("#s-ideas .idea", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.22, stagger: 0.22 }, 22.0);
+
+    // designs
+    tl.fromTo("#grid .ds", { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.3, stagger: 0.12, ease: "back.out(1.8)" }, 24.2);
+    tl.fromTo("#grid .portada .ring2", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 26.76);
+    tl.to("#grid .portada .ring2", { opacity: 0, duration: 0.15 }, 27.4);
+    tl.fromTo("#grid .carrusel .ring2", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 27.48);
+    tl.to("#grid .carrusel .ring2", { opacity: 0, duration: 0.15 }, 28.15);
+    tl.fromTo("#grid .frase .ring2", { opacity: 0 }, { opacity: 1, duration: 0.15 }, 28.24);
+    tl.to("#grid .frase .ring2", { opacity: 0, duration: 0.15 }, 28.9);
+    tl.fromTo("#brandchips", { opacity: 0, y: -10 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 29.15);
+
+    // folder + download
+    tl.fromTo("#fold .th", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.07 }, 31.3);
+    press("#dl", 33.84); ring("#dl-ring", 33.84);
+    tl.fromTo("#dl-ok", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 34.1);
+
+    // 7 days in 5 minutes
+    tl.fromTo("#cnt-7", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power4.out" }, 34.72);
+    tl.fromTo("#cnt-5", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 36.3);
+
+    tl.to("#p-rig", { opacity: 0.25, scale: 0.94, transformOrigin: "50% 45%", duration: 0.5, ease: "power2.in" }, 37.15);
+    window.__timelines["pantalla"] = tl;
+  </script>
+</template>
