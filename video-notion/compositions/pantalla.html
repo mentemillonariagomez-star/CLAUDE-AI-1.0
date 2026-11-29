@@ -1,0 +1,287 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; }
+    #p-rig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-lid { position: absolute; left: 44px; top: 520px; width: 992px; height: 650px; background: #0d0d0f; border-radius: 30px; padding: 16px; box-shadow: 0 0 0 2px #2a2a2e, 0 40px 90px rgba(0, 0, 0, 0.7); }
+    #p-screen { position: relative; width: 100%; height: 100%; border-radius: 16px; overflow: hidden; background: #000; }
+    #p-base { position: absolute; left: 14px; top: 1170px; width: 1052px; height: 34px; background: linear-gradient(180deg, #b9b9bf, #6d6d73); border-radius: 0 0 26px 26px; }
+    #p-keys { position: absolute; left: 70px; top: 1220px; width: 940px; height: 520px; border-radius: 22px; background-color: #121214; background-image: linear-gradient(90deg, transparent 0 6px, #1d1d20 6px 72px, transparent 72px); background-size: 78px 78px; opacity: 0.85; box-shadow: inset 0 0 0 2px #1f1f22; }
+    #p-keys-fade { position: absolute; left: 0; top: 1200px; width: 1080px; height: 720px; background: linear-gradient(180deg, rgba(11,8,6,0) 0%, rgba(11,8,6,0.55) 40%, #050403 100%); }
+
+    .scr { position: absolute; inset: 0; background: #f6f4ef; color: #2b2a27; }
+    #s-off { background: radial-gradient(ellipse at 30% 20%, #1c1c20, #050506 70%); }
+    .side { position: absolute; left: 0; top: 0; bottom: 0; width: 210px; background: #efece4; border-right: 1px solid #e2ddd2; padding: 26px 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; font: 700 26px "EB Garamond", serif; margin-bottom: 26px; }
+    .spark { color: #d97757; font-size: 28px; }
+    .nav { font: 500 19px "Inter"; color: #57544d; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+    .nav.on { background: #2b2a27; color: #fff; }
+    .main { position: absolute; left: 210px; right: 0; top: 0; bottom: 0; padding: 34px 40px; }
+    .h1 { font: 500 40px "EB Garamond", serif; color: #2b2a27; }
+    .tabs { display: flex; gap: 26px; margin-top: 16px; font: 500 19px "Inter"; color: #8a867c; }
+    .tabs span.on { color: #2b2a27; border-bottom: 3px solid #d97757; padding-bottom: 6px; }
+    .card { background: #fff; border: 1px solid #e4dfd4; border-radius: 14px; }
+    .bar { height: 10px; border-radius: 5px; background: #e7e2d8; }
+    .btn { display: inline-block; background: #d97757; color: #fff; font: 700 20px "Inter"; padding: 12px 24px; border-radius: 12px; }
+    .arrow { position: absolute; width: 150px; height: 120px; z-index: 20; }
+    .ring { position: absolute; width: 70px; height: 70px; border-radius: 50%; border: 5px solid #e5392f; z-index: 21; opacity: 0; }
+    .pill { font: 700 17px "Inter"; color: #1e8e3e; background: #e6f4ea; padding: 6px 14px; border-radius: 20px; }
+    .nt { width: 52px; height: 52px; border-radius: 12px; background: #fff; border: 4px solid #111; display: flex; align-items: center; justify-content: center; font: 700 32px "EB Garamond", serif; color: #111; }
+    .ttl { display: flex; align-items: center; gap: 12px; font: 600 22px "Inter"; }
+
+    #home-greet { position: absolute; left: 210px; right: 0; top: 190px; text-align: center; font: 500 46px "EB Garamond", serif; }
+    #home-input { position: absolute; left: 300px; right: 90px; top: 290px; height: 110px; padding: 22px; font: 400 20px "Inter"; color: #9a958a; }
+
+    #conn-search { margin-top: 26px; height: 60px; display: flex; align-items: center; gap: 12px; padding: 0 20px; font: 500 22px "Inter"; }
+    #conn-search .lt { opacity: 0; }
+    #conn-row { margin-top: 18px; height: 96px; display: flex; align-items: center; gap: 18px; padding: 0 22px; opacity: 0; }
+    .slot { position: relative; width: 150px; height: 46px; }
+    .slot > * { position: absolute; right: 0; }
+    .slot .btn { top: 0; }
+    .slot .pill { opacity: 0; top: 8px; }
+    .modal { position: absolute; left: 260px; right: 120px; top: 120px; height: 330px; background: #fff; border-radius: 22px; border: 1px solid #dadce0; box-shadow: 0 30px 80px rgba(0,0,0,.25); padding: 30px 38px; opacity: 0; z-index: 10; }
+    .modal .t { font: 500 28px "Inter"; color: #202124; }
+    .modal .perm { display: flex; gap: 12px; align-items: center; margin-top: 14px; font: 400 19px "Inter"; color: #3c4043; }
+    .modal .perm b { width: 28px; height: 28px; border-radius: 50%; background: #eee; color: #111; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+    .allow { position: absolute; right: 34px; bottom: 28px; background: #111; color: #fff; font: 700 21px "Inter"; padding: 14px 30px; border-radius: 22px; }
+    #ok-stamp { position: absolute; right: 60px; bottom: 60px; z-index: 30; font: 900 64px "Montserrat"; color: #1f9d4c; border: 8px solid #1f9d4c; border-radius: 18px; padding: 8px 26px; background: rgba(255,255,255,0.92); opacity: 0; }
+
+    .chatbox { position: absolute; left: 260px; right: 60px; bottom: 44px; height: 150px; padding: 18px 22px; }
+    .chip { display: inline-flex; align-items: center; gap: 10px; background: #f3efe6; border: 1px solid #e4dfd4; border-radius: 10px; padding: 10px 16px; font: 600 19px "Inter"; }
+    .connected { position: absolute; left: 260px; top: 40px; display: flex; gap: 10px; }
+    .ubub { position: absolute; right: 50px; background: #ebe6db; border-radius: 18px; padding: 14px 20px; font: 500 20px "Inter"; max-width: 600px; }
+
+    /* questions */
+    .q { display: flex; align-items: center; gap: 14px; height: 70px; padding: 0 18px; margin-top: 8px; opacity: 0; }
+    .q b { width: 34px; height: 34px; border-radius: 50%; background: #fdeee6; color: #d97757; font: 800 17px "Inter"; display: flex; align-items: center; justify-content: center; flex: none; }
+    .q .qt { flex: 1; font: 600 18px "Inter"; }
+    .q .ans { font: 500 16px "Inter"; color: #1e8e3e; background: #e6f4ea; padding: 5px 12px; border-radius: 12px; opacity: 0; white-space: nowrap; }
+
+    /* notion system */
+    #s-sys { background: #fff; color: #37352f; }
+    #sys-top { position: absolute; left: 30px; top: 20px; right: 30px; }
+    #sys-title { font: 800 38px "Inter"; display: flex; align-items: center; gap: 12px; opacity: 0; }
+    #sys-sub { font: 500 17px "Inter"; color: #9b9a97; margin-top: 4px; opacity: 0; }
+    .blk { position: absolute; width: 430px; height: 220px; border: 1px solid #e9e9e7; border-radius: 12px; padding: 16px 18px; background: #fbfbfa; opacity: 0; z-index: 2; }
+    .blk h3 { font: 800 21px "Inter"; margin-bottom: 10px; }
+    .row { display: flex; gap: 10px; align-items: center; font: 500 15px "Inter"; color: #37352f; padding: 5px 0; border-bottom: 1px solid #efefed; }
+    .tagn { font: 700 13px "Inter"; padding: 2px 8px; border-radius: 6px; }
+    #b1 { left: 30px; top: 120px; } #b2 { left: 490px; top: 120px; } #b3 { left: 30px; top: 360px; } #b4 { left: 490px; top: 360px; }
+    #links { position: absolute; inset: 0; z-index: 1; opacity: 0; }
+    .hab { display: flex; gap: 6px; margin-top: 4px; }
+    .hab i { width: 26px; height: 26px; border-radius: 6px; border: 2px solid #d3d1cb; display: flex; align-items: center; justify-content: center; font-style: normal; font: 900 15px "Inter"; color: #fff; }
+    .hab i.on { background: #2f9e6d; border-color: #2f9e6d; }
+
+    /* step 3 */
+    #p3-badge { position: absolute; left: 260px; top: 30px; background: #ffd23f; color: #1a1208; font: 900 22px "Montserrat"; padding: 8px 16px; border-radius: 12px; opacity: 0; }
+    #p3-reply { position: absolute; left: 260px; right: 50px; top: 190px; }
+    .st { display: flex; gap: 12px; align-items: center; font: 500 18px "Inter"; margin-top: 10px; opacity: 0; }
+    .st b { width: 30px; height: 30px; border-radius: 8px; background: #2b2a27; color: #fff; font: 800 15px "Inter"; display: flex; align-items: center; justify-content: center; flex: none; }
+    #streak { position: absolute; right: 50px; top: 26px; background: #fff3e0; border: 2px solid #f6ad55; color: #c05621; font: 800 22px "Inter"; padding: 10px 18px; border-radius: 14px; opacity: 0; }
+
+    /* clock */
+    #s-clock { background: #1b1a17; }
+    #ck-48 { position: absolute; left: 0; right: 0; top: 90px; text-align: center; color: #8a867c; font: 900 150px "Montserrat"; opacity: 0; }
+    #ck-48 small { display: block; font: 700 34px "Montserrat"; color: #8a867c; }
+    #ck-strike { position: absolute; left: 250px; width: 460px; top: 175px; height: 14px; background: #e5392f; border-radius: 7px; transform-origin: left center; opacity: 0; }
+    #ck-2 { position: absolute; left: 0; right: 0; top: 380px; text-align: center; color: #ffd23f; font: 900 110px "Montserrat"; opacity: 0; }
+  </style>
+
+  <div id="root" data-composition-id="pantalla" data-width="1080" data-height="1920">
+    <div id="p-rig">
+      <div id="p-keys"></div>
+      <div id="p-keys-fade"></div>
+      <div id="p-base"></div>
+      <div id="p-lid">
+        <div id="p-screen">
+
+          <div id="s-off" class="scr clip" data-start="0" data-duration="7.5"></div>
+
+          <div id="s-home" class="scr clip" data-start="7.5" data-duration="3.2">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div></div>
+            <div id="home-greet"><span class="spark">✳</span> Buenos días</div>
+            <div id="home-input" class="card">¿En qué te ayudo hoy?</div>
+          </div>
+
+          <div id="s-custom" class="scr clip" data-start="10.7" data-duration="2.8">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div id="cu-nav" class="nav">Customize</div></div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span id="cu-skills" class="on">Skills</span><span id="cu-conn">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div class="card" style="margin-top:26px;padding:22px"><div style="font:600 20px Inter;margin-bottom:14px">Brand voice</div><div class="bar" style="width:70%"></div></div>
+              <div class="card" style="margin-top:16px;padding:22px"><div style="font:600 20px Inter;margin-bottom:14px">Landing copy</div><div class="bar" style="width:55%"></div></div>
+            </div>
+            <svg id="cu-arrow1" class="arrow" style="left:150px;top:300px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg id="cu-arrow2" class="arrow" style="left:420px;top:20px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <div id="s-conn" class="scr clip" data-start="13.5" data-duration="6.8">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav on">Customize</div></div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span>Skills</span><span class="on">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div id="conn-search" class="card"><span style="color:#9a958a">⌕</span><span style="display:inline"><span class="lt">N</span><span class="lt">o</span><span class="lt">t</span><span class="lt">i</span><span class="lt">o</span><span class="lt">n</span></span></div>
+              <div id="conn-row" class="card">
+                <div class="nt">N</div>
+                <div style="flex:1"><div style="font:700 23px Inter">Notion</div><div style="font:400 17px Inter;color:#8a867c">Lee y crea páginas y bases de datos</div></div>
+                <div class="slot"><span id="nt-btn" class="btn">Connect</span><span id="nt-ok" class="pill">● Connected</span></div>
+              </div>
+            </div>
+            <div id="ring-nt" class="ring" style="left:810px;top:266px"></div>
+            <div id="modal-nt" class="modal" data-layout-allow-overlap>
+              <div class="t">Claude quiere acceder a tu espacio de Notion</div>
+              <div class="perm"><b>✓</b>Leer tus páginas</div><div class="perm"><b>✓</b>Crear páginas y bases de datos</div>
+              <div id="allow-nt" class="allow">Allow</div>
+            </div>
+            <div id="ok-stamp" data-layout-allow-overlap>CONNECTED</div>
+          </div>
+
+          <div id="s-chat" class="scr clip" data-start="20.3" data-duration="3.4">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav on">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div></div>
+            <div class="connected"><span class="pill">● Notion conectado</span></div>
+            <div id="p2-badge" style="position:absolute;right:50px;top:34px;background:#ffd23f;color:#1a1208;font:900 22px Montserrat;padding:8px 16px;border-radius:12px;opacity:0">PASO 2</div>
+            <div id="ch-bub" class="ubub" style="top:110px">📎 Megaprompt · Mi sistema en Notion</div>
+            <div class="chatbox card">
+              <span id="ch-chip" class="chip">📋 Texto pegado · MEGAPROMPT</span>
+              <div style="font:400 18px Inter;color:#9a958a;margin-top:16px">Responde a Claude…</div>
+            </div>
+          </div>
+
+          <div id="s-q" class="scr clip" data-start="23.7" data-duration="6.15">
+            <div class="main" style="left:0;padding:22px 36px">
+              <div class="ttl"><span class="spark">✳</span>Antes de empezar, 5 preguntas:</div>
+              <div class="q card"><b>1</b><div class="qt">¿Cuál es tu objetivo principal este año?</div><span class="ans">Crecer mi canal</span></div>
+              <div class="q card"><b>2</b><div class="qt">¿A qué te dedicas?</div><span class="ans">Creador de contenido</span></div>
+              <div class="q card"><b>3</b><div class="qt">¿Cómo es tu rutina diaria?</div><span class="ans">Mañanas libres</span></div>
+              <div class="q card"><b>4</b><div class="qt">¿En qué gastas más cada mes?</div><span class="ans">Herramientas</span></div>
+              <div class="q card"><b>5</b><div class="qt">¿Qué hábitos quieres crear?</div><span class="ans">Leer y entrenar</span></div>
+            </div>
+          </div>
+
+          <div id="s-sys" class="scr clip" data-start="29.85" data-duration="14.0">
+            <svg id="links" viewBox="0 0 960 618" data-layout-ignore>
+              <path d="M245 340 L245 360" stroke="#d97757" stroke-width="5" stroke-dasharray="10 8" fill="none"/>
+              <path d="M460 230 L490 230" stroke="#d97757" stroke-width="5" stroke-dasharray="10 8" fill="none"/>
+              <path d="M705 340 L705 360" stroke="#d97757" stroke-width="5" stroke-dasharray="10 8" fill="none"/>
+              <path d="M460 470 L490 470" stroke="#d97757" stroke-width="5" stroke-dasharray="10 8" fill="none"/>
+              <path d="M460 340 L490 360" stroke="#d97757" stroke-width="5" stroke-dasharray="10 8" fill="none"/>
+            </svg>
+            <div id="sys-top">
+              <div id="sys-title"><span class="nt" style="width:44px;height:44px;font-size:26px;border-width:3px">N</span>Mi sistema</div>
+              <div id="sys-sub">Creado por Claude · 4 bases de datos conectadas</div>
+            </div>
+            <div id="b1" class="blk"><h3>✅ Tareas</h3>
+              <div class="row"><span class="tagn" style="background:#fde2df;color:#c5221f">Hoy</span>Grabar video de Notion</div>
+              <div class="row"><span class="tagn" style="background:#fde2df;color:#c5221f">Hoy</span>Responder comentarios</div>
+              <div class="row"><span class="tagn" style="background:#e8f0fe;color:#1a73e8">Semana</span>Guion del próximo video</div>
+              <div class="row"><span class="tagn" style="background:#e8f0fe;color:#1a73e8">Semana</span>Revisar estadísticas</div>
+            </div>
+            <div id="b2" class="blk"><h3>📅 Calendario de contenido</h3>
+              <div class="row"><b style="width:50px">Lun</b>Reel · TikTok <span class="tagn" style="background:#e6f4ea;color:#1e8e3e;margin-left:auto">Listo</span></div>
+              <div class="row"><b style="width:50px">Mié</b>Short · YouTube <span class="tagn" style="background:#fef7e0;color:#b06000;margin-left:auto">Editando</span></div>
+              <div class="row"><b style="width:50px">Vie</b>Carrusel · IG <span class="tagn" style="background:#f1f1ef;color:#787774;margin-left:auto">Idea</span></div>
+            </div>
+            <div id="b3" class="blk"><h3>💸 Gastos</h3>
+              <div class="row">Herramientas IA<span style="margin-left:auto">$40</span></div>
+              <div class="row">Música y efectos<span style="margin-left:auto">$15</span></div>
+              <div class="row">Publicidad<span style="margin-left:auto">$60</span></div>
+              <div class="row" style="font-weight:800;border:0">Total del mes<span style="margin-left:auto;color:#d97757">$115</span></div>
+            </div>
+            <div id="b4" class="blk"><h3>🔁 Hábitos</h3>
+              <div class="row" style="border:0">Leer<div class="hab" style="margin-left:auto"><i class="on">✓</i><i class="on">✓</i><i class="on">✓</i><i></i><i></i></div></div>
+              <div class="row" style="border:0">Entrenar<div class="hab" style="margin-left:auto"><i class="on">✓</i><i></i><i class="on">✓</i><i></i><i></i></div></div>
+              <div class="row" style="border:0">Publicar<div class="hab" style="margin-left:auto"><i class="on">✓</i><i class="on">✓</i><i class="on">✓</i><i class="on">✓</i><i></i></div></div>
+            </div>
+          </div>
+
+          <div id="s-p3" class="scr clip" data-start="43.85" data-duration="7.95">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav on">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div></div>
+            <div id="p3-badge">⚠️ PASO 3 · el que nadie hace</div>
+            <div id="p3-q" class="ubub" style="top:100px">Explícame cómo usarlo cada día en 5 minutos</div>
+            <div id="p3-reply">
+              <div class="st"><b>1</b>Abre "Mi sistema" con el café ☕</div>
+              <div class="st"><b>2</b>Marca tus tareas de Hoy</div>
+              <div class="st"><b>3</b>Apunta cada gasto al momento</div>
+              <div class="st"><b>4</b>Revisa qué se publica esta semana</div>
+              <div class="st"><b>5</b>Marca tus hábitos antes de dormir</div>
+            </div>
+            <div id="streak">🔥 Racha: 30 días</div>
+          </div>
+
+          <div id="s-clock" class="scr clip" data-start="51.8" data-duration="4.35">
+            <div id="ck-48">48 h<small>un fin de semana</small></div>
+            <div id="ck-strike" data-layout-ignore></div>
+            <div id="ck-2">2 minutos ⚡</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const pop = (sel, t) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.6)" }, t);
+    const ring = (sel, t) => tl.fromTo(sel, { scale: 0.4, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+    const drawIn = (sel, t) => tl.fromTo(sel, { opacity: 0, x: 24, y: -18 }, { opacity: 1, x: 0, y: 0, duration: 0.28, ease: "power3.out" }, t);
+    const press = (sel, t) => tl.to(sel, { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, t);
+
+    tl.fromTo("#p-lid", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.05);
+    tl.fromTo("#home-greet", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 7.6);
+    tl.fromTo("#home-input", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 7.75);
+    tl.to("#home-input", { borderColor: "#d97757", duration: 0.2 }, 9.9);
+
+    // Customize -> Connectors
+    tl.to("#p-rig", { scale: 1.12, transformOrigin: "20% 40%", duration: 0.4, ease: "power3.inOut" }, 10.7);
+    drawIn("#cu-arrow1", 10.95);
+    tl.set("#cu-nav", { backgroundColor: "#2b2a27", color: "#ffffff" }, 11.3);
+    tl.to("#cu-arrow1", { opacity: 0, duration: 0.15 }, 12.0);
+    drawIn("#cu-arrow2", 12.35);
+    tl.set("#cu-skills", { color: "#8a867c", borderBottomWidth: 0 }, 12.65);
+    tl.set("#cu-conn", { color: "#2b2a27", borderBottom: "3px solid #d97757", paddingBottom: 6 }, 12.65);
+    tl.to("#p-rig", { scale: 1, duration: 0.45, ease: "power3.inOut" }, 13.0);
+
+    // Notion connect
+    tl.to("#conn-search .lt", { opacity: 1, duration: 0.01, stagger: 0.07 }, 13.7);
+    tl.fromTo("#conn-row", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 14.3);
+    press("#nt-btn", 15.05); ring("#ring-nt", 15.05);
+    tl.fromTo("#modal-nt", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.25 }, 15.35);
+    press("#allow-nt", 16.15);
+    tl.to("#modal-nt", { opacity: 0, duration: 0.2 }, 16.4);
+    tl.to("#nt-btn", { opacity: 0, duration: 0.1 }, 16.55);
+    pop("#nt-ok", 16.6);
+    tl.fromTo("#ok-stamp", { scale: 2.4, rotation: -14, opacity: 0 }, { scale: 1, rotation: -8, opacity: 1, duration: 0.3, ease: "power4.in" }, 17.2);
+    tl.to("#p-rig", { x: 8, duration: 0.05, yoyo: true, repeat: 3 }, 17.5);
+
+    // Paso 2 megaprompt
+    pop("#p2-badge", 20.35);
+    pop("#ch-chip", 21.4);
+    tl.to("#ch-chip", { opacity: 0, duration: 0.15 }, 22.75);
+    tl.fromTo("#ch-bub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 22.65);
+
+    // questions
+    tl.fromTo("#s-q .q", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25, stagger: 0.25 }, 24.45);
+    tl.fromTo("#s-q .ans", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.22, stagger: 0.28, ease: "back.out(2.6)" }, 28.0);
+
+    // system
+    tl.fromTo("#sys-title", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.35 }, 30.9);
+    tl.fromTo("#sys-sub", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 32.3);
+    [["#b1", 34.0], ["#b2", 36.75], ["#b3", 38.25], ["#b4", 40.55]].forEach(([s, t]) =>
+      tl.fromTo(s, { opacity: 0, scale: 0.85, y: 20 }, { opacity: 1, scale: 1, y: 0, duration: 0.35, ease: "back.out(1.8)" }, t));
+    tl.fromTo("#links", { opacity: 0 }, { opacity: 1, duration: 0.4 }, 42.0);
+    tl.to("#s-sys .blk", { borderColor: "#d97757", duration: 0.2 }, 42.0);
+
+    // Paso 3
+    pop("#p3-badge", 43.95);
+    tl.fromTo("#p3-q", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, 46.1);
+    tl.fromTo("#p3-reply .st", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.25, stagger: 0.3 }, 47.3);
+    pop("#streak", 50.3);
+
+    // clock
+    tl.fromTo("#ck-48", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.3 }, 52.0);
+    tl.fromTo("#ck-strike", { opacity: 1, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.3, ease: "power3.out" }, 54.1);
+    tl.fromTo("#ck-2", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power4.out" }, 55.05);
+
+    tl.to("#p-rig", { opacity: 0.25, scale: 0.94, transformOrigin: "50% 45%", duration: 0.5, ease: "power2.in" }, 55.75);
+    window.__timelines["pantalla"] = tl;
+  </script>
+</template>
