@@ -7,6 +7,7 @@ import d3 from "./ia-entrevista.json";
 import d4 from "./ia-ingles.json";
 import d5 from "./ia-pdf.json";
 import d6 from "./ia-presupuesto.json";
-import d7 from "./supermercado.json";
+import d7 from "./ia-semana.json";
+import d8 from "./supermercado.json";
 
-export const VIDEOS = [d0, d1, d2, d3, d4, d5, d6, d7] as unknown as DatosVideo[];
+export const VIDEOS = [d0, d1, d2, d3, d4, d5, d6, d7, d8] as unknown as DatosVideo[];
