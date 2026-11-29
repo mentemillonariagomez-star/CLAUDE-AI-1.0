@@ -10,7 +10,7 @@ Uso:  python3 scripts/replica/generar.py scripts/replica/<slug>/guion.json [--re
     "palabra+6"    6 fotogramas después
     número         fotograma fijo dentro de la escena
 """
-import base64, glob, hashlib, json, os, re, subprocess, sys, unicodedata
+import base64, glob, hashlib, json, os, re, shutil, subprocess, sys, unicodedata
 import urllib.request
 import numpy as np
 import soundfile as sf
@@ -50,6 +50,28 @@ def tts(texto, voz, cache):
     os.makedirs(cache, exist_ok=True)
     json.dump(d, open(ruta, "w"))
     return d
+
+
+def alinear(audio, texto, cache):
+    """Alinea un MP3 propio con el guion (ElevenLabs forced alignment) -> [(palabra, inicio_s, fin_s)]."""
+    clave = hashlib.sha1(open(audio, "rb").read() + texto.encode()).hexdigest()[:12]
+    ruta = os.path.join(cache, f"alin-{clave}.json")
+    if not os.path.exists(ruta):
+        out = subprocess.run(["curl", "-sf", "-X", "POST", "https://api.elevenlabs.io/v1/forced-alignment",
+                              "-H", f"xi-api-key: {os.environ.get('ELEVENLABS_API_KEY', 'proxy')}",
+                              "-F", f"file=@{audio}", "--form-string", f"text={texto}"],
+                             capture_output=True, check=True).stdout
+        os.makedirs(cache, exist_ok=True)
+        open(ruta, "wb").write(out)
+    d = json.load(open(ruta))
+    chars = d["characters"]
+    plano = "".join(c["text"] for c in chars)
+    assert plano == texto, "la alineación no coincide con el texto del guion"
+    return palabras_con_tiempo(texto, {
+        "characters": [c["text"] for c in chars],
+        "character_start_times_seconds": [c["start"] for c in chars],
+        "character_end_times_seconds": [c["end"] for c in chars],
+    })
 
 
 def palabras_con_tiempo(texto, al):
@@ -189,9 +211,15 @@ def main():
     # 1) Voz de todo el guion de una vez (prosodia natural entre escenas).
     limpios = [re.sub(r"\s+", " ", e["texto"].replace("*", "")).strip() for e in g["escenas"]]
     texto = " ".join(limpios)
-    d = tts(texto, g["voz"], cache)
-    open(os.path.join(pub, "voz.mp3"), "wb").write(base64.b64decode(d["audio_base64"]))
-    pals = palabras_con_tiempo(texto, d["alignment"])
+    if g.get("audio"):
+        # Audio propio: se alinea con el texto palabra a palabra (forced alignment).
+        audio = os.path.join(os.path.dirname(os.path.abspath(guion_path)), g["audio"])
+        shutil.copyfile(audio, os.path.join(pub, "voz.mp3"))
+        pals = alinear(audio, texto, cache)
+    else:
+        d = tts(texto, g["voz"], cache)
+        open(os.path.join(pub, "voz.mp3"), "wb").write(base64.b64decode(d["audio_base64"]))
+        pals = palabras_con_tiempo(texto, d["alignment"])
 
     # 2) Repartir palabras por escena y marcar las claves.
     escenas, k = [], 0

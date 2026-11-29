@@ -27,5 +27,8 @@ y hojas de contacto para revisar cada animación.
    Hace la voz (ElevenLabs, con tiempos por letra), la línea de tiempo, el lip-sync,
    la música y los efectos sincronizados, registra el video en Remotion como `Replica-<slug>`
    y exporta `out/<slug>.mp4` (1080×1920, 30 fps, −14 LUFS).
+   **Con tu propio audio** (p. ej. generado en ElevenLabs): pon el MP3 junto al guion y añade
+   `"audio": "voz.mp3"` al JSON. El texto del guion debe ser exactamente lo que se dice en el audio;
+   el sistema lo alinea palabra a palabra (forced alignment) y todo se sincroniza con tu voz.
 3. Para renderizarlo en GitHub, añade `Replica-<slug>` a la lista `TODOS` de
    `.github/workflows/render-videos.yml`.
