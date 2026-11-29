@@ -2,7 +2,8 @@
 
 ## Datos técnicos
 - Formato vertical 9:16 (576x1024 o 1080x1920), 30 fps, duración ~45-50 s.
-- Unas 120-130 palabras de locución (ritmo rápido, sin pausas).
+- Duración objetivo: 50 s a 1:10. A tu ritmo de lectura (unas 3 palabras por segundo), son 150-210 palabras; apunta a ~175 (~1 minuto).
+- Para alargar sin relleno: aviso de retención al inicio ("quédate hasta el final…"), un "paso dos" con lo que pasa al pegar el megaprompt, y un "paso tres" o consejo extra antes del cierre.
 - Fondo oscuro con degradado marrón/negro; laptop en primer plano con la pantalla grabada.
 - Usuario de la cuenta arriba a la derecha durante todo el video.
 - Subtítulos de 1 a 3 palabras, blancos, negrita, con sombra, centrados abajo de la pantalla.
@@ -67,16 +68,17 @@
 ## Guion 4: Claude + Notion
 **Gancho visual:** logo de Claude + logo de Notion = 🔥
 
-> Esto, sinceramente, debería costar dinero. Mira, te lo enseño. Paso uno: abre Claude, entra en "Customize" y luego en "Connectors". Busca Notion, pulsa "Connect" y dale a "Allow". Y ya está. Tu Notion está conectado a Claude. Ahora copia este megaprompt y pégalo en Claude. A partir de ahí, te pregunta tus objetivos y te construye él solo tu sistema completo en Notion: un panel de tareas, un calendario de contenido, un control de gastos y un seguimiento de hábitos, todo conectado entre sí. Lo que a otros les lleva un fin de semana, tú lo tienes en dos minutos. Y es tuyo, gratis. ¿Quieres el megaprompt? Te lo dejo en la descripción.
+> Esto, sinceramente, debería costar dinero. Quédate hasta el final, porque el último paso es el que nadie hace. Mira, te lo enseño. Paso uno: abre Claude, entra en "Customize" y luego en "Connectors". Busca Notion, pulsa "Connect" y dale a "Allow". Y ya está. Tu Notion está conectado a Claude. Paso dos: copia este megaprompt y pégalo en Claude. Primero te hace cinco preguntas sobre tus objetivos, tu trabajo y tu rutina. Contéstalas sin pensarlo mucho. Y a partir de ahí, te construye él solo tu sistema completo en Notion: un panel de tareas con lo de hoy y lo de la semana, un calendario de contenido, un control de gastos con el total del mes y un seguimiento de hábitos, todo conectado entre sí. Paso tres, el que nadie hace: pídele que te explique cómo usarlo cada día en cinco minutos. Así no lo abandonas a la semana. Lo que a otros les lleva un fin de semana entero, tú lo tienes en dos minutos. ¿Quieres el megaprompt? Te lo dejo en la descripción.
 
 **Qué se ve en cada parte:**
 - Pasos: Customize → Connectors → buscar "Notion" → Connect → ventana de permisos → Allow → sello CONNECTED.
-- "Te pregunta tus objetivos": Claude hace 3 preguntas cortas y aparecen respuestas.
+- "Quédate hasta el final": texto "⚠️ El paso 3 es el que nadie hace".
+- "Cinco preguntas": Claude hace 5 preguntas cortas y aparecen respuestas.
 - "Te construye tu sistema": página de Notion "Mi sistema" que se arma bloque a bloque.
 - Cada elemento aparece cuando se nombra: panel de tareas, calendario de contenido, control de gastos, hábitos.
 - "Todo conectado": líneas que unen los cuatro bloques.
+- "Paso tres": Claude responde con una rutina diaria de 5 minutos en 5 pasos.
 - "Un fin de semana / dos minutos": reloj que pasa de "48 h" a "2 min".
-- "Gratis": etiqueta "$0".
 
 **Megaprompt para la descripción:**
 > Actúa como experto en productividad y en Notion. Antes de empezar, hazme 5 preguntas cortas sobre mis objetivos, mi trabajo y mi rutina. Con mis respuestas, crea en mi Notion una página llamada "Mi sistema" con:
