@@ -39,6 +39,31 @@
 
 ---
 
+## Guion 3: Claude + Canva
+**Gancho visual:** logo de Claude + logo de Canva = 🔥
+
+> Esto, sinceramente, va a dejar sin trabajo a medio Instagram. Mira, te lo enseño. Paso uno: abre Claude, entra en "Customize" y luego en "Connectors". Busca Canva, pulsa "Connect" y dale a "Allow". Y ya está. Tu Canva está conectado a Claude. Ahora copia este megaprompt y pégalo en Claude. A partir de ahí, estudia tu marca él solo, escribe las ideas de toda la semana y te diseña los posts directamente en tu Canva: portadas, carruseles y frases, con tus colores y tu tipografía. Tú solo abres Canva y ya están ahí, listos para descargar. Siete días de contenido en cinco minutos. ¿Quieres el megaprompt? Te lo dejo en la descripción.
+
+**Qué se ve en cada parte:**
+- Pasos: Customize → Connectors → buscar "Canva" → Connect → ventana de permisos → Allow → sello CONNECTED.
+- "Estudia tu marca": tarjeta de marca con colores, tipografía y logo.
+- "Ideas de toda la semana": lista de lunes a domingo apareciendo.
+- "Te diseña los posts": cuadrícula de diseños llenándose (portada, carrusel, frase) con los mismos colores.
+- "Abres Canva y ya están ahí": vista de carpeta de Canva con los 7 diseños y botón "Descargar".
+- "Siete días en cinco minutos": contador o reloj.
+
+**Megaprompt para la descripción:**
+> Actúa como mi director creativo. Mi marca es [nombre], hablo de [tema] para [público]. Usa Canva para revisar mi kit de marca (colores, tipografías y logo) y mis últimos diseños. Después:
+> 1) Propón 7 ideas de publicación para esta semana, una por día, con un gancho cada una.
+> 2) Crea en mi Canva un diseño para cada idea: 3 carruseles de 5 páginas, 2 portadas de reel y 2 frases, usando siempre mi kit de marca.
+> 3) Guárdalos en una carpeta nueva llamada "Semana [fecha]".
+> 4) Termina con una tabla: día, idea, formato, texto del post y enlace a cada diseño.
+> Si te falta información de mi marca, pregúntame antes de diseñar.
+
+**Texto final en pantalla:** MEGA PROMPT / en la descripción 👇
+
+---
+
 ## Antes de grabar
 - Graba la pantalla haciendo los pasos de verdad y ajusta el texto a los nombres exactos de los botones que veas (pueden cambiar).
 - Ten listo el megaprompt para la descripción; la promesa del video depende de él.
