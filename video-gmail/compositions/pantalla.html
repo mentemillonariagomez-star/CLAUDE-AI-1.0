@@ -1,0 +1,313 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; }
+    #p-rig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-lid {
+      position: absolute; left: 44px; top: 520px; width: 992px; height: 650px;
+      background: #0d0d0f; border-radius: 30px; padding: 16px;
+      box-shadow: 0 0 0 2px #2a2a2e, 0 40px 90px rgba(0, 0, 0, 0.7);
+    }
+    #p-screen { position: relative; width: 100%; height: 100%; border-radius: 16px; overflow: hidden; background: #000; }
+    #p-base { position: absolute; left: 14px; top: 1170px; width: 1052px; height: 34px; background: linear-gradient(180deg, #b9b9bf, #6d6d73); border-radius: 0 0 26px 26px; }
+    #p-keys {
+      position: absolute; left: 70px; top: 1220px; width: 940px; height: 520px; border-radius: 22px;
+      background-color: #121214; background-image: linear-gradient(90deg, transparent 0 6px, #1d1d20 6px 72px, transparent 72px);
+      background-size: 78px 78px; opacity: 0.85; box-shadow: inset 0 0 0 2px #1f1f22;
+    }
+    #p-keys-fade { position: absolute; left: 0; top: 1200px; width: 1080px; height: 720px; background: linear-gradient(180deg, rgba(11,8,6,0) 0%, rgba(11,8,6,0.55) 40%, #050403 100%); }
+
+    .scr { position: absolute; inset: 0; background: #f6f4ef; color: #2b2a27; }
+    #s-off { background: radial-gradient(ellipse at 30% 20%, #1c1c20, #050506 70%); }
+    .side { position: absolute; left: 0; top: 0; bottom: 0; width: 210px; background: #efece4; border-right: 1px solid #e2ddd2; padding: 26px 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; font: 700 26px "EB Garamond", serif; margin-bottom: 26px; }
+    .spark { color: #d97757; font-size: 28px; }
+    .nav { font: 500 19px "Inter"; color: #57544d; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+    .nav.on { background: #2b2a27; color: #fff; }
+    .main { position: absolute; left: 210px; right: 0; top: 0; bottom: 0; padding: 34px 40px; }
+    .h1 { font: 500 40px "EB Garamond", serif; color: #2b2a27; }
+    .tabs { display: flex; gap: 26px; margin-top: 16px; font: 500 19px "Inter"; color: #8a867c; }
+    .tabs span.on { color: #2b2a27; border-bottom: 3px solid #d97757; padding-bottom: 6px; }
+    .card { background: #fff; border: 1px solid #e4dfd4; border-radius: 14px; }
+    .bar { height: 10px; border-radius: 5px; background: #e7e2d8; }
+    .btn { display: inline-block; background: #d97757; color: #fff; font: 700 20px "Inter"; padding: 12px 24px; border-radius: 12px; }
+    .arrow { position: absolute; width: 150px; height: 120px; z-index: 20; }
+    .ring { position: absolute; width: 70px; height: 70px; border-radius: 50%; border: 5px solid #e5392f; z-index: 21; opacity: 0; }
+    .pill { font: 700 17px "Inter"; color: #1e8e3e; background: #e6f4ea; padding: 6px 14px; border-radius: 20px; }
+
+    #home-greet { position: absolute; left: 210px; right: 0; top: 190px; text-align: center; font: 500 46px "EB Garamond", serif; }
+    #home-input { position: absolute; left: 300px; right: 90px; top: 290px; height: 110px; padding: 22px; font: 400 20px "Inter"; color: #9a958a; }
+
+    .crow { margin-top: 18px; height: 96px; display: flex; align-items: center; gap: 18px; padding: 0 22px; position: relative; }
+    .ico { width: 52px; height: 52px; }
+    .cname { flex: 1; }
+    .cname b { display: block; font: 700 23px "Inter"; }
+    .cname span { font: 400 17px "Inter"; color: #8a867c; }
+    .slot { position: relative; width: 150px; height: 46px; }
+    .slot > * { position: absolute; right: 0; top: 4px; }
+    .slot .btn { top: 0; }
+    .slot .pill { opacity: 0; top: 8px; }
+    .modal { position: absolute; left: 260px; right: 120px; top: 120px; height: 330px; background: #fff; border-radius: 22px; border: 1px solid #dadce0; box-shadow: 0 30px 80px rgba(0,0,0,.25); padding: 30px 38px; opacity: 0; z-index: 10; }
+    .modal .t { font: 500 28px "Inter"; color: #202124; }
+    .modal .perm { display: flex; gap: 12px; align-items: center; margin-top: 14px; font: 400 19px "Inter"; color: #3c4043; }
+    .modal .perm b { width: 28px; height: 28px; border-radius: 50%; background: #e8f0fe; color: #1a73e8; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+    .allow { position: absolute; right: 34px; bottom: 28px; background: #1a73e8; color: #fff; font: 700 21px "Inter"; padding: 14px 30px; border-radius: 22px; }
+    #ok-stamp { position: absolute; right: 60px; bottom: 60px; z-index: 30; font: 900 64px "Montserrat"; color: #1f9d4c; border: 8px solid #1f9d4c; border-radius: 18px; padding: 8px 26px; background: rgba(255,255,255,0.92); opacity: 0; }
+
+    .chatbox { position: absolute; left: 260px; right: 60px; bottom: 44px; height: 150px; padding: 18px 22px; }
+    .chip { display: inline-flex; align-items: center; gap: 10px; background: #f3efe6; border: 1px solid #e4dfd4; border-radius: 10px; padding: 10px 16px; font: 600 19px "Inter"; }
+    .connected { position: absolute; left: 260px; top: 40px; display: flex; gap: 10px; }
+    .ubub { position: absolute; right: 60px; background: #ebe6db; border-radius: 18px; padding: 16px 22px; font: 500 21px "Inter"; max-width: 560px; }
+
+    /* inbox */
+    .mail { display: flex; align-items: center; gap: 16px; height: 62px; padding: 0 18px; border-bottom: 1px solid #ece8df; background: #fff; position: relative; }
+    .mail .from { width: 170px; font: 700 18px "Inter"; }
+    .mail .subj { flex: 1; font: 400 18px "Inter"; color: #5f5b52; white-space: nowrap; overflow: hidden; }
+    .mail .hl { position: absolute; inset: 0; background: rgba(217,119,87,.14); opacity: 0; }
+    .tag { font: 800 15px "Inter"; padding: 5px 12px; border-radius: 14px; opacity: 0; }
+    .tag.u { background: #fde2df; color: #c5221f; }
+    .tag.w { background: #ece9e2; color: #6b675e; }
+    .tagslot { position: relative; width: 150px; height: 30px; }
+    .tagslot .tag { position: absolute; right: 0; top: 0; }
+
+    /* drafts */
+    .draft { padding: 18px 22px; margin-top: 14px; opacity: 0; }
+    .draft .h { display: flex; justify-content: space-between; font: 700 19px "Inter"; margin-bottom: 12px; }
+    .draft .h span { font: 700 15px "Inter"; color: #d97757; }
+    .draft .bar { margin-bottom: 9px; height: 9px; }
+
+    /* calendar */
+    #cal { display: grid; grid-template-columns: 70px repeat(5, 1fr); grid-template-rows: 40px repeat(5, 76px); gap: 6px; margin-top: 14px; }
+    .ch { font: 700 17px "Inter"; color: #5f5b52; text-align: center; padding-top: 8px; }
+    .hr { font: 500 15px "Inter"; color: #9a958a; padding-top: 6px; }
+    .cell { background: #fff; border: 1px solid #ece8df; border-radius: 8px; position: relative; }
+    .blk { position: absolute; inset: 4px; border-radius: 8px; padding: 6px 8px; font: 700 14px "Inter"; color: #fff; opacity: 0; }
+    .blk.f { background: #d97757; }
+    .blk.r { background: #1a73e8; }
+    .blk.m { background: #9aa0a6; }
+
+    /* send */
+    #send-card { position: absolute; left: 110px; right: 110px; top: 70px; padding: 28px 34px; }
+    #send-btn { position: absolute; right: 34px; bottom: 26px; background: #1a73e8; color: #fff; font: 700 22px "Inter"; padding: 14px 34px; border-radius: 22px; }
+    #sent { position: absolute; left: 0; right: 0; top: 420px; text-align: center; font: 900 70px "Montserrat"; color: #1f9d4c; opacity: 0; }
+
+    /* week */
+    .day { display: flex; align-items: center; gap: 18px; height: 74px; padding: 0 24px; margin-top: 10px; opacity: 0; }
+    .day .d { width: 140px; font: 800 22px "Inter"; }
+    .day .what { flex: 1; font: 500 19px "Inter"; color: #5f5b52; }
+    .day .ok { font-size: 30px; color: #1f9d4c; font-weight: 900; }
+  </style>
+
+  <div id="root" data-composition-id="pantalla" data-width="1080" data-height="1920">
+    <div id="p-rig">
+      <div id="p-keys"></div>
+      <div id="p-keys-fade"></div>
+      <div id="p-base"></div>
+      <div id="p-lid">
+        <div id="p-screen">
+
+          <div id="s-off" class="scr clip" data-start="0" data-duration="3.9"></div>
+
+          <div id="s-home" class="scr clip" data-start="3.9" data-duration="3.5">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div></div>
+            <div id="home-greet"><span class="spark">✳</span> Buenos días</div>
+            <div id="home-input" class="card">¿En qué te ayudo hoy?</div>
+          </div>
+
+          <div id="s-custom" class="scr clip" data-start="7.4" data-duration="3.6">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div id="cu-nav" class="nav">Customize</div></div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span id="cu-skills" class="on">Skills</span><span id="cu-conn">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div class="card" style="margin-top:26px;padding:22px"><div style="font:600 20px Inter;margin-bottom:14px">Brand voice</div><div class="bar" style="width:70%"></div></div>
+              <div class="card" style="margin-top:16px;padding:22px"><div style="font:600 20px Inter;margin-bottom:14px">Landing copy</div><div class="bar" style="width:55%"></div></div>
+            </div>
+            <svg id="cu-arrow1" class="arrow" style="left:150px;top:300px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg id="cu-arrow2" class="arrow" style="left:420px;top:20px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <div id="s-conn" class="scr clip" data-start="11.0" data-duration="9.4">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav on">Customize</div></div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span>Skills</span><span class="on">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div id="row-gm" class="crow card">
+                <svg class="ico" viewBox="0 0 92 70"><rect x="2" y="4" width="88" height="62" rx="8" fill="#fff" stroke="#dadce0" stroke-width="3"/><polyline points="6,10 46,40 86,10" fill="none" stroke="#ea4335" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><line x1="8" y1="12" x2="8" y2="62" stroke="#4285f4" stroke-width="9" stroke-linecap="round"/><line x1="84" y1="12" x2="84" y2="62" stroke="#34a853" stroke-width="9" stroke-linecap="round"/></svg>
+                <div class="cname"><b>Gmail</b><span>Lee y redacta tus correos</span></div>
+                <div class="slot"><span id="gm-btn" class="btn">Connect</span><span id="gm-ok" class="pill">● Connected</span></div>
+              </div>
+              <div id="row-cal" class="crow card">
+                <svg class="ico" viewBox="0 0 84 84"><rect x="4" y="4" width="76" height="76" rx="12" fill="#fff" stroke="#dadce0" stroke-width="3"/><rect x="4" y="4" width="76" height="22" rx="10" fill="#4285f4"/><text x="42" y="68" text-anchor="middle" font-family="Inter" font-weight="900" font-size="36" fill="#1a73e8">31</text></svg>
+                <div class="cname"><b>Google Calendar</b><span>Consulta y organiza tu agenda</span></div>
+                <div class="slot"><span id="cal-btn" class="btn">Connect</span><span id="cal-ok" class="pill">● Connected</span></div>
+              </div>
+            </div>
+            <div id="ring-gm" class="ring" style="left:810px;top:180px"></div>
+            <div id="ring-cal" class="ring" style="left:810px;top:294px"></div>
+            <div id="modal-gm" class="modal" data-layout-allow-overlap>
+              <div class="t">Claude quiere acceder a tu cuenta de Gmail</div>
+              <div class="perm"><b>✓</b>Leer tus correos</div><div class="perm"><b>✓</b>Crear borradores</div>
+              <div id="allow-gm" class="allow">Allow</div>
+            </div>
+            <div id="modal-cal" class="modal" data-layout-allow-overlap>
+              <div class="t">Claude quiere acceder a tu Google Calendar</div>
+              <div class="perm"><b>✓</b>Ver tus eventos</div><div class="perm"><b>✓</b>Crear eventos</div>
+              <div id="allow-cal" class="allow">Allow</div>
+            </div>
+            <div id="ok-stamp" data-layout-allow-overlap>CONNECTED</div>
+          </div>
+
+          <div id="s-chat" class="scr clip" data-start="20.4" data-duration="3.5">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav on">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div></div>
+            <div class="connected"><span class="pill">● Gmail</span><span class="pill">● Google Calendar</span></div>
+            <div id="ch-bub" class="ubub" style="top:110px">📎 Megaprompt · Organiza mi semana</div>
+            <div class="chatbox card">
+              <span id="ch-chip" class="chip">📋 Texto pegado · MEGAPROMPT</span>
+              <div style="font:400 18px Inter;color:#9a958a;margin-top:16px">Responde a Claude…</div>
+            </div>
+          </div>
+
+          <div id="s-inbox" class="scr clip" data-start="23.9" data-duration="6.1">
+            <div class="main" style="left:0;padding:26px 34px">
+              <div style="display:flex;align-items:center;gap:12px;font:600 22px Inter;margin-bottom:12px"><span class="spark">✳</span>Revisando tu bandeja de entrada</div>
+              <div id="inbox" class="card" style="overflow:hidden">
+                <div class="mail"><div class="from">Cliente Ana</div><div class="subj">¿Tienes la propuesta para mañana?</div><div class="tagslot"><span class="tag u">Urgente</span></div><div class="hl"></div></div>
+                <div class="mail"><div class="from">Newsletter</div><div class="subj">Las 10 noticias de la semana</div><div class="tagslot"><span class="tag w">Puede esperar</span></div><div class="hl"></div></div>
+                <div class="mail"><div class="from">Banco</div><div class="subj">Factura pendiente de pago</div><div class="tagslot"><span class="tag u">Urgente</span></div><div class="hl"></div></div>
+                <div class="mail"><div class="from">Equipo</div><div class="subj">Fotos del evento</div><div class="tagslot"><span class="tag w">Puede esperar</span></div><div class="hl"></div></div>
+                <div class="mail"><div class="from">Proveedor</div><div class="subj">Confirma el pedido antes del jueves</div><div class="tagslot"><span class="tag u">Urgente</span></div><div class="hl"></div></div>
+                <div class="mail"><div class="from">Webinar</div><div class="subj">Grabación disponible</div><div class="tagslot"><span class="tag w">Puede esperar</span></div><div class="hl"></div></div>
+                <div class="mail"><div class="from">Tienda</div><div class="subj">Tu pedido ha sido enviado</div><div class="tagslot"><span class="tag w">Puede esperar</span></div><div class="hl"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="s-drafts" class="scr clip" data-start="30.0" data-duration="2.3">
+            <div class="main" style="left:0;padding:26px 34px">
+              <div style="display:flex;align-items:center;gap:12px;font:600 22px Inter"><span class="spark">✳</span>Borradores listos</div>
+              <div id="d1" class="draft card"><div class="h">Re: ¿Tienes la propuesta para mañana?<span>BORRADOR</span></div><div class="bar" style="width:92%"></div><div class="bar" style="width:70%"></div></div>
+              <div id="d2" class="draft card"><div class="h">Re: Factura pendiente de pago<span>BORRADOR</span></div><div class="bar" style="width:85%"></div><div class="bar" style="width:50%"></div></div>
+              <div id="d3" class="draft card"><div class="h">Re: Confirma el pedido antes del jueves<span>BORRADOR</span></div><div class="bar" style="width:78%"></div><div class="bar" style="width:62%"></div></div>
+            </div>
+          </div>
+
+          <div id="s-cal" class="scr clip" data-start="32.3" data-duration="3.0">
+            <div class="main" style="left:0;padding:22px 30px">
+              <div style="display:flex;align-items:center;gap:12px;font:600 22px Inter"><span class="spark">✳</span>Tu calendario</div>
+              <div id="cal">
+                <div></div><div class="ch">Lun</div><div class="ch">Mar</div><div class="ch">Mié</div><div class="ch">Jue</div><div class="ch">Vie</div>
+                <div class="hr">9:00</div><div class="cell"><div class="blk f">Foco: propuesta</div></div><div class="cell"></div><div class="cell"><div class="blk f">Foco</div></div><div class="cell"></div><div class="cell"><div class="blk f">Foco</div></div>
+                <div class="hr">11:00</div><div class="cell"><div class="blk m">Reunión</div></div><div class="cell"><div class="blk r">Correos</div></div><div class="cell"></div><div class="cell"><div class="blk r">Correos</div></div><div class="cell"></div>
+                <div class="hr">13:00</div><div class="cell"></div><div class="cell"><div class="blk f">Foco: pedido</div></div><div class="cell"><div class="blk m">Llamada</div></div><div class="cell"></div><div class="cell"><div class="blk r">Correos</div></div>
+                <div class="hr">15:00</div><div class="cell"><div class="blk r">Correos</div></div><div class="cell"></div><div class="cell"><div class="blk f">Foco</div></div><div class="cell"><div class="blk f">Foco</div></div><div class="cell"></div>
+                <div class="hr">17:00</div><div class="cell"></div><div class="cell"><div class="blk m">Gym</div></div><div class="cell"></div><div class="cell"></div><div class="cell"><div class="blk m">Libre</div></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="s-send" class="scr clip" data-start="35.3" data-duration="2.4">
+            <div id="send-card" class="card">
+              <div style="font:700 22px Inter;margin-bottom:16px">Re: ¿Tienes la propuesta para mañana?</div>
+              <div style="font:400 20px Inter;line-height:1.55;color:#3c3a35">Hola Ana, sí: te la envío mañana antes de las 10:00. Te adjunto el resumen para que lo revises. ¡Gracias!</div>
+              <div style="height:90px"></div>
+              <div id="send-btn">Enviar</div>
+            </div>
+            <div id="send-ring" class="ring" style="left:770px;top:330px"></div>
+            <div id="sent" data-layout-allow-overlap>ENVIADO ✓</div>
+          </div>
+
+          <div id="s-week" class="scr clip" data-start="37.7" data-duration="2.85">
+            <div class="main" style="left:0;padding:24px 40px">
+              <div style="display:flex;align-items:center;gap:12px;font:500 36px 'EB Garamond',serif"><span class="spark">✳</span>Tu semana, organizada</div>
+              <div class="day card"><div class="d">Lunes</div><div class="what">Propuesta enviada · 2 horas de foco</div><div class="ok">✓</div></div>
+              <div class="day card"><div class="d">Martes</div><div class="what">Correos respondidos · pedido confirmado</div><div class="ok">✓</div></div>
+              <div class="day card"><div class="d">Miércoles</div><div class="what">Bloques de foco reservados</div><div class="ok">✓</div></div>
+              <div class="day card"><div class="d">Jue · Vie</div><div class="what">Sin urgencias pendientes</div><div class="ok">✓</div></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const pop = (sel, t) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.6)" }, t);
+    const ring = (sel, t) => tl.fromTo(sel, { scale: 0.4, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+    const drawIn = (sel, t) => tl.fromTo(sel, { opacity: 0, x: 24, y: -18 }, { opacity: 1, x: 0, y: 0, duration: 0.28, ease: "power3.out" }, t);
+    const press = (sel, t) => tl.to(sel, { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, t);
+
+    tl.fromTo("#p-lid", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.05);
+    tl.fromTo("#home-greet", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 4.0);
+    tl.fromTo("#home-input", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 4.15);
+    tl.to("#home-input", { borderColor: "#d97757", duration: 0.2 }, 6.45);
+
+    // Customize -> Connectors
+    tl.to("#p-rig", { scale: 1.12, transformOrigin: "20% 40%", duration: 0.45, ease: "power3.inOut" }, 7.4);
+    drawIn("#cu-arrow1", 7.8);
+    tl.set("#cu-nav", { backgroundColor: "#2b2a27", color: "#ffffff" }, 8.2);
+    tl.to("#cu-arrow1", { opacity: 0, duration: 0.15 }, 8.9);
+    drawIn("#cu-arrow2", 9.3);
+    tl.set("#cu-skills", { color: "#8a867c", borderBottomWidth: 0 }, 9.7);
+    tl.set("#cu-conn", { color: "#2b2a27", borderBottom: "3px solid #d97757", paddingBottom: 6 }, 9.7);
+    tl.to("#p-rig", { scale: 1, duration: 0.5, ease: "power3.inOut" }, 10.4);
+
+    // Gmail
+    tl.fromTo("#row-gm", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 11.05);
+    tl.fromTo("#row-cal", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 11.15);
+    press("#gm-btn", 11.5); ring("#ring-gm", 11.5);
+    tl.fromTo("#modal-gm", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.25 }, 11.85);
+    press("#allow-gm", 12.6);
+    tl.to("#modal-gm", { opacity: 0, duration: 0.2 }, 12.85);
+    tl.to("#gm-btn", { opacity: 0, duration: 0.1 }, 13.0);
+    pop("#gm-ok", 13.05);
+
+    // Calendar
+    press("#cal-btn", 14.75); ring("#ring-cal", 14.75);
+    tl.fromTo("#modal-cal", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.25 }, 15.0);
+    press("#allow-cal", 15.5);
+    tl.to("#modal-cal", { opacity: 0, duration: 0.2 }, 15.75);
+    tl.to("#cal-btn", { opacity: 0, duration: 0.1 }, 15.85);
+    pop("#cal-ok", 15.9);
+
+    // CONNECTED
+    tl.fromTo("#ok-stamp", { scale: 2.4, rotation: -14, opacity: 0 }, { scale: 1, rotation: -8, opacity: 1, duration: 0.3, ease: "power4.in" }, 16.15);
+    tl.to("#p-rig", { x: 8, duration: 0.05, yoyo: true, repeat: 3 }, 16.45);
+
+    // megaprompt
+    pop("#ch-chip", 21.4);
+    tl.to("#ch-chip", { opacity: 0, duration: 0.15 }, 22.95);
+    tl.fromTo("#ch-bub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 22.85);
+
+    // inbox scan + sort
+    const mails = gsap.utils.toArray("#inbox .mail");
+    tl.fromTo(mails, { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25, stagger: 0.05 }, 23.95);
+    mails.forEach((m, i) => {
+      const hl = m.querySelector(".hl");
+      tl.fromTo(hl, { opacity: 0 }, { opacity: 1, duration: 0.1 }, 25.0 + i * 0.18);
+      tl.to(hl, { opacity: 0, duration: 0.2 }, 25.25 + i * 0.18);
+    });
+    tl.to("#inbox .tag.u", { opacity: 1, scale: 1, duration: 0.25, stagger: 0.12, ease: "back.out(2.6)" }, 28.1);
+    tl.to("#inbox .tag.w", { opacity: 1, duration: 0.25, stagger: 0.1 }, 29.2);
+
+    // drafts
+    [["#d1", 30.1], ["#d2", 30.55], ["#d3", 31.0]].forEach(([s, t]) =>
+      tl.fromTo(s, { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(1.8)" }, t));
+
+    // calendar blocks
+    tl.to("#cal .blk", { opacity: 1, duration: 0.2, stagger: 0.07 }, 32.4);
+    tl.to("#cal .blk.f", { scale: 1.08, duration: 0.18, yoyo: true, repeat: 1 }, 34.2);
+
+    // send
+    tl.fromTo("#send-card", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 35.35);
+    press("#send-btn", 36.65); ring("#send-ring", 36.65);
+    tl.to("#send-card", { opacity: 0.2, duration: 0.2 }, 36.9);
+    tl.fromTo("#sent", { opacity: 0, scale: 1.8 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power4.in" }, 36.95);
+
+    // organized week
+    tl.to("#s-week .day", { opacity: 1, duration: 0.25, stagger: 0.3 }, 38.25);
+
+    tl.to("#p-rig", { opacity: 0.25, scale: 0.94, transformOrigin: "50% 45%", duration: 0.5, ease: "power2.in" }, 40.1);
+    window.__timelines["pantalla"] = tl;
+  </script>
+</template>
