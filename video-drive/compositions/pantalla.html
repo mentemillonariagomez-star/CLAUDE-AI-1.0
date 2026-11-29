@@ -1,0 +1,357 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; }
+    #p-rig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-lid {
+      position: absolute; left: 44px; top: 520px; width: 992px; height: 650px;
+      background: #0d0d0f; border-radius: 30px; padding: 16px;
+      box-shadow: 0 0 0 2px #2a2a2e, 0 40px 90px rgba(0, 0, 0, 0.7);
+    }
+    #p-screen { position: relative; width: 100%; height: 100%; border-radius: 16px; overflow: hidden; background: #000; }
+    #p-base {
+      position: absolute; left: 14px; top: 1170px; width: 1052px; height: 34px;
+      background: linear-gradient(180deg, #b9b9bf, #6d6d73); border-radius: 0 0 26px 26px;
+    }
+    #p-keys {
+      position: absolute; left: 70px; top: 1220px; width: 940px; height: 520px; border-radius: 22px;
+      background-color: #121214;
+      background-image:
+        linear-gradient(90deg, transparent 0 6px, #1d1d20 6px 72px, transparent 72px),
+        linear-gradient(0deg, transparent 0 8px, rgba(0,0,0,0) 8px);
+      background-size: 78px 78px; opacity: 0.85;
+      box-shadow: inset 0 0 0 2px #1f1f22;
+    }
+    #p-keys-fade { position: absolute; left: 0; top: 1200px; width: 1080px; height: 720px;
+      background: linear-gradient(180deg, rgba(11,8,6,0) 0%, rgba(11,8,6,0.55) 40%, #050403 100%); }
+
+    /* screens */
+    .scr { position: absolute; inset: 0; background: #f6f4ef; color: #2b2a27; }
+    #s-off { background: radial-gradient(ellipse at 30% 20%, #1c1c20, #050506 70%); }
+    .side { position: absolute; left: 0; top: 0; bottom: 0; width: 210px; background: #efece4; border-right: 1px solid #e2ddd2; padding: 26px 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; font: 700 26px "EB Garamond", serif; margin-bottom: 26px; }
+    .spark { color: #d97757; font-size: 28px; }
+    .nav { font: 500 19px "Inter"; color: #57544d; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+    .nav.on { background: #2b2a27; color: #fff; }
+    .main { position: absolute; left: 210px; right: 0; top: 0; bottom: 0; padding: 34px 40px; }
+    .h1 { font: 500 40px "EB Garamond", serif; color: #2b2a27; }
+    .tabs { display: flex; gap: 26px; margin-top: 16px; font: 500 19px "Inter"; color: #8a867c; }
+    .tabs span.on { color: #2b2a27; border-bottom: 3px solid #d97757; padding-bottom: 6px; }
+    .card { background: #fff; border: 1px solid #e4dfd4; border-radius: 14px; }
+    .bar { height: 10px; border-radius: 5px; background: #e7e2d8; }
+    .btn { display: inline-block; background: #d97757; color: #fff; font: 700 20px "Inter"; padding: 12px 24px; border-radius: 12px; }
+    .arrow { position: absolute; width: 150px; height: 120px; z-index: 20; }
+    .ring { position: absolute; width: 70px; height: 70px; border-radius: 50%; border: 5px solid #e5392f; z-index: 21; opacity: 0; }
+
+    /* home */
+    #home-greet { position: absolute; left: 210px; right: 0; top: 190px; text-align: center; font: 500 46px "EB Garamond", serif; }
+    #home-input { position: absolute; left: 300px; right: 90px; top: 290px; height: 110px; padding: 22px; font: 400 20px "Inter"; color: #9a958a; }
+
+    /* connectors */
+    #conn-search { margin-top: 26px; height: 60px; display: flex; align-items: center; gap: 12px; padding: 0 20px; font: 500 22px "Inter"; }
+    #conn-search .lt { opacity: 0; }
+    #conn-row { margin-top: 18px; height: 96px; display: flex; align-items: center; gap: 18px; padding: 0 22px; opacity: 0; }
+    .drv { width: 52px; height: 46px; }
+
+    /* google */
+    #s-google { background: #f1f3f4; }
+    .gbox { position: absolute; left: 190px; right: 190px; top: 50px; bottom: 50px; background: #fff; border-radius: 22px; border: 1px solid #dadce0; padding: 34px 44px; }
+    .gtitle { font: 500 34px "Inter"; color: #202124; margin-top: 12px; }
+    .gsub { font: 400 19px "Inter"; color: #5f6368; margin-top: 8px; }
+    .acct { display: flex; align-items: center; gap: 16px; margin-top: 26px; padding: 16px; border-top: 1px solid #e8eaed; border-bottom: 1px solid #e8eaed; }
+    .avatar { width: 50px; height: 50px; border-radius: 50%; background: #7b5cd6; color: #fff; font: 700 24px "Inter"; display: flex; align-items: center; justify-content: center; }
+    #g-step2 { position: absolute; inset: 0; background: #fff; border-radius: 22px; padding: 34px 44px; opacity: 0; }
+    .perm { display: flex; gap: 14px; align-items: center; margin-top: 16px; font: 400 19px "Inter"; color: #3c4043; }
+    .perm b { width: 30px; height: 30px; border-radius: 50%; background: #e8f0fe; color: #1a73e8; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    #g-allow { position: absolute; right: 44px; bottom: 34px; background: #1a73e8; color: #fff; font: 700 21px "Inter"; padding: 14px 30px; border-radius: 22px; }
+
+    /* connected */
+    #ok-row { margin-top: 26px; height: 96px; display: flex; align-items: center; gap: 18px; padding: 0 22px; background: #fdf4ef; border-color: #f0c9b5; }
+    .pill { font: 700 17px "Inter"; color: #1e8e3e; background: #e6f4ea; padding: 6px 14px; border-radius: 20px; }
+    #ok-stamp {
+      position: absolute; right: 60px; bottom: 120px; z-index: 30;
+      font: 900 64px "Montserrat"; color: #1f9d4c; letter-spacing: 0.02em;
+      border: 8px solid #1f9d4c; border-radius: 18px; padding: 8px 26px; background: rgba(255,255,255,0.9);
+    }
+
+    /* chat */
+    .chatbox { position: absolute; left: 260px; right: 60px; bottom: 44px; height: 150px; padding: 18px 22px; }
+    .chip { display: inline-flex; align-items: center; gap: 10px; background: #f3efe6; border: 1px solid #e4dfd4; border-radius: 10px; padding: 10px 16px; font: 600 19px "Inter"; }
+    .connected { position: absolute; left: 260px; top: 40px; font: 600 18px "Inter"; color: #1e8e3e; display: flex; gap: 10px; align-items: center; }
+    .ubub { position: absolute; right: 60px; background: #ebe6db; border-radius: 18px; padding: 16px 22px; font: 500 21px "Inter"; max-width: 520px; }
+
+    /* scan */
+    #scan-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 20px; }
+    .doc { height: 118px; padding: 14px; position: relative; }
+    .doc .t { font: 600 16px "Inter"; color: #3c3a35; margin-bottom: 10px; white-space: nowrap; overflow: hidden; }
+    .doc .bar { margin-bottom: 8px; height: 8px; }
+    .doc .hl { position: absolute; inset: -2px; border: 3px solid #d97757; border-radius: 14px; opacity: 0; }
+    .doc .imp { position: absolute; right: 10px; bottom: 10px; background: #d97757; color: #fff; font: 700 13px "Inter"; padding: 4px 10px; border-radius: 10px; opacity: 0; }
+    #scan-count { font: 600 22px "Inter"; color: #6b675e; margin-top: 6px; }
+
+    /* resumen */
+    .rrow { display: flex; align-items: center; gap: 18px; height: 88px; padding: 0 22px; margin-top: 12px; opacity: 0; }
+    .ric { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 28px; }
+    .rname { font: 700 24px "Inter"; flex: 1; }
+    .rnum { font: 800 26px "Inter"; color: #d97757; }
+
+    /* buscar */
+    #b-bar { position: absolute; left: 120px; right: 120px; top: 230px; height: 100px; border-radius: 50px; background: #fff; border: 2px solid #dadce0; display: flex; align-items: center; gap: 20px; padding: 0 36px; font: 500 30px "Inter"; color: #80868b; }
+    #b-x { position: absolute; left: 0; right: 0; top: 150px; text-align: center; font: 900 240px "Montserrat"; color: #e5392f; opacity: 0; }
+
+    /* qa */
+    .abub { position: absolute; left: 260px; right: 200px; top: 230px; font: 400 22px "Inter"; line-height: 1.5; color: #2b2a27; }
+  </style>
+
+  <div id="root" data-composition-id="pantalla" data-width="1080" data-height="1920">
+    <div id="p-rig">
+      <div id="p-keys"></div>
+      <div id="p-keys-fade"></div>
+      <div id="p-base"></div>
+      <div id="p-lid">
+        <div id="p-screen">
+
+          <!-- 0: apagada -->
+          <div id="s-off" class="scr clip" data-start="0" data-duration="2.9"></div>
+
+          <!-- 1: inicio -->
+          <div id="s-home" class="scr clip" data-start="2.9" data-duration="2.6">
+            <div class="side">
+              <div class="brand"><span class="spark">✳</span>Claude</div>
+              <div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div>
+            </div>
+            <div id="home-greet"><span class="spark">✳</span> Buenas tardes</div>
+            <div id="home-input" class="card">¿En qué te ayudo hoy?</div>
+          </div>
+
+          <!-- 2: customize -> connectors -->
+          <div id="s-custom" class="scr clip" data-start="5.5" data-duration="3.95">
+            <div class="side">
+              <div class="brand"><span class="spark">✳</span>Claude</div>
+              <div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div id="cu-nav" class="nav">Customize</div>
+            </div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span id="cu-skills" class="on">Skills</span><span id="cu-conn">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div class="card" style="margin-top:26px;padding:22px"><div style="font:600 20px Inter;margin-bottom:14px">Brand voice</div><div class="bar" style="width:70%"></div></div>
+              <div class="card" style="margin-top:16px;padding:22px"><div style="font:600 20px Inter;margin-bottom:14px">Landing copy</div><div class="bar" style="width:55%"></div></div>
+            </div>
+            <svg id="cu-arrow1" class="arrow" style="left:150px;top:300px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg id="cu-arrow2" class="arrow" style="left:420px;top:20px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+
+          <!-- 3: buscar google drive + connect -->
+          <div id="s-conn" class="scr clip" data-start="9.45" data-duration="3.2">
+            <div class="side">
+              <div class="brand"><span class="spark">✳</span>Claude</div>
+              <div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav on">Customize</div>
+            </div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span>Skills</span><span class="on">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div id="conn-search" class="card"><span style="color:#9a958a">⌕</span>
+                <span style="display:inline"><span class="lt">G</span><span class="lt">o</span><span class="lt">o</span><span class="lt">g</span><span class="lt">l</span><span class="lt">e</span><span class="lt">&nbsp;</span><span class="lt">D</span><span class="lt">r</span><span class="lt">i</span><span class="lt">v</span><span class="lt">e</span></span>
+              </div>
+              <div id="conn-row" class="card">
+                <svg class="drv" viewBox="0 0 112 100"><polygon points="38,2 74,2 112,66 76,66" fill="#fbbc04"/><polygon points="38,2 56,34 18,98 0,66" fill="#0f9d58"/><polygon points="18,98 36,66 112,66 94,98" fill="#4285f4"/></svg>
+                <div style="flex:1"><div style="font:700 23px Inter">Google Drive</div><div style="font:400 17px Inter;color:#8a867c">Busca y lee tus documentos</div></div>
+                <span id="conn-btn" class="btn">Connect</span>
+              </div>
+            </div>
+            <svg id="conn-arrow" class="arrow" style="left:700px;top:380px" viewBox="0 0 150 120"><g transform="translate(0,120) scale(1,-1)"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+            <div id="conn-ring" class="ring" style="left:800px;top:266px"></div>
+          </div>
+
+          <!-- 4: cuenta de google + allow -->
+          <div id="s-google" class="scr clip" data-start="12.65" data-duration="2.8">
+            <div class="gbox">
+              <div style="font:500 22px Inter;color:#5f6368">Iniciar sesión con Google</div>
+              <div class="gtitle">Elige una cuenta</div>
+              <div class="gsub">para continuar a Claude</div>
+              <div id="g-acct" class="acct"><div class="avatar">T</div><div><div style="font:600 20px Inter">Tu nombre</div><div style="font:400 17px Inter;color:#5f6368">tucuenta@gmail.com</div></div></div>
+              <div class="acct" style="border-top:0"><div class="avatar" style="background:#e8eaed;color:#5f6368">+</div><div style="font:500 19px Inter;color:#3c4043">Usar otra cuenta</div></div>
+              <div id="g-step2" data-layout-allow-overlap>
+                <div class="gtitle" style="margin-top:0">Claude quiere acceder a tu cuenta de Google</div>
+                <div class="perm"><b>✓</b>Ver y descargar tus archivos de Google Drive</div>
+                <div class="perm"><b>✓</b>Buscar en tus documentos</div>
+                <div id="g-allow">Allow</div>
+              </div>
+            </div>
+            <div id="g-ring" class="ring" style="left:720px;top:470px"></div>
+            <svg id="g-arrow" class="arrow" style="left:560px;top:380px" viewBox="0 0 150 120"><g transform="translate(150,0) scale(-1,1)"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+          </div>
+
+          <!-- 5: conectado -->
+          <div id="s-ok" class="scr clip" data-start="15.45" data-duration="4.0">
+            <div class="side">
+              <div class="brand"><span class="spark">✳</span>Claude</div>
+              <div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav on">Customize</div>
+            </div>
+            <div class="main">
+              <div class="h1">Customize</div>
+              <div class="tabs"><span>Skills</span><span class="on">Connectors</span><span>Plugins</span><span>Styles</span></div>
+              <div id="ok-row" class="card">
+                <svg class="drv" viewBox="0 0 112 100"><polygon points="38,2 74,2 112,66 76,66" fill="#fbbc04"/><polygon points="38,2 56,34 18,98 0,66" fill="#0f9d58"/><polygon points="18,98 36,66 112,66 94,98" fill="#4285f4"/></svg>
+                <div style="flex:1;font:700 23px Inter">Google Drive</div>
+                <span class="pill">● Connected</span>
+              </div>
+            </div>
+            <div id="ok-stamp">CONNECTED</div>
+          </div>
+
+          <!-- 6: pegar megaprompt -->
+          <div id="s-chat" class="scr clip" data-start="19.45" data-duration="4.2">
+            <div class="side">
+              <div class="brand"><span class="spark">✳</span>Claude</div>
+              <div class="nav on">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div>
+            </div>
+            <div class="connected"><span class="pill">● Google Drive conectado</span></div>
+            <div id="ch-bub" class="ubub" style="top:110px">📎 Megaprompt · Resumen semanal de mi Drive</div>
+            <div class="chatbox card">
+              <span id="ch-chip" class="chip">📋 Texto pegado · MEGAPROMPT</span>
+              <div style="font:400 18px Inter;color:#9a958a;margin-top:16px">Responde a Claude…</div>
+            </div>
+          </div>
+
+          <!-- 7: leyendo documentos -->
+          <div id="s-scan" class="scr clip" data-start="23.65" data-duration="5.1">
+            <div class="main" style="left:0;padding:30px 36px">
+              <div style="display:flex;align-items:center;gap:12px;font:600 22px Inter"><span class="spark">✳</span>Leyendo tu Google Drive</div>
+              <div id="scan-count">0 de 12 documentos</div>
+              <div id="scan-grid">
+                <div class="doc card"><div class="t">Reunión cliente</div><div class="bar" style="width:80%"></div><div class="bar" style="width:60%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Presupuesto Q4</div><div class="bar" style="width:70%"></div><div class="bar" style="width:50%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Ideas reels</div><div class="bar" style="width:85%"></div><div class="bar" style="width:40%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Facturas</div><div class="bar" style="width:60%"></div><div class="bar" style="width:75%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Notas lunes</div><div class="bar" style="width:75%"></div><div class="bar" style="width:55%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Contrato</div><div class="bar" style="width:65%"></div><div class="bar" style="width:80%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Calendario</div><div class="bar" style="width:90%"></div><div class="bar" style="width:45%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Proveedores</div><div class="bar" style="width:55%"></div><div class="bar" style="width:70%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Lanzamiento</div><div class="bar" style="width:80%"></div><div class="bar" style="width:50%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Correos</div><div class="bar" style="width:70%"></div><div class="bar" style="width:65%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Tareas</div><div class="bar" style="width:60%"></div><div class="bar" style="width:85%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+                <div class="doc card"><div class="t">Objetivos</div><div class="bar" style="width:75%"></div><div class="bar" style="width:40%"></div><div class="hl"></div><div class="imp">Importante</div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8: resumen de la semana -->
+          <div id="s-res" class="scr clip" data-start="28.75" data-duration="8.6">
+            <div class="main" style="left:0;padding:30px 40px">
+              <div id="res-title" style="display:flex;align-items:center;gap:12px;font:500 38px 'EB Garamond',serif"><span class="spark">✳</span>Tu resumen de la semana</div>
+              <div style="font:500 18px Inter;color:#8a867c;margin-top:4px">Basado en 12 documentos de tu Drive</div>
+              <div id="r1" class="rrow card"><div class="ric" style="background:#fdeee6">✅</div><div class="rname">Tareas pendientes</div><div class="rnum">7</div></div>
+              <div id="r2" class="rrow card"><div class="ric" style="background:#e8f0fe">📅</div><div class="rname">Fechas clave</div><div class="rnum">3</div></div>
+              <div id="r3" class="rrow card"><div class="ric" style="background:#fef7e0">💡</div><div class="rname">Ideas que olvidaste</div><div class="rnum">4</div></div>
+              <div id="r4" class="rrow card"><div class="ric" style="background:#e6f4ea">✉️</div><div class="rname">Correos por responder</div><div class="rnum">5</div></div>
+            </div>
+          </div>
+
+          <!-- 9: ya no buscas -->
+          <div id="s-busca" class="scr clip" data-start="37.35" data-duration="2.7">
+            <div id="b-bar"><span style="font-size:36px">⌕</span>Buscar en Drive…</div>
+            <div id="b-x" data-layout-allow-overlap>✕</div>
+          </div>
+
+          <!-- 10: preguntas y respuestas -->
+          <div id="s-qa" class="scr clip" data-start="40.05" data-duration="3.65">
+            <div class="side">
+              <div class="brand"><span class="spark">✳</span>Claude</div>
+              <div class="nav on">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div>
+            </div>
+            <div id="qa-q" class="ubub" style="top:60px">¿Qué acordamos con el cliente el martes?</div>
+            <div id="qa-a" class="abub">
+              <div id="qa-a1"><span class="spark">✳</span> Acordasteis entregar la propuesta el viernes y revisar el presupuesto juntos.</div>
+              <div id="qa-a2" class="chip" style="margin-top:18px">📄 Reunión cliente · notas.docx</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const pop = (sel, t) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.6)" }, t);
+    const ring = (sel, t) => tl.fromTo(sel, { scale: 0.4, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+    const drawIn = (sel, t) => tl.fromTo(sel, { opacity: 0, x: 24, y: -18 }, { opacity: 1, x: 0, y: 0, duration: 0.28, ease: "power3.out" }, t);
+
+    // laptop rises in during the hook, screen wakes at 2.9
+    tl.fromTo("#p-lid", { y: 60, opacity: 0.0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.05);
+    tl.fromTo("#home-greet", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 3.0);
+    tl.fromTo("#home-input", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 3.15);
+
+    // punch-in on the sidebar for Customize
+    tl.to("#p-rig", { scale: 1.12, transformOrigin: "20% 40%", duration: 0.45, ease: "power3.inOut" }, 5.5);
+    drawIn("#cu-arrow1", 6.3);
+    tl.set("#cu-nav", { backgroundColor: "#2b2a27", color: "#ffffff" }, 6.75);
+    tl.to("#cu-arrow1", { opacity: 0, duration: 0.15 }, 7.5);
+    tl.to("#p-rig", { transformOrigin: "50% 30%", duration: 0.01 }, 7.5);
+    drawIn("#cu-arrow2", 8.15);
+    tl.set("#cu-skills", { color: "#8a867c", borderBottomWidth: 0 }, 8.6);
+    tl.set("#cu-conn", { color: "#2b2a27", borderBottom: "3px solid #d97757", paddingBottom: 6 }, 8.6);
+    tl.to("#p-rig", { scale: 1, duration: 0.5, ease: "power3.inOut" }, 9.0);
+
+    // typing Google Drive, row appears, Connect click
+    tl.to("#conn-search .lt", { opacity: 1, duration: 0.01, stagger: 0.06 }, 9.6);
+    tl.fromTo("#conn-row", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 10.4);
+    tl.to("#p-rig", { scale: 1.12, transformOrigin: "80% 40%", duration: 0.45, ease: "power3.inOut" }, 10.6);
+    drawIn("#conn-arrow", 10.75);
+    tl.to("#conn-btn", { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, 11.25);
+    ring("#conn-ring", 11.25);
+    tl.to("#p-rig", { scale: 1, duration: 0.45, ease: "power3.inOut" }, 12.1);
+
+    // google account -> allow
+    tl.fromTo(".gbox", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 12.65);
+    tl.to("#g-acct", { backgroundColor: "#e8f0fe", duration: 0.15 }, 13.2);
+    tl.fromTo("#g-step2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 13.65);
+    drawIn("#g-arrow", 14.0);
+    tl.to("#g-allow", { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, 14.45);
+    ring("#g-ring", 14.45);
+
+    // connected + stamp
+    tl.fromTo("#ok-row", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 15.5);
+    tl.fromTo("#ok-stamp", { scale: 2.4, rotation: -14, opacity: 0 }, { scale: 1, rotation: -8, opacity: 1, duration: 0.3, ease: "power4.in" }, 15.6);
+    tl.to("#p-rig", { x: 8, duration: 0.05, yoyo: true, repeat: 3 }, 15.9);
+
+    // paste megaprompt
+    pop("#ch-chip", 20.5);
+    tl.to("#ch-chip", { opacity: 0, duration: 0.15 }, 22.7);
+    tl.fromTo("#ch-bub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 22.6);
+
+    // scanning docs
+    const docs = gsap.utils.toArray("#scan-grid .doc");
+    tl.fromTo(docs, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.04 }, 23.7);
+    docs.forEach((d, i) => {
+      const hl = d.querySelector(".hl");
+      tl.fromTo(hl, { opacity: 0 }, { opacity: 1, duration: 0.1 }, 24.9 + i * 0.13);
+      tl.to(hl, { opacity: 0, duration: 0.2 }, 25.15 + i * 0.13);
+    });
+    const counter = { n: 0 };
+    tl.to(counter, { n: 12, duration: 1.6, ease: "none", onUpdate: () => {
+      document.querySelector("#scan-count").textContent = Math.round(counter.n) + " de 12 documentos";
+    } }, 24.9);
+    [0, 4, 9].forEach((i, k) => pop(docs[i].querySelector(".imp"), 27.3 + k * 0.15));
+    [0, 4, 9].forEach((i) => tl.to(docs[i].querySelector(".hl"), { opacity: 1, duration: 0.15 }, 27.5));
+
+    // summary rows land on their words
+    tl.fromTo("#res-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35 }, 28.8);
+    [["#r1", 31.15], ["#r2", 32.55], ["#r3", 33.8], ["#r4", 35.45]].forEach(([s, t]) =>
+      tl.fromTo(s, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.3, ease: "back.out(1.8)" }, t));
+
+    // no more searching
+    tl.fromTo("#b-bar", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.3 }, 37.4);
+    tl.fromTo("#b-x", { opacity: 0, scale: 2 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power4.in" }, 38.55);
+    tl.to("#b-bar", { opacity: 0.35, duration: 0.2 }, 38.7);
+
+    // Q&A
+    tl.fromTo("#qa-q", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, 40.1);
+    tl.fromTo("#qa-a1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35 }, 41.1);
+    pop("#qa-a2", 42.3);
+
+    // hand over to the end card
+    tl.to("#p-rig", { opacity: 0.25, scale: 0.94, transformOrigin: "50% 45%", duration: 0.5, ease: "power2.in" }, 43.2);
+
+    window.__timelines["pantalla"] = tl;
+  </script>
+</template>

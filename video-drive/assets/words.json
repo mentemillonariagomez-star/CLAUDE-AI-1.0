@@ -1,0 +1,698 @@
+[
+{
+"text": "Esto,",
+"start": 0.0,
+"end": 0.302,
+"id": "w0"
+},
+{
+"text": "sinceramente,",
+"start": 0.337,
+"end": 0.975,
+"id": "w1"
+},
+{
+"text": "debería",
+"start": 0.998,
+"end": 1.347,
+"id": "w2"
+},
+{
+"text": "estar",
+"start": 1.37,
+"end": 1.591,
+"id": "w3"
+},
+{
+"text": "prohibido.",
+"start": 1.649,
+"end": 2.229,
+"id": "w4"
+},
+{
+"text": "Mira,",
+"start": 2.868,
+"end": 3.135,
+"id": "w5"
+},
+{
+"text": "te",
+"start": 3.193,
+"end": 3.286,
+"id": "w6"
+},
+{
+"text": "lo",
+"start": 3.332,
+"end": 3.413,
+"id": "w7"
+},
+{
+"text": "enseño.",
+"start": 3.46,
+"end": 4.063,
+"id": "w8"
+},
+{
+"text": "Paso",
+"start": 4.354,
+"end": 4.667,
+"id": "w9"
+},
+{
+"text": "uno:",
+"start": 4.725,
+"end": 5.108,
+"id": "w10"
+},
+{
+"text": "abre",
+"start": 5.515,
+"end": 5.747,
+"id": "w11"
+},
+{
+"text": "Claude,",
+"start": 5.782,
+"end": 6.211,
+"id": "w12"
+},
+{
+"text": "entra",
+"start": 6.432,
+"end": 6.722,
+"id": "w13"
+},
+{
+"text": "en",
+"start": 6.769,
+"end": 6.827,
+"id": "w14"
+},
+{
+"text": "\"Customize\"",
+"start": 6.85,
+"end": 7.523,
+"id": "w15"
+},
+{
+"text": "y",
+"start": 7.709,
+"end": 7.767,
+"id": "w16"
+},
+{
+"text": "luego",
+"start": 7.825,
+"end": 8.115,
+"id": "w17"
+},
+{
+"text": "en",
+"start": 8.173,
+"end": 8.29,
+"id": "w18"
+},
+{
+"text": "\"Connectors\".",
+"start": 8.313,
+"end": 9.102,
+"id": "w19"
+},
+{
+"text": "Busca",
+"start": 9.451,
+"end": 9.81,
+"id": "w20"
+},
+{
+"text": "Google",
+"start": 9.868,
+"end": 10.182,
+"id": "w21"
+},
+{
+"text": "Drive",
+"start": 10.205,
+"end": 10.495,
+"id": "w22"
+},
+{
+"text": "y",
+"start": 10.553,
+"end": 10.612,
+"id": "w23"
+},
+{
+"text": "pulsa",
+"start": 10.681,
+"end": 11.099,
+"id": "w24"
+},
+{
+"text": "\"Connect\".",
+"start": 11.204,
+"end": 11.981,
+"id": "w25"
+},
+{
+"text": "Elige",
+"start": 12.62,
+"end": 12.934,
+"id": "w26"
+},
+{
+"text": "tu",
+"start": 12.98,
+"end": 13.05,
+"id": "w27"
+},
+{
+"text": "cuenta",
+"start": 13.096,
+"end": 13.34,
+"id": "w28"
+},
+{
+"text": "de",
+"start": 13.386,
+"end": 13.444,
+"id": "w29"
+},
+{
+"text": "Google",
+"start": 13.502,
+"end": 13.839,
+"id": "w30"
+},
+{
+"text": "y",
+"start": 13.897,
+"end": 13.955,
+"id": "w31"
+},
+{
+"text": "dale",
+"start": 14.025,
+"end": 14.234,
+"id": "w32"
+},
+{
+"text": "a",
+"start": 14.269,
+"end": 14.315,
+"id": "w33"
+},
+{
+"text": "\"Allow\".",
+"start": 14.385,
+"end": 14.942,
+"id": "w34"
+},
+{
+"text": "Y",
+"start": 15.406,
+"end": 15.511,
+"id": "w35"
+},
+{
+"text": "ya",
+"start": 15.581,
+"end": 15.639,
+"id": "w36"
+},
+{
+"text": "está.",
+"start": 15.685,
+"end": 16.091,
+"id": "w37"
+},
+{
+"text": "Tu",
+"start": 16.73,
+"end": 16.857,
+"id": "w38"
+},
+{
+"text": "Drive",
+"start": 16.904,
+"end": 17.159,
+"id": "w39"
+},
+{
+"text": "entero",
+"start": 17.206,
+"end": 17.531,
+"id": "w40"
+},
+{
+"text": "está",
+"start": 17.589,
+"end": 17.763,
+"id": "w41"
+},
+{
+"text": "conectado",
+"start": 17.821,
+"end": 18.274,
+"id": "w42"
+},
+{
+"text": "a",
+"start": 18.32,
+"end": 18.343,
+"id": "w43"
+},
+{
+"text": "Claude.",
+"start": 18.401,
+"end": 18.901,
+"id": "w44"
+},
+{
+"text": "Ahora",
+"start": 19.446,
+"end": 19.713,
+"id": "w45"
+},
+{
+"text": "copia",
+"start": 19.783,
+"end": 20.108,
+"id": "w46"
+},
+{
+"text": "este",
+"start": 20.166,
+"end": 20.364,
+"id": "w47"
+},
+{
+"text": "megaprompt,",
+"start": 20.445,
+"end": 21.234,
+"id": "w48"
+},
+{
+"text": "vuelve",
+"start": 21.525,
+"end": 21.815,
+"id": "w49"
+},
+{
+"text": "a",
+"start": 21.85,
+"end": 21.873,
+"id": "w50"
+},
+{
+"text": "Claude",
+"start": 21.919,
+"end": 22.244,
+"id": "w51"
+},
+{
+"text": "y",
+"start": 22.349,
+"end": 22.453,
+"id": "w52"
+},
+{
+"text": "pégalo.",
+"start": 22.535,
+"end": 23.057,
+"id": "w53"
+},
+{
+"text": "A",
+"start": 23.696,
+"end": 23.765,
+"id": "w54"
+},
+{
+"text": "partir",
+"start": 23.823,
+"end": 24.114,
+"id": "w55"
+},
+{
+"text": "de",
+"start": 24.172,
+"end": 24.241,
+"id": "w56"
+},
+{
+"text": "ahí,",
+"start": 24.276,
+"end": 24.624,
+"id": "w57"
+},
+{
+"text": "lee",
+"start": 24.915,
+"end": 25.077,
+"id": "w58"
+},
+{
+"text": "todos",
+"start": 25.147,
+"end": 25.426,
+"id": "w59"
+},
+{
+"text": "tus",
+"start": 25.472,
+"end": 25.588,
+"id": "w60"
+},
+{
+"text": "documentos",
+"start": 25.623,
+"end": 26.157,
+"id": "w61"
+},
+{
+"text": "él",
+"start": 26.261,
+"end": 26.412,
+"id": "w62"
+},
+{
+"text": "solo,",
+"start": 26.482,
+"end": 26.946,
+"id": "w63"
+},
+{
+"text": "encuentra",
+"start": 27.237,
+"end": 27.713,
+"id": "w64"
+},
+{
+"text": "lo",
+"start": 27.748,
+"end": 27.806,
+"id": "w65"
+},
+{
+"text": "importante",
+"start": 27.852,
+"end": 28.409,
+"id": "w66"
+},
+{
+"text": "y",
+"start": 28.456,
+"end": 28.502,
+"id": "w67"
+},
+{
+"text": "te",
+"start": 28.56,
+"end": 28.618,
+"id": "w68"
+},
+{
+"text": "prepara",
+"start": 28.665,
+"end": 28.978,
+"id": "w69"
+},
+{
+"text": "un",
+"start": 29.036,
+"end": 29.106,
+"id": "w70"
+},
+{
+"text": "resumen",
+"start": 29.176,
+"end": 29.547,
+"id": "w71"
+},
+{
+"text": "de",
+"start": 29.582,
+"end": 29.64,
+"id": "w72"
+},
+{
+"text": "la",
+"start": 29.675,
+"end": 29.744,
+"id": "w73"
+},
+{
+"text": "semana:",
+"start": 29.791,
+"end": 30.325,
+"id": "w74"
+},
+{
+"text": "tareas",
+"start": 31.196,
+"end": 31.532,
+"id": "w75"
+},
+{
+"text": "pendientes,",
+"start": 31.59,
+"end": 32.392,
+"id": "w76"
+},
+{
+"text": "fechas",
+"start": 32.612,
+"end": 32.926,
+"id": "w77"
+},
+{
+"text": "clave,",
+"start": 32.972,
+"end": 33.506,
+"id": "w78"
+},
+{
+"text": "ideas",
+"start": 33.854,
+"end": 34.179,
+"id": "w79"
+},
+{
+"text": "que",
+"start": 34.238,
+"end": 34.307,
+"id": "w80"
+},
+{
+"text": "olvidaste",
+"start": 34.33,
+"end": 34.911,
+"id": "w81"
+},
+{
+"text": "y",
+"start": 34.981,
+"end": 35.039,
+"id": "w82"
+},
+{
+"text": "hasta",
+"start": 35.097,
+"end": 35.294,
+"id": "w83"
+},
+{
+"text": "los",
+"start": 35.34,
+"end": 35.457,
+"id": "w84"
+},
+{
+"text": "correos",
+"start": 35.515,
+"end": 35.851,
+"id": "w85"
+},
+{
+"text": "que",
+"start": 35.898,
+"end": 35.967,
+"id": "w86"
+},
+{
+"text": "tienes",
+"start": 36.014,
+"end": 36.246,
+"id": "w87"
+},
+{
+"text": "que",
+"start": 36.292,
+"end": 36.362,
+"id": "w88"
+},
+{
+"text": "responder.",
+"start": 36.42,
+"end": 36.989,
+"id": "w89"
+},
+{
+"text": "Ya",
+"start": 37.337,
+"end": 37.453,
+"id": "w90"
+},
+{
+"text": "no",
+"start": 37.488,
+"end": 37.558,
+"id": "w91"
+},
+{
+"text": "tienes",
+"start": 37.604,
+"end": 37.813,
+"id": "w92"
+},
+{
+"text": "que",
+"start": 37.848,
+"end": 37.918,
+"id": "w93"
+},
+{
+"text": "buscar",
+"start": 37.953,
+"end": 38.266,
+"id": "w94"
+},
+{
+"text": "nada",
+"start": 38.336,
+"end": 38.568,
+"id": "w95"
+},
+{
+"text": "nunca",
+"start": 38.614,
+"end": 38.87,
+"id": "w96"
+},
+{
+"text": "más.",
+"start": 38.916,
+"end": 39.276,
+"id": "w97"
+},
+{
+"text": "Le",
+"start": 40.019,
+"end": 40.112,
+"id": "w98"
+},
+{
+"text": "preguntas",
+"start": 40.147,
+"end": 40.669,
+"id": "w99"
+},
+{
+"text": "y",
+"start": 40.89,
+"end": 40.995,
+"id": "w100"
+},
+{
+"text": "te",
+"start": 41.053,
+"end": 41.122,
+"id": "w101"
+},
+{
+"text": "contesta",
+"start": 41.18,
+"end": 41.621,
+"id": "w102"
+},
+{
+"text": "con",
+"start": 41.668,
+"end": 41.784,
+"id": "w103"
+},
+{
+"text": "tus",
+"start": 41.83,
+"end": 41.958,
+"id": "w104"
+},
+{
+"text": "propios",
+"start": 42.016,
+"end": 42.365,
+"id": "w105"
+},
+{
+"text": "archivos.",
+"start": 42.423,
+"end": 43.026,
+"id": "w106"
+},
+{
+"text": "¿Quieres",
+"start": 43.665,
+"end": 44.141,
+"id": "w107"
+},
+{
+"text": "el",
+"start": 44.199,
+"end": 44.245,
+"id": "w108"
+},
+{
+"text": "megaprompt?",
+"start": 44.28,
+"end": 44.942,
+"id": "w109"
+},
+{
+"text": "Te",
+"start": 45.58,
+"end": 45.685,
+"id": "w110"
+},
+{
+"text": "lo",
+"start": 45.731,
+"end": 45.813,
+"id": "w111"
+},
+{
+"text": "dejo",
+"start": 45.859,
+"end": 46.08,
+"id": "w112"
+},
+{
+"text": "en",
+"start": 46.103,
+"end": 46.149,
+"id": "w113"
+},
+{
+"text": "la",
+"start": 46.184,
+"end": 46.231,
+"id": "w114"
+},
+{
+"text": "descripción.",
+"start": 46.277,
+"end": 47.183,
+"id": "w115"
+}
+]
