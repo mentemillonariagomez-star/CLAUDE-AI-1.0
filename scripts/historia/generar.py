@@ -41,7 +41,7 @@ for s in ep["escenas"]:
     f0, f1 = round(ini * FPS), round(t * FPS)
     escenas.append({**{kk: vv for kk, vv in s.items() if kk != "texto"}, "from": f0, "dur": f1 - f0, "frases": rel})
     t = f1 / FPS
-escenas[-1]["dur"] += 30
+escenas[-1]["dur"] += round(ep.get("cola", 1.0) * FPS)
 TOTAL = escenas[-1]["from"] + escenas[-1]["dur"]
 
 N = int(TOTAL / FPS * SR)

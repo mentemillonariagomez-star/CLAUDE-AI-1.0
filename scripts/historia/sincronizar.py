@@ -50,7 +50,7 @@ prev = 0
 for i, p in enumerate(palabras):
     p["startMs"] = max(p["startMs"], prev); prev = p["startMs"]
 fin_voz = np.where(voz)[0][-1] / 100
-TOTAL = round((fin_voz + 1.2) * FPS)
+TOTAL = round((fin_voz + ep.get("cola", 1.2)) * FPS)
 escenas, k = [], 0
 for i, e in enumerate(H["escenas"]):
     n = len(e["frases"]); fs = fr_new[k:k + n]; k += n
