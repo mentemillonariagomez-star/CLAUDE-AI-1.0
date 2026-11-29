@@ -111,10 +111,10 @@
         <div id="p-screen">
 
           <!-- 0: apagada -->
-          <div id="s-off" class="scr clip" data-start="0" data-duration="2.9"></div>
+          <div id="s-off" class="scr clip" data-start="0.00" data-duration="3.64"></div>
 
           <!-- 1: inicio -->
-          <div id="s-home" class="scr clip" data-start="2.9" data-duration="2.6">
+          <div id="s-home" class="scr clip" data-start="3.64" data-duration="2.45">
             <div class="side">
               <div class="brand"><span class="spark">✳</span>Claude</div>
               <div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div>
@@ -124,7 +124,7 @@
           </div>
 
           <!-- 2: customize -> connectors -->
-          <div id="s-custom" class="scr clip" data-start="5.5" data-duration="3.95">
+          <div id="s-custom" class="scr clip" data-start="6.09" data-duration="3.73">
             <div class="side">
               <div class="brand"><span class="spark">✳</span>Claude</div>
               <div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div id="cu-nav" class="nav">Customize</div>
@@ -140,7 +140,7 @@
           </div>
 
           <!-- 3: buscar google drive + connect -->
-          <div id="s-conn" class="scr clip" data-start="9.45" data-duration="3.2">
+          <div id="s-conn" class="scr clip" data-start="9.82" data-duration="2.45">
             <div class="side">
               <div class="brand"><span class="spark">✳</span>Claude</div>
               <div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav on">Customize</div>
@@ -162,7 +162,7 @@
           </div>
 
           <!-- 4: cuenta de google + allow -->
-          <div id="s-google" class="scr clip" data-start="12.65" data-duration="2.8">
+          <div id="s-google" class="scr clip" data-start="12.27" data-duration="2.97">
             <div class="gbox">
               <div style="font:500 22px Inter;color:#5f6368">Iniciar sesión con Google</div>
               <div class="gtitle">Elige una cuenta</div>
@@ -181,7 +181,7 @@
           </div>
 
           <!-- 5: conectado -->
-          <div id="s-ok" class="scr clip" data-start="15.45" data-duration="4.0">
+          <div id="s-ok" class="scr clip" data-start="15.24" data-duration="3.17">
             <div class="side">
               <div class="brand"><span class="spark">✳</span>Claude</div>
               <div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav on">Customize</div>
@@ -199,7 +199,7 @@
           </div>
 
           <!-- 6: pegar megaprompt -->
-          <div id="s-chat" class="scr clip" data-start="19.45" data-duration="4.2">
+          <div id="s-chat" class="scr clip" data-start="18.40" data-duration="3.27">
             <div class="side">
               <div class="brand"><span class="spark">✳</span>Claude</div>
               <div class="nav on">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div>
@@ -213,7 +213,7 @@
           </div>
 
           <!-- 7: leyendo documentos -->
-          <div id="s-scan" class="scr clip" data-start="23.65" data-duration="5.1">
+          <div id="s-scan" class="scr clip" data-start="21.67" data-duration="4.52">
             <div class="main" style="left:0;padding:30px 36px">
               <div style="display:flex;align-items:center;gap:12px;font:600 22px Inter"><span class="spark">✳</span>Leyendo tu Google Drive</div>
               <div id="scan-count">0 de 12 documentos</div>
@@ -235,7 +235,7 @@
           </div>
 
           <!-- 8: resumen de la semana -->
-          <div id="s-res" class="scr clip" data-start="28.75" data-duration="8.6">
+          <div id="s-res" class="scr clip" data-start="26.20" data-duration="7.13">
             <div class="main" style="left:0;padding:30px 40px">
               <div id="res-title" style="display:flex;align-items:center;gap:12px;font:500 38px 'EB Garamond',serif"><span class="spark">✳</span>Tu resumen de la semana</div>
               <div style="font:500 18px Inter;color:#8a867c;margin-top:4px">Basado en 12 documentos de tu Drive</div>
@@ -247,13 +247,13 @@
           </div>
 
           <!-- 9: ya no buscas -->
-          <div id="s-busca" class="scr clip" data-start="37.35" data-duration="2.7">
+          <div id="s-busca" class="scr clip" data-start="33.33" data-duration="2.46">
             <div id="b-bar"><span style="font-size:36px">⌕</span>Buscar en Drive…</div>
             <div id="b-x" data-layout-allow-overlap>✕</div>
           </div>
 
           <!-- 10: preguntas y respuestas -->
-          <div id="s-qa" class="scr clip" data-start="40.05" data-duration="3.65">
+          <div id="s-qa" class="scr clip" data-start="35.79" data-duration="3.11">
             <div class="side">
               <div class="brand"><span class="spark">✳</span>Claude</div>
               <div class="nav on">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div><div class="nav">Customize</div>
@@ -271,86 +271,88 @@
   </div>
 
   <script>
+    const __A=[[0.0, 0.0], [0.337, 0.86], [0.998, 2.04], [1.37, 2.42], [1.649, 2.72], [2.868, 3.6], [3.193, 4.019], [3.332, 4.12], [3.46, 4.2], [4.354, 5.16], [4.725, 5.52], [5.515, 6.1], [5.782, 6.36], [6.432, 6.98], [6.769, 7.28], [6.85, 7.4], [7.709, 8.16], [7.825, 8.26], [8.173, 8.68], [8.313, 8.84], [9.451, 9.82], [9.868, 10.22], [10.205, 10.52], [10.553, 10.9], [10.681, 11.04], [11.204, 11.44], [12.62, 12.24], [12.98, 12.56], [13.096, 12.68], [13.386, 12.96], [13.502, 13.08], [13.897, 13.5], [14.025, 13.6], [14.269, 14.0], [14.385, 14.06], [15.406, 15.2], [15.581, 15.34], [15.685, 15.46], [16.73, 16.04], [16.904, 16.18], [17.206, 16.46], [17.589, 16.9], [17.821, 17.2], [18.32, 17.68], [18.401, 17.8], [19.446, 18.4], [19.783, 18.74], [20.166, 19.06], [20.445, 19.3], [21.525, 20.1], [21.85, 20.36], [21.919, 20.48], [22.349, 20.88], [22.535, 21.04], [23.696, 21.7], [23.823, 21.82], [24.172, 22.14], [24.276, 22.26], [24.915, 22.64], [25.147, 22.98], [25.472, 23.3], [25.623, 23.46], [26.261, 24.04], [26.482, 24.22], [27.237, 24.66], [27.748, 25.12], [27.852, 25.22], [28.456, 25.9], [28.56, 26.0], [28.665, 26.12], [29.036, 26.46], [29.176, 26.58], [29.582, 27.0], [29.675, 27.1], [29.791, 27.24], [31.196, 27.82], [31.59, 28.16], [32.612, 28.94], [32.972, 29.28], [33.854, 29.8], [34.238, 30.12], [34.33, 30.22], [34.981, 30.9], [35.097, 30.98], [35.34, 31.24], [35.515, 31.46], [35.898, 31.9], [36.014, 32.04], [36.292, 32.34], [36.42, 32.46], [37.337, 33.32], [37.488, 33.44], [37.604, 33.58], [37.848, 33.84], [37.953, 33.96], [38.336, 34.44], [38.614, 34.86], [38.916, 35.22], [40.019, 35.76], [40.147, 35.88], [40.89, 36.52], [41.053, 36.62], [41.18, 36.74], [41.668, 37.22], [41.83, 37.42], [42.016, 37.66], [42.423, 38.06], [43.665, 38.88], [44.199, 39.22], [44.28, 39.34], [45.58, 40.26], [45.731, 40.36], [45.859, 40.48], [46.103, 40.68], [46.184, 40.76], [46.277, 40.86], [47.183, 41.42], [48.4, 42.67]];const T=(t)=>{let i=1;while(i<__A.length-1&&__A[i][0]<t)i++;const[a,b]=__A[i-1],[c,d]=__A[i];return b+(d-b)*(t-a)/(c-a);};
+
     const tl = gsap.timeline({ paused: true });
     const pop = (sel, t) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.6)" }, t);
     const ring = (sel, t) => tl.fromTo(sel, { scale: 0.4, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
     const drawIn = (sel, t) => tl.fromTo(sel, { opacity: 0, x: 24, y: -18 }, { opacity: 1, x: 0, y: 0, duration: 0.28, ease: "power3.out" }, t);
 
     // laptop rises in during the hook, screen wakes at 2.9
-    tl.fromTo("#p-lid", { y: 60, opacity: 0.0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.05);
-    tl.fromTo("#home-greet", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 3.0);
-    tl.fromTo("#home-input", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, 3.15);
+    tl.fromTo("#p-lid", { y: 60, opacity: 0.0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, T(0.05));
+    tl.fromTo("#home-greet", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, T(3.0));
+    tl.fromTo("#home-input", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, T(3.15));
 
     // punch-in on the sidebar for Customize
-    tl.to("#p-rig", { scale: 1.12, transformOrigin: "20% 40%", duration: 0.45, ease: "power3.inOut" }, 5.5);
-    drawIn("#cu-arrow1", 6.3);
-    tl.set("#cu-nav", { backgroundColor: "#2b2a27", color: "#ffffff" }, 6.75);
-    tl.to("#cu-arrow1", { opacity: 0, duration: 0.15 }, 7.5);
-    tl.to("#p-rig", { transformOrigin: "50% 30%", duration: 0.01 }, 7.5);
-    drawIn("#cu-arrow2", 8.15);
-    tl.set("#cu-skills", { color: "#8a867c", borderBottomWidth: 0 }, 8.6);
-    tl.set("#cu-conn", { color: "#2b2a27", borderBottom: "3px solid #d97757", paddingBottom: 6 }, 8.6);
-    tl.to("#p-rig", { scale: 1, duration: 0.5, ease: "power3.inOut" }, 9.0);
+    tl.to("#p-rig", { scale: 1.12, transformOrigin: "20% 40%", duration: 0.45, ease: "power3.inOut" }, T(5.5));
+    drawIn("#cu-arrow1", T(6.3));
+    tl.set("#cu-nav", { backgroundColor: "#2b2a27", color: "#ffffff" }, T(6.75));
+    tl.to("#cu-arrow1", { opacity: 0, duration: 0.15 }, T(7.5));
+    tl.to("#p-rig", { transformOrigin: "50% 30%", duration: 0.01 }, T(7.5));
+    drawIn("#cu-arrow2", T(8.15));
+    tl.set("#cu-skills", { color: "#8a867c", borderBottomWidth: 0 }, T(8.6));
+    tl.set("#cu-conn", { color: "#2b2a27", borderBottom: "3px solid #d97757", paddingBottom: 6 }, T(8.6));
+    tl.to("#p-rig", { scale: 1, duration: 0.5, ease: "power3.inOut" }, T(9.0));
 
     // typing Google Drive, row appears, Connect click
-    tl.to("#conn-search .lt", { opacity: 1, duration: 0.01, stagger: 0.06 }, 9.6);
-    tl.fromTo("#conn-row", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 10.4);
-    tl.to("#p-rig", { scale: 1.12, transformOrigin: "80% 40%", duration: 0.45, ease: "power3.inOut" }, 10.6);
-    drawIn("#conn-arrow", 10.75);
-    tl.to("#conn-btn", { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, 11.25);
-    ring("#conn-ring", 11.25);
-    tl.to("#p-rig", { scale: 1, duration: 0.45, ease: "power3.inOut" }, 12.1);
+    tl.to("#conn-search .lt", { opacity: 1, duration: 0.01, stagger: 0.06 }, T(9.6));
+    tl.fromTo("#conn-row", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T(10.4));
+    tl.to("#p-rig", { scale: 1.12, transformOrigin: "80% 40%", duration: 0.45, ease: "power3.inOut" }, T(10.6));
+    drawIn("#conn-arrow", T(10.75));
+    tl.to("#conn-btn", { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, T(11.25));
+    ring("#conn-ring", T(11.25));
+    tl.to("#p-rig", { scale: 1, duration: 0.45, ease: "power3.inOut" }, T(12.1));
 
     // google account -> allow
-    tl.fromTo(".gbox", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, 12.65);
-    tl.to("#g-acct", { backgroundColor: "#e8f0fe", duration: 0.15 }, 13.2);
-    tl.fromTo("#g-step2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 13.65);
-    drawIn("#g-arrow", 14.0);
-    tl.to("#g-allow", { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, 14.45);
-    ring("#g-ring", 14.45);
+    tl.fromTo(".gbox", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "power2.out" }, T(12.65));
+    tl.to("#g-acct", { backgroundColor: "#e8f0fe", duration: 0.15 }, T(13.2));
+    tl.fromTo("#g-step2", { opacity: 0 }, { opacity: 1, duration: 0.25 }, T(13.65));
+    drawIn("#g-arrow", T(14.0));
+    tl.to("#g-allow", { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, T(14.45));
+    ring("#g-ring", T(14.45));
 
     // connected + stamp
-    tl.fromTo("#ok-row", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 15.5);
-    tl.fromTo("#ok-stamp", { scale: 2.4, rotation: -14, opacity: 0 }, { scale: 1, rotation: -8, opacity: 1, duration: 0.3, ease: "power4.in" }, 15.6);
-    tl.to("#p-rig", { x: 8, duration: 0.05, yoyo: true, repeat: 3 }, 15.9);
+    tl.fromTo("#ok-row", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, T(15.5));
+    tl.fromTo("#ok-stamp", { scale: 2.4, rotation: -14, opacity: 0 }, { scale: 1, rotation: -8, opacity: 1, duration: 0.3, ease: "power4.in" }, T(15.6));
+    tl.to("#p-rig", { x: 8, duration: 0.05, yoyo: true, repeat: 3 }, T(15.9));
 
     // paste megaprompt
-    pop("#ch-chip", 20.5);
-    tl.to("#ch-chip", { opacity: 0, duration: 0.15 }, 22.7);
-    tl.fromTo("#ch-bub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 22.6);
+    pop("#ch-chip", T(20.5));
+    tl.to("#ch-chip", { opacity: 0, duration: 0.15 }, T(22.7));
+    tl.fromTo("#ch-bub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, T(22.6));
 
     // scanning docs
     const docs = gsap.utils.toArray("#scan-grid .doc");
-    tl.fromTo(docs, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.04 }, 23.7);
+    tl.fromTo(docs, { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.25, stagger: 0.04 }, T(23.7));
     docs.forEach((d, i) => {
       const hl = d.querySelector(".hl");
-      tl.fromTo(hl, { opacity: 0 }, { opacity: 1, duration: 0.1 }, 24.9 + i * 0.13);
-      tl.to(hl, { opacity: 0, duration: 0.2 }, 25.15 + i * 0.13);
+      tl.fromTo(hl, { opacity: 0 }, { opacity: 1, duration: 0.1 }, T(24.9 + i * 0.13));
+      tl.to(hl, { opacity: 0, duration: 0.2 }, T(25.15 + i * 0.13));
     });
     const counter = { n: 0 };
     tl.to(counter, { n: 12, duration: 1.6, ease: "none", onUpdate: () => {
       document.querySelector("#scan-count").textContent = Math.round(counter.n) + " de 12 documentos";
-    } }, 24.9);
-    [0, 4, 9].forEach((i, k) => pop(docs[i].querySelector(".imp"), 27.3 + k * 0.15));
-    [0, 4, 9].forEach((i) => tl.to(docs[i].querySelector(".hl"), { opacity: 1, duration: 0.15 }, 27.5));
+    } }, T(24.9));
+    [0, 4, 9].forEach((i, k) => pop(docs[i].querySelector(".imp"), T(27.3 + k * 0.15)));
+    [0, 4, 9].forEach((i) => tl.to(docs[i].querySelector(".hl"), { opacity: 1, duration: 0.15 }, T(27.5)));
 
     // summary rows land on their words
-    tl.fromTo("#res-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35 }, 28.8);
-    [["#r1", 31.15], ["#r2", 32.55], ["#r3", 33.8], ["#r4", 35.45]].forEach(([s, t]) =>
+    tl.fromTo("#res-title", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.35 }, T(28.8));
+    [["#r1", T(31.15)], ["#r2", T(32.55)], ["#r3", T(33.8)], ["#r4", T(35.45)]].forEach(([s, t]) =>
       tl.fromTo(s, { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.3, ease: "back.out(1.8)" }, t));
 
     // no more searching
-    tl.fromTo("#b-bar", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.3 }, 37.4);
-    tl.fromTo("#b-x", { opacity: 0, scale: 2 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power4.in" }, 38.55);
-    tl.to("#b-bar", { opacity: 0.35, duration: 0.2 }, 38.7);
+    tl.fromTo("#b-bar", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.3 }, T(37.4));
+    tl.fromTo("#b-x", { opacity: 0, scale: 2 }, { opacity: 1, scale: 1, duration: 0.25, ease: "power4.in" }, T(38.55));
+    tl.to("#b-bar", { opacity: 0.35, duration: 0.2 }, T(38.7));
 
     // Q&A
-    tl.fromTo("#qa-q", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, 40.1);
-    tl.fromTo("#qa-a1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35 }, 41.1);
-    pop("#qa-a2", 42.3);
+    tl.fromTo("#qa-q", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, T(40.1));
+    tl.fromTo("#qa-a1", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.35 }, T(41.1));
+    pop("#qa-a2", T(42.3));
 
     // hand over to the end card
-    tl.to("#p-rig", { opacity: 0.25, scale: 0.94, transformOrigin: "50% 45%", duration: 0.5, ease: "power2.in" }, 43.2);
+    tl.to("#p-rig", { opacity: 0.25, scale: 0.94, transformOrigin: "50% 45%", duration: 0.5, ease: "power2.in" }, T(43.2));
 
     window.__timelines["pantalla"] = tl;
   </script>
