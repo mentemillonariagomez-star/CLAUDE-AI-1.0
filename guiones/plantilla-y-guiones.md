@@ -92,6 +92,32 @@
 
 ---
 
+## Guion 5: Crea tu propia app con Claude (sin programar)
+**Gancho visual:** logo de Claude + 📱 = 🔥
+
+> Esto, sinceramente, me parece ilegal. Quédate hasta el final, porque el último paso convierte esto en una app de verdad en tu celular. Mira, te lo enseño. Paso uno: abre Claude, empieza un chat nuevo y pega este megaprompt. Le cuentas en una frase qué app quieres. Por ejemplo: una app para controlar mis gastos del mes. Y a partir de ahí, Claude la programa él solo delante de ti, sin que sepas nada de código: una pantalla para apuntar cada gasto, categorías con colores, una gráfica del mes y una alerta cuando te pasas del presupuesto. Paso dos: pruébala ahí mismo. Si algo no te gusta, se lo dices con tus palabras, como "ponla en modo oscuro", y la cambia en segundos. Paso tres, el que nadie hace: pulsa "Publicar", abre el enlace en tu celular y añádela a tu pantalla de inicio. Ya tienes tu propia app, sin pagar a un programador. Y sirve para lo que quieras: tu negocio, tus clientes o tus estudios. ¿Quieres el megaprompt? Te lo dejo en la descripción.
+
+**Qué se ve en cada parte:**
+- "Quédate hasta el final": cartel "⚠️ El paso 3 la convierte en app de verdad".
+- Paso 1: chat nuevo, se pega el megaprompt y se escribe "Una app para controlar mis gastos del mes".
+- "La programa delante de ti": código que corre rápido en un lado y la app que se arma en el otro: formulario de gasto, categorías de colores, gráfica del mes y alerta roja "Te pasaste del presupuesto".
+- Paso 2: se escribe "ponla en modo oscuro" y la app cambia a oscuro.
+- Paso 3: clic en "Publicar", aparece un celular con la app como icono en la pantalla de inicio.
+- "Tu negocio, tus clientes, tus estudios": tres iconos de apps de ejemplo.
+
+**Megaprompt para la descripción:**
+> Actúa como desarrollador experto y diseñador de apps. Voy a decirte en una frase qué app quiero y tú la vas a crear como artifact, lista para usar desde el celular. Reglas:
+> 1) Antes de empezar, hazme como máximo 3 preguntas para entender qué necesito.
+> 2) Diseño moderno, limpio y pensado primero para móvil, con botones grandes.
+> 3) Incluye solo lo esencial para que funcione bien desde el primer día.
+> 4) Si guarda datos, que se mantengan al cerrar y volver a abrir la app.
+> 5) Al terminar, dame 3 ideas para mejorarla y explícame cómo publicarla y añadirla a la pantalla de inicio de mi celular.
+> Mi app: [describe aquí tu app en una frase]
+
+**Texto final en pantalla:** MEGA PROMPT / en la descripción 👇
+
+---
+
 ## Antes de grabar
 - Graba la pantalla haciendo los pasos de verdad y ajusta el texto a los nombres exactos de los botones que veas (pueden cambiar).
 - Ten listo el megaprompt para la descripción; la promesa del video depende de él.
