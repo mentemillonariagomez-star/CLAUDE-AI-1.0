@@ -1,0 +1,25 @@
+{
+  "habito": "1 MIN DE PLANCHA",
+  "subtitulo": "AL DÍA · 100 DÍAS",
+  "grafica": "SEGUNDOS AGUANTADOS",
+  "tomas": [
+    { "dur": 38, "escena": "sala", "pose": "plancha", "dia": 1, "t": [0, 1], "cara": "esfuerzo", "titulo": "1 MIN DE PLANCHA\nAL DÍA", "color": "blanco" },
+    { "dur": 30, "escena": "sala", "pose": "plancha", "dia": 1, "t": [5, 6], "cara": "esfuerzo", "rayos": true, "zoom": 1.08, "titulo": "DURANTE 100 DÍAS.", "color": "blanco" },
+    { "dur": 30, "escena": "sala", "pose": "plancha", "dia": 1, "t": [13, 15], "cara": "esfuerzo", "tiembla": 1, "zoom": 1.05, "titulo": "TODO TIEMBLA.", "color": "rojo" },
+    { "dur": 30, "escena": "musculo", "modo": "limite", "titulo": "FIBRAS AL LÍMITE.", "color": "rojo", "etiqueta": "ABDOMEN · FIBRAS MUSCULARES" },
+    { "dur": 32, "escena": "sala", "pose": "plancha", "pose2": "suelo", "dia": 1, "t": [18, 19], "cara": "rendido", "tiembla": 1.4, "titulo": "ME RINDO.", "color": "blanco", "golpe": 9 },
+    { "dur": 30, "escena": "sala", "pose": "pie", "pose2": "plancha", "dia": 2, "t": [0, 0], "cara": "serio", "titulo": "OTRA VEZ.", "color": "cian" },
+    { "dur": 30, "escena": "columna", "modo": "despierta", "titulo": "TU CORE DESPIERTA.", "color": "cian", "etiqueta": "CORE · COLUMNA LUMBAR" },
+    { "dur": 30, "escena": "sala", "pose": "plancha", "dia": 12, "t": [31, 32], "cara": "esfuerzo", "tiembla": 0.4, "rayos": true, "zoom": 1.05, "titulo": "CADA DÍA.", "color": "blanco" },
+    { "dur": 36, "escena": "hoja", "dia": 30, "titulo": "DÍA 30", "color": "grande" },
+    { "dur": 30, "escena": "musculo", "modo": "repara", "titulo": "FIBRAS MÁS FUERTES.", "color": "oro", "etiqueta": "ABDOMEN · FIBRAS REPARADAS" },
+    { "dur": 30, "escena": "sala", "pose": "plancha", "dia": 45, "t": [47, 48], "cara": "tranquilo", "zoom": 1.05, "titulo": "NI UN TEMBLOR.", "color": "blanco" },
+    { "dur": 36, "escena": "hoja", "dia": 60, "titulo": "DÍA 60", "color": "grande" },
+    { "dur": 30, "escena": "columna", "modo": "blindada", "titulo": "ESPALDA BLINDADA.", "color": "cian", "etiqueta": "CORE · COLUMNA LUMBAR" },
+    { "dur": 36, "escena": "hoja", "dia": 100, "titulo": "DÍA 100", "color": "grande" },
+    { "dur": 34, "escena": "sala", "pose": "plancha", "dia": 100, "t": [59, 60], "cara": "sonrisa", "zoom": 1.08, "meta": true, "titulo": "", "color": "blanco" },
+    { "dur": 34, "escena": "fantasma", "titulo": "MISMO MINUTO.", "color": "oro" },
+    { "dur": 34, "escena": "sala", "pose": "pie", "pose2": "fuerza", "dia": 100, "t": [60, 60], "cara": "sonrisa", "titulo": "OTRO TÚ.", "color": "blanco" },
+    { "dur": 38, "escena": "sala", "pose": "pie", "dia": 1, "t": [0, 0], "cara": "serio", "titulo": "", "color": "blanco" }
+  ]
+}

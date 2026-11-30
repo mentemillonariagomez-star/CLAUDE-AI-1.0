@@ -11,6 +11,7 @@ import {
   Regla1Porciento,
 } from "./Serie/Videos";
 import { Perfil } from "./Perfil/Perfil";
+import { DURACION_PLANCHA, Plancha100Dias } from "./Cuerpo100/Cuerpo100";
 import { ViralDeNadaATodo } from "./Viral/Viral";
 import { MiPrimerVideo } from "./MiPrimerVideo/MiPrimerVideo";
 import { Logo } from "./HelloWorld/Logo";
@@ -83,6 +84,16 @@ export const RemotionRoot: React.FC = () => {
           id="TrucoAncla"
           component={TrucoAncla}
           durationInFrames={823}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+      <Folder name="Cuerpo-100-dias">
+        <Composition
+          id="Plancha100Dias"
+          component={Plancha100Dias}
+          durationInFrames={DURACION_PLANCHA}
           fps={30}
           width={1080}
           height={1920}

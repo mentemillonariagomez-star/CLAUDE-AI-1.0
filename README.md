@@ -14,6 +14,8 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 
 | ID | Formato | Código | Guion y audio |
 | --- | --- | --- | --- |
+| **Cuerpo · 100 días** (nicho salud/hábitos) | | | |
+| `Plancha100Dias` | 9:16 · 20 s | [src/Cuerpo100](src/Cuerpo100) | [src/Cuerpo100/plancha.json](src/Cuerpo100/plancha.json) · [scripts/cuerpo](scripts/cuerpo) |
 | **Trucos de tiendas** | | | |
 | `TrucoPrecio999` | 9:16 · 33 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/precio999](scripts/serie/precio999) · [public/serie/precio999](public/serie/precio999) |
 | `TrucoSenuelo` | 9:16 · 35 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/senuelo](scripts/serie/senuelo) · [public/serie/senuelo](public/serie/senuelo) |
