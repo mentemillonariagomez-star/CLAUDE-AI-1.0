@@ -1,0 +1,227 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; }
+    #p-rig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-lid { position: absolute; left: 44px; top: 520px; width: 992px; height: 650px; background: #0d0d0f; border-radius: 30px; padding: 16px; box-shadow: 0 0 0 2px #2a2a2e, 0 40px 90px rgba(0, 0, 0, 0.7); }
+    #p-screen { position: relative; width: 100%; height: 100%; border-radius: 16px; overflow: hidden; background: #000; }
+    #p-base { position: absolute; left: 14px; top: 1170px; width: 1052px; height: 34px; background: linear-gradient(180deg, #b9b9bf, #6d6d73); border-radius: 0 0 26px 26px; }
+    #p-keys { position: absolute; left: 70px; top: 1220px; width: 940px; height: 520px; border-radius: 22px; background-color: #121214; background-image: linear-gradient(90deg, transparent 0 6px, #1d1d20 6px 72px, transparent 72px); background-size: 78px 78px; opacity: 0.85; box-shadow: inset 0 0 0 2px #1f1f22; }
+    #p-keys-fade { position: absolute; left: 0; top: 1200px; width: 1080px; height: 720px; background: linear-gradient(180deg, rgba(11,8,6,0) 0%, rgba(11,8,6,0.55) 40%, #050403 100%); }
+
+    .scr { position: absolute; inset: 0; background: #f6f4ef; color: #2b2a27; }
+    #s-off { background: radial-gradient(ellipse at 30% 20%, #1c1c20, #050506 70%); }
+    .side { position: absolute; left: 0; top: 0; bottom: 0; width: 210px; background: #efece4; border-right: 1px solid #e2ddd2; padding: 26px 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; font: 700 26px "EB Garamond", serif; margin-bottom: 26px; }
+    .spark { color: #d97757; font-size: 28px; }
+    .nav { font: 500 19px "Inter"; color: #57544d; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+    .nav.on { background: #2b2a27; color: #fff; }
+    .card { background: #fff; border: 1px solid #e4dfd4; border-radius: 14px; }
+    .ring { position: absolute; width: 70px; height: 70px; border-radius: 50%; border: 5px solid #e5392f; z-index: 21; opacity: 0; }
+    .chip { display: inline-flex; align-items: center; gap: 10px; background: #f3efe6; border: 1px solid #e4dfd4; border-radius: 10px; padding: 10px 16px; font: 600 19px "Inter"; }
+    .ubub { position: absolute; right: 50px; background: #ebe6db; border-radius: 18px; padding: 14px 20px; font: 500 20px "Inter"; max-width: 600px; }
+    .badge { position: absolute; background: #ffd23f; color: #1a1208; font: 900 22px "Montserrat"; padding: 8px 16px; border-radius: 12px; opacity: 0; z-index: 25; }
+
+    #home-greet { position: absolute; left: 210px; right: 0; top: 190px; text-align: center; font: 500 46px "EB Garamond", serif; }
+    #home-input { position: absolute; left: 300px; right: 90px; top: 290px; height: 110px; padding: 22px; font: 400 20px "Inter"; color: #9a958a; }
+
+    .chatbox { position: absolute; left: 260px; right: 50px; bottom: 40px; height: 160px; padding: 18px 22px; }
+    #typed { font: 500 22px "Inter"; color: #2b2a27; margin-top: 14px; }
+    #typed .lt { opacity: 0; }
+
+    /* build */
+    #code { position: absolute; left: 24px; top: 24px; width: 430px; bottom: 24px; background: #1e1e24; border-radius: 14px; padding: 18px; overflow: hidden; }
+    #code-inner { font: 500 14px "JetBrains Mono", monospace; line-height: 1.6; color: #c9d1d9; }
+    #code-inner .k { color: #ff7b72; } #code-inner .s { color: #a5d6ff; } #code-inner .f { color: #d2a8ff; }
+    .phone { position: absolute; width: 300px; height: 560px; border-radius: 36px; background: #111; padding: 12px; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+    .phone .in { position: relative; width: 100%; height: 100%; border-radius: 26px; overflow: hidden; background: #fff; }
+    #ph1 { left: 540px; top: 25px; }
+    .ap-head { padding: 18px 18px 10px; font: 800 22px "Inter"; color: #1b1b2f; }
+    .ap-head small { display: block; font: 600 13px "Inter"; color: #8a867c; }
+    .ap-form { margin: 6px 14px; display: flex; gap: 8px; opacity: 0; }
+    .ap-form div { flex: 1; height: 40px; border-radius: 10px; border: 2px solid #e4e4ea; font: 600 14px "Inter"; color: #8a8a99; display: flex; align-items: center; padding: 0 10px; }
+    .ap-form b { width: 44px; height: 40px; border-radius: 10px; background: #5a32fa; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 26px; }
+    .ap-cats { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 14px; }
+    .ap-cats span { font: 700 12px "Inter"; padding: 5px 9px; border-radius: 10px; opacity: 0; }
+    .ap-chart { margin: 8px 14px; height: 150px; border-radius: 12px; background: #f4f4f8; display: flex; align-items: flex-end; gap: 10px; padding: 12px 16px; opacity: 0; }
+    .ap-chart i { flex: 1; border-radius: 6px 6px 0 0; display: block; transform-origin: bottom; }
+    .ap-alert { margin: 10px 14px; padding: 10px 12px; border-radius: 12px; background: #fde2df; color: #c5221f; font: 800 14px "Inter"; opacity: 0; }
+
+    /* dark test */
+    #ph2 { left: 330px; top: 25px; }
+    #ph2 .in { transition: none; }
+
+    /* publish */
+    #pub-btn { position: absolute; right: 50px; top: 30px; background: #2b2a27; color: #fff; font: 700 20px "Inter"; padding: 12px 22px; border-radius: 12px; }
+    #pub-link { position: absolute; left: 260px; right: 50px; top: 120px; padding: 16px 20px; font: 600 19px "Inter"; opacity: 0; }
+    #ph3 { left: 560px; top: 175px; width: 250px; height: 420px; }
+    #ph3 .in { background: linear-gradient(160deg, #2b1d6b, #0f0c29); }
+    .hs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 30px 16px; }
+    .hs i { width: 44px; height: 44px; border-radius: 12px; display: block; background: rgba(255,255,255,.18); }
+    #myapp { width: 44px; height: 44px; border-radius: 12px; background: #5a32fa; color: #fff; font: 900 22px "Inter"; display: flex; align-items: center; justify-content: center; opacity: 0; box-shadow: 0 0 0 3px #ffd23f; }
+    #myapp-l { position: absolute; left: 0; right: 0; bottom: 30px; text-align: center; color: #fff; font: 700 15px "Inter"; opacity: 0; }
+
+    /* uses */
+    #s-uses { background: #1b1a17; }
+    #u-title { position: absolute; left: 0; right: 0; top: 50px; text-align: center; color: #fff; font: 900 62px "Montserrat"; opacity: 0; }
+    #u-sub { position: absolute; left: 0; right: 0; top: 140px; text-align: center; color: #ffd23f; font: 800 34px "Montserrat"; opacity: 0; }
+    .u { position: absolute; top: 270px; width: 240px; text-align: center; opacity: 0; }
+    .u div { width: 140px; height: 140px; margin: 0 auto; border-radius: 34px; display: flex; align-items: center; justify-content: center; font-size: 76px; }
+    .u span { display: block; color: #fff; font: 800 26px "Inter"; margin-top: 14px; }
+  </style>
+
+  <div id="root" data-composition-id="pantalla" data-width="1080" data-height="1920">
+    <div id="p-rig">
+      <div id="p-keys"></div>
+      <div id="p-keys-fade"></div>
+      <div id="p-base"></div>
+      <div id="p-lid">
+        <div id="p-screen">
+
+          <div id="s-off" class="scr clip" data-start="0" data-duration="8.5"></div>
+
+          <div id="s-home" class="scr clip" data-start="8.5" data-duration="3.4">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div></div>
+            <div id="home-greet"><span class="spark">✳</span> Buenas noches</div>
+            <div id="home-input" class="card">¿En qué te ayudo hoy?</div>
+          </div>
+
+          <div id="s-chat" class="scr clip" data-start="11.9" data-duration="8.4">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div id="nc" class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div></div>
+            <div class="badge" id="p1-badge" style="left:260px;top:30px">PASO 1</div>
+            <div id="ch-bub" class="ubub" style="top:100px;opacity:0">📎 Megaprompt · Crea mi app</div>
+            <div class="chatbox card">
+              <span id="ch-chip" class="chip" style="opacity:0">📋 Texto pegado · MEGAPROMPT</span>
+              <div id="typed"><span style="display:inline">
+                <span class="lt">U</span><span class="lt">n</span><span class="lt">a</span><span class="lt">&nbsp;</span><span class="lt">a</span><span class="lt">p</span><span class="lt">p</span><span class="lt">&nbsp;</span><span class="lt">p</span><span class="lt">a</span><span class="lt">r</span><span class="lt">a</span><span class="lt">&nbsp;</span><span class="lt">c</span><span class="lt">o</span><span class="lt">n</span><span class="lt">t</span><span class="lt">r</span><span class="lt">o</span><span class="lt">l</span><span class="lt">a</span><span class="lt">r</span><span class="lt">&nbsp;</span><span class="lt">m</span><span class="lt">i</span><span class="lt">s</span><span class="lt">&nbsp;</span><span class="lt">g</span><span class="lt">a</span><span class="lt">s</span><span class="lt">t</span><span class="lt">o</span><span class="lt">s</span><span class="lt">&nbsp;</span><span class="lt">d</span><span class="lt">e</span><span class="lt">l</span><span class="lt">&nbsp;</span><span class="lt">m</span><span class="lt">e</span><span class="lt">s</span>
+              </span></div>
+            </div>
+          </div>
+
+          <div id="s-build" class="scr clip" data-start="20.3" data-duration="12.6">
+            <div id="code"><div id="code-inner">
+              <div><span class="k">const</span> app = <span class="f">crearApp</span>(<span class="s">"Mis gastos"</span>);</div>
+              <div><span class="k">function</span> <span class="f">agregarGasto</span>(monto, cat) {</div>
+              <div>&nbsp;&nbsp;gastos.<span class="f">push</span>({ monto, cat, fecha });</div>
+              <div>&nbsp;&nbsp;<span class="f">guardar</span>(gastos);</div>
+              <div>}</div>
+              <div><span class="k">const</span> categorias = [<span class="s">"Comida"</span>, <span class="s">"Casa"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="s">"Transporte"</span>, <span class="s">"Ocio"</span>];</div>
+              <div><span class="k">function</span> <span class="f">graficaMes</span>() {</div>
+              <div>&nbsp;&nbsp;<span class="k">return</span> <span class="f">agrupar</span>(gastos, <span class="s">"cat"</span>);</div>
+              <div>}</div>
+              <div><span class="k">if</span> (total &gt; presupuesto) {</div>
+              <div>&nbsp;&nbsp;<span class="f">alerta</span>(<span class="s">"Te pasaste"</span>);</div>
+              <div>}</div>
+              <div><span class="k">export default</span> app;</div>
+              <div><span class="k">const</span> tema = <span class="s">"claro"</span>;</div>
+              <div><span class="f">render</span>(app);</div>
+              <div>// listo ✓</div>
+            </div></div>
+            <div id="ph1" class="phone"><div class="in">
+              <div class="ap-head">Mis gastos<small>Noviembre · $312 de $400</small></div>
+              <div class="ap-form" id="f1"><div>¿Cuánto gastaste?</div><b>+</b></div>
+              <div class="ap-cats" id="c1"><span style="background:#fde2df;color:#c5221f">Comida</span><span style="background:#e8f0fe;color:#1a73e8">Casa</span><span style="background:#e6f4ea;color:#1e8e3e">Transporte</span><span style="background:#fef7e0;color:#b06000">Ocio</span></div>
+              <div class="ap-chart" id="g1"><i style="height:70%;background:#ea4335"></i><i style="height:45%;background:#4285f4"></i><i style="height:30%;background:#34a853"></i><i style="height:55%;background:#fbbc04"></i></div>
+              <div class="ap-alert" id="a1">⚠️ Te pasaste del presupuesto</div>
+            </div></div>
+          </div>
+
+          <div id="s-test" class="scr clip" data-start="32.9" data-duration="8.5">
+            <div class="badge" id="p2-badge" style="left:30px;top:30px">PASO 2 · pruébala</div>
+            <div id="ph2" class="phone"><div class="in" id="ph2in">
+              <div class="ap-head" id="h2">Mis gastos<small>Noviembre · $312 de $400</small></div>
+              <div class="ap-form" style="opacity:1"><div id="in2">¿Cuánto gastaste?</div><b>+</b></div>
+              <div class="ap-cats"><span style="opacity:1;background:#fde2df;color:#c5221f">Comida</span><span style="opacity:1;background:#e8f0fe;color:#1a73e8">Casa</span><span style="opacity:1;background:#e6f4ea;color:#1e8e3e">Transporte</span><span style="opacity:1;background:#fef7e0;color:#b06000">Ocio</span></div>
+              <div class="ap-chart" id="g2" style="opacity:1"><i style="height:70%;background:#ea4335"></i><i style="height:45%;background:#4285f4"></i><i style="height:30%;background:#34a853"></i><i style="height:55%;background:#fbbc04"></i></div>
+            </div></div>
+            <div id="tap" class="ring" style="left:510px;top:120px"></div>
+            <div id="ask" class="ubub" style="top:240px;right:auto;left:30px;opacity:0">“Ponla en modo oscuro”</div>
+            <div id="dark-ok" class="badge" style="left:680px;top:480px;background:#1f9d4c;color:#fff">✓ Cambiada en 3 s</div>
+          </div>
+
+          <div id="s-pub" class="scr clip" data-start="41.4" data-duration="7.0">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav on">Mis gastos</div><div class="nav">Chats</div><div class="nav">Artifacts</div></div>
+            <div class="badge" id="p3-badge" style="left:260px;top:30px">⚠️ PASO 3 · el que nadie hace</div>
+            <div id="pub-btn">Publicar</div>
+            <div id="pub-ring" class="ring" style="left:830px;top:20px"></div>
+            <div id="pub-link" class="card">🔗 claude.ai/public/mis-gastos <span style="color:#1e8e3e">· Publicada</span></div>
+            <div id="ph3" class="phone"><div class="in">
+              <div class="hs"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><div id="myapp">$</div></div>
+              <div id="myapp-l">“Mis gastos” añadida ✓</div>
+            </div></div>
+          </div>
+
+          <div id="s-uses" class="scr clip" data-start="48.4" data-duration="7.6">
+            <div id="u-title">Tu propia app</div>
+            <div id="u-sub">sin pagar a un programador</div>
+            <div class="u" id="u1" style="left:60px"><div style="background:#ffd23f">🏪</div><span>Tu negocio</span></div>
+            <div class="u" id="u2" style="left:360px"><div style="background:#00c4cc">🤝</div><span>Tus clientes</span></div>
+            <div class="u" id="u3" style="left:660px"><div style="background:#d97757">📚</div><span>Tus estudios</span></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const pop = (sel, t) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.6)" }, t);
+    const ring = (sel, t) => tl.fromTo(sel, { scale: 0.4, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+    const press = (sel, t) => tl.to(sel, { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, t);
+
+    tl.fromTo("#p-lid", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.05);
+    tl.fromTo("#home-greet", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 8.6);
+    tl.fromTo("#home-input", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 8.75);
+    tl.to("#home-input", { borderColor: "#d97757", duration: 0.2 }, 11.2);
+
+    // paso 1
+    pop("#p1-badge", 12.0);
+    tl.set("#nc", { backgroundColor: "#2b2a27", color: "#ffffff" }, 12.0);
+    pop("#ch-chip", 13.3);
+    tl.to("#typed .lt", { opacity: 1, duration: 0.01, stagger: 0.045 }, 17.8);
+    tl.to("#ch-chip", { opacity: 0, duration: 0.15 }, 19.9);
+    tl.to("#typed", { opacity: 0, duration: 0.15 }, 19.9);
+    tl.fromTo("#ch-bub", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, 19.85);
+
+    // build
+    tl.fromTo("#code-inner", { y: 40 }, { y: -40, duration: 12, ease: "none" }, 20.3);
+    tl.fromTo("#code-inner > div", { opacity: 0 }, { opacity: 1, duration: 0.05, stagger: 0.3 }, 20.4);
+    tl.fromTo("#ph1", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.4 }, 21.4);
+    tl.fromTo("#f1", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.3 }, 25.7);
+    tl.to("#c1 span", { opacity: 1, duration: 0.2, stagger: 0.12 }, 27.75);
+    tl.fromTo("#g1", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 29.2);
+    tl.fromTo("#g1 i", { scaleY: 0 }, { scaleY: 1, duration: 0.4, stagger: 0.1, ease: "back.out(1.6)" }, 29.25);
+    tl.fromTo("#a1", { opacity: 0, scale: 0.7 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.6)" }, 30.65);
+    tl.to("#a1", { x: 6, duration: 0.05, yoyo: true, repeat: 5 }, 31.0);
+
+    // paso 2 test + dark
+    pop("#p2-badge", 32.95);
+    tl.fromTo("#ph2", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 33.0);
+    ring("#tap", 33.85);
+    tl.set("#in2", { textContent: "$25 · Comida" }, 34.0);
+    tl.fromTo("#ask", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 38.2);
+    tl.set("#ph2in", { backgroundColor: "#15151c" }, 39.7);
+    tl.set("#h2", { color: "#ffffff" }, 39.7);
+    tl.set("#g2", { backgroundColor: "#22222c" }, 39.7);
+    tl.set("#in2", { borderColor: "#33334a", color: "#c9c9d9" }, 39.7);
+    tl.fromTo("#ph2", { scale: 1.06 }, { scale: 1, duration: 0.3 }, 39.7);
+    pop("#dark-ok", 40.2);
+
+    // paso 3 publish
+    pop("#p3-badge", 41.5);
+    press("#pub-btn", 44.0); ring("#pub-ring", 44.0);
+    tl.fromTo("#pub-link", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 44.3);
+    tl.fromTo("#ph3", { opacity: 0, x: 40 }, { opacity: 1, x: 0, duration: 0.35 }, 44.9);
+    pop("#myapp", 46.5);
+    tl.fromTo("#myapp-l", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 46.8);
+
+    // uses
+    tl.fromTo("#u-title", { opacity: 0, scale: 1.3 }, { opacity: 1, scale: 1, duration: 0.3 }, 48.6);
+    tl.fromTo("#u-sub", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 50.2);
+    pop("#u1", 53.1); pop("#u2", 53.95); pop("#u3", 54.9);
+
+    tl.to("#p-rig", { opacity: 0.25, scale: 0.94, transformOrigin: "50% 45%", duration: 0.5, ease: "power2.in" }, 55.45);
+    window.__timelines["pantalla"] = tl;
+  </script>
+</template>
