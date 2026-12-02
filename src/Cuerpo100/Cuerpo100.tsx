@@ -5,6 +5,7 @@ import { Audio } from "@remotion/media";
 import { Cara, Figura, FiltrosFigura, mezclar, POSES } from "./Figura";
 import { ANTON, Columna, Crono, H, Hoja, Musculo, Sala, W } from "./Escenas";
 import plancha from "./plancha.json";
+import planchaVoz from "./plancha-voz.json";
 
 type Toma = {
   dur: number;
@@ -23,12 +24,14 @@ type Toma = {
   etiqueta?: string;
   golpe?: number;
   meta?: boolean;
+  palabra?: number;
 };
 
-type Guion = { habito: string; subtitulo: string; grafica: string; tomas: Toma[] };
+type Guion = { habito: string; subtitulo: string; grafica: string; voz?: boolean; tomas: Toma[] };
 
 export const duracion = (g: Guion) => g.tomas.reduce((a, t) => a + t.dur, 0);
 export const DURACION_PLANCHA = duracion(plancha);
+export const DURACION_PLANCHA_VOZ = duracion(planchaVoz);
 
 const COLORES: Record<string, string> = {
   blanco: "#ffffff",
@@ -158,9 +161,11 @@ export const Video100Dias: React.FC<{ guion: Guion; slug: string }> = ({ guion, 
         return el;
       })}
       <Audio src={staticFile(`cuerpo/${slug}/musica-y-efectos.wav`)} />
+      {guion.voz ? <Audio src={staticFile(`cuerpo/${slug}/narracion.wav`)} /> : null}
     </AbsoluteFill>
   );
 };
 
 export const Plancha100Dias = () => <Video100Dias guion={plancha} slug="plancha" />;
+export const Plancha100DiasVoz = () => <Video100Dias guion={planchaVoz} slug="plancha-voz" />;
 

@@ -86,7 +86,7 @@ for t0, toma in cortes:
     barrido(max(0, t0 - 0.12), 0.24, 0.35)
     if toma["escena"] == "sala" and toma.get("t") and toma["t"][1] > toma["t"][0]:
         for s in np.arange(0.15, toma["dur"] / FPS, 1 / 3):
-            tono(sfx, t0 + s, 2400, 0.03, 0.05, d=0.01)
+            tono(sfx, t0 + s, 2400, 0.03, 0.02 if g.get("voz") else 0.05, d=0.01)
     if toma.get("golpe"):
         tg = t0 + toma["golpe"] / FPS + 0.15
         bombo(tg, 1.0); ruido(sfx, tg, 0.3, 0.5, 0.08, agudo=False)
@@ -99,11 +99,25 @@ for t0, toma in cortes:
     if toma["escena"] == "columna" and toma.get("modo") == "blindada":
         tono(sfx, t0 + 0.1, nota(88), 1.0, 0.08, a=0.2, d=0.5)
 
+# --- si hay narración: bajar música/efectos mientras se habla (ducking) ---
+voz_wav = RAIZ / f"public/cuerpo/{slug}/narracion.wav"
+if g.get("voz") and voz_wav.exists():
+    with wave.open(str(voz_wav)) as w:
+        v = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(float) / 32768
+    v = np.pad(np.abs(v), (0, max(0, N - len(v))))[:N]
+    win = int(0.15 * SR)
+    envv = np.convolve(v, np.ones(win) / win, mode="same")
+    habla = np.clip(envv / 0.02, 0, 1)
+    k_suave = int(0.25 * SR)
+    habla = np.convolve(habla, np.ones(k_suave) / k_suave, mode="same")
+    mus *= 1 - 0.55 * habla
+    sfx *= 1 - 0.35 * habla
+
 mix = mus * 0.5 + sfx * 0.7
 fade = np.ones(N); nf = int(0.6 * SR); fin_i = int(FIN * SR)
 fade[fin_i - nf:fin_i] = np.linspace(1, 0, nf); fade[fin_i:] = 0
 mix = (mix * fade)[:fin_i]
-mix = mix / np.max(np.abs(mix)) * 0.9
+mix = mix / np.max(np.abs(mix)) * (0.45 if g.get("voz") else 0.9)
 salida = RAIZ / f"public/cuerpo/{slug}/musica-y-efectos.wav"
 salida.parent.mkdir(parents=True, exist_ok=True)
 with wave.open(str(salida), "wb") as w:

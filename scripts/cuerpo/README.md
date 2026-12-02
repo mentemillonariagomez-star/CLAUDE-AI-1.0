@@ -17,6 +17,13 @@ un texto corto por plano (~1 s), muñeco de palitos + planos "por dentro del cue
 3. Exporta un componente en `src/Cuerpo100/Cuerpo100.tsx` (como `Plancha100Dias`), regístralo en
    `src/Root.tsx` y añade su ID a `TODOS` en el flujo de GitHub.
 
+## Versión con voz (B)
+1. Genera la voz en ElevenLabs con el guion (`plancha-guion-voz.txt`) y guárdala en `scripts/cuerpo/voces/<slug>.mp3`.
+2. Cada toma del JSON lleva `"palabra"`: índice de la palabra con la que empieza.
+3. `python3 scripts/cuerpo/voz.py <slug> scripts/cuerpo/voces/<slug>.mp3` → recorta pausas, acelera ×1,1,
+   escribe `src/Cuerpo100/<slug>-voz.json` y `public/cuerpo/<slug>-voz/narracion.wav`.
+4. `python3 scripts/cuerpo/audio.py <slug>-voz` → música con ducking bajo la voz.
+
 ## Al publicar
 - La música es original (sin derechos). En TikTok/Reels baja su volumen y pon un **sonido en tendencia**:
   el video de referencia funciona con canción viral, no con voz.

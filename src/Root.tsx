@@ -11,7 +11,7 @@ import {
   Regla1Porciento,
 } from "./Serie/Videos";
 import { Perfil } from "./Perfil/Perfil";
-import { DURACION_PLANCHA, Plancha100Dias } from "./Cuerpo100/Cuerpo100";
+import { DURACION_PLANCHA, DURACION_PLANCHA_VOZ, Plancha100Dias, Plancha100DiasVoz } from "./Cuerpo100/Cuerpo100";
 import { ViralDeNadaATodo } from "./Viral/Viral";
 import { MiPrimerVideo } from "./MiPrimerVideo/MiPrimerVideo";
 import { Logo } from "./HelloWorld/Logo";
@@ -94,6 +94,14 @@ export const RemotionRoot: React.FC = () => {
           id="Plancha100Dias"
           component={Plancha100Dias}
           durationInFrames={DURACION_PLANCHA}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Plancha100DiasVoz"
+          component={Plancha100DiasVoz}
+          durationInFrames={DURACION_PLANCHA_VOZ}
           fps={30}
           width={1080}
           height={1920}
