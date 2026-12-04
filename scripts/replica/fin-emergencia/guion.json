@@ -1,0 +1,304 @@
+{
+  "slug": "fin-emergencia",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Antes de invertir un solo *dólar,* necesitas esto: un fondo de *emergencia.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Imprevistos",
+        "saldo": "0 $",
+        "izq": {
+          "pie": "sin fondo",
+          "valor": "deudas"
+        },
+        "der": {
+          "pie": "con fondo",
+          "valor": "calma"
+        },
+        "chip": "contenido *educativo*"
+      },
+      "marcas": {
+        "izq": "antes",
+        "der": "invertir",
+        "chip": "necesitas"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "dólar",
+          "texto": "¿ANTES?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "emergencia",
+          "texto": "PRIMERO",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Solo imprevistos",
+            "s": "trabajo, salud"
+          },
+          {
+            "t": "3 a 6 meses",
+            "s": "de gastos básicos"
+          },
+          {
+            "t": "Cuenta aparte",
+            "s": "que no veas a diario"
+          },
+          {
+            "t": "Acceso rápido",
+            "s": "cuando lo necesites"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · los imprevistos",
+      "texto": "Uno, es dinero solo para *imprevistos:* perder el trabajo o enfermarte.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "SOLO *IMPREVISTOS*",
+        "num": 1,
+        "sobre": "para qué es"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Imprevistos",
+        "etiqueta": "SÍ",
+        "filas": [
+          {
+            "icono": "T",
+            "color": "#e0322c",
+            "t": "Perder el trabajo",
+            "s": "",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "S",
+            "color": "#e0322c",
+            "t": "Enfermedad",
+            "s": "",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "C",
+            "color": "#e0322c",
+            "t": "Avería del coche",
+            "s": "",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "V",
+            "color": "#64748b",
+            "t": "Vacaciones",
+            "s": "no cuenta",
+            "v": "✗"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "dinero",
+        "f1": "solo",
+        "f2": "imprevistos",
+        "resaltar": "trabajo"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · la meta",
+      "texto": "Dos, la meta común: de tres a seis meses de tus gastos *básicos.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "DE 3 A *6 MESES*",
+        "num": 2,
+        "sobre": "la meta"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 6,
+        "cuenta": "Meses cubiertos",
+        "sufijo": "meses",
+        "meta": "meta común",
+        "desde": "mes 1",
+        "hasta": "mes 6"
+      },
+      "marcas": {
+        "inicio": "meta",
+        "fin": "básicos"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · aparte",
+      "texto": "Tres, guárdalo aparte, en una cuenta que no veas a *diario.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "CUENTA *APARTE*",
+        "num": 3,
+        "sobre": "en tu banco"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Tu banco · Cuentas",
+        "principal": "Cuenta principal",
+        "saldo": "",
+        "boton": "+ Nueva cuenta",
+        "modal": "Nueva cuenta",
+        "campo": "Nombre",
+        "placeholder": "Ponle nombre…",
+        "texto": "Emergencias",
+        "crear": "Crear",
+        "inicial": "0 $"
+      },
+      "marcas": {
+        "clic": "guárdalo",
+        "escribe": "cuenta",
+        "crear": "diario"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · acceso",
+      "texto": "Cuatro, que puedas sacarlo *rápido* cuando de verdad lo necesites.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "ACCESO *RÁPIDO*",
+        "num": 4,
+        "sobre": "cuando haga falta"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Emergencia cubierta…",
+        "filas": [
+          {
+            "t": "Imprevisto",
+            "icono": "I"
+          },
+          {
+            "t": "Sacas el dinero",
+            "icono": "S"
+          },
+          {
+            "t": "Tranquilidad",
+            "icono": "T"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "puedas",
+        "f1": "sacarlo",
+        "f2": "necesites"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "necesites+6",
+          "texto": "CUBIERTO",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *más tranquilidad.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *TRANQUILIDAD*",
+        "items": [
+          {
+            "t": "Solo imprevistos",
+            "s": "trabajo, salud"
+          },
+          {
+            "t": "3 a 6 meses",
+            "s": "de gastos básicos"
+          },
+          {
+            "t": "Cuenta aparte",
+            "s": "que no veas a diario"
+          },
+          {
+            "t": "Acceso rápido",
+            "s": "cuando lo necesites"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "tranquilidad"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "finanzas · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más finanzas personales.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Finanzas personales · sígueme →",
+        "miniaturas": [
+          "GASTOS HORMIGA",
+          "REGLA DE 72 H",
+          "PÁGATE PRIMERO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

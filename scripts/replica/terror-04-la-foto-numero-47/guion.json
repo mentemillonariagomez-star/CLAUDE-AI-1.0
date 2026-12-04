@@ -1,0 +1,58 @@
+{
+  "slug": "terror-04-la-foto-numero-47",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Compré una cámara usada y venía con un rollo sin revelar.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "La foto número 47"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Las primeras 46 fotos eran de una familia feliz: cumpleaños, playa, navidad.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "46 FOTOS"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "En cada foto, al fondo, había un hombre. Cada vez más cerca de la cámara.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MÁS CERCA"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "La foto 47 era de mí, dormido en mi cama. Tomada desde mi clóset.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "FOTO 47"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Todavía quedan fotos en el rollo.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

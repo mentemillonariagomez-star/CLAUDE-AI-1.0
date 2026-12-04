@@ -150,7 +150,7 @@ def resolver(ref, palabras, desde):
 
 
 # ----------------------------- audio -----------------------------
-def sintetizar(total_s, escenas, voz_x):
+def sintetizar(total_s, escenas, voz_x, estilo="pop"):
     N = int(total_s * SR) + SR
     t = np.arange(N) / SR
     mus, sfx = np.zeros(N), np.zeros(N)
@@ -171,23 +171,65 @@ def sintetizar(total_s, escenas, voz_x):
         env = np.exp(-np.arange(n) / SR / (dur / 4)) if forma == "dec" else np.sin(np.linspace(0, np.pi, n)) ** 2
         dest[i0:i0 + n] += y * env * vol
 
-    # Música: pop ligero a 100 bpm, I–V–vi–IV en Do, piano eléctrico + bajo + batería suave.
-    beat = 60 / 100
-    acordes = [[60, 64, 67, 71], [55, 59, 62, 67], [57, 60, 64, 69], [53, 57, 60, 65]]
-    bajos = [36, 43, 45, 41]
-    b, k = 0.0, 0
-    while b < total_s:
-        for j in range(4):
-            tb = b + j * beat
+    def drone(dest, t0, t1, f, vol):
+        i0, i1 = int(t0 * SR), min(int(t1 * SR), N); x = t[i0:i1]
+        dest[i0:i1] += (np.sin(2 * np.pi * f * x) + 0.6 * np.sin(2 * np.pi * f * 1.012 * x)
+                        + 0.3 * np.sin(2 * np.pi * f * 1.5 * x)) * vol
+
+    if estilo == "terror":
+        # Drone grave que bate, viento filtrado, latido a 64 bpm y notas agudas inquietantes.
+        drone(mus, 0, total_s, 55, 0.35); drone(mus, 0, total_s, 82.4, 0.12)
+        viento = np.convolve(rng.standard_normal(N), np.ones(400) / 400, "same")
+        mus += viento * (0.6 + 0.4 * np.sin(2 * np.pi * t / 7)) * 6
+        lat = 60 / 64
+        for tb in np.arange(0.5, total_s, lat):
+            tono(mus, tb, 70, 40, 0.25, 0.9, 0.08); tono(mus, tb + 0.22, 65, 38, 0.2, 0.6, 0.07)
+        for tb in np.arange(3, total_s, 6.5):
+            tono(mus, tb, nota(84 + int(rng.integers(0, 3))), nota(83), 2.5, 0.05, 1.2)
+    elif estilo == "datos":
+        # Arpegio electrónico en menor a 120 bpm con bombo suave.
+        beat = 60 / 120
+        arps = [[57, 60, 64, 69], [53, 57, 60, 65], [48, 52, 55, 60], [55, 59, 62, 67]]
+        b, k = 0.0, 0
+        while b < total_s:
+            for j in range(16):
+                tb = b + j * beat / 2
+                n_ = arps[k % 4][j % 4] + (12 if j % 8 >= 4 else 0)
+                tono(mus, tb, nota(n_), nota(n_), 0.2, 0.09, 0.08)
+                if j % 4 == 0: tono(mus, tb, 110, 45, 0.25, 0.7, 0.09)
+                if j % 2 == 1: ruido(mus, tb, 0.03, 0.05)
+            tono(mus, b, nota(arps[k % 4][0] - 24), nota(arps[k % 4][0] - 24), 4 * beat, 0.3, 1.2)
+            b += 8 * beat / 2 * 2; k += 1
+    elif estilo == "epica":
+        # Pads amplios a 70 bpm (i–VI–III–VII) que crecen hacia el final, con golpes graves.
+        beat = 60 / 70
+        acordes = [[45, 52, 57, 60, 64], [41, 48, 53, 57, 60], [48, 55, 60, 64, 67], [43, 50, 55, 59, 62]]
+        b, k = 0.0, 0
+        while b < total_s:
+            crece = 0.5 + 0.5 * min(1, b / max(1, total_s - 4))
             for n_ in acordes[k % 4]:
-                tono(mus, tb, nota(n_), nota(n_), beat * 0.95, 0.10, 0.35)
-                tono(mus, tb, nota(n_ + 12), nota(n_ + 12), beat * 0.5, 0.03, 0.12)
-            tono(mus, tb, nota(bajos[k % 4]), nota(bajos[k % 4]), beat * 0.9, 0.35, 0.3)
-            if j in (0, 2): tono(mus, tb, 120, 48, 0.3, 0.9, 0.12)
-            if j in (1, 3): ruido(mus, tb, 0.15, 0.22, 2)
-            ruido(mus, tb + beat / 2, 0.04, 0.06)
-            ruido(mus, tb, 0.04, 0.06)
-        b += 4 * beat; k += 1
+                drone(mus, b, min(b + 4 * beat + 0.3, total_s), nota(n_), 0.035 * crece)
+            for j in (0, 2):
+                tono(mus, b + j * beat, 90, 35, 0.6, 1.1 * crece, 0.18)
+            b += 4 * beat; k += 1
+    else:
+      # Música: pop ligero a 100 bpm, I–V–vi–IV en Do, piano eléctrico + bajo + batería suave.
+      beat = 60 / 100
+      acordes = [[60, 64, 67, 71], [55, 59, 62, 67], [57, 60, 64, 69], [53, 57, 60, 65]]
+      bajos = [36, 43, 45, 41]
+      b, k = 0.0, 0
+      while b < total_s:
+          for j in range(4):
+              tb = b + j * beat
+              for n_ in acordes[k % 4]:
+                  tono(mus, tb, nota(n_), nota(n_), beat * 0.95, 0.10, 0.35)
+                  tono(mus, tb, nota(n_ + 12), nota(n_ + 12), beat * 0.5, 0.03, 0.12)
+              tono(mus, tb, nota(bajos[k % 4]), nota(bajos[k % 4]), beat * 0.9, 0.35, 0.3)
+              if j in (0, 2): tono(mus, tb, 120, 48, 0.3, 0.9, 0.12)
+              if j in (1, 3): ruido(mus, tb, 0.15, 0.22, 2)
+              ruido(mus, tb + beat / 2, 0.04, 0.06)
+              ruido(mus, tb, 0.04, 0.06)
+          b += 4 * beat; k += 1
     # Ducking bajo la voz.
     vz = np.interp(np.arange(N) / SR, np.arange(len(voz_x)) / 16000, np.abs(voz_x), right=0)
     vz = np.convolve(vz, np.ones(4000) / 4000, "same")
@@ -196,7 +238,13 @@ def sintetizar(total_s, escenas, voz_x):
     # Efectos sincronizados con la línea de tiempo.
     for i, e in enumerate(escenas):
         t0 = e["from"] / FPS
-        if i: ruido(sfx, t0 - 0.22, 0.4, 0.35, 10, "swell")          # whoosh de cambio de paso
+        if estilo == "terror" and i:
+            tono(sfx, t0, 120, 30, 1.2, 1.0, 0.35); ruido(sfx, t0, 0.6, 0.35, 30)   # golpe grave
+        elif estilo == "datos" and i:
+            ruido(sfx, t0 - 0.2, 0.35, 0.35, 8, "swell"); tono(sfx, t0, 1500, 2400, 0.1, 0.25, 0.03)
+        elif estilo == "epica" and i:
+            ruido(sfx, t0 - 0.8, 0.9, 0.3, 20, "swell"); tono(sfx, t0, 80, 32, 0.9, 1.0, 0.25)
+        elif i: ruido(sfx, t0 - 0.22, 0.4, 0.35, 10, "swell")          # whoosh de cambio de paso
         if e.get("titulo", {}).get("num") is not None:
             tono(sfx, t0 + 2 / FPS, 700, 1300, 0.12, 0.35, 0.04)      # pop de la insignia
         for nombre, fr in e["marcas"].items():
@@ -229,7 +277,7 @@ def sintetizar(total_s, escenas, voz_x):
             elif a == "titulo":
                 ruido(sfx, ts - 0.1, 0.2, 0.2, 10, "swell")
 
-    mix = mus * 0.16 + sfx * 0.42
+    mix = mus * (0.22 if estilo != "pop" else 0.16) + sfx * 0.42
     mix /= max(1, np.max(np.abs(mix)) / 0.9)
     return mix[: int(total_s * SR)]
 
@@ -303,12 +351,13 @@ def main():
 
     # 4) Boca + música/efectos.
     boca, voz_x = envolvente(os.path.join(pub, "voz.mp3"), total)
-    sf.write(os.path.join(pub, "musica.wav"), sintetizar(total / FPS, salida, voz_x), SR)
+    sf.write(os.path.join(pub, "musica.wav"), sintetizar(total / FPS, salida, voz_x, g.get("musica", "pop")), SR)
 
     # 5) Datos para Remotion + registro automático.
     datos_dir = os.path.join(RAIZ, "src", "Replica", "datos")
     os.makedirs(datos_dir, exist_ok=True)
-    json.dump({"slug": slug, "total": total, "escenas": salida, "boca": boca, "poses": poses},
+    json.dump({"slug": slug, "total": total, "escenas": salida, "boca": boca, "poses": poses,
+               "plantilla": g.get("plantilla", "replica"), "tema": g.get("tema", ""), "serie": g.get("serie", "")},
               open(os.path.join(datos_dir, f"{slug}.json"), "w"), ensure_ascii=False)
     slugs = sorted(os.path.basename(p)[:-5] for p in glob.glob(os.path.join(datos_dir, "*.json")))
     with open(os.path.join(datos_dir, "index.ts"), "w") as fh:

@@ -1,0 +1,292 @@
+{
+  "slug": "fin-inflacion",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Tu dinero guardado bajo el colchón pierde *valor* cada día. Se llama *inflación.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Bajo el colchón",
+        "saldo": "1.000 $",
+        "izq": {
+          "pie": "hoy",
+          "valor": "1.000 $"
+        },
+        "der": {
+          "pie": "en 14 años",
+          "valor": "500 $"
+        },
+        "chip": "contenido *educativo*"
+      },
+      "marcas": {
+        "izq": "dinero",
+        "der": "colchón",
+        "chip": "día"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "valor",
+          "texto": "¿SEGURO?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "inflación",
+          "texto": "INFLACIÓN",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 110
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Los precios suben",
+            "s": "5 % al año"
+          },
+          {
+            "t": "Regla del 72",
+            "s": "72 ÷ inflación"
+          },
+          {
+            "t": "La mitad",
+            "s": "en unos 14 años"
+          },
+          {
+            "t": "Haz que crezca",
+            "s": "no solo guardar"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · los precios",
+      "texto": "Uno, con una inflación del cinco por ciento, los precios suben cada *año.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "LOS PRECIOS *SUBEN*",
+        "num": 1,
+        "sobre": "cada año"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Precios subiendo…",
+        "filas": [
+          {
+            "t": "Comida",
+            "icono": "C"
+          },
+          {
+            "t": "Renta",
+            "icono": "R"
+          },
+          {
+            "t": "Transporte",
+            "icono": "T"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "inflación",
+        "f1": "precios",
+        "f2": "suben"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · la regla",
+      "texto": "Dos, la regla del setenta y dos: divide setenta y dos entre la *inflación.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "LA REGLA *DEL 72*",
+        "num": 2,
+        "sobre": "haz la cuenta"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Calculadora…",
+        "texto": "72 ÷ 5 = 14,4 años",
+        "contador": {
+          "desde": 0,
+          "hasta": 14,
+          "etiqueta": "AÑOS"
+        }
+      },
+      "marcas": {
+        "escribe": "regla",
+        "reloj": "divide"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · la mitad",
+      "texto": "Tres, en unos catorce años, tu dinero compraría la *mitad.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "COMPRA LA *MITAD*",
+        "num": 3,
+        "sobre": "lo que compras"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 500,
+        "cuenta": "Lo que compran tus 1.000 $",
+        "sufijo": "$",
+        "meta": "la mitad",
+        "desde": "hoy",
+        "hasta": "14 años"
+      },
+      "marcas": {
+        "inicio": "catorce",
+        "fin": "mitad"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "mitad+6",
+          "texto": "−50 %",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · que crezca",
+      "texto": "Cuatro, ahorrar no basta: tu dinero también tiene que *crecer.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "QUE *CREZCA*",
+        "num": 4,
+        "sobre": "tu dinero"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Dónde guardarlo",
+        "etiqueta": "CRECE",
+        "filas": [
+          {
+            "icono": "C",
+            "color": "#64748b",
+            "t": "Colchón",
+            "s": "no crece",
+            "v": "0 %"
+          },
+          {
+            "icono": "A",
+            "color": "#16a34a",
+            "t": "Ahorro con interés",
+            "s": "aprende cuál",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "I",
+            "color": "#2f6fe4",
+            "t": "Inversión",
+            "s": "aprende cómo",
+            "v": "",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "ahorrar",
+        "f1": "basta",
+        "f2": "dinero",
+        "resaltar": "crecer"
+      },
+      "eventos": []
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *dinero que crece.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *QUE CREZCA*",
+        "items": [
+          {
+            "t": "Los precios suben",
+            "s": "5 % al año"
+          },
+          {
+            "t": "Regla del 72",
+            "s": "72 ÷ inflación"
+          },
+          {
+            "t": "La mitad",
+            "s": "en unos 14 años"
+          },
+          {
+            "t": "Haz que crezca",
+            "s": "no solo guardar"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "crece"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "finanzas · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más finanzas personales.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Finanzas personales · sígueme →",
+        "miniaturas": [
+          "GASTOS HORMIGA",
+          "REGLA DE 72 H",
+          "PÁGATE PRIMERO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

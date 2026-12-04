@@ -1,0 +1,58 @@
+{
+  "slug": "dato-03-una-cucharadita-que-pesa-com",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #3",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Una cucharadita de esto pesaría unos mil millones de toneladas.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Una cucharadita que pesa como una montaña"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Es material de una estrella de neutrones, lo que queda cuando una estrella gigante explota.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "ESTRELLA DE NEUTRONES"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Tiene más masa que el Sol comprimida en una esfera del tamaño de una ciudad, unos 20 kilómetros.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "20 KM"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Si la dejaras caer, atravesaría la Tierra como si fuera mantequilla.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "ATRAVIESA LA TIERRA"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Guárdalo para cuando alguien te diga que algo es pesado.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

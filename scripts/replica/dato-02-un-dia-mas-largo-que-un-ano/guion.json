@@ -1,0 +1,58 @@
+{
+  "slug": "dato-02-un-dia-mas-largo-que-un-ano",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #2",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "En este planeta un día dura más que un año.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Un día más largo que un año"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Es Venus. Tarda unos 243 días terrestres en girar sobre sí mismo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "243 DÍAS"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Pero solo 225 días en dar la vuelta al Sol. Su día es más largo que su año.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "225 DÍAS"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Además gira al revés: allí el Sol sale por el oeste.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "AL REVÉS"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Te imaginas cumplir años antes de que termine el día?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "slug": "ia-foto-falsa",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Esta foto es *falsa.* Te enseño a detectarlo en diez *segundos.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Foto viral",
+        "saldo": "1,2 M vistas",
+        "izq": {
+          "pie": "parece",
+          "valor": "real"
+        },
+        "der": {
+          "pie": "en realidad",
+          "valor": "IA"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "foto",
+        "der": "falsa",
+        "chip": "enseño"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "detectarlo",
+          "texto": "¿10 S?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "segundos",
+          "texto": "FALSA",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Las manos",
+            "s": "dedos raros"
+          },
+          {
+            "t": "Los letreros",
+            "s": "texto deformado"
+          },
+          {
+            "t": "El fondo",
+            "s": "cosas que se derriten"
+          },
+          {
+            "t": "Google Lens",
+            "s": "dónde apareció primero"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · las manos",
+      "texto": "Uno, mira las manos: dedos de más o *raros.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "MIRA LAS *MANOS*",
+        "num": 1,
+        "sobre": "señal 1"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Análisis de la foto",
+        "etiqueta": "RARO",
+        "filas": [
+          {
+            "icono": "M",
+            "color": "#e0322c",
+            "t": "Manos",
+            "s": "6 dedos",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "C",
+            "color": "#16a34a",
+            "t": "Cara",
+            "s": "",
+            "v": "ok"
+          },
+          {
+            "icono": "F",
+            "color": "#64748b",
+            "t": "Fondo",
+            "s": "",
+            "v": "?"
+          },
+          {
+            "icono": "T",
+            "color": "#64748b",
+            "t": "Texto",
+            "s": "",
+            "v": "?"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "uno",
+        "f1": "mira",
+        "f2": "manos",
+        "f3": "dedos",
+        "resaltar": "raros"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · los letreros",
+      "texto": "Dos, los letreros: el texto sale *deformado.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "LOS *LETREROS*",
+        "num": 2,
+        "sobre": "señal 2"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Leyendo letreros…",
+        "filas": [
+          {
+            "t": "Letras",
+            "icono": "L"
+          },
+          {
+            "t": "Palabras",
+            "icono": "P"
+          },
+          {
+            "t": "Sentido",
+            "icono": "S"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "letreros",
+        "f1": "texto",
+        "f2": "deformado"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "deformado+6",
+          "texto": "SEÑAL 2",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el fondo",
+      "texto": "Tres, el fondo: objetos que se *derriten.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "EL *FONDO*",
+        "num": 3,
+        "sobre": "señal 3"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Busca en el fondo…",
+        "texto": "Farolas torcidas, caras borrosas",
+        "contador": {
+          "desde": 0,
+          "hasta": 3,
+          "etiqueta": "SEÑALES"
+        }
+      },
+      "marcas": {
+        "escribe": "fondo",
+        "reloj": "objetos"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · el truco final",
+      "texto": "Cuatro, el truco final: búscala en Google Lens y mira dónde apareció *primero.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "BÚSCALA EN *LENS*",
+        "num": 4,
+        "sobre": "el truco final"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Google Lens",
+        "principal": "Foto viral",
+        "saldo": "1 imagen",
+        "boton": "◎ Buscar",
+        "modal": "Resultados",
+        "campo": "Primera aparición",
+        "placeholder": "…",
+        "texto": "Galería de imágenes con IA",
+        "crear": "Ver",
+        "inicial": "falsa"
+      },
+      "marcas": {
+        "clic": "búscala",
+        "escribe": "mira",
+        "crear": "primero"
+      },
+      "eventos": []
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cero engaños.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *0 ENGAÑOS*",
+        "items": [
+          {
+            "t": "Las manos",
+            "s": "dedos raros"
+          },
+          {
+            "t": "Los letreros",
+            "s": "texto deformado"
+          },
+          {
+            "t": "El fondo",
+            "s": "cosas que se derriten"
+          },
+          {
+            "t": "Google Lens",
+            "s": "dónde apareció primero"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "engaños"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "LA FÓRMULA",
+          "FOTO A TEXTO",
+          "FOTO FALSA"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

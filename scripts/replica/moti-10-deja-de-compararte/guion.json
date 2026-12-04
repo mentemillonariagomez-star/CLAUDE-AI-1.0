@@ -1,0 +1,58 @@
+{
+  "slug": "moti-10-deja-de-compararte",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #10",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Comparas tu detrás de cámaras con los mejores momentos de los demás.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Deja de compararte"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Ves sus viajes, sus carros, sus logros. No ves sus deudas, sus miedos ni sus fracasos.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "NO VES SUS FRACASOS"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Cada persona va en su propio camino y a su propio ritmo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "TU RITMO"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "La única comparación justa es contigo mismo de hace un año.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "TÚ HACE UN AÑO"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Eres mejor que hace un año? Si sí, vas bien.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

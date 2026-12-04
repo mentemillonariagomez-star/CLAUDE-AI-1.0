@@ -1,0 +1,58 @@
+{
+  "slug": "dato-07-el-animal-que-sobrevive-al-e",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #7",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Este animal sobrevivió al vacío del espacio sin traje.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El animal que sobrevive al espacio"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Es el tardígrado u oso de agua, mide menos de un milímetro.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MENOS DE 1 MM"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "En 2007 los enviaron al espacio en una misión y muchos sobrevivieron al vacío y a la radiación.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "2007"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Pueden secarse por completo, quedarse apagados y revivir al tocar el agua.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "REVIVEN"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Si hay un fin del mundo, ellos seguirán aquí.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

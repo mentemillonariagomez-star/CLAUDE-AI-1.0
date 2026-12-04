@@ -1,0 +1,297 @@
+{
+  "slug": "ia-prompt",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Si le preguntas así a la IA, estás desperdiciando casi todo su *poder.* Usa esta *fórmula.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu pregunta",
+        "saldo": "respuesta genérica",
+        "izq": {
+          "pie": "sin fórmula",
+          "valor": "genérica"
+        },
+        "der": {
+          "pie": "con fórmula",
+          "valor": "útil"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "preguntas",
+        "der": "ia",
+        "chip": "desperdiciando"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "fórmula",
+          "texto": "¿CUÁL?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "poder",
+          "texto": "¿CÓMO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Rol",
+            "s": "actúa como experto"
+          },
+          {
+            "t": "Contexto",
+            "s": "quién eres, qué tienes"
+          },
+          {
+            "t": "Objetivo",
+            "s": "qué quieres lograr"
+          },
+          {
+            "t": "Formato",
+            "s": "tabla, lista o pasos"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el rol",
+      "texto": "Uno, dale un *rol:* actúa como consultor de negocios.",
+      "pose": "explica",
+      "titulo": {
+        "texto": "DALE UN *ROL*",
+        "num": 1,
+        "sobre": "empieza así"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Actúa como consultor de negocios.",
+        "contador": {
+          "desde": 0,
+          "hasta": 1,
+          "etiqueta": "DE 4 PARTES"
+        }
+      },
+      "marcas": {
+        "escribe": "dale",
+        "reloj": "actúa"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · el contexto",
+      "texto": "Dos, el *contexto:* vivo en Honduras y tengo quinientos dólares.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EL *CONTEXTO*",
+        "num": 2,
+        "sobre": "tu situación"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Tu contexto",
+        "etiqueta": "CLAVE",
+        "filas": [
+          {
+            "icono": "D",
+            "color": "#2f6fe4",
+            "t": "Dónde vives",
+            "s": "",
+            "v": "Honduras",
+            "fuga": true
+          },
+          {
+            "icono": "P",
+            "color": "#16a34a",
+            "t": "Presupuesto",
+            "s": "",
+            "v": "500 $",
+            "fuga": true
+          },
+          {
+            "icono": "T",
+            "color": "#7c3aed",
+            "t": "Tiempo",
+            "s": "",
+            "v": "3 meses",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "dos",
+        "f1": "contexto",
+        "f2": "vivo",
+        "resaltar": "quinientos"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el objetivo",
+      "texto": "Tres, el *objetivo:* quiero ingresos en tres meses.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "EL *OBJETIVO*",
+        "num": 3,
+        "sobre": "qué quieres"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Entendiendo tu pedido…",
+        "filas": [
+          {
+            "t": "Rol",
+            "icono": "R"
+          },
+          {
+            "t": "Contexto",
+            "icono": "C"
+          },
+          {
+            "t": "Objetivo",
+            "icono": "O"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "objetivo",
+        "f1": "quiero",
+        "f2": "meses"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · el formato",
+      "texto": "Cuatro, el *formato:* dame cinco ideas en una tabla. Funciona en cualquier IA.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EL *FORMATO*",
+        "num": 4,
+        "sobre": "cómo lo quieres"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 4,
+        "cuenta": "Partes de tu pedido",
+        "sufijo": "/4",
+        "meta": "respuesta útil",
+        "desde": "genérica",
+        "hasta": "útil"
+      },
+      "marcas": {
+        "inicio": "formato",
+        "fin": "ia"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "ia"
+        },
+        {
+          "accion": "sello",
+          "en": "ia+6",
+          "texto": "ÚTIL",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *una fórmula.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *1 FÓRMULA*",
+        "items": [
+          {
+            "t": "Rol",
+            "s": "actúa como experto"
+          },
+          {
+            "t": "Contexto",
+            "s": "quién eres, qué tienes"
+          },
+          {
+            "t": "Objetivo",
+            "s": "qué quieres lograr"
+          },
+          {
+            "t": "Formato",
+            "s": "tabla, lista o pasos"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "fórmula"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "LA FÓRMULA",
+          "FOTO A TEXTO",
+          "FOTO FALSA"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

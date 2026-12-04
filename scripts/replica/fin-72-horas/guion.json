@@ -1,0 +1,292 @@
+{
+  "slug": "fin-72-horas",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Esta regla me ha ahorrado cientos de dólares en *compras.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Carrito",
+        "saldo": "89 $",
+        "izq": {
+          "pie": "antes",
+          "valor": "impulso"
+        },
+        "der": {
+          "pie": "ahora",
+          "valor": "ahorro"
+        },
+        "chip": "contenido *educativo*"
+      },
+      "marcas": {
+        "izq": "regla",
+        "der": "ahorrado",
+        "chip": "cientos"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "dólares",
+          "texto": "¿CIENTOS?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "compras",
+          "texto": "72 H",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Algo que no necesitas",
+            "s": "para"
+          },
+          {
+            "t": "Espera 72 horas",
+            "s": "tres días"
+          },
+          {
+            "t": "No pagues aún",
+            "s": "déjalo en el carrito"
+          },
+          {
+            "t": "Impulso o necesidad",
+            "s": "decide"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el capricho",
+      "texto": "Uno, cuando quieras algo que no *necesitas,* para.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "¿LO *NECESITAS?*",
+        "num": 1,
+        "sobre": "antes de pagar"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Tu carrito",
+        "etiqueta": "CAPRICHO",
+        "filas": [
+          {
+            "icono": "Z",
+            "color": "#e0322c",
+            "t": "Zapatillas nuevas",
+            "s": "",
+            "v": "89 $",
+            "fuga": true
+          },
+          {
+            "icono": "A",
+            "color": "#e0322c",
+            "t": "Auriculares",
+            "s": "",
+            "v": "45 $",
+            "fuga": true
+          },
+          {
+            "icono": "P",
+            "color": "#16a34a",
+            "t": "Pasta de dientes",
+            "s": "necesario",
+            "v": "3 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "quieras",
+        "f1": "algo",
+        "f2": "no",
+        "resaltar": "necesitas"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · espera",
+      "texto": "Dos, espera setenta y dos *horas.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "ESPERA *72 HORAS*",
+        "num": 2,
+        "sobre": "tres días"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Esperando…",
+        "texto": "Vuelvo en 3 días",
+        "contador": {
+          "desde": 72,
+          "hasta": 0,
+          "etiqueta": "HORAS"
+        }
+      },
+      "marcas": {
+        "escribe": "espera",
+        "reloj": "setenta"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · no pagues",
+      "texto": "Tres, déjalo en el carrito, pero no pagues *todavía.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "NO PAGUES *AÚN*",
+        "num": 3,
+        "sobre": "todavía"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Esperando…",
+        "filas": [
+          {
+            "t": "Día 1",
+            "icono": "1"
+          },
+          {
+            "t": "Día 2",
+            "icono": "2"
+          },
+          {
+            "t": "Día 3",
+            "icono": "3"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "déjalo",
+        "f1": "carrito",
+        "f2": "pagues"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · decide",
+      "texto": "Cuatro, a los tres días muchas veces ya no lo quieres. Era *impulso,* no necesidad.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "ERA *IMPULSO*",
+        "num": 4,
+        "sobre": "a los tres días"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 134,
+        "cuenta": "Ahorrado este mes",
+        "sufijo": "$",
+        "meta": "sin arrepentirte",
+        "desde": "día 1",
+        "hasta": "día 3"
+      },
+      "marcas": {
+        "inicio": "días",
+        "fin": "necesidad"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "necesidad+6",
+          "texto": "IMPULSO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cero impulsos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *0 IMPULSOS*",
+        "items": [
+          {
+            "t": "Algo que no necesitas",
+            "s": "para"
+          },
+          {
+            "t": "Espera 72 horas",
+            "s": "tres días"
+          },
+          {
+            "t": "No pagues aún",
+            "s": "déjalo en el carrito"
+          },
+          {
+            "t": "Impulso o necesidad",
+            "s": "decide"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "impulsos"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "finanzas · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más finanzas personales.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Finanzas personales · sígueme →",
+        "miniaturas": [
+          "GASTOS HORMIGA",
+          "REGLA DE 72 H",
+          "PÁGATE PRIMERO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

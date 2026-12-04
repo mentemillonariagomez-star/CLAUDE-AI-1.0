@@ -1,0 +1,58 @@
+{
+  "slug": "moti-04-empezo-con-mas-de-60-anos",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #4",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Este hombre construyó un imperio después de los 60 años.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Empezó con más de 60 años"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Harland Sanders tuvo docenas de trabajos y fracasos antes de triunfar.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "DOCENAS DE FRACASOS"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Con más de 60 años y su receta de pollo, recorrió restaurantes ofreciendo su franquicia. Le dijeron que no una y otra vez.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "+60 AÑOS"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Esa receta se convirtió en KFC, presente en todo el mundo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "KFC"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Todavía crees que es tarde para ti?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

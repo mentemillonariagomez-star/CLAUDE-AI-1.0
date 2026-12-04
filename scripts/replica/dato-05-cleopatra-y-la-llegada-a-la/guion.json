@@ -1,0 +1,58 @@
+{
+  "slug": "dato-05-cleopatra-y-la-llegada-a-la",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #5",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Cleopatra vivió más cerca de la llegada a la Luna que de la construcción de las pirámides.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Cleopatra y la llegada a la Luna"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "La Gran Pirámide de Guiza se construyó hacia el año 2560 antes de Cristo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "2560 A. C."
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Cleopatra murió en el año 30 antes de Cristo: unos 2500 años después de la pirámide.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "30 A. C."
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "La llegada a la Luna fue en 1969: menos de 2000 años después de Cleopatra.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "1969"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Para ella, las pirámides ya eran antiguas. ¿Lo sabías?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

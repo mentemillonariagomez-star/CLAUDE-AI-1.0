@@ -1,0 +1,302 @@
+{
+  "slug": "fin-pago-minimo",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Pagar el mínimo de tu tarjeta es la trampa favorita del *banco.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu tarjeta",
+        "saldo": "mínimo 25 $",
+        "izq": {
+          "pie": "deuda",
+          "valor": "1.000 $"
+        },
+        "der": {
+          "pie": "pagando el mínimo",
+          "valor": "años"
+        },
+        "chip": "contenido *educativo*"
+      },
+      "marcas": {
+        "izq": "pagar",
+        "der": "mínimo",
+        "chip": "tarjeta"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "trampa",
+          "texto": "¿SOLO 25 $?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "banco",
+          "texto": "TRAMPA",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Casi solo intereses",
+            "s": "la deuda casi no baja"
+          },
+          {
+            "t": "Baja muy lento",
+            "s": "años pagando"
+          },
+          {
+            "t": "Tu estado de cuenta",
+            "s": "cuánto tardarías"
+          },
+          {
+            "t": "Paga el total",
+            "s": "si puedes"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · los intereses",
+      "texto": "Uno, el mínimo cubre casi solo los *intereses.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "CASI SOLO *INTERESES*",
+        "num": 1,
+        "sobre": "tu pago mínimo"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Tu pago mínimo",
+        "etiqueta": "INTERÉS",
+        "filas": [
+          {
+            "icono": "I",
+            "color": "#e0322c",
+            "t": "Intereses",
+            "s": "",
+            "v": "22 $",
+            "fuga": true
+          },
+          {
+            "icono": "D",
+            "color": "#16a34a",
+            "t": "Deuda real",
+            "s": "",
+            "v": "3 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "mínimo",
+        "f1": "cubre",
+        "resaltar": "intereses"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · lento",
+      "texto": "Dos, la deuda baja tan lento que una compra pequeña puede tardar *años.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "BAJA MUY *LENTO*",
+        "num": 2,
+        "sobre": "tu deuda"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Pagando tu deuda…",
+        "filas": [
+          {
+            "t": "Año 1",
+            "icono": "1",
+            "dur": 60
+          },
+          {
+            "t": "Año 3",
+            "icono": "3",
+            "dur": 70
+          },
+          {
+            "t": "Año 5",
+            "icono": "5",
+            "dur": 80
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "deuda",
+        "f1": "baja",
+        "f2": "años"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el estado",
+      "texto": "Tres, mira en tu estado de cuenta cuánto tardarías pagando el *mínimo.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "MIRA TU *ESTADO*",
+        "num": 3,
+        "sobre": "míralo"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Estado de cuenta",
+        "etiqueta": "OJO",
+        "filas": [
+          {
+            "icono": "S",
+            "color": "#64748b",
+            "t": "Saldo",
+            "s": "",
+            "v": "1.000 $"
+          },
+          {
+            "icono": "M",
+            "color": "#64748b",
+            "t": "Pago mínimo",
+            "s": "",
+            "v": "25 $"
+          },
+          {
+            "icono": "T",
+            "color": "#e0322c",
+            "t": "Tiempo pagando el mínimo",
+            "s": "",
+            "v": "años",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "mira",
+        "f1": "estado",
+        "f2": "cuenta",
+        "resaltar": "mínimo"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · paga más",
+      "texto": "Cuatro, paga el total si puedes. Y si no, todo lo que *puedas* por encima del mínimo.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "PAGA EL *TOTAL*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Tu tarjeta · Pagar",
+        "principal": "Saldo",
+        "saldo": "1.000 $",
+        "boton": "Pagar",
+        "modal": "Cantidad a pagar",
+        "campo": "Cantidad",
+        "placeholder": "Mínimo 25 $",
+        "texto": "Pagar total: 1.000 $",
+        "crear": "Pagar",
+        "inicial": "0 $ deuda"
+      },
+      "marcas": {
+        "clic": "paga",
+        "escribe": "total",
+        "crear": "puedas"
+      },
+      "eventos": []
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *el total.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *PAGA EL TOTAL*",
+        "items": [
+          {
+            "t": "Casi solo intereses",
+            "s": "la deuda casi no baja"
+          },
+          {
+            "t": "Baja muy lento",
+            "s": "años pagando"
+          },
+          {
+            "t": "Tu estado de cuenta",
+            "s": "cuánto tardarías"
+          },
+          {
+            "t": "Paga el total",
+            "s": "si puedes"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "total"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "finanzas · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más finanzas personales.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Finanzas personales · sígueme →",
+        "miniaturas": [
+          "GASTOS HORMIGA",
+          "REGLA DE 72 H",
+          "PÁGATE PRIMERO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

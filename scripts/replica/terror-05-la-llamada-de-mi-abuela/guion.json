@@ -1,0 +1,58 @@
+{
+  "slug": "terror-05-la-llamada-de-mi-abuela",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Mi abuela murió hace un año. Anoche me llamó.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "La llamada de mi abuela"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Su número seguía guardado. Contesté temblando y escuché su voz: Mijo, no vayas a trabajar mañana.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "NO VAYAS"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "No le hice caso. En el camino, el tráfico se detuvo: el puente que cruzo cada día se había caído.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "EL PUENTE"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Esa noche revisé el registro de llamadas. La llamada no existía. Pero en el buzón había un mensaje nuevo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "1 MENSAJE NUEVO"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Dura 4 segundos y no me atrevo a escucharlo.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

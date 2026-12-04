@@ -1,0 +1,58 @@
+{
+  "slug": "terror-09-el-dibujo-de-mi-hija",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Mi hija de 5 años dibuja a nuestra familia: mamá, papá, ella... y una mujer alta.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El dibujo de mi hija"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Le pregunté quién era. Es la señora que me cuida cuando ustedes duermen.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "LA SEÑORA"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Pusimos una cámara en su cuarto. Las grabaciones de cada noche se cortaban a las 2:00 en punto.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "2:00"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "La última grabación no se cortó. Mi hija se sentó en la cama y dijo hacia la esquina: Sí, ya saben que estás aquí.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "YA SABEN"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Hoy hizo un nuevo dibujo. Yo ya no estoy en él.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "moti-03-disciplina-no-motivacion",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #3",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "La motivación es una mentira que te hace esperar.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Disciplina, no motivación"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "La motivación llega y se va. Si dependes de ella, solo avanzas los días buenos.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "VA Y VIENE"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "La disciplina es hacerlo aunque no tengas ganas. Ahí es donde se separan los que logran algo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "DISCIPLINA"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Nadie que admiras se levantaba motivado todos los días. Se levantaban igual.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "IGUAL"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Mañana no vas a tener ganas. Hazlo igual.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "dato-06-los-tiburones-son-mas-viejos",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #6",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Los tiburones existen desde antes que los árboles.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Los tiburones son más viejos que los árboles"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Los primeros tiburones aparecieron hace unos 450 millones de años.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "450 MILLONES"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Los primeros árboles, hace unos 390 millones de años. Unos 60 millones de años después.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "390 MILLONES"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Han sobrevivido a cinco extinciones masivas, incluida la de los dinosaurios.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "5 EXTINCIONES"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Cuál es el animal más antiguo que conoces?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

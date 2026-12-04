@@ -1,0 +1,58 @@
+{
+  "slug": "terror-03-el-ascensor-que-se-detuvo-en",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Mi edificio no tiene piso 13. Ayer el ascensor se detuvo ahí.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El ascensor que se detuvo en el piso 13"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Las puertas se abrieron a un pasillo idéntico al mío, pero con todas las luces apagadas.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "PISO 13"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Al fondo, alguien con mi misma ropa abría la puerta de mi departamento.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MI MISMA ROPA"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Volteó, me vio y sonrió. Las puertas se cerraron. Cuando llegué a casa, la cena ya estaba servida... para uno.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "CENA PARA UNO"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Desde ayer mi familia dice que actúo raro.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

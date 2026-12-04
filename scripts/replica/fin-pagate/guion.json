@@ -1,0 +1,299 @@
+{
+  "slug": "fin-pagate",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Los que ahorran no guardan lo que *sobra.* Hacen *esto.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Día de pago",
+        "saldo": "1.000 $",
+        "izq": {
+          "pie": "lo que sobra",
+          "valor": "0 $"
+        },
+        "der": {
+          "pie": "primero tú",
+          "valor": "100 $"
+        },
+        "chip": "contenido *educativo*"
+      },
+      "marcas": {
+        "izq": "ahorran",
+        "der": "guardan",
+        "chip": "sobra"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "sobra",
+          "texto": "¿Y SI NO SOBRA?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "esto",
+          "texto": "PÁGATE PRIMERO",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Primero tú",
+            "s": "el día de pago"
+          },
+          {
+            "t": "Luego las cuentas",
+            "s": "con lo que queda"
+          },
+          {
+            "t": "Automatízalo",
+            "s": "transferencia programada"
+          },
+          {
+            "t": "Empieza con 10 %",
+            "s": "y sube poco a poco"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · primero tú",
+      "texto": "Uno, el día que te pagan, lo primero es apartar tu *ahorro.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "PRIMERO *TÚ*",
+        "num": 1,
+        "sobre": "el día de pago"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Llega tu sueldo…",
+        "filas": [
+          {
+            "t": "Sueldo",
+            "icono": "S"
+          },
+          {
+            "t": "Tu ahorro",
+            "icono": "T"
+          },
+          {
+            "t": "Lo demás",
+            "icono": "L"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pagan",
+        "f1": "primero",
+        "f2": "ahorro"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · las cuentas",
+      "texto": "Dos, luego pagas las cuentas con lo que *queda.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "LUEGO LAS *CUENTAS*",
+        "num": 2,
+        "sobre": "después"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Este mes",
+        "etiqueta": "DESPUÉS",
+        "filas": [
+          {
+            "icono": "A",
+            "color": "#16a34a",
+            "t": "Ahorro",
+            "s": "primero",
+            "v": "100 $"
+          },
+          {
+            "icono": "R",
+            "color": "#64748b",
+            "t": "Renta",
+            "s": "",
+            "v": "400 $",
+            "fuga": true
+          },
+          {
+            "icono": "C",
+            "color": "#64748b",
+            "t": "Comida",
+            "s": "",
+            "v": "250 $",
+            "fuga": true
+          },
+          {
+            "icono": "O",
+            "color": "#64748b",
+            "t": "Ocio",
+            "s": "",
+            "v": "150 $",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "luego",
+        "f1": "pagas",
+        "f2": "cuentas",
+        "resaltar": "queda"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · automático",
+      "texto": "Tres, *automatízalo* con una transferencia el día de pago.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "*AUTOMATÍZALO*",
+        "num": 3,
+        "sobre": "el día de pago"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Tu banco · Transferencias",
+        "principal": "Cuenta principal",
+        "saldo": "1.000 $",
+        "boton": "+ Programar",
+        "modal": "Transferencia mensual",
+        "campo": "Cantidad",
+        "placeholder": "¿Cuánto?",
+        "texto": "10 % → Ahorro",
+        "crear": "Programar",
+        "inicial": "cada mes"
+      },
+      "marcas": {
+        "clic": "automatízalo",
+        "escribe": "transferencia",
+        "crear": "pago"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · el 10 %",
+      "texto": "Cuatro, empieza con el diez por ciento. Tu yo del futuro te lo va a *agradecer.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EMPIEZA CON *10 %*",
+        "num": 4,
+        "sobre": "para empezar"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 10,
+        "cuenta": "De tu sueldo",
+        "sufijo": "%",
+        "meta": "hábito creado",
+        "desde": "mes 1",
+        "hasta": "mes 12"
+      },
+      "marcas": {
+        "inicio": "empieza",
+        "fin": "agradecer"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "agradecer"
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *el diez por ciento.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *10 %*",
+        "items": [
+          {
+            "t": "Primero tú",
+            "s": "el día de pago"
+          },
+          {
+            "t": "Luego las cuentas",
+            "s": "con lo que queda"
+          },
+          {
+            "t": "Automatízalo",
+            "s": "transferencia programada"
+          },
+          {
+            "t": "Empieza con 10 %",
+            "s": "y sube poco a poco"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "ciento"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "finanzas · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más finanzas personales.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Finanzas personales · sígueme →",
+        "miniaturas": [
+          "GASTOS HORMIGA",
+          "REGLA DE 72 H",
+          "PÁGATE PRIMERO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

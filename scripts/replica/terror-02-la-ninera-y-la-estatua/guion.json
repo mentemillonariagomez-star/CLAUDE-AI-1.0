@@ -1,0 +1,58 @@
+{
+  "slug": "terror-02-la-ninera-y-la-estatua",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "La niñera llamó a los padres: la estatua del payaso me da miedo, ¿la puedo tapar?",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "La niñera y la estatua"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Los niños ya dormían. En la sala había un payaso de tamaño real que la miraba desde la esquina.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "EL PAYASO"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "El padre guardó silencio. Luego dijo en voz baja: Toma a los niños y sal de la casa ahora mismo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "SAL DE LA CASA"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Nosotros no tenemos ninguna estatua de payaso.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "NO HAY ESTATUA"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Saldrías corriendo o mirarías atrás?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

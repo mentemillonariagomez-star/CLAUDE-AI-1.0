@@ -1,0 +1,58 @@
+{
+  "slug": "dato-01-el-animal-con-tres-corazones",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #1",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Este animal tiene tres corazones y sangre azul.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El animal con tres corazones"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Es el pulpo. Dos corazones bombean sangre a las branquias y el tercero al resto del cuerpo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "3 CORAZONES"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Su sangre es azul porque usa cobre para transportar el oxígeno, no hierro como nosotros.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "SANGRE AZUL"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Y lo más loco: cuando nada, el corazón principal deja de latir. Por eso prefiere arrastrarse.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "DEJA DE LATIR"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Qué animal quieres que explique mañana?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

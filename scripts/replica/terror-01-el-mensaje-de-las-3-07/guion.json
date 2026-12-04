@@ -1,0 +1,58 @@
+{
+  "slug": "terror-01-el-mensaje-de-las-3-07",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Todas las noches a las 3:07 recibo un mensaje de mi propio número.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El mensaje de las 3:07"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Al principio pensé que era un error de la compañía. El mensaje decía solo: No abras la puerta.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "NO ABRAS LA PUERTA"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "La quinta noche, a las 3:06, alguien tocó tres veces. Mi celular vibró: No abras la puerta. Ya estoy adentro.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "3:06"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Revisé el mensaje enviado más reciente de mi teléfono. Lo había mandado yo... desde la habitación de al lado.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "DESDE AL LADO"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Esta noche el mensaje cambió. ¿Quieres saber qué decía?.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

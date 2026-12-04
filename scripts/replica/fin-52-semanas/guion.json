@@ -1,0 +1,297 @@
+{
+  "slug": "fin-52-semanas",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Este reto te hace ahorrar mil trescientos setenta y ocho dólares casi sin *sentirlo.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Reto",
+        "saldo": "1.378 $",
+        "izq": {
+          "pie": "semana 1",
+          "valor": "1 $"
+        },
+        "der": {
+          "pie": "semana 52",
+          "valor": "52 $"
+        },
+        "chip": "contenido *educativo*"
+      },
+      "marcas": {
+        "izq": "reto",
+        "der": "ahorrar",
+        "chip": "dólares"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "mil",
+          "texto": "¿1.378 $?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "sentirlo",
+          "texto": "RETO",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Semana 1",
+            "s": "1 dólar"
+          },
+          {
+            "t": "Uno más",
+            "s": "cada semana"
+          },
+          {
+            "t": "El total",
+            "s": "1.378 $"
+          },
+          {
+            "t": "Al revés",
+            "s": "empieza por 52"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · empieza",
+      "texto": "Uno, la semana uno ahorras un dólar, y la semana dos, *dos.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EMPIEZA CON *1 $*",
+        "num": 1,
+        "sobre": "empieza pequeño"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Tu reto",
+        "etiqueta": "AHORRADO",
+        "filas": [
+          {
+            "icono": "1",
+            "color": "#16a34a",
+            "t": "Semana 1",
+            "s": "",
+            "v": "1 $",
+            "fuga": true
+          },
+          {
+            "icono": "2",
+            "color": "#16a34a",
+            "t": "Semana 2",
+            "s": "",
+            "v": "2 $",
+            "fuga": true
+          },
+          {
+            "icono": "3",
+            "color": "#64748b",
+            "t": "Semana 3",
+            "s": "",
+            "v": "3 $"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "semana",
+        "f1": "ahorras",
+        "f2": "dólar",
+        "resaltar": "dos#2"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · sube",
+      "texto": "Dos, cada semana sumas uno más, hasta la semana *cincuenta y dos.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "UNO *MÁS*",
+        "num": 2,
+        "sobre": "cada semana"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Avanzando el reto…",
+        "filas": [
+          {
+            "t": "Semana 13",
+            "icono": "1"
+          },
+          {
+            "t": "Semana 26",
+            "icono": "2"
+          },
+          {
+            "t": "Semana 52",
+            "icono": "5"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "cada",
+        "f1": "sumas",
+        "f2": "cincuenta"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el total",
+      "texto": "Tres, al final del año tienes mil trescientos setenta y *ocho.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "EL *TOTAL*",
+        "num": 3,
+        "sobre": "al final del año"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 1378,
+        "cuenta": "Ahorrado en el reto",
+        "sufijo": "$",
+        "meta": "reto cumplido",
+        "desde": "semana 1",
+        "hasta": "semana 52"
+      },
+      "marcas": {
+        "inicio": "final",
+        "fin": "ocho"
+      },
+      "eventos": [
+        {
+          "accion": "confeti",
+          "en": "ocho"
+        }
+      ]
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · el truco",
+      "texto": "Cuatro, el truco: hazlo al revés y empieza por cincuenta y dos, cuando tienes más *ganas.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "HAZLO AL *REVÉS*",
+        "num": 4,
+        "sobre": "el truco"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Tu reto…",
+        "texto": "Semana 1: 52 $",
+        "contador": {
+          "desde": 52,
+          "hasta": 1,
+          "etiqueta": "DÓLARES"
+        }
+      },
+      "marcas": {
+        "escribe": "truco",
+        "reloj": "empieza"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "ganas",
+          "texto": "AL REVÉS",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *un año.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *1 AÑO*",
+        "items": [
+          {
+            "t": "Semana 1",
+            "s": "1 dólar"
+          },
+          {
+            "t": "Uno más",
+            "s": "cada semana"
+          },
+          {
+            "t": "El total",
+            "s": "1.378 $"
+          },
+          {
+            "t": "Al revés",
+            "s": "empieza por 52"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "año"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "finanzas · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más finanzas personales.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Finanzas personales · sígueme →",
+        "miniaturas": [
+          "GASTOS HORMIGA",
+          "REGLA DE 72 H",
+          "PÁGATE PRIMERO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

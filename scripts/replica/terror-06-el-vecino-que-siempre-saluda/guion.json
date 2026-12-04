@@ -1,0 +1,58 @@
+{
+  "slug": "terror-06-el-vecino-que-siempre-saluda",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Mi vecino me saluda todas las mañanas desde su ventana.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El vecino que siempre saluda"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Siempre a las 7:00, siempre con la misma sonrisa. Nunca lo he visto salir de su casa.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "7:00"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Un día no estaba. Llamé a la policía para que revisaran si estaba bien.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "NO ESTABA"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "El policía salió pálido: Señor, ese hombre lleva muerto tres semanas. Al día siguiente, a las 7:00, alguien me saludó desde la ventana.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "3 SEMANAS"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Hoy no me atreví a devolverle el saludo.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

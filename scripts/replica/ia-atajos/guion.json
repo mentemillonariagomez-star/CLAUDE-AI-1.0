@@ -1,0 +1,293 @@
+{
+  "slug": "ia-atajos",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Estos atajos de *Windows* te van a ahorrar *horas.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Windows",
+        "saldo": "4 atajos",
+        "izq": {
+          "pie": "con ratón",
+          "valor": "lento"
+        },
+        "der": {
+          "pie": "con atajos",
+          "valor": "rápido"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "estos",
+        "der": "windows",
+        "chip": "ahorrar"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "atajos",
+          "texto": "¿CUÁLES?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "horas",
+          "texto": "¿HORAS?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Win + V",
+            "s": "historial"
+          },
+          {
+            "t": "Win + Shift + S",
+            "s": "captura una parte"
+          },
+          {
+            "t": "Win + punto",
+            "s": "emojis"
+          },
+          {
+            "t": "Win + L",
+            "s": "bloquea al instante"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · copiar",
+      "texto": "Uno, Windows más V: el historial de todo lo que *copiaste.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "WIN *+ V*",
+        "num": 1,
+        "sobre": "el historial"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Portapapeles",
+        "etiqueta": "COPIADO",
+        "filas": [
+          {
+            "icono": "1",
+            "color": "#2f6fe4",
+            "t": "Dirección",
+            "s": "hace 2 min",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "2",
+            "color": "#2f6fe4",
+            "t": "Teléfono",
+            "s": "hace 10 min",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "3",
+            "color": "#2f6fe4",
+            "t": "Enlace",
+            "s": "hace 1 h",
+            "v": "",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "windows",
+        "f1": "más",
+        "f2": "historial",
+        "resaltar": "copiaste"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · captura",
+      "texto": "Dos, Windows más Shift más S: captura solo una parte de la *pantalla.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "WIN + SHIFT *+ S*",
+        "num": 2,
+        "sobre": "recorte"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Recortando…",
+        "filas": [
+          {
+            "t": "Selecciona",
+            "icono": "S"
+          },
+          {
+            "t": "Recorta",
+            "icono": "R"
+          },
+          {
+            "t": "Copiado",
+            "icono": "C"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "shift",
+        "f1": "captura",
+        "f2": "parte"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · emojis",
+      "texto": "Tres, Windows más punto: emojis en cualquier *lugar.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "WIN *+ PUNTO*",
+        "num": 3,
+        "sobre": "en cualquier lugar"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe…",
+        "texto": "Win + .  →  emojis",
+        "contador": {
+          "desde": 0,
+          "hasta": 2,
+          "etiqueta": "TECLAS"
+        }
+      },
+      "marcas": {
+        "escribe": "windows",
+        "reloj": "emojis"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · el bonus",
+      "texto": "Cuatro, el bonus: Windows más L bloquea tu computadora al *instante.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "WIN *+ L*",
+        "num": 4,
+        "sobre": "el bonus"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 1,
+        "cuenta": "Segundos en bloquear",
+        "sufijo": "s",
+        "meta": "bloqueado",
+        "desde": "",
+        "hasta": ""
+      },
+      "marcas": {
+        "inicio": "windows",
+        "fin": "instante"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "instante+6",
+          "texto": "BLOQUEADO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *horas ahorradas.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *+ HORAS*",
+        "items": [
+          {
+            "t": "Win + V",
+            "s": "historial"
+          },
+          {
+            "t": "Win + Shift + S",
+            "s": "captura una parte"
+          },
+          {
+            "t": "Win + punto",
+            "s": "emojis"
+          },
+          {
+            "t": "Win + L",
+            "s": "bloquea al instante"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "ahorradas"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "LA FÓRMULA",
+          "FOTO A TEXTO",
+          "FOTO FALSA"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

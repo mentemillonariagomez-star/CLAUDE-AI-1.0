@@ -1,0 +1,58 @@
+{
+  "slug": "dato-09-las-bananas-son-bayas-y-las",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #9",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Para la ciencia, la banana es una baya y la fresa no.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Las bananas son bayas y las fresas no"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Una baya viene de una sola flor con un solo ovario y lleva las semillas adentro.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "1 FLOR"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "La banana, la uva, el tomate y hasta la berenjena cumplen la regla.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "BANANA · UVA · TOMATE"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "La fresa no: sus semillas están por fuera y cada una es en realidad un pequeño fruto.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "LA FRESA NO"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Comenta qué fruta te sorprendió más.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

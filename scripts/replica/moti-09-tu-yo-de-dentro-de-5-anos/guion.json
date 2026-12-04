@@ -1,0 +1,58 @@
+{
+  "slug": "moti-09-tu-yo-de-dentro-de-5-anos",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #9",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Tu yo de dentro de 5 años te está mirando ahora mismo.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Tu yo de dentro de 5 años"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Todo lo que hoy haces o dejas de hacer, él lo va a vivir.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "TODO CUENTA"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Cada hora en el celular, cada día que ahorras, cada libro que lees, cada vez que entrenas.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "CADA HORA"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "No le estás fallando a nadie más. Le estás fallando o ayudando a él.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "TÚ EN 5 AÑOS"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Qué te diría hoy? Escríbelo en una palabra.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

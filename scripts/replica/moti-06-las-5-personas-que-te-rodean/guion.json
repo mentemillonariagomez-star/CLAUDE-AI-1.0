@@ -1,0 +1,58 @@
+{
+  "slug": "moti-06-las-5-personas-que-te-rodean",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #6",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Mira a las 5 personas con las que más hablas. Ese es tu futuro.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Las 5 personas que te rodean"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Se suele atribuir a Jim Rohn la idea de que eres el promedio de las personas con quienes pasas más tiempo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "EL PROMEDIO"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Si todos se quejan, te quejarás. Si todos construyen algo, querrás construir también.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "TE CONTAGIAS"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "No tienes que alejarte de nadie. Pero sí puedes elegir a quién escuchar.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "ELIGE"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Etiqueta a alguien que te hace mejor persona.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

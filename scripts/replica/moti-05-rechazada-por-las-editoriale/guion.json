@@ -1,0 +1,58 @@
+{
+  "slug": "moti-05-rechazada-por-las-editoriale",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #5",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Su libro fue rechazado una y otra vez. Hoy es de los más vendidos de la historia.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Rechazada por las editoriales"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "J. K. Rowling era madre soltera y pasaba por una situación económica difícil.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MADRE SOLTERA"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Envió el primer libro de Harry Potter a muchas editoriales y la rechazaron varias veces.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "RECHAZADA"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Una editorial pequeña dijo que sí. El resto es historia.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "UN SÍ"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Un no no es el final. Es solo un todavía no.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

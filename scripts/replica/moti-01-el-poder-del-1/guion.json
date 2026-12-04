@@ -1,0 +1,58 @@
+{
+  "slug": "moti-01-el-poder-del-1",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #1",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Si mejoras 1 % cada día, en un año serás 37 veces mejor.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El poder del 1 %"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "1.01 elevado a 365 da casi 38. Parece poco cada día, pero se acumula.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "1.01 → 38"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Y al revés: si empeoras 1 % cada día, 0.99 elevado a 365 da 0.03. Casi nada de ti.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "0.99 → 0.03"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "No necesitas cambiar tu vida hoy. Solo necesitas ser un poco mejor que ayer.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "+1 % HOY"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Cuál es tu 1 % de hoy? Escríbelo en los comentarios.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

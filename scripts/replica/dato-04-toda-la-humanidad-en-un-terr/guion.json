@@ -1,0 +1,58 @@
+{
+  "slug": "dato-04-toda-la-humanidad-en-un-terr",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #4",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Toda la humanidad cabría en un terrón de azúcar.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Toda la humanidad en un terrón de azúcar"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Los átomos son casi todo espacio vacío. El núcleo es diminuto comparado con el átomo completo.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "ESPACIO VACÍO"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Si quitaras todo ese vacío de cada persona del planeta, la materia quedaría del tamaño de un terrón de azúcar.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "1 TERRÓN"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Eso sí: ese terrón pesaría lo mismo que todos nosotros juntos.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MISMO PESO"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Técnicamente nunca tocas nada. Mira el video otra vez y piénsalo.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

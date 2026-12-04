@@ -1,0 +1,306 @@
+{
+  "slug": "ia-texto-foto",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Deja de escribir a mano lo que ves en una *foto.* Tu móvil lo copia *solo.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Fotos",
+        "saldo": "menú.jpg",
+        "izq": {
+          "pie": "a mano",
+          "valor": "5 min"
+        },
+        "der": {
+          "pie": "copiado",
+          "valor": "2 s"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "deja",
+        "der": "escribir",
+        "chip": "foto"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "móvil",
+          "texto": "¿CÓMO?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "solo",
+          "texto": "¿SOLO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Abre la foto",
+            "s": "menú, pizarra, documento"
+          },
+          {
+            "t": "Mantén el dedo",
+            "s": "en iPhone"
+          },
+          {
+            "t": "Google Lens",
+            "s": "en Android"
+          },
+          {
+            "t": "Copia o traduce",
+            "s": "también teléfonos"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · la foto",
+      "texto": "Uno, abre la foto de un menú, una pizarra o un *documento.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "ABRE LA *FOTO*",
+        "num": 1,
+        "sobre": "en tu galería"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Fotos",
+        "etiqueta": "TEXTO",
+        "filas": [
+          {
+            "icono": "M",
+            "color": "#ea580c",
+            "t": "Menú",
+            "s": "restaurante",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "P",
+            "color": "#16a34a",
+            "t": "Pizarra",
+            "s": "clase",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "D",
+            "color": "#2f6fe4",
+            "t": "Documento",
+            "s": "contrato",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "V",
+            "color": "#64748b",
+            "t": "Vacaciones",
+            "s": "playa",
+            "v": ""
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "abre",
+        "f1": "foto",
+        "f2": "menú",
+        "f3": "pizarra",
+        "resaltar": "documento"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · iphone",
+      "texto": "Dos, en iPhone, mantén el dedo sobre el *texto.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "MANTÉN EL *DEDO*",
+        "num": 2,
+        "sobre": "en iPhone"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Detectando texto…",
+        "filas": [
+          {
+            "t": "Foto",
+            "icono": "F"
+          },
+          {
+            "t": "Texto",
+            "icono": "T"
+          },
+          {
+            "t": "Seleccionado",
+            "icono": "S"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "iphone",
+        "f1": "mantén",
+        "f2": "texto"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · android",
+      "texto": "Tres, en Android, toca Google Lens y luego *Texto.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "GOOGLE *LENS*",
+        "num": 3,
+        "sobre": "en Android"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Google Lens",
+        "principal": "Foto del menú",
+        "saldo": "1 imagen",
+        "boton": "◎ Texto",
+        "modal": "Texto detectado",
+        "campo": "Selección",
+        "placeholder": "…",
+        "texto": "Pizza margarita 9,50",
+        "crear": "Copiar",
+        "inicial": "copiado"
+      },
+      "marcas": {
+        "clic": "toca",
+        "escribe": "lens",
+        "crear": "texto"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · copia",
+      "texto": "Cuatro, copia, pega o tradúcelo al instante. También números y *direcciones.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "COPIA O *TRADUCE*",
+        "num": 4,
+        "sobre": "al instante"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Pega aquí…",
+        "texto": "Pizza margarita 9,50",
+        "contador": {
+          "desde": 0,
+          "hasta": 2,
+          "etiqueta": "SEGUNDOS"
+        }
+      },
+      "marcas": {
+        "escribe": "copia",
+        "reloj": "instante"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "direcciones",
+          "texto": "COPIADO",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cero escribir.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *0 ESCRIBIR*",
+        "items": [
+          {
+            "t": "Abre la foto",
+            "s": "menú, pizarra, documento"
+          },
+          {
+            "t": "Mantén el dedo",
+            "s": "en iPhone"
+          },
+          {
+            "t": "Google Lens",
+            "s": "en Android"
+          },
+          {
+            "t": "Copia o traduce",
+            "s": "también teléfonos"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "escribir"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "LA FÓRMULA",
+          "FOTO A TEXTO",
+          "FOTO FALSA"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

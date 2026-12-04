@@ -1,0 +1,58 @@
+{
+  "slug": "moti-02-la-regla-de-los-2-minutos",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #2",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Si te cuesta empezar, este truco es para ti.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "La regla de los 2 minutos"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Si algo toma menos de 2 minutos, hazlo ahora. Lavar el plato, contestar el mensaje.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "2 MINUTOS"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Y para lo grande: comprométete solo a 2 minutos. Ponerte los tenis. Abrir el libro.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "SOLO EMPIEZA"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Lo difícil nunca es seguir. Lo difícil es empezar.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "EMPEZAR"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Deja de ver esto y haz 2 minutos de eso que estás evitando.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

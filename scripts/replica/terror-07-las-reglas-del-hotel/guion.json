@@ -1,0 +1,58 @@
+{
+  "slug": "terror-07-las-reglas-del-hotel",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "En mi primer turno nocturno en el hotel me dieron una hoja con 5 reglas.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Las reglas del hotel"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Regla 1: nunca entres al cuarto 208. Regla 2: si alguien pide toallas a las 3 a. m., no contestes.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "CUARTO 208"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Regla 3: el huésped de traje gris no existe. Regla 4: si escuchas tu nombre por el altavoz, escóndete.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "TRAJE GRIS"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "La regla 5 estaba tachada. Debajo, con otra letra: Si estás leyendo esto, ya rompiste la regla 5.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "REGLA 5"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Cuál crees que era la regla 5?.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

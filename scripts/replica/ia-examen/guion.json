@@ -1,0 +1,305 @@
+{
+  "slug": "ia-examen",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Estudia en la *mitad* del tiempo con este truco de *IA.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Examen",
+        "saldo": "viernes 8:00",
+        "izq": {
+          "pie": "releer",
+          "valor": "3 horas"
+        },
+        "der": {
+          "pie": "con IA",
+          "valor": "1,5 h"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "estudia",
+        "der": "mitad",
+        "chip": "truco"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "tiempo",
+          "texto": "¿LA MITAD?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "ia",
+          "texto": "¿CÓMO?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Foto de apuntes",
+            "s": "súbela a la IA"
+          },
+          {
+            "t": "Pide el examen",
+            "s": "10 preguntas"
+          },
+          {
+            "t": "Respóndelo",
+            "s": "sin mirar"
+          },
+          {
+            "t": "Explícame",
+            "s": "como si tuviera 12"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · los apuntes",
+      "texto": "Uno, hazle una foto a tus apuntes y súbela a la *IA.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "SUBE TUS *APUNTES*",
+        "num": 1,
+        "sobre": "en el chat"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Chat IA",
+        "principal": "Chat nuevo",
+        "saldo": "vacío",
+        "boton": "+ Adjuntar",
+        "modal": "Adjuntar",
+        "campo": "Archivo",
+        "placeholder": "Elige…",
+        "texto": "apuntes.jpg",
+        "crear": "Subir",
+        "inicial": "3 páginas"
+      },
+      "marcas": {
+        "clic": "hazle",
+        "escribe": "apuntes",
+        "crear": "ia"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · el examen",
+      "texto": "Dos, escribe: hazme un examen de diez preguntas, con las respuestas al *final.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "PIDE UN *EXAMEN*",
+        "num": 2,
+        "sobre": "pídelo así"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Escribe a la IA…",
+        "texto": "Hazme un examen de 10 preguntas",
+        "contador": {
+          "desde": 0,
+          "hasta": 10,
+          "etiqueta": "PREGUNTAS"
+        }
+      },
+      "marcas": {
+        "escribe": "escribe",
+        "reloj": "diez"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · responde",
+      "texto": "Tres, respóndelo sin mirar tus *apuntes.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "RESPONDE *SIN MIRAR*",
+        "num": 3,
+        "sobre": "sin mirar"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Examen · Biología",
+        "etiqueta": "MAL",
+        "filas": [
+          {
+            "icono": "1",
+            "color": "#16a34a",
+            "t": "¿Qué es la mitosis?",
+            "s": "",
+            "v": "✓"
+          },
+          {
+            "icono": "2",
+            "color": "#e0322c",
+            "t": "¿Qué hace el ARN?",
+            "s": "",
+            "v": "✗",
+            "fuga": true
+          },
+          {
+            "icono": "3",
+            "color": "#16a34a",
+            "t": "¿Qué es un gen?",
+            "s": "",
+            "v": "✓"
+          },
+          {
+            "icono": "4",
+            "color": "#e0322c",
+            "t": "¿Qué es la meiosis?",
+            "s": "",
+            "v": "✗",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "respóndelo",
+        "f1": "sin",
+        "f2": "mirar",
+        "f3": "tus",
+        "resaltar": "apuntes"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · explícame",
+      "texto": "Cuatro, pide: explícame como si tuviera doce años lo que *fallé.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "EXPLÍCAME *FÁCIL*",
+        "num": 4,
+        "sobre": "lo que fallaste"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Explicando tus errores…",
+        "filas": [
+          {
+            "t": "Error",
+            "icono": "E"
+          },
+          {
+            "t": "Explicación fácil",
+            "icono": "E"
+          },
+          {
+            "t": "Ejemplo",
+            "icono": "E"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pide",
+        "f1": "explícame",
+        "f2": "años"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "fallé+6",
+          "texto": "APRENDIDO",
+          "x": 330,
+          "y": 1160,
+          "rot": -6,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *la mitad de tiempo.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *MITAD DE TIEMPO*",
+        "items": [
+          {
+            "t": "Foto de apuntes",
+            "s": "súbela a la IA"
+          },
+          {
+            "t": "Pide el examen",
+            "s": "10 preguntas"
+          },
+          {
+            "t": "Respóndelo",
+            "s": "sin mirar"
+          },
+          {
+            "t": "Explícame",
+            "s": "como si tuviera 12"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "tiempo"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "LA FÓRMULA",
+          "FOTO A TEXTO",
+          "FOTO FALSA"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

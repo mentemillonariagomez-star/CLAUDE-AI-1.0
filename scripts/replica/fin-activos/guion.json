@@ -1,0 +1,302 @@
+{
+  "slug": "fin-activos",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Los ricos compran *activos.* Los demás compran pasivos que creen que son activos.",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu dinero",
+        "saldo": "este mes",
+        "izq": {
+          "pie": "pasivo",
+          "valor": "te saca"
+        },
+        "der": {
+          "pie": "activo",
+          "valor": "te da"
+        },
+        "chip": "contenido *educativo*"
+      },
+      "marcas": {
+        "izq": "ricos",
+        "der": "activos",
+        "chip": "demás"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "pasivos",
+          "texto": "¿PASIVOS?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "activos#2",
+          "texto": "ACTIVO",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Activo",
+            "s": "te pone dinero"
+          },
+          {
+            "t": "Pasivo",
+            "s": "te lo saca"
+          },
+          {
+            "t": "Ejemplos de activo",
+            "s": "negocio, inversión, habilidad"
+          },
+          {
+            "t": "Pregúntate",
+            "s": "¿me da o me quita?"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · el activo",
+      "texto": "Uno, un activo te pone dinero en el *bolsillo.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "UN *ACTIVO*",
+        "num": 1,
+        "sobre": "qué es"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 300,
+        "cuenta": "Te da cada mes",
+        "sufijo": "$",
+        "meta": "activo",
+        "desde": "",
+        "hasta": ""
+      },
+      "marcas": {
+        "inicio": "activo",
+        "fin": "bolsillo"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · el pasivo",
+      "texto": "Dos, un pasivo te lo saca. Como un coche de lujo *financiado.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "UN *PASIVO*",
+        "num": 2,
+        "sobre": "un coche financiado"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Coche financiado",
+        "etiqueta": "SACA",
+        "filas": [
+          {
+            "icono": "G",
+            "color": "#e0322c",
+            "t": "Gasolina",
+            "s": "",
+            "v": "−120 $",
+            "fuga": true
+          },
+          {
+            "icono": "S",
+            "color": "#e0322c",
+            "t": "Seguro",
+            "s": "",
+            "v": "−60 $",
+            "fuga": true
+          },
+          {
+            "icono": "C",
+            "color": "#e0322c",
+            "t": "Cuota",
+            "s": "",
+            "v": "−300 $",
+            "fuga": true
+          },
+          {
+            "icono": "V",
+            "color": "#e0322c",
+            "t": "Pierde valor",
+            "s": "",
+            "v": "cada año",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "pasivo",
+        "f1": "saca",
+        "f2": "coche",
+        "f3": "lujo",
+        "resaltar": "financiado"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · ejemplos",
+      "texto": "Tres, un negocio, una inversión o una *habilidad* que te paga más.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "EJEMPLOS DE *ACTIVO*",
+        "num": 3,
+        "sobre": "lo que te paga"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Te pone dinero…",
+        "filas": [
+          {
+            "t": "Negocio",
+            "icono": "N"
+          },
+          {
+            "t": "Inversión",
+            "icono": "I"
+          },
+          {
+            "t": "Habilidad",
+            "icono": "H"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "negocio",
+        "f1": "inversión",
+        "f2": "habilidad"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · la pregunta",
+      "texto": "Cuatro, antes de comprar, pregúntate: ¿me da dinero o me lo *quita?*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "¿TE DA O *TE QUITA?*",
+        "num": 4,
+        "sobre": "antes de comprar"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Antes de comprar…",
+        "texto": "¿Me da dinero o me lo quita?",
+        "contador": {
+          "desde": 0,
+          "hasta": 1,
+          "etiqueta": "PREGUNTA"
+        }
+      },
+      "marcas": {
+        "escribe": "pregúntate",
+        "reloj": "da"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "quita",
+          "texto": "PIÉNSALO",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 100
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *una pregunta.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *1 PREGUNTA*",
+        "items": [
+          {
+            "t": "Activo",
+            "s": "te pone dinero"
+          },
+          {
+            "t": "Pasivo",
+            "s": "te lo saca"
+          },
+          {
+            "t": "Ejemplos de activo",
+            "s": "negocio, inversión, habilidad"
+          },
+          {
+            "t": "Pregúntate",
+            "s": "¿me da o me quita?"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "pregunta"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "finanzas · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más finanzas personales.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Finanzas personales · sígueme →",
+        "miniaturas": [
+          "GASTOS HORMIGA",
+          "REGLA DE 72 H",
+          "PÁGATE PRIMERO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

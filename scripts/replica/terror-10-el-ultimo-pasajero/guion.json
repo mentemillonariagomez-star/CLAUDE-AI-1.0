@@ -1,0 +1,58 @@
+{
+  "slug": "terror-10-el-ultimo-pasajero",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Soy taxista y anoche llevé a una pasajera que no se reflejaba en el espejo.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El último pasajero"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Me pidió ir al cementerio. Pensé que iba a visitar a alguien. Pagó con billetes muy viejos.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "CEMENTERIO"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Al bajarse dijo: Gracias por traerme a casa. Nos vemos pronto.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "NOS VEMOS PRONTO"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "En la mañana fui al cementerio. Encontré su foto en una tumba. Debajo estaba mi apellido.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MI APELLIDO"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Esta noche tengo turno. ¿Debería ir?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

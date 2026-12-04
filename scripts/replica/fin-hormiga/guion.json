@@ -1,0 +1,287 @@
+{
+  "slug": "fin-hormiga",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Un café de tres dólares te cuesta más de *mil* al año. Se llaman gastos *hormiga.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu café",
+        "saldo": "3 $ al día",
+        "izq": {
+          "pie": "al día",
+          "valor": "3 $"
+        },
+        "der": {
+          "pie": "al año",
+          "valor": "1.095 $"
+        },
+        "chip": "contenido *educativo*"
+      },
+      "marcas": {
+        "izq": "café",
+        "der": "mil",
+        "chip": "año"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "tres",
+          "texto": "¿3 $?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "hormiga",
+          "texto": "HORMIGA",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Haz la cuenta",
+            "s": "3 $ × 365"
+          },
+          {
+            "t": "Suma el resto",
+            "s": "delivery, apps, snacks"
+          },
+          {
+            "t": "Anota 7 días",
+            "s": "cada gasto pequeño"
+          },
+          {
+            "t": "Recorta uno",
+            "s": "y ahórralo"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · la cuenta",
+      "texto": "Uno, haz la cuenta: tres dólares al día por trescientos sesenta y cinco días son mil noventa y *cinco.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "HAZ LA *CUENTA*",
+        "num": 1,
+        "sobre": "un año de café"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 1095,
+        "cuenta": "Tu café en un año",
+        "sufijo": "$",
+        "meta": "solo en café",
+        "desde": "día 1",
+        "hasta": "día 365"
+      },
+      "marcas": {
+        "inicio": "cuenta",
+        "fin": "cinco#2"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · el resto",
+      "texto": "Dos, suma el delivery, las suscripciones que no usas y los *snacks.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "SUMA EL *RESTO*",
+        "num": 2,
+        "sobre": "lo que no ves"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Gastos hormiga del mes",
+        "etiqueta": "HORMIGA",
+        "filas": [
+          {
+            "icono": "C",
+            "color": "#a16207",
+            "t": "Café",
+            "s": "diario",
+            "v": "−90 $",
+            "fuga": true
+          },
+          {
+            "icono": "D",
+            "color": "#ea580c",
+            "t": "Delivery",
+            "s": "cada semana",
+            "v": "−80 $",
+            "fuga": true
+          },
+          {
+            "icono": "S",
+            "color": "#7c3aed",
+            "t": "Suscripciones",
+            "s": "sin usar",
+            "v": "−25 $",
+            "fuga": true
+          },
+          {
+            "icono": "N",
+            "color": "#64748b",
+            "t": "Snacks",
+            "s": "",
+            "v": "−30 $",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "suma",
+        "f1": "delivery",
+        "f2": "suscripciones",
+        "f3": "usas",
+        "resaltar": "snacks"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · el reto",
+      "texto": "Tres, el reto: anota cada gasto pequeño durante siete *días.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "ANOTA *7 DÍAS*",
+        "num": 3,
+        "sobre": "el reto"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Tus gastos de hoy…",
+        "texto": "Lunes: café 3 $, snack 1,50 $",
+        "contador": {
+          "desde": 0,
+          "hasta": 7,
+          "etiqueta": "DÍAS"
+        }
+      },
+      "marcas": {
+        "escribe": "anota",
+        "reloj": "siete"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · recorta",
+      "texto": "Cuatro, elige uno, recórtalo y manda ese dinero a *ahorro.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "RECÓRTALO Y *AHORRA*",
+        "num": 4,
+        "sobre": "tu defensa"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Tu banco · Transferencias",
+        "principal": "Cuenta principal",
+        "saldo": "",
+        "boton": "+ Programar",
+        "modal": "Transferencia",
+        "campo": "Cantidad",
+        "placeholder": "¿Cuánto?",
+        "texto": "90 $/mes → Ahorro",
+        "crear": "Programar",
+        "inicial": "cada mes"
+      },
+      "marcas": {
+        "clic": "elige",
+        "escribe": "recórtalo",
+        "crear": "ahorro"
+      },
+      "eventos": []
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *mil dólares.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *+1.000 $*",
+        "items": [
+          {
+            "t": "Haz la cuenta",
+            "s": "3 $ × 365"
+          },
+          {
+            "t": "Suma el resto",
+            "s": "delivery, apps, snacks"
+          },
+          {
+            "t": "Anota 7 días",
+            "s": "cada gasto pequeño"
+          },
+          {
+            "t": "Recorta uno",
+            "s": "y ahórralo"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "dólares"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "finanzas · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más finanzas personales.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "Finanzas personales · sígueme →",
+        "miniaturas": [
+          "GASTOS HORMIGA",
+          "REGLA DE 72 H",
+          "PÁGATE PRIMERO"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

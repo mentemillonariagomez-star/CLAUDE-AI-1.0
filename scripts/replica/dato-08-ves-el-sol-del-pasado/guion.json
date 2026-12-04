@@ -1,0 +1,58 @@
+{
+  "slug": "dato-08-ves-el-sol-del-pasado",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #8",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "El Sol que ves ahora mismo no existe.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "Ves el Sol del pasado"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Bueno, sí existe, pero ves cómo era hace unos 8 minutos.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "8 MINUTOS"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Su luz tarda unos 8 minutos y 20 segundos en llegar a la Tierra.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "8 MIN 20 S"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Con las estrellas es más extremo: algunas que ves de noche las estás viendo como eran hace miles de años.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MILES DE AÑOS"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Mirar al cielo es mirar al pasado.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

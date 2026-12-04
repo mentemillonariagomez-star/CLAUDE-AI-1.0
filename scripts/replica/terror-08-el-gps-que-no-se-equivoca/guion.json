@@ -1,0 +1,58 @@
+{
+  "slug": "terror-08-el-gps-que-no-se-equivoca",
+  "plantilla": "historia",
+  "tema": "terror",
+  "musica": "terror",
+  "serie": "historia de terror · ficción",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.0
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Mi GPS me dijo: gire a la derecha. No había calle.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El GPS que no se equivoca"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Era de noche en una carretera vacía. Seguí derecho. El GPS repitió más fuerte: Gire a la derecha.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "GIRE A LA DERECHA"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Después cambió la voz. Ya no era la voz del GPS. Decía mi nombre.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MI NOMBRE"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Al día siguiente vi la noticia: un camión había chocado justo donde yo habría pasado si seguía derecho dos minutos más.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "2 MINUTOS"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "¿Me estaba salvando... o algo más quería que fuera a la derecha?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

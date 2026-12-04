@@ -1,0 +1,58 @@
+{
+  "slug": "dato-10-el-adn-que-llega-al-sol",
+  "plantilla": "historia",
+  "tema": "datos",
+  "musica": "datos",
+  "serie": "dato curioso #10",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.1
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Tu ADN estirado podría ir al Sol y volver más de cien veces.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El ADN que llega al Sol"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Cada célula de tu cuerpo guarda unos 2 metros de ADN enrollado.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "2 METROS"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Tienes billones de células. Si unieras todo ese ADN en una sola línea, mediría miles de millones de kilómetros.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "BILLONES"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "El Sol está a unos 150 millones de kilómetros. Te alcanza para muchos viajes de ida y vuelta.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "150 MILLONES KM"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Y todo eso cabe dentro de ti. Compártelo con alguien.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

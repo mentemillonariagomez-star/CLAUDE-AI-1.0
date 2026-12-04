@@ -1,0 +1,58 @@
+{
+  "slug": "moti-08-la-regla-de-los-5-segundos",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #8",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Tienes 5 segundos antes de que tu cerebro te convenza de no hacerlo.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "La regla de los 5 segundos"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Cuando sientas el impulso de actuar, cuenta hacia atrás: 5, 4, 3, 2, 1.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "5 · 4 · 3 · 2 · 1"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Y muévete al llegar a 1. Levántate, habla, escribe, empieza.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MUÉVETE"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "La idea es de Mel Robbins: actuar antes de que las excusas lleguen.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "MEL ROBBINS"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "5, 4, 3, 2, 1... ¿qué vas a hacer ahora?",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

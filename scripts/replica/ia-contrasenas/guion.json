@@ -1,0 +1,297 @@
+{
+  "slug": "ia-contrasenas",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Es muy probable que tu correo esté en una *filtración* de datos. Revísalo en un *minuto.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Tu correo",
+        "saldo": "3 filtraciones",
+        "izq": {
+          "pie": "sin revisar",
+          "valor": "?"
+        },
+        "der": {
+          "pie": "revisado",
+          "valor": "3"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "probable",
+        "der": "correo",
+        "chip": "datos"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "minuto",
+          "texto": "¿1 MIN?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "filtración",
+          "texto": "¿TÚ?",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Entra a la web",
+            "s": "have i been pwned"
+          },
+          {
+            "t": "Mira resultados",
+            "s": "en rojo"
+          },
+          {
+            "t": "Cambia contraseñas",
+            "s": "y usa un gestor"
+          },
+          {
+            "t": "Dos pasos",
+            "s": "verificación"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · la web",
+      "texto": "Uno, entra a la web have i been pwned y escribe tu *correo.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "ESCRIBE TU *CORREO*",
+        "num": 1,
+        "sobre": "gratis"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "haveibeenpwned.com",
+        "principal": "Comprobar correo",
+        "saldo": "",
+        "boton": "Buscar",
+        "modal": "Tu correo",
+        "campo": "Correo",
+        "placeholder": "tu@correo.com",
+        "texto": "tu@correo.com",
+        "crear": "¿pwned?",
+        "inicial": "3 filtraciones"
+      },
+      "marcas": {
+        "clic": "entra",
+        "escribe": "escribe",
+        "crear": "correo"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · los resultados",
+      "texto": "Dos, te dice en qué filtraciones *aparece.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "TUS *FILTRACIONES*",
+        "num": 2,
+        "sobre": "dónde apareces"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Resultados",
+        "etiqueta": "FILTRADO",
+        "filas": [
+          {
+            "icono": "R",
+            "color": "#e0322c",
+            "t": "Red social",
+            "s": "2019",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "T",
+            "color": "#e0322c",
+            "t": "Tienda online",
+            "s": "2021",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "J",
+            "color": "#e0322c",
+            "t": "App de juegos",
+            "s": "2023",
+            "v": "",
+            "fuga": true
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "dice",
+        "f1": "qué",
+        "f2": "filtraciones",
+        "resaltar": "aparece"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · las contraseñas",
+      "texto": "Tres, cambia esas contraseñas y usa un *gestor.*",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "CAMBIA *CONTRASEÑAS*",
+        "num": 3,
+        "sobre": "ahora mismo"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Asegurando tu cuenta…",
+        "filas": [
+          {
+            "t": "Nueva contraseña",
+            "icono": "N"
+          },
+          {
+            "t": "Gestor",
+            "icono": "G"
+          },
+          {
+            "t": "Verificación",
+            "icono": "V"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "cambia",
+        "f1": "contraseñas",
+        "f2": "gestor"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · dos pasos",
+      "texto": "Cuatro, activa la verificación en dos *pasos.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "VERIFICACIÓN EN *2 PASOS*",
+        "num": 4,
+        "sobre": "actívala"
+      },
+      "widget": {
+        "tipo": "contador",
+        "valor": 2,
+        "cuenta": "Pasos para entrar",
+        "sufijo": "",
+        "meta": "cuenta protegida",
+        "desde": "antes",
+        "hasta": "ahora"
+      },
+      "marcas": {
+        "inicio": "activa",
+        "fin": "pasos"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "pasos+6",
+          "texto": "PROTEGIDO",
+          "x": 760,
+          "y": 1150,
+          "rot": -8,
+          "tam": 90
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *más seguridad.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *+ SEGURIDAD*",
+        "items": [
+          {
+            "t": "Entra a la web",
+            "s": "have i been pwned"
+          },
+          {
+            "t": "Mira resultados",
+            "s": "en rojo"
+          },
+          {
+            "t": "Cambia contraseñas",
+            "s": "y usa un gestor"
+          },
+          {
+            "t": "Dos pasos",
+            "s": "verificación"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "seguridad"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "LA FÓRMULA",
+          "FOTO A TEXTO",
+          "FOTO FALSA"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}

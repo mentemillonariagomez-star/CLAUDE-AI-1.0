@@ -1,0 +1,58 @@
+{
+  "slug": "moti-07-el-bambu-japones",
+  "plantilla": "historia",
+  "tema": "motivacion",
+  "musica": "epica",
+  "serie": "motivación #7",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 0.98
+  },
+  "cola": 1.6,
+  "escenas": [
+    {
+      "id": "b0",
+      "etiqueta": "",
+      "texto": "Esta planta no crece durante años. Luego crece metros en semanas.",
+      "widget": {
+        "tipo": "beat",
+        "titulo": "El bambú japonés"
+      }
+    },
+    {
+      "id": "b1",
+      "etiqueta": "",
+      "texto": "Cuenta la fábula que el agricultor riega el bambú y no ve nada sobre la tierra.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "NADA"
+      }
+    },
+    {
+      "id": "b2",
+      "etiqueta": "",
+      "texto": "Mientras tanto, bajo la tierra, la planta construye raíces fuertes.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "RAÍCES"
+      }
+    },
+    {
+      "id": "b3",
+      "etiqueta": "",
+      "texto": "Cuando por fin sale, crece tan rápido que parece magia. No era magia: eran raíces.",
+      "widget": {
+        "tipo": "beat",
+        "foco": "METROS EN SEMANAS"
+      }
+    },
+    {
+      "id": "b4",
+      "etiqueta": "",
+      "texto": "Si no ves resultados, tal vez estás creciendo raíces. Sigue.",
+      "widget": {
+        "tipo": "beat"
+      }
+    }
+  ]
+}

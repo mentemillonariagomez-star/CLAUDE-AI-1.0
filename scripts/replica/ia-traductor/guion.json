@@ -1,0 +1,305 @@
+{
+  "slug": "ia-traductor",
+  "voz": {
+    "motor": "kokoro",
+    "velocidad": 1.08
+  },
+  "cola": 1.8,
+  "escenas": [
+    {
+      "id": "gancho",
+      "etiqueta": "01 · el gancho",
+      "texto": "Habla con cualquier persona del mundo sin saber su *idioma.* Y *gratis.*",
+      "pose": "apunta",
+      "widget": {
+        "tipo": "gancho",
+        "app": "Traductor",
+        "saldo": "ES ⇄ EN",
+        "izq": {
+          "pie": "sin app",
+          "valor": "señas"
+        },
+        "der": {
+          "pie": "con app",
+          "valor": "conversación"
+        },
+        "chip": "hecho con *IA*"
+      },
+      "marcas": {
+        "izq": "habla",
+        "der": "mundo",
+        "chip": "saber"
+      },
+      "eventos": [
+        {
+          "accion": "nota",
+          "en": "idioma",
+          "texto": "¿EN SERIO?",
+          "x": 70,
+          "y": 1040,
+          "rot": -6
+        },
+        {
+          "accion": "sello",
+          "en": "gratis",
+          "texto": "GRATIS",
+          "x": 540,
+          "y": 820,
+          "rot": -8,
+          "tam": 130
+        }
+      ]
+    },
+    {
+      "id": "mapa",
+      "etiqueta": "02 · la hoja de ruta",
+      "texto": "Son cuatro pasos. *Apúntalos.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "titulo": "4 *PASOS*",
+        "items": [
+          {
+            "t": "Abre el traductor",
+            "s": "modo conversación"
+          },
+          {
+            "t": "Elige idiomas",
+            "s": "los dos"
+          },
+          {
+            "t": "Habla",
+            "s": "traduce en voz alta"
+          },
+          {
+            "t": "Viaja",
+            "s": "sin miedo"
+          }
+        ]
+      },
+      "marcas": {
+        "i0": "son+4",
+        "i1": "son+9",
+        "i2": "son+14",
+        "i3": "apúntalos"
+      }
+    },
+    {
+      "id": "paso1",
+      "etiqueta": "paso 1 · la app",
+      "texto": "Uno, abre Google Traductor y toca *Conversación.*",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "MODO *CONVERSACIÓN*",
+        "num": 1,
+        "sobre": "Google Traductor"
+      },
+      "widget": {
+        "tipo": "formulario",
+        "app": "Google Traductor",
+        "principal": "Traducir texto",
+        "saldo": "",
+        "boton": "Conversación",
+        "modal": "Conversación",
+        "campo": "Idiomas",
+        "placeholder": "Elige…",
+        "texto": "Español ⇄ Inglés",
+        "crear": "Empezar",
+        "inicial": "listo"
+      },
+      "marcas": {
+        "clic": "toca",
+        "escribe": "conversación",
+        "crear": "conversación+24"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso2",
+      "etiqueta": "paso 2 · los idiomas",
+      "texto": "Dos, elige los dos *idiomas* y pon el móvil en medio.",
+      "pose": "apunta",
+      "titulo": {
+        "texto": "ELIGE LOS *IDIOMAS*",
+        "num": 2,
+        "sobre": "el tuyo y el suyo"
+      },
+      "widget": {
+        "tipo": "lista",
+        "app": "Idiomas",
+        "etiqueta": "ELEGIDO",
+        "filas": [
+          {
+            "icono": "E",
+            "color": "#e0322c",
+            "t": "Español",
+            "s": "tú",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "I",
+            "color": "#2f6fe4",
+            "t": "Inglés",
+            "s": "la otra persona",
+            "v": "",
+            "fuga": true
+          },
+          {
+            "icono": "F",
+            "color": "#64748b",
+            "t": "Francés",
+            "s": "",
+            "v": ""
+          },
+          {
+            "icono": "P",
+            "color": "#64748b",
+            "t": "Portugués",
+            "s": "",
+            "v": ""
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "elige",
+        "f1": "dos",
+        "f2": "idiomas",
+        "f3": "pon",
+        "resaltar": "medio"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso3",
+      "etiqueta": "paso 3 · habla",
+      "texto": "Tres, habla, y la app traduce en *voz alta* a cada uno.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "TRADUCE EN *VOZ ALTA*",
+        "num": 3,
+        "sobre": "cada uno en su idioma"
+      },
+      "widget": {
+        "tipo": "progreso",
+        "cabecera": "Traduciendo…",
+        "filas": [
+          {
+            "t": "Escuchando",
+            "icono": "E"
+          },
+          {
+            "t": "Traduciendo",
+            "icono": "T"
+          },
+          {
+            "t": "En voz alta",
+            "icono": "E"
+          }
+        ]
+      },
+      "marcas": {
+        "f0": "habla",
+        "f1": "traduce",
+        "f2": "voz"
+      },
+      "eventos": []
+    },
+    {
+      "id": "paso4",
+      "etiqueta": "paso 4 · el viaje",
+      "texto": "Cuatro, guárdalo para tu próximo *viaje.*",
+      "pose": "explica",
+      "titulo": {
+        "texto": "LISTO PARA *VIAJAR*",
+        "num": 4,
+        "sobre": "tu próximo viaje"
+      },
+      "widget": {
+        "tipo": "escribir",
+        "placeholder": "Habla…",
+        "texto": "Where is the train station?",
+        "contador": {
+          "desde": 0,
+          "hasta": 2,
+          "etiqueta": "IDIOMAS"
+        }
+      },
+      "marcas": {
+        "escribe": "guárdalo",
+        "reloj": "próximo"
+      },
+      "eventos": [
+        {
+          "accion": "sello",
+          "en": "viaje",
+          "texto": "LISTO",
+          "x": 690,
+          "y": 1080,
+          "rot": -7,
+          "tam": 120
+        }
+      ]
+    },
+    {
+      "id": "repaso",
+      "etiqueta": "el proceso entero",
+      "texto": "Cuatro pasos, *cualquier idioma.*",
+      "pose": "arriba",
+      "widget": {
+        "tipo": "pasos",
+        "repaso": true,
+        "titulo": "4 PASOS, *CUALQUIER IDIOMA*",
+        "items": [
+          {
+            "t": "Abre el traductor",
+            "s": "modo conversación"
+          },
+          {
+            "t": "Elige idiomas",
+            "s": "los dos"
+          },
+          {
+            "t": "Habla",
+            "s": "traduce en voz alta"
+          },
+          {
+            "t": "Viaja",
+            "s": "sin miedo"
+          }
+        ]
+      },
+      "marcas": {
+        "c0": "pasos+0",
+        "c1": "pasos+5",
+        "c2": "pasos+10",
+        "c3": "idioma"
+      }
+    },
+    {
+      "id": "cta",
+      "etiqueta": "más IA · sígueme",
+      "texto": "*Guárdalo,* y sígueme para más trucos con IA.",
+      "pose": "arriba",
+      "titulo": {
+        "texto": "*GUÁRDALO* Y SÍGUEME",
+        "sobre": "en mi perfil"
+      },
+      "widget": {
+        "tipo": "perfil",
+        "nombre": "zerx.ai",
+        "usuario": "@zerx.ai0",
+        "bio": "IA paso a paso · sígueme →",
+        "miniaturas": [
+          "LA FÓRMULA",
+          "FOTO A TEXTO",
+          "FOTO FALSA"
+        ]
+      },
+      "marcas": {
+        "bio": "guárdalo",
+        "seguir": "sígueme"
+      }
+    }
+  ]
+}
