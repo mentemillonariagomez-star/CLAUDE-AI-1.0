@@ -18,6 +18,7 @@ import { HISTORIA as POV8 } from "./Historia/videos/pov8";
 import { HISTORIA as POV9 } from "./Historia/videos/pov9";
 import { HISTORIA as POV10 } from "./Historia/videos/pov10";
 import { HISTORIA as RESUMEN1 } from "./Historia/videos/resumen1";
+import { HISTORIA as T2E1 } from "./Historia/videos/t2e1";
 import { Explicador } from "./Explicador/Explicador";
 import { VIDEO as ERRORES } from "./Explicador/videos/errores";
 import { VIDEO as SEGUIDORES } from "./Explicador/videos/seguidores";
@@ -95,6 +96,7 @@ export const RemotionRoot: React.FC = () => {
           POV9,
           POV10,
           RESUMEN1,
+          T2E1,
         ].map((h) => (
           <Composition
             key={h.slug}

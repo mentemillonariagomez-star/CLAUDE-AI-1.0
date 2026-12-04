@@ -1,0 +1,60 @@
+{
+ "slug": "t2e1",
+ "serie": "POV: La IA te dio un guion copiado",
+ "parte": 1,
+ "etiqueta": "HISTORIAS CON IA 🤖",
+ "usuario": "@zerx.ai0",
+ "musica_inicio": "oscuro",
+ "cambio_musica": "Nuevo",
+ "cola": 1.5,
+ "escenas": [
+  {"id": "Guion", "fondo": "noche", "texto": "Le pides a la IA un guion para tu próximo video. En diez segundos, lo tienes.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "normal", "boca": "neutra", "luz": true, "cam": {"x": 470, "y": 380, "s": 1.35}},
+    {"en": 2, "ojos": "feliz", "boca": "sonrisa", "cam": {"x": 470, "y": 400, "s": 1.55}}],
+   "elementos": [{"tipo": "chat", "en": 0, "x": 120, "y": 180, "w": 840, "pregunta": "Escríbeme un guion viral 🎬", "escribir": [0, 6], "respuestas": [{"en": 2, "texto": "¡Listo! Aquí tienes tu guion ✅"}]}]},
+  {"id": "Comentario", "fondo": "noche", "desorden": true, "texto": "Lo grabas. Lo subes. Y una hora después, llega un comentario: esto es de otra creadora.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "decidido", "boca": "sonrisa", "luz": true, "cafes": 2, "cam": {"x": 540, "y": 520, "s": 1.1}},
+    {"en": 3, "pose": "telefono", "ojos": "normal", "boca": "neutra", "luz": false, "cam": {"x": 470, "y": 480, "s": 1.45}},
+    {"en": 4, "ojos": "sorprendido", "boca": "abierta", "cam": {"x": 470, "y": 470, "s": 1.7}}],
+   "elementos": [{"tipo": "subir", "en": 1, "x": 150, "y": 190, "w": 780, "apagar": [1, 999]},
+                 {"tipo": "burbuja", "en": 4, "x": 40, "y": 440, "w": 640, "autor": "@usuario37", "emoji": "💬", "texto": "Esto es de @marta.vlogs 👀"}]},
+  {"id": "Igual", "fondo": "noche", "desorden": true, "texto": "Buscas su video. Es casi igual. Frase por frase.",
+   "estados": [
+    {"en": 0, "pose": "telefono", "ojos": "normal", "boca": "neutra", "cafes": 2, "cam": {"x": 520, "y": 500, "s": 1.25}},
+    {"en": 1, "ojos": "sorprendido", "boca": "abierta", "sudor": true, "cam": {"x": 520, "y": 470, "s": 1.7}}],
+   "elementos": [{"tipo": "tel_vistas", "en": 0, "x": 690, "y": 190, "w": 330, "vistas": 480000, "titulo": "@marta.vlogs · hace 1 año"},
+                 {"tipo": "texto_grande", "en": [1, 8], "x": 0, "y": 790, "w": 1080, "texto": "CASI IGUAL 😳", "color": "#ff4d4d"}]},
+  {"id": "Copion", "fondo": "noche", "desorden": true, "texto": "Y en los comentarios, ya te llaman copión.",
+   "estados": [{"en": 0, "pose": "telefono", "ojos": "triste", "boca": "triste", "sudor": true, "cafes": 2, "cam": {"x": 640, "y": 520, "s": 1.15}}],
+   "elementos": [{"tipo": "tarjetas", "x": 560, "y": 210, "w": 480, "items": [
+     {"en": 0, "emoji": "💬", "titulo": "@leo", "sub": "copión 🙄"},
+     {"en": [0, 12], "emoji": "💬", "titulo": "@sofi", "sub": "eso es de Marta"},
+     {"en": 1, "emoji": "💬", "titulo": "@ana", "sub": "qué feo…"}]}]},
+  {"id": "Regla", "fondo": "noche", "desorden": true, "texto": "Esa noche aprendes una regla: copia una frase del guion en el buscador. Si aparece igual, no es tuya.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "normal", "boca": "neutra", "luz": true, "cafes": 2, "cam": {"x": 640, "y": 520, "s": 1.15}},
+    {"en": 3, "ojos": "decidido", "boca": "determinada", "brillo": true, "cam": {"x": 560, "y": 500, "s": 1.3}}],
+   "elementos": [{"tipo": "tarjetas", "x": 560, "y": 210, "w": 480, "items": [
+     {"en": 1, "emoji": "📋", "titulo": "Copia", "sub": "una frase del guion"},
+     {"en": [1, 18], "emoji": "🔍", "titulo": "Búscala", "sub": "en el buscador"},
+     {"en": 3, "emoji": "⚠️", "titulo": "¿Sale igual?", "sub": "no es tuya ✕"}]}]},
+  {"id": "Nuevo", "fondo": "dia", "texto": "Al día siguiente, grabas otro. Con tu historia real.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "decidido", "boca": "determinada", "cam": {"x": 540, "y": 520, "s": 1.05}},
+    {"en": 2, "ojos": "feliz", "boca": "sonrisa", "brillo": true, "cam": {"x": 470, "y": 470, "s": 1.6}}],
+   "elementos": [{"tipo": "texto_grande", "en": [2, 6], "x": 0, "y": 790, "w": 1080, "texto": "TU HISTORIA 💛"}]},
+  {"id": "DiezMil", "fondo": "dia", "texto": "Y ese llega a diez mil vistas.",
+   "estados": [
+    {"en": 0, "pose": "telefono", "ojos": "sorprendido", "boca": "abierta", "cam": {"x": 430, "y": 480, "s": 1.6}},
+    {"en": [0, 30], "pose": "celebra", "ojos": "feliz", "boca": "sonrisa", "cam": {"x": 540, "y": 500, "s": 1.05}}],
+   "elementos": [{"tipo": "notis", "en": 0, "x": 610, "y": 170, "w": 440, "mil": [0, 12], "fin": [0, 35]},
+                 {"tipo": "texto_grande", "en": [0, 30], "x": 0, "y": 800, "w": 1080, "texto": "10.000 VISTAS 🚀"}]},
+  {"id": "Pregunta", "fondo": "dia", "texto": "¿Tú revisas lo que te da la IA? Te leo en comentarios.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "normal", "boca": "sonrisa", "cam": {"x": 470, "y": 470, "s": 1.6}},
+    {"en": 1, "ojos": "feliz", "boca": "sonrisa", "cam": {"x": 540, "y": 500, "s": 1.1}}],
+   "elementos": [{"tipo": "texto_grande", "en": 1, "x": 0, "y": 780, "w": 1080, "texto": "👇 COMENTA"}]}
+ ]
+}
