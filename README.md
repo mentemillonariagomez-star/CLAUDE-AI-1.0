@@ -15,7 +15,7 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 | ID | Formato | Código | Guion y audio |
 | --- | --- | --- | --- |
 | **Chisme de crianza** (nicho historias de padres) | | | |
-| `ChismeConsola` | 9:16 · 53 s | [src/Chisme](src/Chisme) | [scripts/chisme/consola](scripts/chisme/consola) · [public/chisme/consola](public/chisme/consola) |
+| `ChismeConsola` | 9:16 · 51 s | [src/Chisme](src/Chisme) | [scripts/chisme/consola](scripts/chisme/consola) · [public/chisme/consola](public/chisme/consola) |
 | **Cuerpo · 100 días** (nicho salud/hábitos) | | | |
 | `Plancha100Dias` (A: solo música) | 9:16 · 20 s | [src/Cuerpo100](src/Cuerpo100) | [src/Cuerpo100/plancha.json](src/Cuerpo100/plancha.json) · [scripts/cuerpo](scripts/cuerpo) |
 | `Plancha100DiasVoz` (B: voz ElevenLabs) | 9:16 · 33 s | [src/Cuerpo100](src/Cuerpo100) | [scripts/cuerpo/voces](scripts/cuerpo/voces) · [public/cuerpo/plancha-voz](public/cuerpo/plancha-voz) |
