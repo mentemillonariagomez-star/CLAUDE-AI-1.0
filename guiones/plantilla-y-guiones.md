@@ -118,6 +118,32 @@
 
 ---
 
+## Guion 6: Un empleado de IA para tu negocio (Proyectos de Claude)
+**Gancho visual:** logo de Claude + 🏪 = 🔥
+
+> Esto, sinceramente, es como contratar a un empleado que no cobra. Quédate hasta el final, porque el paso tres es el que lo vuelve un experto en tu negocio. Mira, te lo enseño. Paso uno: abre Claude, entra en "Proyectos" y pulsa "Nuevo proyecto". Ponle el nombre de tu negocio. Paso dos: sube tus archivos: tu lista de precios, tu catálogo y las preguntas que más te hacen tus clientes. Después pega este megaprompt en "Instrucciones". A partir de ahí, cada chat que abras dentro de ese proyecto ya conoce tu negocio: responde mensajes de clientes con tu tono, te prepara cotizaciones con tus precios reales, escribe tus publicaciones y te avisa si un cliente pide algo que no vendes. Paso tres, el que nadie hace: pídele que te entreviste con veinte preguntas sobre tu negocio y guarda sus respuestas como un archivo más del proyecto. Cuanto más le cuentas, mejor trabaja. Ya tienes un asistente disponible las veinticuatro horas que nunca se olvida de nada. ¿Quieres el megaprompt? Te lo dejo en la descripción.
+
+**Qué se ve en cada parte:**
+- "Quédate hasta el final": cartel "⚠️ El paso 3 lo vuelve experto en tu negocio".
+- Paso 1: menú Proyectos → "Nuevo proyecto" → se escribe el nombre "Mi negocio".
+- Paso 2: se suben 3 archivos (Precios.pdf, Catálogo.pdf, Preguntas frecuentes.docx) y se pega el megaprompt en "Instrucciones".
+- "Ya conoce tu negocio": 4 tarjetas que aparecen al nombrarlas: respuesta a un cliente, cotización con precios, publicación lista y aviso "⚠️ Ese producto no lo vendemos".
+- Paso 3: Claude hace preguntas tipo entrevista y se guarda "Entrevista.md" en el proyecto.
+- "Las 24 horas": reloj 24/7 y etiqueta "Nunca se olvida".
+
+**Megaprompt para la descripción:**
+> Eres el asistente de mi negocio, [nombre del negocio], que vende [productos o servicios] a [tipo de cliente]. Usa siempre los archivos de este proyecto como fuente de verdad. Reglas:
+> 1) Responde a mis clientes con un tono [cercano / profesional], frases cortas y siempre con una pregunta final para cerrar la venta.
+> 2) Para cotizaciones, usa solo los precios de mis archivos y muestra el total; si falta un precio, dímelo en vez de inventarlo.
+> 3) Si un cliente pide algo que no vendo, avísame y propón la alternativa más parecida de mi catálogo.
+> 4) Cuando te pida contenido, escribe publicaciones con el estilo de mi marca y un llamado a la acción.
+> 5) Si no sabes algo de mi negocio, pregúntame y no lo inventes.
+> Empieza entrevistándome con 20 preguntas sobre mi negocio, una por una.
+
+**Texto final en pantalla:** MEGA PROMPT / en la descripción 👇
+
+---
+
 ## Antes de grabar
 - Graba la pantalla haciendo los pasos de verdad y ajusta el texto a los nombres exactos de los botones que veas (pueden cambiar).
 - Ten listo el megaprompt para la descripción; la promesa del video depende de él.
