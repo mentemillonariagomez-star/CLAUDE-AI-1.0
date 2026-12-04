@@ -1,0 +1,213 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; }
+    #p-rig { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-lid { position: absolute; left: 44px; top: 520px; width: 992px; height: 650px; background: #0d0d0f; border-radius: 30px; padding: 16px; box-shadow: 0 0 0 2px #2a2a2e, 0 40px 90px rgba(0, 0, 0, 0.7); }
+    #p-screen { position: relative; width: 100%; height: 100%; border-radius: 16px; overflow: hidden; background: #000; }
+    #p-base { position: absolute; left: 14px; top: 1170px; width: 1052px; height: 34px; background: linear-gradient(180deg, #b9b9bf, #6d6d73); border-radius: 0 0 26px 26px; }
+    #p-keys { position: absolute; left: 70px; top: 1220px; width: 940px; height: 520px; border-radius: 22px; background-color: #121214; background-image: linear-gradient(90deg, transparent 0 6px, #1d1d20 6px 72px, transparent 72px); background-size: 78px 78px; opacity: 0.85; box-shadow: inset 0 0 0 2px #1f1f22; }
+    #p-keys-fade { position: absolute; left: 0; top: 1200px; width: 1080px; height: 720px; background: linear-gradient(180deg, rgba(11,8,6,0) 0%, rgba(11,8,6,0.55) 40%, #050403 100%); }
+
+    .scr { position: absolute; inset: 0; background: #f6f4ef; color: #2b2a27; }
+    #s-off { background: radial-gradient(ellipse at 30% 20%, #1c1c20, #050506 70%); }
+    .side { position: absolute; left: 0; top: 0; bottom: 0; width: 210px; background: #efece4; border-right: 1px solid #e2ddd2; padding: 26px 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; font: 700 26px "EB Garamond", serif; margin-bottom: 26px; }
+    .spark { color: #d97757; font-size: 28px; }
+    .nav { font: 500 19px "Inter"; color: #57544d; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+    .nav.on { background: #2b2a27; color: #fff; }
+    .main { position: absolute; left: 210px; right: 0; top: 0; bottom: 0; padding: 30px 36px; }
+    .h1 { font: 500 38px "EB Garamond", serif; color: #2b2a27; }
+    .card { background: #fff; border: 1px solid #e4dfd4; border-radius: 14px; }
+    .btn { display: inline-block; background: #2b2a27; color: #fff; font: 700 19px "Inter"; padding: 12px 22px; border-radius: 12px; }
+    .ring { position: absolute; width: 70px; height: 70px; border-radius: 50%; border: 5px solid #e5392f; z-index: 21; opacity: 0; }
+    .arrow { position: absolute; width: 150px; height: 120px; z-index: 20; opacity: 0; }
+    .badge { position: absolute; background: #ffd23f; color: #1a1208; font: 900 22px "Montserrat"; padding: 8px 16px; border-radius: 12px; opacity: 0; z-index: 25; }
+    .ubub { position: absolute; right: 50px; background: #ebe6db; border-radius: 18px; padding: 14px 20px; font: 500 20px "Inter"; max-width: 600px; }
+    .lt { opacity: 0; }
+
+    #home-greet { position: absolute; left: 210px; right: 0; top: 190px; text-align: center; font: 500 46px "EB Garamond", serif; }
+    #home-input { position: absolute; left: 300px; right: 90px; top: 290px; height: 110px; padding: 22px; font: 400 20px "Inter"; color: #9a958a; }
+
+    /* projects */
+    #new-btn { position: absolute; right: 40px; top: 32px; }
+    .pj { display: flex; align-items: center; gap: 14px; height: 74px; padding: 0 20px; margin-top: 12px; font: 600 19px "Inter"; color: #8a867c; }
+    #modal { position: absolute; left: 270px; right: 90px; top: 150px; height: 260px; background: #fff; border-radius: 20px; border: 1px solid #dadce0; box-shadow: 0 30px 80px rgba(0,0,0,.25); padding: 28px 34px; opacity: 0; z-index: 10; }
+    #modal .t { font: 600 26px "Inter"; }
+    #name { margin-top: 18px; height: 60px; border: 2px solid #d97757; border-radius: 12px; display: flex; align-items: center; padding: 0 18px; font: 600 24px "Inter"; }
+
+    /* files */
+    .fl { display: flex; align-items: center; gap: 14px; height: 62px; padding: 0 18px; margin-top: 10px; font: 600 19px "Inter"; opacity: 0; }
+    .fl .ic { width: 38px; height: 44px; border-radius: 6px; color: #fff; font: 800 11px "Inter"; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 5px; }
+    .fl .ok { margin-left: auto; color: #1e8e3e; font: 700 16px "Inter"; }
+    #instr { position: absolute; left: 520px; right: 30px; top: 98px; height: 300px; padding: 18px 20px; }
+    #instr h4 { font: 700 18px "Inter"; margin-bottom: 12px; }
+    #instr .ln { height: 9px; border-radius: 5px; background: #e7e2d8; margin-bottom: 10px; opacity: 0; }
+    #instr-ok { position: absolute; left: 540px; top: 420px; background: #e6f4ea; color: #1e8e3e; font: 800 17px "Inter"; padding: 8px 14px; border-radius: 12px; opacity: 0; }
+
+    /* knows */
+    #kn-head { display: flex; align-items: center; gap: 14px; }
+    #kn-ok { font: 800 16px "Inter"; background: #e6f4ea; color: #1e8e3e; padding: 6px 12px; border-radius: 12px; opacity: 0; }
+    #kgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 16px; }
+    .kc { height: 230px; padding: 16px 18px; opacity: 0; }
+    .kc h5 { font: 800 15px "Inter"; color: #8a867c; letter-spacing: .05em; margin-bottom: 10px; }
+    .kc p { font: 500 17px "Inter"; line-height: 1.45; color: #2b2a27; }
+    .kc .tot { margin-top: 10px; font: 800 22px "Inter"; color: #d97757; }
+    #k4 { background: #fff7e6; border-color: #f6ad55; }
+
+    /* p3 */
+    #p3-q { top: 90px; }
+    .iq { display: flex; gap: 12px; align-items: center; margin-top: 10px; font: 500 18px "Inter"; opacity: 0; }
+    .iq b { flex: none; font: 800 14px "Inter"; background: #fdeee6; color: #d97757; padding: 5px 9px; border-radius: 10px; }
+    #saved { position: absolute; left: 260px; right: 50px; top: 380px; padding: 14px 18px; font: 700 19px "Inter"; opacity: 0; display: flex; align-items: center; gap: 12px; }
+    #saved span { margin-left: auto; color: #1e8e3e; }
+
+    /* 24/7 */
+    #s-247 { background: #1b1a17; }
+    #m-label { position: absolute; left: 0; right: 0; top: 60px; text-align: center; color: #fff; font: 800 36px "Montserrat"; opacity: 0; }
+    #m-bar { position: absolute; left: 160px; right: 160px; top: 130px; height: 34px; border-radius: 17px; background: #2e2c27; overflow: hidden; opacity: 0; }
+    #m-fill { width: 100%; height: 100%; background: linear-gradient(90deg, #d97757, #ffd23f); transform-origin: left center; }
+    #big247 { position: absolute; left: 0; right: 0; top: 230px; text-align: center; color: #ffd23f; font: 900 170px "Montserrat"; line-height: 1; opacity: 0; }
+    #never { position: absolute; left: 0; right: 0; top: 440px; text-align: center; color: #fff; font: 800 42px "Montserrat"; opacity: 0; }
+  </style>
+
+  <div id="root" data-composition-id="pantalla" data-width="1080" data-height="1920">
+    <div id="p-rig">
+      <div id="p-keys"></div>
+      <div id="p-keys-fade"></div>
+      <div id="p-base"></div>
+      <div id="p-lid">
+        <div id="p-screen">
+
+          <div id="s-off" class="scr clip" data-start="0" data-duration="8.7"></div>
+
+          <div id="s-home" class="scr clip" data-start="8.7" data-duration="3.3">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div></div>
+            <div id="home-greet"><span class="spark">✳</span> Buenos días</div>
+            <div id="home-input" class="card">¿En qué te ayudo hoy?</div>
+          </div>
+
+          <div id="s-proj" class="scr clip" data-start="12.0" data-duration="4.8">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div id="nav-pj" class="nav">Proyectos</div><div class="nav">Artifacts</div></div>
+            <div class="badge" id="p1-badge" style="left:260px;top:36px">PASO 1</div>
+            <div class="main" style="padding-top:90px">
+              <div class="h1">Proyectos</div>
+              <div class="pj card">📁 Ideas sueltas</div>
+              <div class="pj card">📁 Viaje 2027</div>
+            </div>
+            <div id="new-btn" class="btn">+ Nuevo proyecto</div>
+            <div id="new-ring" class="ring" style="left:800px;top:20px"></div>
+            <svg id="pj-arrow" class="arrow" style="left:150px;top:300px" viewBox="0 0 150 120"><path d="M140 20 C 100 0, 40 10, 30 80" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round"/><path d="M12 62 L30 92 L52 66" fill="none" stroke="#e5392f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div id="modal" data-layout-allow-overlap data-layout-allow-occlusion>
+              <div class="t">Nuevo proyecto</div>
+              <div style="font:500 17px Inter;color:#8a867c;margin-top:6px">¿Cómo se llama?</div>
+              <div id="name"><span style="display:inline"><span class="lt">M</span><span class="lt">i</span><span class="lt">&nbsp;</span><span class="lt">n</span><span class="lt">e</span><span class="lt">g</span><span class="lt">o</span><span class="lt">c</span><span class="lt">i</span><span class="lt">o</span></span></div>
+            </div>
+          </div>
+
+          <div id="s-files" class="scr clip" data-start="16.8" data-duration="9.6">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav on">Proyectos</div><div class="nav">Artifacts</div></div>
+            <div class="badge" id="p2-badge" style="left:260px;top:30px">PASO 2</div>
+            <div style="position:absolute;left:250px;top:86px;width:250px">
+              <div style="font:700 20px Inter">📁 Mi negocio · Archivos</div>
+              <div class="fl card" id="f1"><div class="ic" style="background:#ea4335">PDF</div>Precios<span class="ok">✓</span></div>
+              <div class="fl card" id="f2"><div class="ic" style="background:#ea4335">PDF</div>Catálogo<span class="ok">✓</span></div>
+              <div class="fl card" id="f3"><div class="ic" style="background:#4285f4">DOC</div>Preguntas<span class="ok">✓</span></div>
+            </div>
+            <div id="instr" class="card"><h4 id="instr-h">Instrucciones</h4><div class="ln" style="width:92%"></div><div class="ln" style="width:85%"></div><div class="ln" style="width:96%"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:88%"></div><div class="ln" style="width:60%"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:75%"></div></div>
+            <div id="instr-ok">📋 Megaprompt pegado ✓</div>
+          </div>
+
+          <div id="s-knows" class="scr clip" data-start="26.4" data-duration="13.9">
+            <div class="main" style="left:0;padding:24px 30px">
+              <div id="kn-head"><div class="h1" style="font-size:32px">📁 Mi negocio</div><span id="kn-ok">✓ Ya conoce tu negocio</span></div>
+              <div id="kgrid">
+                <div class="kc card" id="k1"><h5>💬 RESPUESTA A CLIENTE</h5><p>¡Hola Ana! Sí, lo tenemos en negro y en azul. ¿Te lo aparto para hoy? 😊</p></div>
+                <div class="kc card" id="k2"><h5>🧾 COTIZACIÓN</h5><p>2 × Camiseta básica · $15<br />1 × Gorra · $12</p><div class="tot">Total: $42</div></div>
+                <div class="kc card" id="k3"><h5>📣 PUBLICACIÓN</h5><p>Nueva colección de invierno ❄️ Solo 20 unidades. Escríbenos "QUIERO" y te la apartamos 👇</p></div>
+                <div class="kc card" id="k4"><h5>⚠️ AVISO</h5><p>El cliente pidió zapatos: no los vendemos. Ofrécele la mochila urbana, la más parecida del catálogo.</p></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="s-p3" class="scr clip" data-start="40.3" data-duration="8.5">
+            <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav on">Proyectos</div><div class="nav">Artifacts</div></div>
+            <div class="badge" id="p3-badge" style="left:260px;top:30px">⚠️ PASO 3 · el que nadie hace</div>
+            <div id="p3-q" class="ubub">Entrevístame con 20 preguntas sobre mi negocio</div>
+            <div style="position:absolute;left:260px;right:50px;top:170px">
+              <div class="iq"><b>1/20</b>¿Qué vendes que nadie más vende?</div>
+              <div class="iq"><b>2/20</b>¿Quién es tu cliente ideal?</div>
+              <div class="iq"><b>3/20</b>¿Qué preguntan antes de comprar?</div>
+              <div class="iq"><b>4/20</b>¿Cuál es tu producto estrella?</div>
+            </div>
+            <div id="saved" class="card">📄 Entrevista.md <span>✓ Guardado en el proyecto</span></div>
+          </div>
+
+          <div id="s-247" class="scr clip" data-start="48.8" data-duration="7.3">
+            <div id="m-label">Cuanto más le cuentas…</div>
+            <div id="m-bar"><div id="m-fill"></div></div>
+            <div id="big247">24/7</div>
+            <div id="never">y nunca se olvida de nada 🧠</div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const pop = (sel, t) => tl.fromTo(sel, { scale: 0.6, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.6)" }, t);
+    const ring = (sel, t) => tl.fromTo(sel, { scale: 0.4, opacity: 1 }, { scale: 1.6, opacity: 0, duration: 0.5, ease: "power2.out" }, t);
+    const press = (sel, t) => tl.to(sel, { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, t);
+    const drawIn = (sel, t) => tl.fromTo(sel, { opacity: 0, x: 24, y: -18 }, { opacity: 1, x: 0, y: 0, duration: 0.28, ease: "power3.out" }, t);
+
+    tl.fromTo("#p-lid", { y: 60, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.05);
+    tl.fromTo("#home-greet", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 8.8);
+    tl.fromTo("#home-input", { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.4 }, 8.95);
+    tl.to("#home-input", { borderColor: "#d97757", duration: 0.2 }, 11.2);
+
+    // paso 1: proyectos
+    pop("#p1-badge", 12.05);
+    tl.to("#p-rig", { scale: 1.1, transformOrigin: "20% 40%", duration: 0.4, ease: "power3.inOut" }, 12.0);
+    drawIn("#pj-arrow", 12.2);
+    tl.set("#nav-pj", { backgroundColor: "#2b2a27", color: "#ffffff" }, 12.4);
+    tl.to("#pj-arrow", { opacity: 0, duration: 0.15 }, 13.2);
+    tl.to("#p-rig", { scale: 1, duration: 0.4, ease: "power3.inOut" }, 13.3);
+    press("#new-btn", 13.85); ring("#new-ring", 13.85);
+    tl.fromTo("#modal", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.25 }, 14.2);
+    tl.to("#name .lt", { opacity: 1, duration: 0.01, stagger: 0.08 }, 15.05);
+
+    // paso 2: archivos + instrucciones
+    pop("#p2-badge", 16.9);
+    tl.fromTo("#f1", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3 }, 19.45);
+    tl.fromTo("#f2", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3 }, 20.2);
+    tl.fromTo("#f3", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.3 }, 21.15);
+    tl.to("#instr .ln", { opacity: 1, duration: 0.05, stagger: 0.12 }, 24.1);
+    tl.to("#instr", { borderColor: "#d97757", duration: 0.2 }, 25.3);
+    tl.to("#instr-h", { color: "#d97757", duration: 0.2 }, 25.3);
+    pop("#instr-ok", 25.4);
+
+    // ya conoce tu negocio
+    pop("#kn-ok", 29.8);
+    [["#k1", 31.05], ["#k2", 33.75], ["#k3", 35.85], ["#k4", 37.55]].forEach(([s, t]) =>
+      tl.fromTo(s, { opacity: 0, y: 24, scale: 0.92 }, { opacity: 1, y: 0, scale: 1, duration: 0.32, ease: "back.out(1.8)" }, t));
+    tl.to("#k4", { x: 6, duration: 0.05, yoyo: true, repeat: 5 }, 39.55);
+
+    // paso 3: entrevista
+    pop("#p3-badge", 40.4);
+    tl.fromTo("#p3-q", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, 42.6);
+    tl.fromTo("#s-p3 .iq", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.25, stagger: 0.45 }, 44.0);
+    tl.fromTo("#saved", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 46.15);
+    tl.to("#saved", { borderColor: "#1e8e3e", duration: 0.2 }, 47.7);
+
+    // 24/7
+    tl.fromTo("#m-label", { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.3 }, 48.9);
+    tl.fromTo("#m-bar", { opacity: 0 }, { opacity: 1, duration: 0.2 }, 49.0);
+    tl.fromTo("#m-fill", { scaleX: 0.1 }, { scaleX: 1, duration: 1.4, ease: "power2.out" }, 49.2);
+    tl.fromTo("#big247", { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power4.out" }, 53.25);
+    tl.fromTo("#never", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 54.5);
+
+    tl.to("#p-rig", { opacity: 0.25, scale: 0.94, transformOrigin: "50% 45%", duration: 0.5, ease: "power2.in" }, 55.6);
+    window.__timelines["pantalla"] = tl;
+  </script>
+</template>

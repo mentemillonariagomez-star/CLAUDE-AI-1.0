@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #0b0806; }
+      #root { position: relative; width: 100%; height: 100%; font-family: "Inter", sans-serif; }
+      #bg {
+        position: absolute; inset: 0;
+        background:
+          radial-gradient(ellipse 70% 40% at 50% 22%, #3a2a1c 0%, rgba(30, 20, 12, 0.6) 45%, rgba(11, 8, 6, 0) 75%),
+          linear-gradient(180deg, #1c140e 0%, #0b0806 60%, #050403 100%);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="60.0" data-width="1080" data-height="1920">
+      <div id="bg"></div>
+
+      <div id="pantalla" data-composition-id="pantalla" data-composition-src="compositions/pantalla.html"
+        data-start="0" data-duration="56.1" data-track-index="1" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+
+      <div id="gancho" data-composition-id="gancho" data-composition-src="compositions/gancho.html"
+        data-start="0" data-duration="8.7" data-track-index="2" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+
+      <div id="cierre" data-composition-id="cierre" data-composition-src="compositions/cierre.html"
+        data-start="55.8" data-duration="4.2" data-track-index="2" data-track-kind="graphics"
+        data-width="1080" data-height="1920"></div>
+
+      <div id="subtitulos" data-composition-id="subtitulos" data-composition-src="compositions/subtitulos.html"
+        data-start="0" data-duration="60.0" data-track-index="3" data-track-kind="captions"
+        data-width="1080" data-height="1920"></div>
+
+      <audio id="voz" class="clip" src="assets/voz-usuario.mp3" data-start="0" data-track-index="4" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
