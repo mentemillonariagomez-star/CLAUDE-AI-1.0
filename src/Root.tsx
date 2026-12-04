@@ -11,6 +11,7 @@ import {
   Regla1Porciento,
 } from "./Serie/Videos";
 import { Perfil } from "./Perfil/Perfil";
+import { ChismeConsola, DURACION_CONSOLA } from "./Chisme/Chisme";
 import { DURACION_PLANCHA, DURACION_PLANCHA_VOZ, Plancha100Dias, Plancha100DiasVoz } from "./Cuerpo100/Cuerpo100";
 import { ViralDeNadaATodo } from "./Viral/Viral";
 import { MiPrimerVideo } from "./MiPrimerVideo/MiPrimerVideo";
@@ -84,6 +85,16 @@ export const RemotionRoot: React.FC = () => {
           id="TrucoAncla"
           component={TrucoAncla}
           durationInFrames={823}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+      </Folder>
+      <Folder name="Chisme-crianza">
+        <Composition
+          id="ChismeConsola"
+          component={ChismeConsola}
+          durationInFrames={DURACION_CONSOLA}
           fps={30}
           width={1080}
           height={1920}
