@@ -1,0 +1,191 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; font-family: "Inter", sans-serif; }
+    #p-cam { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-3d { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+    #p-lid { position: absolute; left: 44px; top: 520px; width: 992px; height: 650px; background: #0d0d0f; border-radius: 30px; padding: 16px; box-shadow: 0 0 0 2px #34343a, 0 0 120px rgba(217,119,87,.35), 0 40px 90px rgba(0, 0, 0, 0.7); }
+    #p-screen { position: relative; width: 100%; height: 100%; border-radius: 16px; overflow: hidden; background: #000; }
+    #p-base { position: absolute; left: 14px; top: 1170px; width: 1052px; height: 34px; background: linear-gradient(180deg, #c9c9cf, #6d6d73); border-radius: 0 0 26px 26px; }
+    #p-keys { position: absolute; left: 70px; top: 1220px; width: 940px; height: 420px; border-radius: 22px; background-color: #121214; background-image: linear-gradient(90deg, transparent 0 6px, #1d1d20 6px 72px, transparent 72px); background-size: 78px 78px; opacity: 0.8; box-shadow: inset 0 0 0 2px #1f1f22; }
+    #p-keys-fade { position: absolute; left: 0; top: 1200px; width: 1080px; height: 520px; background: linear-gradient(180deg, rgba(7,6,10,0) 0%, rgba(7,6,10,0.7) 45%, #07060a 100%); }
+    #sweep { position: absolute; top: -20%; bottom: -20%; width: 260px; left: -300px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.55), rgba(255,255,255,0)); z-index: 40; pointer-events: none; }
+    #cur { position: absolute; left: 0; top: 0; width: 40px; height: 40px; z-index: 50; opacity: 0; }
+    #cur-ring { position: absolute; left: -14px; top: -16px; width: 44px; height: 44px; border-radius: 50%; border: 4px solid #ffd23f; opacity: 0; z-index: 49; }
+
+    .scr { position: absolute; inset: 0; background: #f6f4ef; color: #2b2a27; }
+    .sin { position: absolute; inset: 0; }
+    #s-off { background: radial-gradient(ellipse at 30% 20%, #1c1c20, #050506 70%); }
+    .side { position: absolute; left: 0; top: 0; bottom: 0; width: 210px; background: #efece4; border-right: 1px solid #e2ddd2; padding: 26px 18px; }
+    .brand { display: flex; align-items: center; gap: 10px; font: 700 26px "EB Garamond", serif; margin-bottom: 26px; }
+    .spark { color: #d97757; font-size: 28px; }
+    .nav { font: 500 19px "Inter"; color: #57544d; padding: 10px 12px; border-radius: 10px; margin-bottom: 4px; }
+    .nav.on { background: #2b2a27; color: #fff; }
+    .main { position: absolute; left: 210px; right: 0; top: 0; bottom: 0; padding: 30px 36px; }
+    .h1 { font: 500 38px "EB Garamond", serif; color: #2b2a27; }
+    .card { background: #fff; border: 1px solid #e4dfd4; border-radius: 14px; }
+    .btn { display: inline-block; background: #2b2a27; color: #fff; font: 700 19px "Inter"; padding: 12px 22px; border-radius: 12px; }
+    .ubub { position: absolute; right: 50px; background: #ebe6db; border-radius: 18px; padding: 14px 20px; font: 500 20px "Inter"; max-width: 600px; }
+    .lt { opacity: 0; }
+
+    #home-greet { position: absolute; left: 210px; right: 0; top: 190px; text-align: center; font: 500 46px "EB Garamond", serif; }
+    #home-input { position: absolute; left: 300px; right: 90px; top: 290px; height: 110px; padding: 22px; font: 400 20px "Inter"; color: #9a958a; }
+
+    #new-btn { position: absolute; right: 40px; top: 32px; }
+    .pj { display: flex; align-items: center; gap: 14px; height: 74px; padding: 0 20px; margin-top: 12px; font: 600 19px "Inter"; color: #8a867c; }
+    #modal { position: absolute; left: 270px; right: 90px; top: 150px; height: 260px; background: #fff; border-radius: 20px; border: 1px solid #dadce0; box-shadow: 0 30px 80px rgba(0,0,0,.25); padding: 28px 34px; opacity: 0; z-index: 10; }
+    #modal .t { font: 600 26px "Inter"; }
+    #name { margin-top: 18px; height: 60px; border: 2px solid #d97757; border-radius: 12px; display: flex; align-items: center; padding: 0 18px; font: 600 24px "Inter"; }
+
+    .fl { display: flex; align-items: center; gap: 14px; height: 62px; padding: 0 18px; margin-top: 10px; font: 600 19px "Inter"; opacity: 0; }
+    .fl .ic { width: 38px; height: 44px; border-radius: 6px; color: #fff; font: 800 11px "Inter"; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 5px; }
+    .fl .ok { margin-left: auto; color: #1e8e3e; font: 700 16px "Inter"; }
+    #instr { position: absolute; left: 520px; right: 30px; top: 98px; height: 300px; padding: 18px 20px; }
+    #instr h4 { font: 700 18px "Inter"; margin-bottom: 12px; }
+    #instr .ln { height: 9px; border-radius: 5px; background: #e7e2d8; margin-bottom: 10px; opacity: 0; }
+    #instr-ok { position: absolute; left: 540px; top: 420px; background: #e6f4ea; color: #1e8e3e; font: 800 17px "Inter"; padding: 8px 14px; border-radius: 12px; opacity: 0; }
+
+    .iq { display: flex; gap: 12px; align-items: center; margin-top: 10px; font: 500 18px "Inter"; opacity: 0; }
+    .iq b { flex: none; font: 800 14px "Inter"; background: #fdeee6; color: #d97757; padding: 5px 9px; border-radius: 10px; }
+    #saved { position: absolute; left: 260px; right: 50px; top: 380px; padding: 14px 18px; font: 700 19px "Inter"; opacity: 0; display: flex; align-items: center; gap: 12px; }
+    #saved span { margin-left: auto; color: #1e8e3e; }
+  </style>
+
+  <div id="root" data-composition-id="pantalla" data-width="1080" data-height="1920">
+    <div id="p-cam">
+      <div id="p-3d">
+        <div id="p-keys"></div>
+        <div id="p-keys-fade"></div>
+        <div id="p-base"></div>
+        <div id="p-lid">
+          <div id="p-screen">
+
+            <div id="s-off" class="scr clip" data-start="0" data-duration="8.75"></div>
+
+            <div id="s-home" class="scr clip" data-start="8.75" data-duration="3.25"><div class="sin">
+              <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav">Proyectos</div><div class="nav">Artifacts</div></div>
+              <div id="home-greet"><span class="spark">✳</span> Buenos días</div>
+              <div id="home-input" class="card">¿En qué te ayudo hoy?</div>
+            </div></div>
+
+            <div id="s-proj" class="scr clip" data-start="12.0" data-duration="4.8"><div class="sin">
+              <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div id="nav-pj" class="nav">Proyectos</div><div class="nav">Artifacts</div></div>
+              <div class="main" style="padding-top:40px">
+                <div class="h1">Proyectos</div>
+                <div class="pj card">📁 Ideas sueltas</div>
+                <div class="pj card">📁 Viaje 2027</div>
+              </div>
+              <div id="new-btn" class="btn">+ Nuevo proyecto</div>
+              <div id="modal" data-layout-allow-overlap data-layout-allow-occlusion>
+                <div class="t">Nuevo proyecto</div>
+                <div style="font:500 17px Inter;color:#8a867c;margin-top:6px">¿Cómo se llama?</div>
+                <div id="name"><span style="display:inline"><span class="lt">M</span><span class="lt">i</span><span class="lt">&nbsp;</span><span class="lt">n</span><span class="lt">e</span><span class="lt">g</span><span class="lt">o</span><span class="lt">c</span><span class="lt">i</span><span class="lt">o</span></span></div>
+              </div>
+            </div></div>
+
+            <div id="s-files" class="scr clip" data-start="16.8" data-duration="10.0"><div class="sin">
+              <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav on">Proyectos</div><div class="nav">Artifacts</div></div>
+              <div style="position:absolute;left:250px;top:40px;width:250px">
+                <div style="font:700 20px Inter">📁 Mi negocio · Archivos</div>
+                <div class="fl card" id="f1"><div class="ic" style="background:#ea4335">PDF</div>Precios<span class="ok">✓</span></div>
+                <div class="fl card" id="f2"><div class="ic" style="background:#ea4335">PDF</div>Catálogo<span class="ok">✓</span></div>
+                <div class="fl card" id="f3"><div class="ic" style="background:#4285f4">DOC</div>Preguntas<span class="ok">✓</span></div>
+              </div>
+              <div id="instr" class="card"><h4 id="instr-h">Instrucciones</h4><div class="ln" style="width:92%"></div><div class="ln" style="width:85%"></div><div class="ln" style="width:96%"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:88%"></div><div class="ln" style="width:60%"></div><div class="ln" style="width:90%"></div><div class="ln" style="width:75%"></div></div>
+              <div id="instr-ok">📋 Megaprompt pegado ✓</div>
+            </div></div>
+
+            <div id="s-p3" class="scr clip" data-start="40.0" data-duration="8.9"><div class="sin">
+              <div class="side"><div class="brand"><span class="spark">✳</span>Claude</div><div class="nav">Nuevo chat</div><div class="nav">Chats</div><div class="nav on">Proyectos</div><div class="nav">Artifacts</div></div>
+              <div id="p3-q" class="ubub" style="top:40px">Entrevístame con 20 preguntas sobre mi negocio</div>
+              <div style="position:absolute;left:260px;right:50px;top:150px">
+                <div class="iq"><b>1/20</b>¿Qué vendes que nadie más vende?</div>
+                <div class="iq"><b>2/20</b>¿Quién es tu cliente ideal?</div>
+                <div class="iq"><b>3/20</b>¿Qué preguntan antes de comprar?</div>
+                <div class="iq"><b>4/20</b>¿Cuál es tu producto estrella?</div>
+              </div>
+              <div id="saved" class="card">📄 Entrevista.md <span>✓ Guardado en el proyecto</span></div>
+            </div></div>
+
+            <div id="cur-ring" data-layout-ignore></div>
+            <svg id="cur" viewBox="0 0 40 40" data-layout-ignore><path d="M6 3 L6 33 L14 25 L19 37 L25 34 L20 23 L31 23 Z" fill="#fff" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/></svg>
+            <div id="sweep" data-layout-ignore></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const SX = 60, SY = 536; // screen origin in frame coords (camera origins)
+    const curTo = (x, y, t, d = 0.45) => tl.to("#cur", { x, y, duration: d, ease: "power3.inOut" }, t);
+    const click = (x, y, t) => {
+      tl.to("#cur", { scale: 0.8, duration: 0.07, yoyo: true, repeat: 1, transformOrigin: "20% 10%" }, t);
+      tl.set("#cur-ring", { x, y }, t);
+      tl.fromTo("#cur-ring", { opacity: 1, scale: 0.3 }, { opacity: 0, scale: 2.2, duration: 0.5, ease: "power2.out", immediateRender: false }, t);
+    };
+    const whipIn = (sel, t) => tl.fromTo(sel + " .sin", { x: 120, opacity: 0, filter: "blur(10px)" }, { x: 0, opacity: 1, filter: "blur(0px)", duration: 0.32, ease: "power3.out" }, t);
+    const punch = (ox, oy, sc, t, d = 0.4) => tl.to("#p-cam", { scale: sc, transformOrigin: `${SX + ox}px ${SY + oy}px`, duration: d, ease: "power3.inOut" }, t);
+
+    // hidden during the hook, then drops in with a 3D swing
+    tl.fromTo("#p-3d", { opacity: 0, y: 900, rotationX: 65, scale: 0.55, transformPerspective: 1400, transformOrigin: "50% 60%" },
+      { opacity: 1, y: 0, rotationX: 0, scale: 1, duration: 0.6, ease: "back.out(1.3)" }, 8.55);
+    tl.fromTo("#sweep", { x: 0, skewX: -18 }, { x: 1500, skewX: -18, duration: 0.7, ease: "power2.inOut" }, 8.85);
+    whipIn("#s-home", 8.8);
+    tl.fromTo("#home-greet", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 }, 9.0);
+    tl.fromTo("#home-input", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.4 }, 9.15);
+
+    // cursor opens Claude
+    tl.set("#cur", { x: 480, y: 560 }, 10.55);
+    tl.to("#cur", { opacity: 1, duration: 0.2 }, 10.6);
+    curTo(580, 345, 10.7, 0.45);
+    click(580, 345, 11.2);
+    tl.to("#home-input", { borderColor: "#d97757", duration: 0.2 }, 11.2);
+
+    // Proyectos
+    whipIn("#s-proj", 12.0);
+    curTo(100, 200, 12.0, 0.35);
+    punch(110, 200, 1.22, 12.0);
+    click(100, 200, 12.38);
+    tl.set("#nav-pj", { backgroundColor: "#2b2a27", color: "#ffffff" }, 12.42);
+    punch(480, 300, 1.0, 13.0);
+    // Nuevo proyecto
+    curTo(820, 55, 13.2, 0.5);
+    punch(800, 60, 1.22, 13.35);
+    click(820, 55, 13.85);
+    tl.to("#new-btn", { scale: 0.9, duration: 0.08, yoyo: true, repeat: 1 }, 13.85);
+    punch(480, 300, 1.0, 14.2);
+    tl.fromTo("#modal", { opacity: 0, y: 40, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(1.8)" }, 14.2);
+    tl.to("#cur", { x: 560, y: 300, duration: 0.4, ease: "power3.inOut" }, 14.5);
+    tl.to("#name .lt", { opacity: 1, duration: 0.01, stagger: 0.08 }, 15.05);
+    tl.to("#cur", { opacity: 0, duration: 0.2 }, 16.5);
+
+    // Paso 2: rows appear as the flying cards land (see fx)
+    whipIn("#s-files", 16.8);
+    tl.fromTo("#f1", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25 }, 19.9);
+    tl.fromTo("#f2", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25 }, 20.65);
+    tl.fromTo("#f3", { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.25 }, 21.6);
+    tl.to("#instr .ln", { opacity: 1, duration: 0.05, stagger: 0.08 }, 24.5);
+    tl.to("#instr", { borderColor: "#d97757", boxShadow: "0 0 0 4px rgba(217,119,87,.35)", duration: 0.25 }, 25.3);
+    tl.to("#instr-h", { color: "#d97757", duration: 0.2 }, 25.3);
+    tl.fromTo("#instr-ok", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.6)" }, 25.4);
+
+    // DIVE into the screen
+    tl.to("#p-cam", { scale: 4.2, transformOrigin: `${SX + 480}px ${SY + 300}px`, duration: 0.5, ease: "power3.in" }, 26.1);
+    tl.to("#p-cam", { opacity: 0, duration: 0.15 }, 26.5);
+
+    // RETURN out of the screen
+    tl.fromTo("#p-cam", { scale: 4.2, opacity: 0 }, { scale: 1, opacity: 1, transformOrigin: `${SX + 480}px ${SY + 300}px`, duration: 0.55, ease: "power3.out", immediateRender: false }, 40.1);
+    tl.fromTo("#p3-q", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.3 }, 42.6);
+    tl.fromTo("#s-p3 .iq", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.25, stagger: 0.42 }, 44.0);
+    punch(480, 400, 1.15, 45.8);
+    tl.fromTo("#saved", { opacity: 0, y: 24, scale: 0.9 }, { opacity: 1, y: 0, scale: 1, duration: 0.35, ease: "back.out(2)" }, 46.15);
+    tl.to("#saved", { borderColor: "#1e8e3e", boxShadow: "0 0 0 5px rgba(30,142,62,.3)", duration: 0.25 }, 47.7);
+    punch(480, 300, 1.0, 47.95);
+
+    // laptop falls away
+    tl.to("#p-3d", { y: 1100, rotationX: -50, opacity: 0, duration: 0.5, ease: "power3.in" }, 48.55);
+
+    window.__timelines["pantalla"] = tl;
+  </script>
+</template>

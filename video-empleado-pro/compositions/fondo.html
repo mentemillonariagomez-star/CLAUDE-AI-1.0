@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: #07060a; }
+    #f-base { position: absolute; inset: 0; background: radial-gradient(ellipse 90% 60% at 50% 35%, #1a1422 0%, #0b0910 55%, #040306 100%); }
+    .orb { position: absolute; width: 760px; height: 760px; border-radius: 50%; filter: blur(120px); opacity: 0.55; }
+    #o1 { left: -260px; top: 120px; background: #d97757; }
+    #o2 { left: 560px; top: 520px; background: #5a32fa; }
+    #o3 { left: 140px; top: 1250px; background: #00b8c4; opacity: 0.35; }
+    #f-floor { position: absolute; left: -540px; right: -540px; top: 1240px; height: 1100px; transform-origin: 50% 0%; transform: perspective(900px) rotateX(68deg); opacity: 0.28;
+      background-image: linear-gradient(rgba(255,210,63,.55) 2px, transparent 2px), linear-gradient(90deg, rgba(255,210,63,.55) 2px, transparent 2px);
+      background-size: 120px 120px; }
+    #f-floor-fade { position: absolute; left: 0; right: 0; top: 1180px; height: 260px; background: linear-gradient(180deg, #07060a 0%, rgba(7,6,10,0) 100%); }
+    #f-vig { position: absolute; inset: 0; background: radial-gradient(ellipse 75% 65% at 50% 45%, rgba(0,0,0,0) 55%, rgba(0,0,0,.75) 100%); }
+    .dust { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: #fff; opacity: 0.35; }
+  </style>
+  <div id="root" data-composition-id="fondo" data-width="1080" data-height="1920" data-layout-ignore>
+    <div id="f-base"></div>
+    <div id="o1" class="orb"></div>
+    <div id="o2" class="orb"></div>
+    <div id="o3" class="orb"></div>
+    <div id="f-floor"></div>
+    <div id="f-floor-fade"></div>
+    <div id="dusts"></div>
+    <div id="f-vig"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // seeded dust particles
+    let s = 7; const rnd = () => { s = (s * 16807) % 2147483647; return (s - 1) / 2147483646; };
+    const box = document.getElementById("dusts");
+    for (let i = 0; i < 40; i++) {
+      const d = document.createElement("div"); d.className = "dust";
+      d.style.left = Math.round(rnd() * 1080) + "px"; d.style.top = Math.round(rnd() * 1920) + "px";
+      const sc = 0.4 + rnd() * 1.2; d.style.width = d.style.height = (4 * sc).toFixed(1) + "px";
+      box.appendChild(d);
+      tl.fromTo(d, { y: 0, opacity: 0.1 + rnd() * 0.3 }, { y: -(200 + rnd() * 500), opacity: 0, duration: 60, ease: "none" }, 0);
+    }
+    tl.fromTo("#o1", { x: 0, y: 0 }, { x: 380, y: 260, duration: 7.5, ease: "sine.inOut", yoyo: true, repeat: 7 }, 0);
+    tl.fromTo("#o2", { x: 0, y: 0 }, { x: -420, y: -300, duration: 9, ease: "sine.inOut", yoyo: true, repeat: 6 }, 0);
+    tl.fromTo("#o3", { x: 0, y: 0 }, { x: 360, y: -180, duration: 6, ease: "sine.inOut", yoyo: true, repeat: 9 }, 0);
+    tl.fromTo("#f-floor", { backgroundPositionY: "0px" }, { backgroundPositionY: "1200px", duration: 60, ease: "none" }, 0);
+    // colour shifts per act
+    tl.to("#o1", { backgroundColor: "#ffd23f", duration: 0.6 }, 1.45);
+    tl.to("#o1", { backgroundColor: "#d97757", duration: 1.2 }, 4.0);
+    tl.to("#o2", { backgroundColor: "#00b8c4", duration: 0.8 }, 26.4);
+    tl.to("#o1", { backgroundColor: "#5a32fa", duration: 0.8 }, 26.4);
+    tl.to("#o2", { backgroundColor: "#5a32fa", duration: 0.8 }, 40.2);
+    tl.to("#o1", { backgroundColor: "#d97757", duration: 0.8 }, 40.2);
+    tl.to("#o1", { backgroundColor: "#ffd23f", duration: 0.8 }, 48.8);
+    tl.to("#o2", { backgroundColor: "#d97757", duration: 0.8 }, 55.8);
+    window.__timelines["fondo"] = tl;
+  </script>
+</template>

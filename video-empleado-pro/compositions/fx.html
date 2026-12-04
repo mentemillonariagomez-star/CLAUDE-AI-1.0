@@ -1,0 +1,287 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; }
+    .ab { position: absolute; }
+    .center { left: 0; right: 0; text-align: center; }
+    .glow { text-shadow: 0 0 30px rgba(255,170,60,.75), 0 0 80px rgba(217,119,87,.6), 0 8px 0 rgba(0,0,0,.35); }
+    .pill { display: inline-block; border-radius: 22px; padding: 14px 30px; }
+    .o0 { opacity: 0; }
+    #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 90; }
+    .pt { position: absolute; width: 14px; height: 14px; border-radius: 4px; opacity: 0; }
+
+    /* hook */
+    .tile { position: absolute; top: 450px; width: 230px; height: 230px; border-radius: 56px; display: flex; align-items: center; justify-content: center; box-shadow: 0 30px 80px rgba(0,0,0,.6), inset 0 3px 0 rgba(255,255,255,.3); }
+    #h-l { left: 425px; background: linear-gradient(160deg, #e48a64, #c9643f); }
+    #h-r { left: 425px; background: #fff; font-size: 150px; line-height: 1; }
+    #h-bot { left: 415px; top: 440px; width: 250px; height: 250px; border-radius: 64px; background: radial-gradient(circle at 35% 30%, #ffe08a, #d97757 60%, #8a3b22); display: flex; align-items: center; justify-content: center; font-size: 150px; box-shadow: 0 0 120px rgba(255,190,80,.8); opacity: 0; }
+    #h-ring { left: 290px; top: 315px; width: 500px; height: 500px; border-radius: 50%; border: 10px solid #ffd23f; opacity: 0; }
+    #h-t1 { top: 770px; color: #fff; font: 900 112px "Montserrat"; letter-spacing: -2px; }
+    #h-t2 { top: 905px; color: #ffd23f; font: 900 92px "Montserrat"; }
+    #h-zero { left: 700px; top: 320px; width: 230px; height: 230px; border-radius: 50%; border: 12px solid #ff3b30; color: #ff3b30; font: 900 104px "Montserrat"; display: flex; align-items: center; justify-content: center; background: rgba(255,59,48,.12); }
+
+    /* warning */
+    #w-top { top: 330px; }
+    #w-top span { background: #ff3b30; color: #fff; font: 900 40px "Montserrat"; }
+    #w-paso { top: 450px; color: #fff; font: 900 70px "Montserrat"; letter-spacing: 6px; }
+    #w-3 { top: 500px; height: 460px; }
+    #w-3 div { position: absolute; left: 0; right: 0; text-align: center; font: 900 440px "Montserrat"; line-height: 1; }
+    #w-3a { color: #ff2d55; mix-blend-mode: screen; }
+    #w-3b { color: #00e5ff; mix-blend-mode: screen; }
+    #w-3c { color: #ffd23f; }
+    #w-exp { top: 975px; }
+    #w-exp span { background: #ffd23f; color: #1a1208; font: 900 50px "Montserrat"; }
+
+    /* paso titles */
+    .paso { left: 0; right: 0; top: 330px; height: 160px; }
+    .paso .bar { position: absolute; left: 60px; right: 60px; top: 0; bottom: 0; border-radius: 28px; background: linear-gradient(90deg, #d97757, #ffd23f); box-shadow: 0 20px 60px rgba(217,119,87,.5); transform-origin: left center; }
+    .paso .n { position: absolute; left: 110px; top: 18px; font: 900 80px "Montserrat"; color: #1a1208; }
+    .paso .s { position: absolute; left: 112px; top: 104px; font: 800 30px "Montserrat"; color: #3b1d0f; }
+    .paso .big { position: absolute; right: 110px; top: -6px; font: 900 168px "Montserrat"; color: rgba(26,18,8,.18); }
+
+    /* flying files */
+    .ff { left: 440px; top: 280px; width: 200px; height: 240px; border-radius: 18px; background: #fff; box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 0 4px rgba(255,210,63,.7); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; opacity: 0; }
+    .ff i { width: 90px; height: 110px; border-radius: 10px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 10px; color: #fff; font: 900 22px "Inter"; font-style: normal; }
+    .ff b { font: 900 26px "Inter"; color: #1b1b2f; }
+    #ff4 { width: 300px; left: 390px; }
+    #ff4 i { width: 240px; height: 120px; background: #1e1e24; font-size: 26px; align-items: center; padding: 0; }
+
+    /* cards act */
+    #c-head { top: 320px; }
+    #c-head span { background: rgba(255,255,255,.1); border: 2px solid rgba(255,255,255,.25); color: #fff; font: 800 34px "Inter"; }
+    #c-knows { top: 400px; }
+    #c-knows span { background: linear-gradient(90deg, #1f9d4c, #34d399); color: #fff; font: 900 50px "Montserrat"; box-shadow: 0 0 60px rgba(52,211,153,.55); }
+    .kc { width: 460px; height: 260px; border-radius: 26px; background: #fff; padding: 22px 24px; box-shadow: 0 30px 80px rgba(0,0,0,.55); opacity: 0; }
+    .kc h5 { font: 900 20px "Inter"; color: #8a867c; letter-spacing: .06em; margin-bottom: 12px; }
+    .kc p { font: 500 25px "Inter"; line-height: 1.4; color: #1b1b2f; }
+    .kc .tot { margin-top: 10px; font: 900 44px "Inter"; color: #d97757; }
+    #k1 { left: 60px; top: 520px; border-top: 10px solid #34a853; }
+    #k2 { left: 560px; top: 520px; border-top: 10px solid #d97757; }
+    #k3 { left: 60px; top: 815px; border-top: 10px solid #5a32fa; }
+    #k4 { left: 560px; top: 815px; border-top: 10px solid #ff3b30; background: #fff4f2; }
+
+    /* meter */
+    #m-label { top: 330px; color: #fff; font: 900 58px "Montserrat"; }
+    #m-wrap { left: 290px; top: 440px; width: 500px; height: 500px; }
+    #m-pct { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; font: 900 120px "Montserrat"; }
+    #m-lvl { top: 975px; }
+    #m-lvl span { background: linear-gradient(90deg, #ffd23f, #ff9f1c); color: #1a1208; font: 900 52px "Montserrat"; box-shadow: 0 0 60px rgba(255,210,63,.6); }
+    #t247 { top: 470px; color: #ffd23f; font: 900 300px "Montserrat"; line-height: 1; letter-spacing: -8px; }
+    #t-ring { left: 190px; top: 340px; width: 700px; height: 700px; border-radius: 50%; border: 6px dashed rgba(255,210,63,.55); }
+    #t-never { top: 960px; }
+    #t-never span { background: #ff3b30; color: #fff; font: 900 64px "Montserrat"; }
+
+    /* cta */
+    #cta-box { left: 90px; top: 380px; width: 900px; height: 560px; border-radius: 48px; border: 6px solid rgba(255,210,63,.9); box-shadow: 0 0 80px rgba(255,210,63,.45), inset 0 0 80px rgba(255,210,63,.15); background: rgba(10,8,14,.55); }
+    .cta-t { font: 900 178px "Montserrat"; line-height: 1; background: linear-gradient(100deg, #fff 0%, #fff 40%, #ffd23f 50%, #fff 60%, #fff 100%); background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text; color: transparent; }
+    #cta-1 { top: 450px; }
+    #cta-2 { top: 630px; }
+    #cta-sub { top: 830px; color: #e8865f; font: 900 64px "Montserrat"; }
+    #cta-arrow { top: 960px; font-size: 120px; line-height: 1; }
+  </style>
+
+  <div id="root" data-composition-id="fx" data-width="1080" data-height="1920" data-layout-allow-overlap>
+
+    <!-- HOOK -->
+    <div id="hook" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="h-ring" class="ab"></div>
+      <div id="h-l" class="tile">
+        <svg width="150" height="150" viewBox="-50 -50 100 100"><g fill="#fff">
+          <rect x="-5" y="-44" width="10" height="38" rx="5" /><rect x="-5" y="-44" width="10" height="38" rx="5" transform="rotate(40)" /><rect x="-5" y="-44" width="10" height="38" rx="5" transform="rotate(80)" /><rect x="-5" y="-44" width="10" height="38" rx="5" transform="rotate(120)" /><rect x="-5" y="-44" width="10" height="38" rx="5" transform="rotate(160)" /><rect x="-5" y="-44" width="10" height="38" rx="5" transform="rotate(200)" /><rect x="-5" y="-44" width="10" height="38" rx="5" transform="rotate(240)" /><rect x="-5" y="-44" width="10" height="38" rx="5" transform="rotate(280)" /><rect x="-5" y="-44" width="10" height="38" rx="5" transform="rotate(320)" />
+        </g></svg>
+      </div>
+      <div id="h-r" class="tile">🏪</div>
+      <div id="h-bot" class="ab">🤖</div>
+      <div id="h-t1" class="ab center glow o0">UN EMPLEADO</div>
+      <div id="h-t2" class="ab center o0">QUE NO COBRA</div>
+      <div id="h-zero" class="ab o0">$0</div>
+      <div id="burst1"></div>
+    </div>
+
+    <!-- WARNING -->
+    <div id="warn" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="w-top" class="ab center o0"><span class="pill">⚠️ QUÉDATE HASTA EL FINAL</span></div>
+      <div id="w-paso" class="ab center o0">EL PASO</div>
+      <div id="w-3" class="ab center o0" style="left:0;right:0"><div id="w-3a">3</div><div id="w-3b">3</div><div id="w-3c" class="glow">3</div></div>
+      <div id="w-exp" class="ab center o0"><span class="pill">LO VUELVE EXPERTO 🧠</span></div>
+    </div>
+
+    <!-- PASO TITLES -->
+    <div id="paso1" class="ab paso o0"><div class="bar"></div><div class="big">1</div><div class="n">PASO 1</div><div class="s">Crea tu proyecto</div></div>
+    <div id="paso2" class="ab paso o0"><div class="bar"></div><div class="big">2</div><div class="n">PASO 2</div><div class="s">Dale tus archivos</div></div>
+    <div id="paso3" class="ab paso o0"><div class="bar" style="background:linear-gradient(90deg,#ff3b30,#ffd23f)"></div><div class="big">3</div><div class="n">PASO 3</div><div class="s">El que nadie hace</div></div>
+
+    <!-- FLYING FILES -->
+    <div id="ff1" class="ab ff"><i style="background:#ea4335">PDF</i><b>Precios</b></div>
+    <div id="ff2" class="ab ff"><i style="background:#ea4335">PDF</i><b>Catálogo</b></div>
+    <div id="ff3" class="ab ff"><i style="background:#4285f4">DOC</i><b>Preguntas</b></div>
+    <div id="ff4" class="ab ff"><i>📋 MEGA<br/>PROMPT</i><b>Instrucciones</b></div>
+
+    <!-- CARDS ACT -->
+    <div id="cards" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="c-head" class="ab center o0"><span class="pill">📁 Mi negocio</span></div>
+      <div id="c-knows" class="ab center o0"><span class="pill">✓ YA CONOCE TU NEGOCIO</span></div>
+      <div id="k1" class="ab kc"><h5>💬 RESPUESTA A CLIENTE</h5><p>¡Hola Ana! Sí, lo tenemos en negro y en azul. ¿Te lo aparto para hoy? 😊</p></div>
+      <div id="k2" class="ab kc"><h5>🧾 COTIZACIÓN</h5><p>2 × Camiseta · $15<br />1 × Gorra · $12</p><div class="tot" id="k2-tot">Total: $0</div></div>
+      <div id="k3" class="ab kc"><h5>📣 PUBLICACIÓN</h5><p>Nueva colección ❄️ Solo 20 unidades. Escribe "QUIERO" y te la apartamos 👇</p></div>
+      <div id="k4" class="ab kc"><h5>⚠️ AVISO</h5><p>Pidió zapatos: no los vendemos. Ofrécele la mochila urbana.</p></div>
+      <div id="burst2"></div>
+    </div>
+
+    <!-- METER + 24/7 -->
+    <div id="meter" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="m-label" class="ab center o0">CUANTO MÁS LE CUENTAS…</div>
+      <div id="m-wrap" class="ab o0">
+        <svg width="500" height="500" viewBox="0 0 500 500">
+          <defs><linearGradient id="mg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d97757"/><stop offset="1" stop-color="#ffd23f"/></linearGradient></defs>
+          <circle cx="250" cy="250" r="200" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="36"/>
+          <circle id="m-arc" cx="250" cy="250" r="200" fill="none" stroke="url(#mg)" stroke-width="36" stroke-linecap="round" stroke-dasharray="1257" stroke-dashoffset="1257" transform="rotate(-90 250 250)"/>
+        </svg>
+        <div id="m-pct">0%</div>
+      </div>
+      <div id="m-lvl" class="ab center o0"><span class="pill">NIVEL: EXPERTO 🏆</span></div>
+      <div id="t-ring" class="ab o0"></div>
+      <div id="t247" class="ab center o0">24/7</div>
+      <div id="t-never" class="ab center o0"><span class="pill">NUNCA SE OLVIDA</span></div>
+      <div id="burst3"></div>
+    </div>
+
+    <!-- CTA -->
+    <div id="cta" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="cta-box" class="ab o0"></div>
+      <div id="cta-1" class="ab center cta-t o0">MEGA</div>
+      <div id="cta-2" class="ab center cta-t o0">PROMPT</div>
+      <div id="cta-sub" class="ab center o0">en la descripción</div>
+      <div id="cta-arrow" class="ab center o0">👇</div>
+      <div id="burst4"></div>
+    </div>
+
+    <div id="flash" data-layout-ignore></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    let seed = 11; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const COLS = ["#ffd23f", "#d97757", "#ffffff", "#5a32fa", "#00e5ff", "#ff3b30"];
+    const burst = (boxId, cx, cy, t, n, spread) => {
+      const box = document.getElementById(boxId);
+      for (let i = 0; i < n; i++) {
+        const p = document.createElement("div"); p.className = "pt";
+        p.style.left = cx + "px"; p.style.top = cy + "px"; p.style.background = COLS[Math.floor(rnd() * COLS.length)];
+        box.appendChild(p);
+        const a = rnd() * Math.PI * 2, r = spread * (0.45 + rnd() * 0.75);
+        tl.fromTo(p, { opacity: 1, x: 0, y: 0, rotation: 0, scale: 0.6 + rnd() },
+          { opacity: 0, x: Math.cos(a) * r, y: Math.sin(a) * r + 160 * rnd(), rotation: rnd() * 540, duration: 0.9 + rnd() * 0.5, ease: "power3.out", immediateRender: false }, t);
+      }
+    };
+    const flash = (t, a = 0.85) => tl.fromTo("#flash", { opacity: a }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, t);
+    const slam = (sel, t, from = 2.4) => tl.fromTo(sel, { opacity: 0, scale: from, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.in" }, t);
+    const pillPop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.4, rotation: -6 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.4, ease: "back.out(2.4)" }, t);
+    const shake = (sel, t, amt = 14) => tl.fromTo(sel, { x: 0 }, { x: amt, duration: 0.04, yoyo: true, repeat: 7, ease: "none" }, t);
+    const out = (sel, t) => tl.to(sel, { opacity: 0, scale: 1.25, filter: "blur(10px)", duration: 0.25, ease: "power2.in" }, t);
+
+    // ===== HOOK (0 - 4.0) =====
+    tl.fromTo("#h-l", { x: -330, rotation: -12 }, { x: -20, rotation: 0, duration: 1.42, ease: "power3.in" }, 0);
+    tl.fromTo("#h-r", { x: 330, rotation: 12 }, { x: 20, rotation: 0, duration: 1.42, ease: "power3.in" }, 0);
+    tl.to(["#h-l", "#h-r"], { scale: 0, opacity: 0, duration: 0.12 }, 1.42);
+    flash(1.45);
+    tl.fromTo("#h-ring", { opacity: 1, scale: 0.2 }, { opacity: 0, scale: 2.2, duration: 0.7, ease: "power2.out", immediateRender: false }, 1.45);
+    burst("burst1", 540, 565, 1.45, 36, 520);
+    tl.fromTo("#h-bot", { opacity: 0, scale: 0.2, rotation: -30 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2.2)" }, 1.47);
+    shake("#hook", 1.45, 18);
+    tl.to("#h-bot", { y: -40, scale: 0.85, duration: 0.6, ease: "power2.out" }, 2.2);
+    slam("#h-t1", 2.33);
+    shake("#h-t1", 2.55, 8);
+    slam("#h-t2", 2.98, 2.0);
+    tl.fromTo("#h-zero", { opacity: 0, scale: 3, rotation: -40 }, { opacity: 1, scale: 1, rotation: -14, duration: 0.2, ease: "power4.in" }, 3.38);
+    shake("#hook", 3.58, 10);
+    out("#hook", 3.8);
+
+    // ===== WARNING (4.1 - 8.5) =====
+    pillPop("#w-top", 4.12);
+    tl.fromTo("#w-paso", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 5.4);
+    slam("#w-3", 5.82, 3.2);
+    flash(5.86, 0.5);
+    tl.fromTo("#w-3a", { x: 0 }, { x: -16, duration: 0.06, yoyo: true, repeat: 9 }, 5.9);
+    tl.fromTo("#w-3b", { x: 0 }, { x: 16, duration: 0.07, yoyo: true, repeat: 9 }, 5.9);
+    tl.to("#w-3", { scale: 1.06, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: 3 }, 6.5);
+    tl.fromTo("#w-exp", { opacity: 0, x: -400 }, { opacity: 1, x: 0, duration: 0.35, ease: "power4.out" }, 7.18);
+    tl.to("#warn", { opacity: 0, scale: 2.6, filter: "blur(12px)", duration: 0.35, ease: "power3.in" }, 8.2);
+    flash(8.62, 0.7);
+
+    // ===== PASO TITLES =====
+    const paso = (sel, tin, tout) => {
+      tl.set(sel, { opacity: 1 }, tin);
+      tl.fromTo(sel + " .bar", { scaleX: 0 }, { scaleX: 1, duration: 0.32, ease: "power4.out" }, tin);
+      tl.fromTo([sel + " .n", sel + " .s", sel + " .big"], { x: -160, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, stagger: 0.06, ease: "power4.out" }, tin + 0.08);
+      tl.to(sel, { x: 1100, duration: 0.32, ease: "power4.in" }, tout);
+      tl.set(sel, { opacity: 0 }, tout + 0.33);
+    };
+    paso("#paso1", 10.12, 11.75);
+    paso("#paso2", 16.8, 18.75);
+    paso("#paso3", 40.3, 42.35);
+
+    // ===== FLYING FILES (land on the laptop's file list) =====
+    const fly = (sel, tin, dx, dy, tland) => {
+      tl.fromTo(sel, { opacity: 0, scale: 0.3, rotation: -20, y: -60 }, { opacity: 1, scale: 1, rotation: 0, y: 0, duration: 0.3, ease: "back.out(2.4)" }, tin);
+      tl.to(sel, { x: dx, y: dy, scale: 0.28, rotation: 25, duration: tland - tin - 0.3, ease: "power2.in" }, tin + 0.3);
+      tl.to(sel, { opacity: 0, duration: 0.06 }, tland);
+    };
+    fly("#ff1", 19.3, -105, 245, 19.9);
+    fly("#ff2", 20.05, -105, 317, 20.65);
+    fly("#ff3", 21.0, -105, 389, 21.6);
+    fly("#ff4", 23.55, 245, 384, 24.5);
+
+    // ===== DIVE + CARDS ACT (26.4 - 40.2) =====
+    flash(26.5, 0.95);
+    pillPop("#c-head", 26.7);
+    tl.to("#c-head", { opacity: 0, y: -30, duration: 0.25 }, 29.55);
+    slam("#c-knows", 29.78, 2.2);
+    burst("burst2", 540, 440, 29.8, 30, 420);
+    const card = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.4, rotationY: 90, transformPerspective: 1200, y: 120 },
+      { opacity: 1, scale: 1, rotationY: 0, y: 0, duration: 0.5, ease: "back.out(1.6)" }, t);
+    card("#k1", 31.02); card("#k2", 33.72); card("#k3", 35.82); card("#k4", 37.52);
+    const tot = { v: 0 };
+    tl.to(tot, { v: 42, duration: 0.8, ease: "power2.out", onUpdate: () => { document.getElementById("k2-tot").textContent = "Total: $" + Math.round(tot.v); } }, 34.4);
+    tl.to("#k4", { boxShadow: "0 0 0 6px #ff3b30, 0 0 80px rgba(255,59,48,.7)", duration: 0.2 }, 39.5);
+    shake("#k4", 39.52, 12);
+    tl.to("#k1", { x: -700, y: -300, rotation: -25, opacity: 0, duration: 0.35, ease: "power3.in" }, 39.85);
+    tl.to("#k2", { x: 700, y: -300, rotation: 25, opacity: 0, duration: 0.35, ease: "power3.in" }, 39.85);
+    tl.to("#k3", { x: -700, y: 300, rotation: 25, opacity: 0, duration: 0.35, ease: "power3.in" }, 39.85);
+    tl.to("#k4", { x: 700, y: 300, rotation: -25, opacity: 0, duration: 0.35, ease: "power3.in" }, 39.85);
+    tl.to("#c-knows", { opacity: 0, scale: 1.4, duration: 0.3 }, 39.85);
+    flash(40.12, 0.6);
+
+    // ===== METER (48.8 - 53.2) =====
+    tl.fromTo("#m-label", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 48.85);
+    tl.fromTo("#m-wrap", { opacity: 0, scale: 0.5, rotation: -90 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.45, ease: "back.out(1.6)" }, 48.9);
+    tl.fromTo("#m-arc", { attr: { "stroke-dashoffset": 1257 } }, { attr: { "stroke-dashoffset": 0 }, duration: 1.1, ease: "power2.inOut" }, 49.2);
+    const pct = { v: 0 };
+    tl.to(pct, { v: 100, duration: 1.1, ease: "power2.inOut", onUpdate: () => { document.getElementById("m-pct").textContent = Math.round(pct.v) + "%"; } }, 49.2);
+    tl.to("#m-wrap", { scale: 1.08, duration: 0.15, yoyo: true, repeat: 1 }, 50.3);
+    pillPop("#m-lvl", 50.25);
+    burst("burst3", 540, 690, 50.28, 40, 560);
+    flash(50.28, 0.35);
+    tl.to(["#m-label", "#m-wrap", "#m-lvl"], { opacity: 0, scale: 0.6, duration: 0.3, ease: "power3.in" }, 52.85);
+    // 24/7
+    tl.fromTo("#t247", { opacity: 0, rotationX: 90, scale: 1.8, transformPerspective: 1000 }, { opacity: 1, rotationX: 0, scale: 1, duration: 0.35, ease: "power4.out" }, 53.22);
+    flash(53.25, 0.6);
+    tl.fromTo("#t-ring", { opacity: 0, rotation: 0, scale: 0.6 }, { opacity: 1, rotation: 200, scale: 1, duration: 2.3, ease: "power1.out" }, 53.25);
+    tl.fromTo("#t-never", { opacity: 0, scale: 2.6, rotation: -12 }, { opacity: 1, scale: 1, rotation: -3, duration: 0.22, ease: "power4.in" }, 54.47);
+    shake("#meter", 54.69, 12);
+    tl.to("#meter", { opacity: 0, scale: 1.3, filter: "blur(10px)", duration: 0.3, ease: "power2.in" }, 55.55);
+
+    // ===== CTA (55.8 - 60) =====
+    tl.fromTo("#cta-box", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, 55.82);
+    slam("#cta-1", 55.88, 2.6);
+    flash(55.9, 0.6);
+    slam("#cta-2", 56.42, 2.6);
+    burst("burst4", 540, 660, 56.45, 34, 600);
+    tl.fromTo(".cta-t", { backgroundPosition: "100% 0" }, { backgroundPosition: "0% 0", duration: 1.0, ease: "power1.inOut", repeat: 2 }, 56.7);
+    tl.fromTo("#cta-sub", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, 57.2);
+    tl.fromTo("#cta-arrow", { opacity: 0, y: -30 }, { opacity: 1, y: 0, duration: 0.3 }, 57.5);
+    tl.to("#cta-arrow", { y: 30, duration: 0.3, ease: "sine.inOut", yoyo: true, repeat: 7 }, 57.8);
+    tl.to("#cta-box", { boxShadow: "0 0 140px rgba(255,210,63,.75), inset 0 0 100px rgba(255,210,63,.25)", duration: 0.5, yoyo: true, repeat: 3 }, 57.3);
+
+    window.__timelines["fx"] = tl;
+  </script>
+</template>
