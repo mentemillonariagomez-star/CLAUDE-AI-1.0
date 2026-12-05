@@ -30,6 +30,7 @@ def limpiar(b):
     b = re.sub(r"[\"“”«»]", "", b).replace("'", "")
     b = re.sub(r"(\d),(\d{3})", r"\1\2", b)              # 2,500 -> 2500 (la voz lo lee bien)
     b = re.sub(r"\s+", " ", b).strip()
+    b = re.sub(r"([?!…])\s*\.", r"\1", b)                # "decía?." -> "decía?"
     if b and b[-1] not in ".?!…":
         b += "."
     return b

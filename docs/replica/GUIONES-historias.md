@@ -5,10 +5,10 @@ Terror: voz grave y pausada. Datos: voz enérgica. Motivación: voz profunda y p
 
 ## El mensaje de las 3:07
 
-`slug: terror-01-el-mensaje-de-las-3-07` · 438 caracteres
+`slug: terror-01-el-mensaje-de-las-3-07` · 437 caracteres
 
 ```
-Todas las noches a las 3:07 recibo un mensaje de mi propio número. Al principio pensé que era un error de la compañía. El mensaje decía solo: No abras la puerta. La quinta noche, a las 3:06, alguien tocó tres veces. Mi celular vibró: No abras la puerta. Ya estoy adentro. Revisé el mensaje enviado más reciente de mi teléfono. Lo había mandado yo... desde la habitación de al lado. Esta noche el mensaje cambió. ¿Quieres saber qué decía?.
+Todas las noches a las 3:07 recibo un mensaje de mi propio número. Al principio pensé que era un error de la compañía. El mensaje decía solo: No abras la puerta. La quinta noche, a las 3:06, alguien tocó tres veces. Mi celular vibró: No abras la puerta. Ya estoy adentro. Revisé el mensaje enviado más reciente de mi teléfono. Lo había mandado yo... desde la habitación de al lado. Esta noche el mensaje cambió. ¿Quieres saber qué decía?
 ```
 
 ## La niñera y la estatua
@@ -53,10 +53,10 @@ Mi vecino me saluda todas las mañanas desde su ventana. Siempre a las 7:00, sie
 
 ## Las reglas del hotel
 
-`slug: terror-07-las-reglas-del-hotel` · 405 caracteres
+`slug: terror-07-las-reglas-del-hotel` · 404 caracteres
 
 ```
-En mi primer turno nocturno en el hotel me dieron una hoja con 5 reglas. Regla 1: nunca entres al cuarto 208. Regla 2: si alguien pide toallas a las 3 a. m., no contestes. Regla 3: el huésped de traje gris no existe. Regla 4: si escuchas tu nombre por el altavoz, escóndete. La regla 5 estaba tachada. Debajo, con otra letra: Si estás leyendo esto, ya rompiste la regla 5. ¿Cuál crees que era la regla 5?.
+En mi primer turno nocturno en el hotel me dieron una hoja con 5 reglas. Regla 1: nunca entres al cuarto 208. Regla 2: si alguien pide toallas a las 3 a. m., no contestes. Regla 3: el huésped de traje gris no existe. Regla 4: si escuchas tu nombre por el altavoz, escóndete. La regla 5 estaba tachada. Debajo, con otra letra: Si estás leyendo esto, ya rompiste la regla 5. ¿Cuál crees que era la regla 5?
 ```
 
 ## El GPS que no se equivoca
