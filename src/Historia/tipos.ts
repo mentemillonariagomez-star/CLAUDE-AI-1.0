@@ -22,6 +22,7 @@ export type Estado = {
   cafes?: number;
   cam?: Camara;
   temblor?: boolean;
+  golpe?: boolean;
 };
 
 type Pos = { x: number; y: number; w: number };
@@ -104,6 +105,7 @@ export type DatosHistoria = {
   serie: string;
   parte: number;
   etiqueta?: string;
+  pro?: boolean;
   usuario: string;
   total: number;
   escenas: EscenaHistoria[];

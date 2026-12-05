@@ -1,0 +1,60 @@
+{
+ "slug": "t2e3",
+ "serie": "POV: La IA te dio un dato falso",
+ "parte": 3,
+ "etiqueta": "HISTORIAS CON IA 🤖",
+ "usuario": "@zerx.ai0",
+ "pro": true,
+ "musica_inicio": "oscuro",
+ "cambio_musica": "Fuente",
+ "cola": 1.5,
+ "escenas": [
+  {"id": "Pregunta", "fondo": "noche", "texto": "Necesitas un dato impactante para tu video. Le preguntas a la IA.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "normal", "boca": "neutra", "luz": true, "cam": {"x": 540, "y": 520, "s": 1.05}},
+    {"en": 1, "ojos": "decidido", "boca": "sonrisa", "cam": {"x": 470, "y": 380, "s": 1.35}}],
+   "elementos": [{"tipo": "chat", "en": 1, "x": 120, "y": 180, "w": 840, "pregunta": "Dame un dato impactante sobre el cerebro 🧠", "escribir": [1, 4], "respuestas": []}]},
+  {"id": "Respuesta", "fondo": "noche", "texto": "Te responde muy segura: usamos solo el diez por ciento del cerebro.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "normal", "boca": "neutra", "luz": true, "cam": {"x": 470, "y": 380, "s": 1.4}},
+    {"en": 1, "ojos": "feliz", "boca": "sonrisa", "cam": {"x": 470, "y": 400, "s": 1.6}}],
+   "elementos": [{"tipo": "chat", "en": 0, "x": 120, "y": 170, "w": 840, "pregunta": "Dame un dato impactante sobre el cerebro 🧠", "respuestas": [{"en": 1, "texto": "¡Claro! Solo usamos el 10% del cerebro 🧠✨"}]}]},
+  {"id": "Publica", "fondo": "noche", "desorden": true, "texto": "Suena perfecto. Lo grabas y lo publicas.",
+   "estados": [{"en": 0, "pose": "mesa", "ojos": "decidido", "boca": "sonrisa", "luz": true, "cafes": 2, "cam": {"x": 540, "y": 520, "s": 1.1}}],
+   "elementos": [{"tipo": "subir", "en": 1, "x": 150, "y": 190, "w": 780, "apagar": [1, 999]}]},
+  {"id": "Manana", "fondo": "dia", "desorden": true, "texto": "A la mañana siguiente, el video tiene mil comentarios.",
+   "estados": [
+    {"en": 0, "pose": "telefono", "ojos": "cansado", "boca": "neutra", "cafes": 2, "cam": {"x": 520, "y": 500, "s": 1.2}},
+    {"en": 1, "ojos": "sorprendido", "boca": "abierta", "golpe": true, "cam": {"x": 470, "y": 470, "s": 1.6}}],
+   "elementos": [{"tipo": "notis", "en": 1, "x": 610, "y": 170, "w": 440, "mil": [1, 10], "fin": [1, 35]}]},
+  {"id": "Mito", "fondo": "dia", "desorden": true, "texto": "Y todos dicen lo mismo: eso es un mito.",
+   "estados": [{"en": 0, "pose": "telefono", "ojos": "sorprendido", "boca": "neutra", "sudor": true, "cafes": 2, "cam": {"x": 640, "y": 520, "s": 1.15}},
+               {"en": 1, "ojos": "triste", "boca": "triste"}],
+   "elementos": [{"tipo": "tarjetas", "x": 560, "y": 210, "w": 480, "items": [
+     {"en": 0, "emoji": "💬", "titulo": "@neuro_dani", "sub": "es un mito 🧠"},
+     {"en": [0, 15], "emoji": "💬", "titulo": "@prof.lucia", "sub": "usamos casi todo"},
+     {"en": 1, "emoji": "💬", "titulo": "@leo", "sub": "jajaja 😂"}]}]},
+  {"id": "Duo", "fondo": "dia", "desorden": true, "texto": "Un neurólogo hace un dúo explicando tu error. Tiene un millón de vistas.",
+   "estados": [
+    {"en": 0, "pose": "telefono", "ojos": "normal", "boca": "neutra", "cafes": 2, "cam": {"x": 520, "y": 500, "s": 1.25}},
+    {"en": 1, "ojos": "sorprendido", "boca": "abierta", "sudor": true, "temblor": true, "golpe": true, "cam": {"x": 430, "y": 460, "s": 2.0}}],
+   "elementos": [{"tipo": "tel_vistas", "en": 0, "x": 690, "y": 190, "w": 330, "vistas": 1000000, "titulo": "@neuro_dani · dúo"},
+                 {"tipo": "texto_grande", "en": [1, 10], "x": 0, "y": 790, "w": 1080, "texto": "EN RIDÍCULO 😳", "color": "#ff4d4d"}]},
+  {"id": "Error", "fondo": "noche", "texto": "La IA no mintió a propósito. A veces inventa con total seguridad.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "triste", "boca": "neutra", "cam": {"x": 540, "y": 520, "s": 1.05}},
+    {"en": 1, "ojos": "decidido", "boca": "determinada", "cam": {"x": 470, "y": 470, "s": 1.6}}],
+   "elementos": [{"tipo": "texto_grande", "en": [1, 10], "x": 0, "y": 690, "w": 1080, "texto": "LA IA TAMBIÉN SE EQUIVOCA 🤖", "color": "#ff4d4d"}]},
+  {"id": "Fuente", "fondo": "dia", "texto": "Ahora, antes de publicar un dato, le pides la fuente. Y la buscas tú.",
+   "estados": [{"en": 0, "pose": "mesa", "ojos": "decidido", "boca": "sonrisa", "brillo": true, "cam": {"x": 640, "y": 520, "s": 1.15}}],
+   "elementos": [{"tipo": "tarjetas", "x": 560, "y": 210, "w": 480, "items": [
+     {"en": 2, "emoji": "📚", "titulo": "Pide", "sub": "la fuente"},
+     {"en": 3, "emoji": "🔍", "titulo": "Búscala", "sub": "tú mismo"},
+     {"en": [3, 20], "emoji": "✅", "titulo": "¿No existe?", "sub": "no lo uses"}]}]},
+  {"id": "Pregunta2", "fondo": "dia", "texto": "¿Alguna vez la IA te dio un dato falso? Cuéntame abajo.",
+   "estados": [
+    {"en": 0, "pose": "mesa", "ojos": "normal", "boca": "sonrisa", "cam": {"x": 470, "y": 470, "s": 1.6}},
+    {"en": 1, "pose": "celebra", "ojos": "feliz", "boca": "sonrisa", "cam": {"x": 540, "y": 500, "s": 1.05}}],
+   "elementos": [{"tipo": "texto_grande", "en": 1, "x": 0, "y": 780, "w": 1080, "texto": "👇 CUÉNTAME"}]}
+ ]
+}

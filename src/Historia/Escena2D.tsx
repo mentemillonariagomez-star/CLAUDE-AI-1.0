@@ -337,12 +337,15 @@ const Ojo = ({
   ojos,
   brillo,
   lado,
+  mirar = [0, 0],
 }: {
   readonly cx: number;
   readonly ojos: Ojos;
   readonly brillo: boolean;
   readonly lado: number;
+  readonly mirar?: readonly [number, number];
 }) => {
+  const [mx, my] = mirar;
   const cy = 460;
   if (ojos === "feliz")
     return (
@@ -380,9 +383,11 @@ const Ojo = ({
         stroke={L}
         strokeWidth={W}
       />
-      {brillo ? <circle cx={cx} cy={cy + 6} r={pr} fill="#ff8a1a" /> : null}
-      <circle cx={cx} cy={cy + 6} r={brillo ? 10 : pr} fill={L} />
-      <circle cx={cx + 7} cy={cy - 4} r={5} fill="white" />
+      {brillo ? (
+        <circle cx={cx + mx} cy={cy + 6 + my} r={pr} fill="#ff8a1a" />
+      ) : null}
+      <circle cx={cx + mx} cy={cy + 6 + my} r={brillo ? 10 : pr} fill={L} />
+      <circle cx={cx + 7 + mx} cy={cy - 4 + my} r={5} fill="white" />
       {frac > 0 ? (
         <path
           d={`M${cx - rx - 4} ${cy - ry - 6} L${cx + rx + 4} ${cy - ry - 6} L${cx + rx + 4} ${top - incl} L${cx - rx - 4} ${top + incl} Z`}
@@ -476,16 +481,34 @@ const Brazo = ({
 export const Personaje = ({
   e,
   frame,
+  pro = false,
+  desdeCambio = 999,
 }: {
   readonly e: EstadoPersonaje;
   readonly frame: number;
+  readonly pro?: boolean;
+  readonly desdeCambio?: number;
 }) => {
   const resp = Math.sin(frame / 16) * 4;
+  // Movimiento secundario (solo en el estilo profesional)
+  const inclina = pro
+    ? Math.sin(frame / 41) * 2.2 + Math.sin(frame / 17) * 0.6
+    : 0;
+  const balanceo = pro ? Math.sin(frame / 63) * 5 : 0;
+  const rebote = pro
+    ? 1 - 0.06 * Math.exp(-desdeCambio / 4) * Math.cos(desdeCambio / 2.2)
+    : 1;
+  const mirar: [number, number] = pro
+    ? [
+        Math.sin(frame / 37) * 6 + Math.sin(frame / 13) * 1.5,
+        Math.cos(frame / 53) * 3,
+      ]
+    : [0, 0];
   const parpadeo = frame % 90 < 3 && e.ojos !== "feliz";
   const ojos: Ojos = parpadeo ? "cansado" : e.ojos;
   const salto = e.pose === "celebra" ? Math.abs(Math.sin(frame / 5)) * -14 : 0;
   return (
-    <g transform={`translate(0 ${resp + salto})`}>
+    <g transform={`translate(${balanceo} ${resp + salto})`}>
       {/* Cuerpo */}
       <path
         d="M220 1000 L245 650 Q255 585 330 570 L530 570 Q605 585 615 650 L640 1000 Z"
@@ -516,112 +539,116 @@ export const Personaje = ({
           <Brazo x1={580} y1={630} x2={690} y2={380} />
         </>
       ) : null}
-      {/* Cabeza */}
-      <circle
-        cx={282}
-        cy={460}
-        r={28}
-        fill="#f2c29b"
-        stroke={L}
-        strokeWidth={W}
-      />
-      <circle
-        cx={578}
-        cy={460}
-        r={28}
-        fill="#f2c29b"
-        stroke={L}
-        strokeWidth={W}
-      />
-      <circle
-        cx={430}
-        cy={440}
-        r={150}
-        fill="#f2c29b"
-        stroke={L}
-        strokeWidth={W}
-      />
-      <path d="M560 360 Q600 470 540 560 Q590 520 578 440 Z" fill="#e3ad85" />
-      {/* Gorro */}
-      <path
-        d="M282 380 C282 225 578 225 578 380 Z"
-        fill="#ff7a1a"
-        stroke={L}
-        strokeWidth={W}
-        strokeLinejoin="round"
-      />
-      <rect
-        x={268}
-        y={346}
-        width={324}
-        height={60}
-        rx={30}
-        fill="#e0610a"
-        stroke={L}
-        strokeWidth={W}
-      />
-      {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
-        <line
-          key={i}
-          x1={302 + i * 32}
-          y1={356}
-          x2={302 + i * 32}
-          y2={396}
-          stroke="#b84f08"
-          strokeWidth={5}
+      <g
+        transform={`rotate(${inclina} 430 580) translate(0 ${(1 - rebote) * 580}) scale(1 ${rebote})`}
+      >
+        {/* Cabeza */}
+        <circle
+          cx={282}
+          cy={460}
+          r={28}
+          fill="#f2c29b"
+          stroke={L}
+          strokeWidth={W}
+        />
+        <circle
+          cx={578}
+          cy={460}
+          r={28}
+          fill="#f2c29b"
+          stroke={L}
+          strokeWidth={W}
+        />
+        <circle
+          cx={430}
+          cy={440}
+          r={150}
+          fill="#f2c29b"
+          stroke={L}
+          strokeWidth={W}
+        />
+        <path d="M560 360 Q600 470 540 560 Q590 520 578 440 Z" fill="#e3ad85" />
+        {/* Gorro */}
+        <path
+          d="M282 380 C282 225 578 225 578 380 Z"
+          fill="#ff7a1a"
+          stroke={L}
+          strokeWidth={W}
+          strokeLinejoin="round"
+        />
+        <rect
+          x={268}
+          y={346}
+          width={324}
+          height={60}
+          rx={30}
+          fill="#e0610a"
+          stroke={L}
+          strokeWidth={W}
+        />
+        {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((i) => (
+          <line
+            key={i}
+            x1={302 + i * 32}
+            y1={356}
+            x2={302 + i * 32}
+            y2={396}
+            stroke="#b84f08"
+            strokeWidth={5}
+            strokeLinecap="round"
+          />
+        ))}
+        <circle
+          cx={430}
+          cy={240}
+          r={30}
+          fill="#ffb066"
+          stroke={L}
+          strokeWidth={W}
+        />
+        {/* Cara */}
+        {e.ojeras ? (
+          <g fill="#8a6bb8" opacity={0.45}>
+            <ellipse cx={375} cy={512} rx={36} ry={12} />
+            <ellipse cx={485} cy={512} rx={36} ry={12} />
+          </g>
+        ) : null}
+        <Ojo cx={375} ojos={ojos} brillo={e.brillo} lado={1} mirar={mirar} />
+        <Ojo cx={485} ojos={ojos} brillo={e.brillo} lado={-1} mirar={mirar} />
+        <Cejas ojos={e.ojos} />
+        <path
+          d="M422 488 Q430 505 440 492"
+          fill="none"
+          stroke={L}
+          strokeWidth={6}
           strokeLinecap="round"
         />
-      ))}
-      <circle
-        cx={430}
-        cy={240}
-        r={30}
-        fill="#ffb066"
-        stroke={L}
-        strokeWidth={W}
-      />
-      {/* Cara */}
-      {e.ojeras ? (
-        <g fill="#8a6bb8" opacity={0.45}>
-          <ellipse cx={375} cy={512} rx={36} ry={12} />
-          <ellipse cx={485} cy={512} rx={36} ry={12} />
-        </g>
-      ) : null}
-      <Ojo cx={375} ojos={ojos} brillo={e.brillo} lado={1} />
-      <Ojo cx={485} ojos={ojos} brillo={e.brillo} lado={-1} />
-      <Cejas ojos={e.ojos} />
-      <path
-        d="M422 488 Q430 505 440 492"
-        fill="none"
-        stroke={L}
-        strokeWidth={6}
-        strokeLinecap="round"
-      />
-      {e.boca === "sonrisa" || e.ojos === "feliz" ? (
-        <g fill="#ff8a8a" opacity={0.5}>
-          <ellipse cx={335} cy={515} rx={24} ry={14} />
-          <ellipse cx={525} cy={515} rx={24} ry={14} />
-        </g>
-      ) : null}
-      <BocaV boca={e.boca} />
-      {e.sudor ? (
-        <path
-          d="M590 370 Q606 400 598 414 Q586 424 578 410 Q574 398 590 370 Z"
-          fill="#8fd3ff"
-          stroke={L}
-          strokeWidth={4}
-        />
-      ) : null}
-      {e.luz ? (
-        <ellipse
-          cx={470}
-          cy={470}
-          rx={190}
-          ry={170}
-          fill="#7fb8ff"
-          opacity={0.16}
-        />
-      ) : null}
+        {e.boca === "sonrisa" || e.ojos === "feliz" ? (
+          <g fill="#ff8a8a" opacity={0.5}>
+            <ellipse cx={335} cy={515} rx={24} ry={14} />
+            <ellipse cx={525} cy={515} rx={24} ry={14} />
+          </g>
+        ) : null}
+        <BocaV boca={e.boca} />
+        {e.sudor ? (
+          <path
+            d="M590 370 Q606 400 598 414 Q586 424 578 410 Q574 398 590 370 Z"
+            fill="#8fd3ff"
+            stroke={L}
+            strokeWidth={4}
+          />
+        ) : null}
+        {e.luz ? (
+          <ellipse
+            cx={470}
+            cy={470}
+            rx={190}
+            ry={170}
+            fill="#7fb8ff"
+            opacity={0.16}
+          />
+        ) : null}
+      </g>
     </g>
   );
 };
