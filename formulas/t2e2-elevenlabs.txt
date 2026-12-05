@@ -1,0 +1,4 @@
+HISTORIAS CON IA — T2 · Episodio 2: Tu mamá te llama pidiendo dinero
+Texto para ElevenLabs (voz Adam - Compelling). Cópialo tal cual:
+
+Son las once de la noche. Tu mamá te llama llorando. Dice que tuvo un accidente. Que necesita quinientos dólares, ya. Es su voz. Su forma de hablar. Hasta su risa nerviosa. Estás a punto de mandar el dinero... cuando algo no cuadra. Le preguntas: ¿cuál es nuestra palabra secreta? Y cuelga. Llamas a tu mamá a su número de siempre. Está viendo la tele. Tranquila. Con la IA, clonar una voz toma solo unos segundos de audio. Por eso, ten una palabra secreta con tu familia. Y si te piden dinero, cuelga y llama tú. ¿Ya tienes palabra secreta con tu familia? Compártele esto a tu mamá.

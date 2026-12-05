@@ -1,0 +1,414 @@
+{
+ "slug": "t2e2",
+ "serie": "POV: Tu mamá te llama pidiendo dinero",
+ "parte": 2,
+ "etiqueta": "HISTORIAS CON IA 🤖",
+ "usuario": "@zerx.ai0",
+ "musica_inicio": "oscuro",
+ "cambio_musica": "Real",
+ "cola": 1.5,
+ "escenas": [
+  {
+   "id": "Llamada",
+   "fondo": "noche",
+   "texto": "Son las once de la noche. Tu mamá te llama llorando.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "mesa",
+     "ojos": "cansado",
+     "boca": "neutra",
+     "cam": {
+      "x": 540,
+      "y": 520,
+      "s": 1.1
+     }
+    },
+    {
+     "en": 1,
+     "pose": "telefono",
+     "ojos": "sorprendido",
+     "boca": "abierta",
+     "cam": {
+      "x": 520,
+      "y": 500,
+      "s": 1.25
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "llamada",
+     "en": 1,
+     "x": 600,
+     "y": 180,
+     "w": 420,
+     "nombre": "Mamá ❤️",
+     "texto_en": [
+      1,
+      30
+     ],
+     "texto": "Hijo, ayúdame… 😭"
+    }
+   ]
+  },
+  {
+   "id": "Accidente",
+   "fondo": "noche",
+   "texto": "Dice que tuvo un accidente. Que necesita quinientos dólares, ya.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "telefono",
+     "ojos": "sorprendido",
+     "boca": "abierta",
+     "sudor": true,
+     "cam": {
+      "x": 520,
+      "y": 470,
+      "s": 1.7
+     }
+    },
+    {
+     "en": 1,
+     "temblor": true
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "burbuja",
+     "en": 0,
+     "x": 40,
+     "y": 200,
+     "w": 620,
+     "autor": "Mamá 📞",
+     "emoji": "😭",
+     "texto": "Tuve un accidente…"
+    },
+    {
+     "tipo": "texto_grande",
+     "en": [
+      1,
+      10
+     ],
+     "x": 0,
+     "y": 790,
+     "w": 1080,
+     "texto": "$500 YA 😰",
+     "color": "#ff4d4d"
+    }
+   ]
+  },
+  {
+   "id": "Voz",
+   "fondo": "noche",
+   "texto": "Es su voz. Su forma de hablar. Hasta su risa nerviosa.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "telefono",
+     "ojos": "triste",
+     "boca": "neutra",
+     "cam": {
+      "x": 640,
+      "y": 520,
+      "s": 1.15
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "tarjetas",
+     "x": 560,
+     "y": 210,
+     "w": 480,
+     "items": [
+      {
+       "en": 0,
+       "emoji": "🎙️",
+       "titulo": "Su voz",
+       "sub": "idéntica ✓"
+      },
+      {
+       "en": 1,
+       "emoji": "🗣️",
+       "titulo": "Cómo habla",
+       "sub": "idéntico ✓"
+      },
+      {
+       "en": 2,
+       "emoji": "😬",
+       "titulo": "Su risa",
+       "sub": "idéntica ✓"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Transferir",
+   "fondo": "noche",
+   "texto": "Estás a punto de mandar el dinero... cuando algo no cuadra.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "telefono",
+     "ojos": "decidido",
+     "boca": "determinada",
+     "cam": {
+      "x": 470,
+      "y": 480,
+      "s": 1.45
+     }
+    },
+    {
+     "en": 1,
+     "ojos": "sorprendido",
+     "boca": "neutra",
+     "cam": {
+      "x": 470,
+      "y": 470,
+      "s": 1.75
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "dm",
+     "en": 0,
+     "x": 110,
+     "y": 200,
+     "w": 860,
+     "de": "Banca móvil",
+     "texto": "¿Confirmar transferencia de $500? 💸"
+    },
+    {
+     "tipo": "texto_grande",
+     "en": [
+      1,
+      10
+     ],
+     "x": 0,
+     "y": 790,
+     "w": 1080,
+     "texto": "ALGO NO CUADRA 🤔"
+    }
+   ]
+  },
+  {
+   "id": "Palabra",
+   "fondo": "noche",
+   "texto": "Le preguntas: ¿cuál es nuestra palabra secreta? Y cuelga.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "telefono",
+     "ojos": "decidido",
+     "boca": "determinada",
+     "brillo": true,
+     "cam": {
+      "x": 470,
+      "y": 480,
+      "s": 1.5
+     }
+    },
+    {
+     "en": 2,
+     "ojos": "sorprendido",
+     "boca": "abierta",
+     "brillo": false,
+     "cam": {
+      "x": 520,
+      "y": 470,
+      "s": 1.75
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "burbuja",
+     "en": 1,
+     "x": 40,
+     "y": 200,
+     "w": 640,
+     "autor": "Tú",
+     "emoji": "🔑",
+     "texto": "¿Cuál es nuestra palabra secreta?"
+    },
+    {
+     "tipo": "texto_grande",
+     "en": [
+      2,
+      6
+     ],
+     "x": 0,
+     "y": 790,
+     "w": 1080,
+     "texto": "COLGÓ 📵",
+     "color": "#ff4d4d"
+    }
+   ]
+  },
+  {
+   "id": "Real",
+   "fondo": "noche",
+   "texto": "Llamas a tu mamá a su número de siempre. Está viendo la tele. Tranquila.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "telefono",
+     "ojos": "normal",
+     "boca": "neutra",
+     "cam": {
+      "x": 520,
+      "y": 520,
+      "s": 1.15
+     }
+    },
+    {
+     "en": 1,
+     "ojos": "feliz",
+     "boca": "sonrisa",
+     "cam": {
+      "x": 470,
+      "y": 470,
+      "s": 1.6
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "llamada",
+     "en": 0,
+     "x": 600,
+     "y": 180,
+     "w": 420,
+     "nombre": "Mamá ❤️",
+     "texto_en": 1,
+     "texto": "¿Qué pasó, mijo? Estoy viendo la novela 📺"
+    }
+   ]
+  },
+  {
+   "id": "Clonada",
+   "fondo": "noche",
+   "texto": "Con la IA, clonar una voz toma solo unos segundos de audio.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "mesa",
+     "ojos": "sorprendido",
+     "boca": "abierta",
+     "cam": {
+      "x": 470,
+      "y": 470,
+      "s": 1.7
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "texto_grande",
+     "en": [
+      0,
+      20
+     ],
+     "x": 0,
+     "y": 780,
+     "w": 1080,
+     "texto": "VOZ CLONADA 🤖",
+     "color": "#ff4d4d"
+    }
+   ]
+  },
+  {
+   "id": "Consejos",
+   "fondo": "dia",
+   "texto": "Por eso, ten una palabra secreta con tu familia. Y si te piden dinero, cuelga y llama tú.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "mesa",
+     "ojos": "decidido",
+     "boca": "sonrisa",
+     "brillo": true,
+     "cam": {
+      "x": 640,
+      "y": 520,
+      "s": 1.15
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "tarjetas",
+     "x": 560,
+     "y": 210,
+     "w": 480,
+     "items": [
+      {
+       "en": 1,
+       "emoji": "🔑",
+       "titulo": "Palabra secreta",
+       "sub": "con tu familia"
+      },
+      {
+       "en": 3,
+       "emoji": "📞",
+       "titulo": "Cuelga",
+       "sub": "y llama tú"
+      },
+      {
+       "en": [
+        3,
+        20
+       ],
+       "emoji": "📱",
+       "titulo": "Al número",
+       "sub": "de siempre"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Comparte",
+   "fondo": "dia",
+   "texto": "¿Ya tienes palabra secreta con tu familia? Compártele esto a tu mamá.",
+   "estados": [
+    {
+     "en": 0,
+     "pose": "mesa",
+     "ojos": "normal",
+     "boca": "sonrisa",
+     "cam": {
+      "x": 470,
+      "y": 470,
+      "s": 1.6
+     }
+    },
+    {
+     "en": 1,
+     "pose": "celebra",
+     "ojos": "feliz",
+     "boca": "sonrisa",
+     "cam": {
+      "x": 540,
+      "y": 500,
+      "s": 1.05
+     }
+    }
+   ],
+   "elementos": [
+    {
+     "tipo": "texto_grande",
+     "en": 1,
+     "x": 0,
+     "y": 780,
+     "w": 1080,
+     "texto": "📤 COMPÁRTELO"
+    }
+   ]
+  }
+ ]
+}
