@@ -162,7 +162,7 @@ const Mundo = ({
     const yk = Math.min(Math.max(y, 500 / sk), 1000 - 500 / sk);
     return `translate(${540 - sk * xk + tiembla[0]} ${500 - sk * yk + tiembla[1]}) scale(${sk})`;
   };
-  const desenfoque = pro ? Math.max(0, (s - 1.25) * 3.2) : 0;
+  const desenfoque = pro ? Math.min(3, Math.max(0, (s - 1.25) * 3.2)) : 0;
   return (
     <svg
       viewBox="0 0 1080 1000"
@@ -215,11 +215,14 @@ const EscenaVista = ({
   const trans: React.CSSProperties = pro
     ? {
         scale: String(1 + entra * 0.07 + sale * 0.06),
-        filter: `blur(${(entra + sale) * 10}px)`,
+        filter: entra + sale > 0.02 ? `blur(${(entra + sale) * 6}px)` : undefined,
       }
     : {};
+  const zoomFondo: React.CSSProperties = pro
+    ? { scale: String(1 + entra * 0.07 + sale * 0.06) }
+    : {};
   return (
-    <AbsoluteFill style={trans}>
+    <AbsoluteFill style={zoomFondo}>
       {/* Fondo desenfocado: la misma escena, ampliada */}
       <div
         style={{
@@ -252,6 +255,7 @@ const EscenaVista = ({
           width: 1080,
           height: PANEL.h,
           overflow: "hidden",
+          ...(pro ? { filter: trans.filter } : {}),
         }}
       >
         <Mundo e={e} pro={pro} />
