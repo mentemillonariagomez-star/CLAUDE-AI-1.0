@@ -41,7 +41,15 @@ import d37 from "./moti-04-empezo-con-mas-de-60-anos.json";
 import d38 from "./moti-05-rechazada-por-las-editoriale.json";
 import d39 from "./moti-06-las-5-personas-que-te-rodean.json";
 import d40 from "./moti-07-el-bambu-japones.json";
-import d41 from "./supermercado.json";
-import d42 from "./terror-01-el-mensaje-de-las-3-07.json";
+import d41 from "./moti-08-la-regla-de-los-5-segundos.json";
+import d42 from "./moti-09-tu-yo-de-dentro-de-5-anos.json";
+import d43 from "./moti-10-deja-de-compararte.json";
+import d44 from "./supermercado.json";
+import d45 from "./terror-01-el-mensaje-de-las-3-07.json";
+import d46 from "./terror-02-la-ninera-y-la-estatua.json";
+import d47 from "./terror-03-el-ascensor-que-se-detuvo-en.json";
+import d48 from "./terror-04-la-foto-numero-47.json";
+import d49 from "./terror-05-la-llamada-de-mi-abuela.json";
+import d50 from "./terror-06-el-vecino-que-siempre-saluda.json";
 
-export const VIDEOS = [d0, d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14, d15, d16, d17, d18, d19, d20, d21, d22, d23, d24, d25, d26, d27, d28, d29, d30, d31, d32, d33, d34, d35, d36, d37, d38, d39, d40, d41, d42] as unknown as DatosVideo[];
+export const VIDEOS = [d0, d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14, d15, d16, d17, d18, d19, d20, d21, d22, d23, d24, d25, d26, d27, d28, d29, d30, d31, d32, d33, d34, d35, d36, d37, d38, d39, d40, d41, d42, d43, d44, d45, d46, d47, d48, d49, d50] as unknown as DatosVideo[];
