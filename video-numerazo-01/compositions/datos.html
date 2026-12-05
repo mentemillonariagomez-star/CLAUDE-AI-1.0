@@ -1,0 +1,306 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; font-family: "Montserrat", sans-serif; color: #fff; }
+    .ab { position: absolute; }
+    .c { left: 0; right: 0; text-align: center; }
+    .o0 { opacity: 0; }
+    .pill { display: inline-block; border-radius: 22px; padding: 12px 28px; }
+    .glow { text-shadow: 0 0 30px rgba(255,190,60,.7), 0 0 80px rgba(217,119,87,.5), 0 8px 0 rgba(0,0,0,.35); }
+    #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 90; }
+    .pt { position: absolute; width: 14px; height: 14px; border-radius: 4px; opacity: 0; }
+    .big { font: 900 230px "Montserrat"; line-height: 1; letter-spacing: -6px; }
+    .icon { width: 190px; height: 190px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 110px; margin: 0 auto; }
+    .src { font: 600 24px "Inter"; color: rgba(255,255,255,.75); }
+    .src span { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-radius: 14px; padding: 8px 16px; }
+
+    #board { left: 60px; right: 60px; top: 300px; height: 92px; display: flex; gap: 14px; }
+    .chip { flex: 1; border-radius: 20px; display: flex; align-items: center; justify-content: center; gap: 10px; font: 900 30px "Montserrat"; opacity: 0; }
+    #ch1 { background: rgba(0,196,180,.18); border: 3px solid #00c4b4; }
+    #ch2 { background: rgba(145,70,255,.2); border: 3px solid #9146ff; }
+    #ch3 { background: rgba(255,59,48,.18); border: 3px solid #ff3b30; }
+
+    #hk-vs { top: 420px; font: 900 60px "Montserrat"; }
+    #hk-num { top: 520px; color: #c9a7ff; }
+    #hk-lab { top: 760px; }
+    #hk-lab span { background: #9146ff; font: 900 46px "Montserrat"; }
+    #hk-doc { top: 860px; }
+    #hk-doc span { background: #00c4b4; color: #04211f; font: 900 64px "Montserrat"; }
+    #hk-mx { left: 760px; top: 960px; font: 900 34px "Montserrat"; background: #fff; color: #0b6b3a; border-radius: 16px; padding: 8px 16px; }
+    #hk-stay { top: 430px; }
+    #hk-stay span { background: #ff3b30; font: 900 40px "Montserrat"; }
+    #hk-yt { top: 560px; }
+    #hk-worse { top: 800px; }
+    #hk-worse span { background: #fff; color: #c5221f; font: 900 60px "Montserrat"; }
+
+    .sec { left: 0; right: 0; top: 420px; height: 640px; }
+    .lab { font: 900 54px "Montserrat"; margin-top: 22px; }
+    .money { font: 900 170px "Montserrat"; line-height: 1; margin-top: 10px; letter-spacing: -4px; }
+    .unit { font: 800 40px "Montserrat"; color: rgba(255,255,255,.8); }
+
+    #tk { left: 300px; top: 560px; width: 480px; height: 240px; }
+    .tkh { position: absolute; top: 0; width: 240px; height: 240px; display: flex; flex-direction: column; align-items: center; justify-content: center; font: 900 92px "Montserrat"; }
+    #tkl { left: 0; background: #6b6b78; border-radius: 30px 0 0 30px; }
+    #tkr { left: 240px; background: #9146ff; border-radius: 0 30px 30px 0; }
+    .tkh small { font: 800 28px "Montserrat"; opacity: .9; }
+    #tkfull { left: 300px; top: 560px; width: 480px; height: 240px; border-radius: 30px; background: linear-gradient(135deg, #9146ff, #5a32fa); display: flex; flex-direction: column; align-items: center; justify-content: center; font: 900 120px "Montserrat"; box-shadow: 0 30px 80px rgba(145,70,255,.5); }
+    #tkfull small { font: 800 30px "Montserrat"; }
+    #grid { left: 150px; top: 560px; width: 780px; height: 390px; display: grid; grid-template-columns: repeat(30, 20px); gap: 6px; }
+    #grid i { width: 20px; height: 20px; border-radius: 5px; background: #9146ff; display: block; opacity: 0; }
+    #g-count { top: 430px; font: 900 110px "Montserrat"; color: #c9a7ff; }
+    #g-lab { top: 960px; }
+    #g-lab span { background: #9146ff; font: 900 42px "Montserrat"; }
+
+    #donut { left: 290px; top: 470px; width: 500px; height: 500px; }
+    #d-txt { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; font: 900 120px "Montserrat"; }
+    #d-txt small { font: 800 30px "Montserrat"; color: rgba(255,255,255,.8); }
+    #coin { left: 340px; top: 480px; width: 400px; height: 400px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff3b0, #ffd23f 45%, #c98a00); color: #4a3200; display: flex; flex-direction: column; align-items: center; justify-content: center; font: 900 130px "Montserrat"; box-shadow: 0 0 90px rgba(255,210,63,.55); }
+    #coin small { font: 800 32px "Montserrat"; }
+    #coin-lab { top: 920px; font: 900 46px "Montserrat"; }
+    #views { top: 560px; font: 900 150px "Montserrat"; letter-spacing: -4px; color: #ff6b62; }
+    #views-lab { top: 470px; font: 900 60px "Montserrat"; }
+    #views-sub { top: 760px; }
+    #views-sub span { background: #ff3b30; font: 900 46px "Montserrat"; }
+
+    #bars { left: 120px; right: 120px; top: 470px; height: 560px; }
+    .barw { position: absolute; bottom: 70px; width: 300px; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; }
+    .bar { width: 220px; border-radius: 22px 22px 6px 6px; transform-origin: bottom center; }
+    .bv { font: 900 50px "Montserrat"; margin-bottom: 12px; }
+    .bl { position: absolute; bottom: -62px; font: 800 26px "Montserrat"; text-align: center; width: 320px; color: rgba(255,255,255,.85); }
+    #b1 { left: 40px; } #b2 { right: 40px; }
+    #b1 .bar { height: 150px; background: #00c4b4; }
+    #b2 .bar { height: 390px; background: linear-gradient(180deg, #ffd23f, #00c4b4); box-shadow: 0 0 60px rgba(255,210,63,.4); }
+    #tw-src { top: 1040px; }
+    #tw-spec { left: 130px; top: 650px; }
+    #tw-spec span { background: #ffd23f; color: #1a1208; font: 900 34px "Montserrat"; }
+
+    #q1 { top: 520px; font: 900 84px "Montserrat"; color: rgba(255,255,255,.9); }
+    #q1-strike { left: 110px; width: 860px; top: 575px; height: 16px; border-radius: 8px; background: #ff3b30; transform-origin: left center; opacity: 0; }
+    #q2 { top: 700px; font: 900 96px "Montserrat"; line-height: 1.05; color: #ffd23f; }
+
+    #cta-t { top: 430px; font: 900 92px "Montserrat"; line-height: 1.05; }
+    .opt { left: 140px; right: 140px; height: 120px; border-radius: 30px; display: flex; align-items: center; justify-content: center; gap: 18px; font: 900 56px "Montserrat"; opacity: 0; box-shadow: 0 20px 50px rgba(0,0,0,.45); }
+    #op1 { top: 650px; background: #00c4b4; color: #04211f; }
+    #op2 { top: 790px; background: #9146ff; }
+    #op3 { top: 930px; background: #ff3b30; }
+  </style>
+
+  <div id="root" data-composition-id="datos" data-width="1080" data-height="1920" data-layout-allow-overlap>
+
+    <div id="board" class="ab">
+      <div id="ch1" class="chip">🩺 $10,800</div>
+      <div id="ch2" class="chip">🎮 450 subs</div>
+      <div id="ch3" class="chip">▶ 1.6M vistas</div>
+    </div>
+
+    <div id="hook" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="hk-vs" class="ab c">🎮 <span style="color:#c9a7ff">STREAMER</span> vs 🩺 <span style="color:#5eead4">MÉDICO</span></div>
+      <div id="hk-num" class="ab c big glow">0</div>
+      <div id="hk-lab" class="ab c o0"><span class="pill">SUSCRIPTORES</span></div>
+      <div id="hk-doc" class="ab c o0"><span class="pill">= 1 MÉDICO 🩺</span></div>
+      <div id="hk-mx" class="ab o0">🇲🇽 MÉXICO</div>
+    </div>
+    <div id="hook2" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="hk-stay" class="ab c o0"><span class="pill">⚠️ QUÉDATE</span></div>
+      <div id="hk-yt" class="ab c o0"><div class="icon" style="background:#ff3b30">▶</div><div class="lab">EL YOUTUBER…</div></div>
+      <div id="hk-worse" class="ab c o0"><span class="pill">😬 SALE PEOR</span></div>
+    </div>
+
+    <div id="sec-doc" class="ab sec c o0" data-layout-allow-overlap>
+      <div class="icon" id="doc-ic" style="background:#00c4b4">🩺</div>
+      <div class="lab" style="color:#5eead4">MÉDICO GENERAL</div>
+      <div class="money glow" id="doc-m">$0</div>
+      <div class="unit">pesos al mes</div>
+      <div class="src" id="doc-src" style="margin-top:26px;opacity:0"><span>Fuente: DataMéxico · Secretaría de Economía</span></div>
+    </div>
+
+    <div id="sec-st" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="st-head" class="ab c o0" style="top:420px"><span class="pill" style="background:#9146ff;font:900 44px Montserrat">🎮 STREAMER · TWITCH</span></div>
+      <div id="tkfull" class="ab o0">$48<small>suscripción en México</small></div>
+      <div id="tk" class="ab o0"><div id="tkl" class="tkh">$24<small>Twitch</small></div><div id="tkr" class="tkh">$24<small>Streamer</small></div></div>
+      <div id="tk-note" class="ab c o0" style="top:850px"><span class="pill" style="background:rgba(255,255,255,.12);font:800 34px Montserrat">La mitad para el streamer</span></div>
+      <div id="g-count" class="ab c o0">0</div>
+      <div id="grid" class="ab"></div>
+      <div id="g-lab" class="ab c o0"><span class="pill">SUSCRIPTORES PAGANDO CADA MES</span></div>
+    </div>
+
+    <div id="sec-yt" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="yt-head" class="ab c o0" style="top:420px"><span class="pill" style="background:#ff3b30;font:900 44px Montserrat">▶ YOUTUBER</span></div>
+      <div id="donut" class="ab o0">
+        <svg width="500" height="500" viewBox="0 0 500 500">
+          <circle cx="250" cy="250" r="185" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="56"/>
+          <circle id="d-arc" cx="250" cy="250" r="185" fill="none" stroke="#ff3b30" stroke-width="56" stroke-linecap="round" stroke-dasharray="1162" stroke-dashoffset="1162" transform="rotate(-90 250 250)"/>
+        </svg>
+        <div id="d-txt"><span id="d-pct">0%</span><small>para el creador</small></div>
+      </div>
+      <div id="coin" class="ab o0">$0.35<small>dólares</small></div>
+      <div id="coin-lab" class="ab c o0">por cada 1,000 vistas</div>
+      <div id="views-lab" class="ab c o0">👀 Necesitaría</div>
+      <div id="views" class="ab c o0 glow">0</div>
+      <div id="views-sub" class="ab c o0"><span class="pill">VISTAS CADA MES</span></div>
+      <div id="yt-src" class="ab c src o0" style="top:1000px"><span>Fuentes: Mediacube · Dynamoi (mediana LatAm)</span></div>
+    </div>
+
+    <div id="sec-tw" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="tw-head" class="ab c o0" style="top:420px"><span class="pill" style="background:#ffd23f;color:#1a1208;font:900 48px Montserrat">👀 PERO OJO</span></div>
+      <div id="bars" class="ab o0">
+        <div id="b1" class="barw"><div class="bv">$10,800</div><div class="bar"></div><div class="bl">Médico general</div></div>
+        <div id="b2" class="barw"><div class="bv" id="b2v">$0</div><div class="bar"></div><div class="bl">Estudió Medicina (promedio)</div></div>
+      </div>
+      <div id="tw-spec" class="ab o0"><span class="pill">🎓 SE ESPECIALIZAN</span></div>
+      <div id="tw-src" class="ab c src o0"><span>Fuente: IMCO · Compara Carreras 2026</span></div>
+    </div>
+
+    <div id="sec-q" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="q1" class="ab c o0">¿QUIÉN GANA MÁS?</div>
+      <div id="q1-strike" class="ab" data-layout-ignore></div>
+      <div id="q2" class="ab c o0 glow">¿QUIÉN LLEGA<br />MÁS RÁPIDO?</div>
+    </div>
+
+    <div id="sec-cta" class="ab" style="inset:0" data-layout-allow-overlap>
+      <div id="cta-t" class="ab c o0">¿TÚ CUÁL<br /><span style="color:#ffd23f">ELEGIRÍAS?</span></div>
+      <div id="op1" class="ab opt">🩺 Médico</div>
+      <div id="op2" class="ab opt">🎮 Streamer</div>
+      <div id="op3" class="ab opt">▶ YouTuber</div>
+    </div>
+
+    <div id="bursts"></div>
+    <div id="flash" data-layout-ignore></div>
+  </div>
+
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    let seed = 23; const rnd = () => { seed = (seed * 16807) % 2147483647; return (seed - 1) / 2147483646; };
+    const COLS = ["#ffd23f", "#9146ff", "#ffffff", "#00c4b4", "#ff3b30", "#d97757"];
+    const burst = (cx, cy, t, n, spread) => {
+      const box = document.getElementById("bursts");
+      for (let i = 0; i < n; i++) {
+        const p = document.createElement("div"); p.className = "pt";
+        p.style.left = cx + "px"; p.style.top = cy + "px"; p.style.background = COLS[Math.floor(rnd() * COLS.length)];
+        box.appendChild(p);
+        const a = rnd() * Math.PI * 2, r = spread * (0.45 + rnd() * 0.75);
+        tl.fromTo(p, { opacity: 1, x: 0, y: 0, rotation: 0, scale: 0.6 + rnd() },
+          { opacity: 0, x: Math.cos(a) * r, y: Math.sin(a) * r + 160 * rnd(), rotation: rnd() * 540, duration: 0.9 + rnd() * 0.5, ease: "power3.out", immediateRender: false }, t);
+      }
+    };
+    const flash = (t, a = 0.7) => tl.fromTo("#flash", { opacity: a }, { opacity: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, t);
+    const slam = (sel, t, from = 2.4) => tl.fromTo(sel, { opacity: 0, scale: from, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.22, ease: "power4.in" }, t);
+    const pop = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.4, rotation: -6 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.4, ease: "back.out(2.4)" }, t);
+    const rise = (sel, t) => tl.fromTo(sel, { opacity: 0, y: 50 }, { opacity: 1, y: 0, duration: 0.35, ease: "power3.out" }, t);
+    const shake = (sel, t, amt = 12) => tl.fromTo(sel, { x: 0 }, { x: amt, duration: 0.04, yoyo: true, repeat: 7, ease: "none", immediateRender: false }, t);
+    const out = (sel, t) => tl.to(sel, { opacity: 0, scale: 1.2, filter: "blur(10px)", duration: 0.25, ease: "power2.in" }, t);
+    const fmt = (n) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    const count = (id, to, t, d, pre = "", post = "", ease = "power2.out") => {
+      const o = { v: 0 };
+      tl.to(o, { v: to, duration: d, ease, onUpdate: () => { document.getElementById(id).textContent = pre + fmt(o.v) + post; } }, t);
+    };
+    const dock = (sel, chip, t) => {
+      tl.to(sel, { opacity: 0, scale: 0.25, y: -380, duration: 0.4, ease: "power3.in" }, t);
+      tl.fromTo(chip, { opacity: 0, scale: 0.5 }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(2.6)" }, t + 0.32);
+    };
+
+    // ===== HOOK (0 - 10.6) =====
+    tl.fromTo("#hk-vs", { opacity: 0.85, y: -10 }, { opacity: 1, y: 0, duration: 0.4 }, 0);
+    count("hk-num", 450, 0.25, 2.3, "", "", "power3.out");
+    tl.to("#hk-num", { scale: 1.12, duration: 0.12, yoyo: true, repeat: 1 }, 2.6);
+    flash(2.62, 0.5);
+    burst(540, 640, 2.62, 30, 480);
+    pop("#hk-lab", 2.62);
+    tl.to("#hk-vs", { opacity: 0, y: -30, duration: 0.25 }, 3.3);
+    tl.to("#hk-num", { y: -110, scale: 0.7, duration: 0.4, ease: "power3.inOut" }, 3.35);
+    tl.to("#hk-lab", { y: -150, scale: 0.85, duration: 0.4, ease: "power3.inOut" }, 3.35);
+    slam("#hk-doc", 4.8, 2.6);
+    shake("#hook", 5.02, 14);
+    tl.fromTo("#hk-mx", { opacity: 0, scale: 2, rotation: -20 }, { opacity: 1, scale: 1, rotation: 6, duration: 0.2, ease: "power4.in" }, 5.32);
+    shake("#hook", 6.6, 10);
+    out("#hook", 7.2);
+    pop("#hk-stay", 7.38);
+    tl.fromTo("#hk-yt", { opacity: 0, y: 80, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.4, ease: "back.out(2)" }, 8.28);
+    slam("#hk-worse", 9.78, 2.2);
+    shake("#hk-worse", 10.0, 10);
+    out("#hook2", 10.45);
+    flash(10.55, 0.8);
+
+    // ===== MEDICO (11.7 - 19.6) =====
+    tl.set("#sec-doc", { opacity: 1 }, 11.68);
+    tl.fromTo("#doc-ic", { scale: 0, rotation: -90 }, { scale: 1, rotation: 0, duration: 0.45, ease: "back.out(2.2)" }, 11.7);
+    count("doc-m", 10800, 14.4, 1.4, "$");
+    tl.to("#doc-m", { scale: 1.1, duration: 0.12, yoyo: true, repeat: 1 }, 15.85);
+    burst(540, 820, 15.85, 24, 420);
+    tl.fromTo("#doc-src", { opacity: 0, y: 20 }, { opacity: 1, y: 0, duration: 0.3 }, 16.8);
+    dock("#sec-doc", "#ch1", 19.15);
+
+    // ===== STREAMER (19.6 - 35.0) =====
+    pop("#st-head", 19.6);
+    tl.to("#st-head span", { boxShadow: "0 0 50px rgba(145,70,255,.8)", duration: 0.3, yoyo: true, repeat: 1 }, 21.45);
+    slam("#tkfull", 24.5, 2.4);
+    tl.set("#tkfull", { opacity: 0 }, 27.55);
+    tl.set("#tk", { opacity: 1 }, 27.55);
+    tl.fromTo("#tkl", { x: 0, rotation: 0 }, { x: -110, rotation: -8, duration: 0.45, ease: "back.out(2)" }, 27.6);
+    tl.fromTo("#tkr", { x: 0, rotation: 0 }, { x: 110, rotation: 8, duration: 0.45, ease: "back.out(2)" }, 27.6);
+    tl.to("#tkl", { opacity: 0.4, duration: 0.3 }, 28.3);
+    tl.to("#tkr", { scale: 1.12, duration: 0.15, yoyo: true, repeat: 1 }, 28.38);
+    rise("#tk-note", 28.4);
+    tl.to(["#tk", "#tk-note", "#st-head"], { opacity: 0, y: -40, duration: 0.3 }, 29.7);
+    const sq = [];
+    const grid = document.getElementById("grid");
+    for (let i = 0; i < 450; i++) { const d = document.createElement("i"); grid.appendChild(d); sq.push(d); }
+    tl.fromTo("#g-count", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.3 }, 30.2);
+    tl.fromTo(sq, { opacity: 0, scale: 0 }, { opacity: 1, scale: 1, duration: 0.12, stagger: 0.0055, ease: "back.out(3)" }, 30.9);
+    count("g-count", 450, 30.9, 2.6, "", "", "none");
+    tl.to("#grid", { scale: 1.04, duration: 0.15, yoyo: true, repeat: 1, transformOrigin: "50% 50%" }, 33.5);
+    flash(33.55, 0.4);
+    pop("#g-lab", 33.58);
+    dock("#sec-st", "#ch2", 34.7);
+
+    // ===== YOUTUBER (35.1 - 51.0) =====
+    pop("#yt-head", 35.1);
+    tl.fromTo("#donut", { opacity: 0, scale: 0.5, rotation: -120 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.5, ease: "back.out(1.6)" }, 36.3);
+    tl.fromTo("#d-arc", { attr: { "stroke-dashoffset": 1162 } }, { attr: { "stroke-dashoffset": 1162 * 0.45 }, duration: 1.0, ease: "power2.out" }, 37.0);
+    count("d-pct", 55, 37.0, 1.0, "", "%");
+    tl.to("#donut", { scale: 1.08, duration: 0.14, yoyo: true, repeat: 1 }, 38.0);
+    tl.to("#donut", { opacity: 0, scale: 0.4, rotation: 90, duration: 0.35, ease: "power3.in" }, 41.8);
+    tl.fromTo("#coin", { opacity: 0, scale: 0.2, rotationY: 720, transformPerspective: 1000 }, { opacity: 1, scale: 1, rotationY: 0, duration: 0.6, ease: "power3.out" }, 42.3);
+    rise("#coin-lab", 44.3);
+    tl.to(["#coin", "#coin-lab", "#yt-head"], { opacity: 0, y: -60, duration: 0.3 }, 45.4);
+    rise("#views-lab", 47.1);
+    tl.set("#views", { opacity: 1 }, 47.9);
+    count("views", 1667000, 47.9, 2.3, "", "", "power2.out");
+    tl.to("#views", { scale: 1.1, duration: 0.12, yoyo: true, repeat: 1 }, 50.2);
+    burst(540, 640, 50.2, 30, 480);
+    pop("#views-sub", 50.2);
+    tl.fromTo("#yt-src", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 49.2);
+    dock("#sec-yt", "#ch3", 50.75);
+
+    // ===== TWIST (51.0 - 59.4) =====
+    tl.to("#board", { y: -20, opacity: 0.55, duration: 0.3 }, 51.0);
+    slam("#tw-head", 51.0, 2.2);
+    tl.set("#bars", { opacity: 1 }, 52.0);
+    tl.fromTo("#b1 .bar", { scaleY: 0 }, { scaleY: 1, duration: 0.5, ease: "back.out(1.6)" }, 52.1);
+    tl.fromTo("#b1 .bv", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 52.4);
+    tl.fromTo("#b2 .bar", { scaleY: 0 }, { scaleY: 1, duration: 1.1, ease: "power3.out" }, 54.4);
+    count("b2v", 27823, 54.4, 1.1, "$");
+    flash(55.5, 0.35);
+    burst(740, 560, 55.5, 26, 420);
+    tl.fromTo("#tw-src", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 56.9);
+    tl.fromTo("#tw-spec", { opacity: 0, scale: 2.2, rotation: -10 }, { opacity: 1, scale: 1, rotation: -4, duration: 0.22, ease: "power4.in" }, 58.3);
+    out("#sec-tw", 59.25);
+
+    // ===== QUESTION (59.4 - 64.2) =====
+    rise("#q1", 59.5);
+    tl.fromTo("#q1-strike", { opacity: 1, scaleX: 0 }, { opacity: 1, scaleX: 1, duration: 0.3, ease: "power3.out", immediateRender: false }, 61.05);
+    tl.to("#q1", { opacity: 0.35, duration: 0.2 }, 61.3);
+    slam("#q2", 62.45, 2.4);
+    flash(62.5, 0.5);
+    out("#sec-q", 64.05);
+    tl.to("#board", { opacity: 0, duration: 0.3 }, 64.05);
+
+    // ===== CTA (64.2 - 68.2) =====
+    slam("#cta-t", 64.25, 2.2);
+    [["#op1", 64.6], ["#op2", 64.85], ["#op3", 65.1]].forEach(([s, t]) =>
+      tl.fromTo(s, { opacity: 0, x: -600 }, { opacity: 1, x: 0, duration: 0.35, ease: "back.out(1.6)" }, t));
+    tl.to(["#op1", "#op2", "#op3"], { scale: 1.05, duration: 0.25, yoyo: true, repeat: 5, stagger: 0.15, ease: "sine.inOut" }, 65.8);
+    burst(540, 800, 65.8, 34, 600);
+
+    window.__timelines["datos"] = tl;
+  </script>
+</template>
