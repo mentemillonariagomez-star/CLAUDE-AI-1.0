@@ -51,5 +51,6 @@ import d47 from "./terror-03-el-ascensor-que-se-detuvo-en.json";
 import d48 from "./terror-04-la-foto-numero-47.json";
 import d49 from "./terror-05-la-llamada-de-mi-abuela.json";
 import d50 from "./terror-06-el-vecino-que-siempre-saluda.json";
+import d51 from "./terror-07-las-reglas-del-hotel.json";
 
-export const VIDEOS = [d0, d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14, d15, d16, d17, d18, d19, d20, d21, d22, d23, d24, d25, d26, d27, d28, d29, d30, d31, d32, d33, d34, d35, d36, d37, d38, d39, d40, d41, d42, d43, d44, d45, d46, d47, d48, d49, d50] as unknown as DatosVideo[];
+export const VIDEOS = [d0, d1, d2, d3, d4, d5, d6, d7, d8, d9, d10, d11, d12, d13, d14, d15, d16, d17, d18, d19, d20, d21, d22, d23, d24, d25, d26, d27, d28, d29, d30, d31, d32, d33, d34, d35, d36, d37, d38, d39, d40, d41, d42, d43, d44, d45, d46, d47, d48, d49, d50, d51] as unknown as DatosVideo[];
