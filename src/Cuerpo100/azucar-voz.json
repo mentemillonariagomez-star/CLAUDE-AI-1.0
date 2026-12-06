@@ -1,0 +1,237 @@
+{
+ "habito": "SIN AZÚCAR AÑADIDO",
+ "subtitulo": "100 DÍAS",
+ "grafica": "NIVEL DE ANTOJOS",
+ "metrica": "antojos",
+ "cartel": "SIN AZÚCAR",
+ "tomas": [
+  {
+   "dur": 41,
+   "escena": "sala",
+   "titulo": "CERO AZÚCAR\nAÑADIDO",
+   "color": "blanco",
+   "palabra": 0,
+   "pose": "pie",
+   "objeto": "dona",
+   "dia": 1,
+   "t": [
+    9,
+    10
+   ]
+  },
+  {
+   "dur": 48,
+   "escena": "sala",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "palabra": 3,
+   "pose": "pie",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "zoom": 1.06
+  },
+  {
+   "dur": 91,
+   "escena": "cerebro",
+   "titulo": "TU CEREBRO PIDE DULCE.",
+   "color": "rojo",
+   "palabra": 6,
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · CIRCUITO DE RECOMPENSA"
+  },
+  {
+   "dur": 60,
+   "escena": "sala",
+   "titulo": "ANTOJOS AL LÍMITE.",
+   "color": "rojo",
+   "palabra": 14,
+   "pose": "pie",
+   "tiembla": 1,
+   "objeto": "dona",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    10,
+    10
+   ]
+  },
+  {
+   "dur": 101,
+   "escena": "sala",
+   "titulo": "DÍA 3: DOLOR DE CABEZA.",
+   "color": "blanco",
+   "palabra": 19,
+   "pose": "pie",
+   "cara": "rendido",
+   "objeto": "dolor",
+   "dia": 3,
+   "t": [
+    10,
+    10
+   ]
+  },
+  {
+   "dur": 85,
+   "escena": "sala",
+   "titulo": "OTRA VEZ: NO.",
+   "color": "cian",
+   "palabra": 30,
+   "pose": "pie",
+   "objeto": "dona-lejos",
+   "cara": "serio",
+   "dia": 4,
+   "t": [
+    9,
+    8
+   ]
+  },
+  {
+   "dur": 106,
+   "escena": "glucosa",
+   "titulo": "SIN MONTAÑA RUSA.",
+   "color": "blanco",
+   "palabra": 39,
+   "modo": "montana",
+   "etiqueta": "SANGRE · GLUCOSA"
+  },
+  {
+   "dur": 42,
+   "escena": "sala",
+   "titulo": "CADA DÍA.",
+   "color": "blanco",
+   "palabra": 52,
+   "pose": "pie",
+   "rayos": true,
+   "cara": "serio",
+   "dia": 12,
+   "t": [
+    6,
+    5
+   ]
+  },
+  {
+   "dur": 30,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 54,
+   "dia": 30
+  },
+  {
+   "dur": 62,
+   "escena": "cerebro",
+   "titulo": "ANTOJOS: CASI CERO.",
+   "color": "cian",
+   "palabra": 56,
+   "modo": "calma",
+   "etiqueta": "CEREBRO · RECOMPENSA EN CALMA"
+  },
+  {
+   "dur": 73,
+   "escena": "glucosa",
+   "titulo": "ENERGÍA ESTABLE.",
+   "color": "oro",
+   "palabra": 60,
+   "modo": "estable",
+   "etiqueta": "SANGRE · GLUCOSA"
+  },
+  {
+   "dur": 37,
+   "escena": "sala",
+   "titulo": "YA NO LO EXTRAÑAS.",
+   "color": "blanco",
+   "palabra": 70,
+   "pose": "pie",
+   "cara": "tranquilo",
+   "objeto": "fruta",
+   "dia": 45,
+   "t": [
+    2,
+    1
+   ]
+  },
+  {
+   "dur": 36,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 74,
+   "dia": 60
+  },
+  {
+   "dur": 108,
+   "escena": "paladar",
+   "titulo": "LA FRUTA SABE MÁS DULCE.",
+   "color": "oro",
+   "palabra": 76,
+   "etiqueta": "LENGUA · RECEPTORES DEL DULCE"
+  },
+  {
+   "dur": 29,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 86,
+   "dia": 100
+  },
+  {
+   "dur": 63,
+   "escena": "sala",
+   "titulo": "MÁS ENERGÍA.\nMEJOR SUEÑO.",
+   "color": "blanco",
+   "palabra": 88,
+   "pose": "pie",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    1,
+    0
+   ]
+  },
+  {
+   "dur": 31,
+   "escena": "fantasma",
+   "titulo": "EL MISMO PLATO.",
+   "color": "oro",
+   "palabra": 92,
+   "pose": "pie",
+   "dia": 100
+  },
+  {
+   "dur": 55,
+   "escena": "sala",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "palabra": 95,
+   "pose": "pie",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true
+  },
+  {
+   "dur": 54,
+   "escena": "sala",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "palabra": 100,
+   "pose": "pie",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ]
+  }
+ ],
+ "voz": true
+}

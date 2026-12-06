@@ -14,7 +14,17 @@ export const SUBIR = -90; // la sala se sube para dejar libre la zona de la desc
 export const segundos = (d: number) => Math.min(60, Math.round(19 + 41 * Math.pow(Math.min(1, (d - 1) / 74), 0.7)));
 export const reloj = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
-const Ladrillos: React.FC<{ id: string; color?: string }> = ({ id, color = "#2a2c30" }) => (
+// Métrica del hábito: tiempo (segundos), pasos o antojos (0-10, baja con los días)
+export type Metrica = "tiempo" | "pasos" | "antojos";
+export const valorDia = (m: Metrica, d: number) =>
+  m === "pasos" ? Math.min(10000, Math.round((5000 + 5000 * Math.pow(Math.min(1, (d - 1) / 70), 0.6)) / 100) * 100) : m === "antojos" ? Math.max(0, Math.round(10 * (1 - Math.pow((d - 1) / 99, 0.45)))) : segundos(d);
+export const formato = (m: Metrica, v: number) => (m === "pasos" ? Math.round(v).toLocaleString("es-ES").replace(/\s/g, ".") : m === "antojos" ? `${Math.round(v)}/10` : reloj(v));
+export const metaMetrica = (m: Metrica) => (m === "pasos" ? "/10.000" : m === "antojos" ? "ANTOJOS" : "/1:00");
+export const logrado = (m: Metrica, v: number) => (m === "pasos" ? v >= 10000 : m === "antojos" ? v <= 0 : v >= 60);
+export const fraccion = (m: Metrica, v: number) => (m === "pasos" ? v / 10000 : m === "antojos" ? v / 10 : v / 60);
+const normGrafica = (m: Metrica, v: number) => (m === "pasos" ? (v - 4000) / 6000 : m === "antojos" ? v / 10 : (v - 15) / 45);
+
+export const Ladrillos: React.FC<{ id: string; color?: string }> = ({ id, color = "#2a2c30" }) => (
   <>
     <defs>
       <pattern id={id} width="150" height="70" patternUnits="userSpaceOnUse">
@@ -37,7 +47,7 @@ const Ladrillos: React.FC<{ id: string; color?: string }> = ({ id, color = "#2a2
 );
 
 // ---------- SALA ----------
-export const Sala: React.FC<{ dia: number; children: React.ReactNode; sombraFig: React.ReactNode }> = ({ dia, children, sombraFig }) => (
+export const Sala: React.FC<{ dia: number; children: React.ReactNode; sombraFig: React.ReactNode; cartel?: string }> = ({ dia, children, sombraFig, cartel = "1 MIN PLANCHA" }) => (
   <svg width={W} height={H} viewBox={`0 0 ${W} ${H}`}>
     <Ladrillos id="lad" />
     <g transform={`translate(0 ${SUBIR})`}>
@@ -73,7 +83,7 @@ export const Sala: React.FC<{ dia: number; children: React.ReactNode; sombraFig:
       <g transform="translate(70 360) rotate(-2)">
         <rect width="250" height="320" fill="#ece4d2" />
         <rect x="90" y="-14" width="70" height="26" fill="#e8d48a" opacity="0.8" />
-        <text x="125" y="44" textAnchor="middle" fontFamily={ANTON} fontSize="30" fill="#2a2420">1 MIN PLANCHA</text>
+        <text x="125" y="44" textAnchor="middle" fontFamily={ANTON} fontSize="30" fill="#2a2420">{cartel}</text>
         <text x="125" y="70" textAnchor="middle" fontFamily={MONO} fontSize="13" fill="#c0392b" letterSpacing="3">100 DÍAS</text>
         {Array.from({ length: 100 }).map((_, i) => {
           const x = 25 + (i % 10) * 20;
@@ -117,33 +127,25 @@ export const Sala: React.FC<{ dia: number; children: React.ReactNode; sombraFig:
   </svg>
 );
 
-// ---------- CRONÓMETRO ----------
-export const Crono: React.FC<{ dia: number; s: number; ok?: boolean; fallo?: boolean }> = ({ dia, s, ok, fallo }) => (
-  <div
-    style={{
-      position: "absolute",
-      left: 48,
-      top: 1060,
-      width: 330,
-      padding: "18px 24px 20px",
-      borderRadius: 22,
-      background: "rgba(14,16,20,0.82)",
-      border: "2px solid rgba(255,255,255,0.12)",
-      fontFamily: MONO,
-      color: "#fff",
-    }}
-  >
-    <div style={{ fontSize: 24, letterSpacing: 3, color: "#7fe3ff" }}>◷ DÍA {dia} / 100</div>
-    <div style={{ display: "flex", alignItems: "baseline", gap: 10, marginTop: 4 }}>
-      <span style={{ fontFamily: ANTON, fontSize: 92, lineHeight: 1, color: fallo ? "#ff5a6e" : ok ? "#7dffb0" : "#fff" }}>{reloj(s)}</span>
-      <span style={{ fontSize: 30, opacity: 0.6 }}>/1:00</span>
-      {ok ? <span style={{ fontFamily: ANTON, fontSize: 60, color: "#7dffb0" }}>✓</span> : null}
+// ---------- CRONÓMETRO / CONTADOR ----------
+export const Crono: React.FC<{ dia: number; s: number; ok?: boolean; fallo?: boolean; metrica?: Metrica }> = ({ dia, s, ok, fallo, metrica = "tiempo" }) => {
+  const color = fallo ? "#ff5a6e" : ok ? "#7dffb0" : "#fff";
+  const barra = fallo ? "#ff5a6e" : ok ? "#7dffb0" : metrica === "antojos" ? "#ff9db0" : "#7fe3ff";
+  return (
+    <div style={{ position: "absolute", left: 48, top: 1060, minWidth: 330, padding: "18px 24px 20px", borderRadius: 22, background: "rgba(14,16,20,0.82)", border: "2px solid rgba(255,255,255,0.12)", fontFamily: MONO, color: "#fff" }}>
+      <div style={{ fontSize: 24, letterSpacing: 3, color: "#7fe3ff" }}>◷ DÍA {dia} / 100</div>
+      <div style={{ display: "flex", alignItems: "baseline", gap: 10, marginTop: 4 }}>
+        {metrica === "antojos" ? <span style={{ fontSize: 26, opacity: 0.7, letterSpacing: 2 }}>ANTOJOS</span> : null}
+        <span style={{ fontFamily: ANTON, fontSize: 92, lineHeight: 1, color }}>{formato(metrica, s)}</span>
+        {metrica !== "antojos" ? <span style={{ fontSize: 30, opacity: 0.6 }}>{metaMetrica(metrica)}</span> : null}
+        {ok ? <span style={{ fontFamily: ANTON, fontSize: 60, color: "#7dffb0" }}>✓</span> : null}
+      </div>
+      <div style={{ height: 8, borderRadius: 4, background: "rgba(255,255,255,0.15)", marginTop: 12 }}>
+        <div style={{ width: `${Math.min(1, fraccion(metrica, s)) * 100}%`, height: 8, borderRadius: 4, background: barra }} />
+      </div>
     </div>
-    <div style={{ height: 8, borderRadius: 4, background: "rgba(255,255,255,0.15)", marginTop: 12 }}>
-      <div style={{ width: `${(s / 60) * 100}%`, height: 8, borderRadius: 4, background: fallo ? "#ff5a6e" : ok ? "#7dffb0" : "#7fe3ff" }} />
-    </div>
-  </div>
-);
+  );
+};
 
 // ---------- MÚSCULO ----------
 export const Musculo: React.FC<{ frame: number; modo: string; etiqueta: string }> = ({ frame, modo, etiqueta }) => {
@@ -281,7 +283,7 @@ export const Columna: React.FC<{ frame: number; fps: number; modo: string; etiqu
   );
 };
 
-const Etiqueta: React.FC<{ texto: string }> = ({ texto }) => (
+export const Etiqueta: React.FC<{ texto: string }> = ({ texto }) => (
   <g>
     <text x="70" y="1580" fontFamily={MONO} fontSize="24" fill="#ffffff" opacity="0.75" letterSpacing="4">
       {texto}
@@ -291,17 +293,17 @@ const Etiqueta: React.FC<{ texto: string }> = ({ texto }) => (
 );
 
 // ---------- HOJA DE REGISTRO ----------
-export const Hoja: React.FC<{ frame: number; fps: number; dia: number; habito: string; subtitulo: string; grafica: string }> = ({ frame, fps, dia, habito, subtitulo, grafica }) => {
+export const Hoja: React.FC<{ frame: number; fps: number; dia: number; habito: string; subtitulo: string; grafica: string; metrica?: Metrica }> = ({ frame, fps, dia, habito, subtitulo, grafica, metrica = "tiempo" }) => {
   const x0 = 210;
   const y0 = 690;
   const c = 66;
   const nuevos = 6;
-  const s = segundos(dia);
+  const s = valorDia(metrica, dia);
   const entra = spring({ frame, fps, config: { damping: 15 } });
   const lineaProg = interpolate(frame, [4, 26], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const puntos = Array.from({ length: dia }, (_, i) => {
     const d = i + 1;
-    return [190 + (d / 100) * 700, 1560 - ((segundos(d) - 15) / 45) * 150] as const;
+    return [190 + (d / 100) * 700, 1560 - normGrafica(metrica, valorDia(metrica, d)) * 150] as const;
   });
   const visibles = puntos.slice(0, Math.max(2, Math.round(puntos.length * (0.7 + 0.3 * lineaProg))));
   return (
@@ -351,7 +353,7 @@ export const Hoja: React.FC<{ frame: number; fps: number; dia: number; habito: s
         <line x1="190" y1="1410" x2="890" y2="1410" stroke="#b5aa94" strokeWidth="2" strokeDasharray="6 8" />
         <polyline points={visibles.map((p) => p.join(",")).join(" ")} fill="none" stroke="#c0392b" strokeWidth="7" strokeLinejoin="round" strokeLinecap="round" />
         <text x="190" y="1665" fontFamily={ANTON} fontSize="74" fill="#c0392b">
-          {reloj(s)} {s >= 60 ? "✓" : ""}
+          {metrica === "antojos" ? `ANTOJOS ${formato(metrica, s)}` : formato(metrica, s)} {logrado(metrica, s) ? "✓" : ""}
         </text>
       </g>
       <g transform={`translate(${940 + Math.sin(frame / 4) * 6} ${1300 + Math.cos(frame / 5) * 8}) rotate(25)`}>

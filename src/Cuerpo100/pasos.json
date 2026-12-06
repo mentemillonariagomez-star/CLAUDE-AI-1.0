@@ -1,0 +1,246 @@
+{
+ "habito": "10.000 PASOS",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "PASOS AL DÍA",
+ "metrica": "pasos",
+ "cartel": "10.000 PASOS",
+ "tomas": [
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "10.000 PASOS\nAL DÍA",
+   "color": "blanco",
+   "palabra": 0,
+   "pose": "camina",
+   "dia": 1,
+   "t": [
+    0,
+    300
+   ],
+   "cara": "serio"
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "palabra": 5,
+   "pose": "camina",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    300,
+    700
+   ],
+   "zoom": 1.06
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "TE DUELEN LOS PIES.",
+   "color": "rojo",
+   "palabra": 8,
+   "pose": "camina",
+   "tiembla": 1,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    2500,
+    3000
+   ]
+  },
+  {
+   "dur": 30,
+   "escena": "musculo",
+   "titulo": "PIERNAS AL LÍMITE.",
+   "color": "rojo",
+   "palabra": 14,
+   "modo": "limite",
+   "etiqueta": "PIERNAS · FIBRAS MUSCULARES"
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "ME RINDO.",
+   "color": "blanco",
+   "palabra": 19,
+   "pose": "camina",
+   "pose2": "sentado",
+   "objeto": "sofa",
+   "cara": "rendido",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    4900,
+    5000
+   ],
+   "golpe": 9,
+   "golpePalabra": 26
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "palabra": 30,
+   "pose": "camina",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    400
+   ]
+  },
+  {
+   "dur": 30,
+   "escena": "corazon",
+   "titulo": "TU CORAZÓN SE FORTALECE.",
+   "color": "cian",
+   "palabra": 39,
+   "modo": "fuerte",
+   "etiqueta": "CORAZÓN · BOMBEO"
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "CADA DÍA.",
+   "color": "blanco",
+   "palabra": 47,
+   "pose": "camina",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 12,
+   "t": [
+    6000,
+    6500
+   ]
+  },
+  {
+   "dur": 30,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 49,
+   "dia": 30
+  },
+  {
+   "dur": 30,
+   "escena": "musculo",
+   "titulo": "MÚSCULOS MÁS EFICIENTES.",
+   "color": "cian",
+   "palabra": 51,
+   "modo": "repara",
+   "etiqueta": "PIERNAS · AZÚCAR → ENERGÍA"
+  },
+  {
+   "dur": 30,
+   "escena": "cerebro",
+   "titulo": "MEJOR ÁNIMO.",
+   "color": "oro",
+   "palabra": 57,
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ÁNIMO"
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "YA NO TE CANSAS.",
+   "color": "blanco",
+   "palabra": 61,
+   "pose": "camina",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    8000,
+    8400
+   ]
+  },
+  {
+   "dur": 30,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 65,
+   "dia": 60
+  },
+  {
+   "dur": 30,
+   "escena": "cerebro",
+   "titulo": "SUEÑO PROFUNDO.",
+   "color": "cian",
+   "palabra": 67,
+   "modo": "sueno",
+   "etiqueta": "CEREBRO · DESCANSO"
+  },
+  {
+   "dur": 30,
+   "escena": "escaleras",
+   "titulo": "ESCALERAS: SIN AHOGO.",
+   "color": "oro",
+   "palabra": 70,
+   "etiqueta": "PULMONES · RESPIRACIÓN"
+  },
+  {
+   "dur": 30,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 77,
+   "dia": 100
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "10.000 PASOS.",
+   "color": "blanco",
+   "palabra": 79,
+   "pose": "camina",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    9900,
+    10000
+   ]
+  },
+  {
+   "dur": 30,
+   "escena": "fantasma",
+   "titulo": "LOS MISMOS PASOS.",
+   "color": "oro",
+   "palabra": 83,
+   "pose": "camina",
+   "dia": 100
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "palabra": 86,
+   "pose": "pie",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10000,
+    10000
+   ],
+   "meta": true
+  },
+  {
+   "dur": 30,
+   "escena": "sala",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "palabra": 91,
+   "pose": "pie",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ]
+  }
+ ]
+}

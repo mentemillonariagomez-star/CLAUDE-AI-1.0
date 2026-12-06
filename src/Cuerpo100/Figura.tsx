@@ -73,6 +73,44 @@ export const POSES: Record<string, Pose> = {
   },
 };
 
+POSES.sentado = {
+  cabeza: [452, 1010],
+  cuello: [480, 1096],
+  cadera: [530, 1340],
+  rodillaA: [700, 1330],
+  pieA: [716, 1500],
+  rodillaB: [690, 1338],
+  pieB: [700, 1500],
+  codoA: [440, 1230],
+  manoA: [520, 1338],
+  codoB: [420, 1226],
+  manoB: [360, 1320],
+};
+
+// Ciclo de caminar en el sitio (vista lateral, mirando a la derecha)
+export const caminar = (frame: number, ritmo = 0.32): Pose => {
+  const f = frame * ritmo;
+  const rebote = Math.abs(Math.sin(f)) * -10;
+  const cadera: P = [540, 1140 + rebote];
+  const pierna = (fase: number): [P, P] => {
+    const a = Math.sin(f + fase) * 0.42;
+    const flex = Math.max(0, Math.sin(f + fase + 1.2)) * 0.55;
+    const rod: P = [cadera[0] + Math.sin(a) * 175, cadera[1] + Math.cos(a) * 175];
+    const pie: P = [rod[0] + Math.sin(a - flex) * 175, Math.min(1500, rod[1] + Math.cos(a - flex) * 175)];
+    return [rod, pie];
+  };
+  const brazo = (fase: number): [P, P] => {
+    const a = Math.sin(f + fase) * 0.5;
+    const codo: P = [548 + Math.sin(a) * 140, 900 + rebote + Math.cos(a) * 140];
+    return [codo, [codo[0] + Math.sin(a + 0.5) * 125, codo[1] + Math.cos(a + 0.5) * 125]];
+  };
+  const [rodillaA, pieA] = pierna(0);
+  const [rodillaB, pieB] = pierna(Math.PI);
+  const [codoA, manoA] = brazo(Math.PI);
+  const [codoB, manoB] = brazo(0);
+  return { cabeza: [556, 805 + rebote], cuello: [548, 892 + rebote], cadera, rodillaA, pieA, rodillaB, pieB, codoA, manoA, codoB, manoB };
+};
+
 export const mezclar = (a: Pose, b: Pose, t: number): Pose => {
   const r = {} as Pose;
   (Object.keys(a) as (keyof Pose)[]).forEach((k) => {

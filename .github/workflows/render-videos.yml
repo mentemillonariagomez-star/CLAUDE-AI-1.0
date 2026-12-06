@@ -34,7 +34,7 @@ jobs:
     steps:
       - id: lista
         run: |
-          TODOS='["ChismeConsola","Plancha100Dias","Plancha100DiasVoz","TrucoPrecio999","TrucoSenuelo","TrucoAncla","Regla1Porciento","IAAhorraTiempo","InteresCompuesto","ZerxDeNadaATodo","ClaudeCanal","ViralDeNadaATodo","DeNadaATodo","MiPrimerVideo"]'
+          TODOS='["ChismeConsola","Plancha100Dias","Plancha100DiasVoz","Azucar100DiasVoz","Pasos100DiasVoz","TrucoPrecio999","TrucoSenuelo","TrucoAncla","Regla1Porciento","IAAhorraTiempo","InteresCompuesto","ZerxDeNadaATodo","ClaudeCanal","ViralDeNadaATodo","DeNadaATodo","MiPrimerVideo"]'
           FOTOS='["PerfilCien","BannerCien","PerfilNegroOro","PerfilAmarillo","PerfilNeon"]'
           ELEGIDO="${{ github.event.inputs.video }}"
           if [ -z "$ELEGIDO" ] || [ "$ELEGIDO" = "todos" ]; then

@@ -88,7 +88,8 @@ for i, t in enumerate(guion["tomas"]):
     hasta = inicios[i + 1] if i + 1 < len(inicios) else fin
     toma = dict(t, dur=hasta - inicios[i])
     if "golpe" in toma:  # el golpe cae en "rindes"
-        toma["golpe"] = max(3, round((nuevo(pal[t["palabra"] + 2]["start"]) - LEAD) * FPS) - inicios[i])
+        gp = t.get("golpePalabra", t["palabra"] + 2)
+        toma["golpe"] = max(3, round((nuevo(pal[gp]["start"]) - LEAD) * FPS) - inicios[i])
     nuevo_guion["tomas"].append(toma)
 json.dump(nuevo_guion, open(RAIZ / f"src/Cuerpo100/{slug}-voz.json", "w"), ensure_ascii=False, indent=1)
 print(f"voz {dur_voz:.2f}s · video {fin / FPS:.2f}s ({fin} frames)")
