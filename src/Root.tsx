@@ -11,6 +11,7 @@ import {
   Regla1Porciento,
 } from "./Serie/Videos";
 import { Perfil } from "./Perfil/Perfil";
+import { BannerCien, PerfilCien } from "./Canal/Canal";
 import { ChismeConsola, DURACION_CONSOLA } from "./Chisme/Chisme";
 import { DURACION_PLANCHA, DURACION_PLANCHA_VOZ, Plancha100Dias, Plancha100DiasVoz } from "./Cuerpo100/Cuerpo100";
 import { ViralDeNadaATodo } from "./Viral/Viral";
@@ -23,6 +24,10 @@ import { Title } from "./HelloWorld/Title";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Canal-100-dias">
+        <Still id="PerfilCien" component={PerfilCien} width={800} height={800} />
+        <Still id="BannerCien" component={BannerCien} width={2560} height={1440} />
+      </Folder>
       <Folder name="Perfil-TikTok">
         <Still
           id="PerfilNegroOro"

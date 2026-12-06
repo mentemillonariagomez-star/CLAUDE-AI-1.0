@@ -35,6 +35,8 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 | **Horizontales** | | | |
 | `DeNadaATodo` | 16:9 · 46 s | [src/DeNadaATodo](src/DeNadaATodo) | — |
 | `MiPrimerVideo` | 16:9 · 8 s | [src/MiPrimerVideo](src/MiPrimerVideo) | — |
+| **Canal 100 Días Después (PNG)** | | | |
+| `PerfilCien` · `BannerCien` | 800×800 · 2560×1440 | [src/Canal/Canal.tsx](src/Canal/Canal.tsx) | — |
 | **Fotos de perfil (PNG)** | | | |
 | `PerfilNegroOro` · `PerfilAmarillo` · `PerfilNeon` | 1080×1080 | [src/Perfil/Perfil.tsx](src/Perfil/Perfil.tsx) | — |
 
