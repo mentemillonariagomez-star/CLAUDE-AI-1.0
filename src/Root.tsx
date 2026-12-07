@@ -17,6 +17,7 @@ import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
 import { VideoReplica } from "./Replica/VideoReplica";
 import { VideoHistoria } from "./Replica/Historia";
+import { VideoRelato } from "./Replica/Relato";
 import { VIDEOS } from "./Replica/datos";
 
 // Each <Composition> is an entry in the sidebar!
@@ -29,7 +30,7 @@ export const RemotionRoot: React.FC = () => {
           <Composition
             key={d.slug}
             id={`Replica-${d.slug}`}
-            component={(d as { plantilla?: string }).plantilla === "historia" ? VideoHistoria : VideoReplica}
+            component={{ historia: VideoHistoria, relato: VideoRelato }[(d as { plantilla?: string }).plantilla ?? ""] ?? VideoReplica}
             durationInFrames={d.total}
             fps={30}
             width={1080}

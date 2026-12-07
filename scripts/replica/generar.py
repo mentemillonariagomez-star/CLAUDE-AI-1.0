@@ -176,7 +176,7 @@ def sintetizar(total_s, escenas, voz_x, estilo="pop"):
         dest[i0:i1] += (np.sin(2 * np.pi * f * x) + 0.6 * np.sin(2 * np.pi * f * 1.012 * x)
                         + 0.3 * np.sin(2 * np.pi * f * 1.5 * x)) * vol
 
-    if estilo == "terror":
+    if estilo in ("terror", "relato"):
         # Drone grave que bate, viento filtrado, latido a 64 bpm y notas agudas inquietantes.
         drone(mus, 0, total_s, 55, 0.35); drone(mus, 0, total_s, 82.4, 0.12)
         viento = np.convolve(rng.standard_normal(N), np.ones(400) / 400, "same")
@@ -238,7 +238,9 @@ def sintetizar(total_s, escenas, voz_x, estilo="pop"):
     # Efectos sincronizados con la línea de tiempo.
     for i, e in enumerate(escenas):
         t0 = e["from"] / FPS
-        if estilo == "terror" and i:
+        if estilo == "relato" and i:
+            ruido(sfx, t0 - 0.5, 0.8, 0.18, 40, "swell"); tono(sfx, t0, 70, 35, 0.9, 0.5, 0.3)   # transición suave
+        elif estilo == "terror" and i:
             tono(sfx, t0, 120, 30, 1.2, 1.0, 0.35); ruido(sfx, t0, 0.6, 0.35, 30)   # golpe grave
         elif estilo == "datos" and i:
             ruido(sfx, t0 - 0.2, 0.35, 0.35, 8, "swell"); tono(sfx, t0, 1500, 2400, 0.1, 0.25, 0.03)
@@ -274,6 +276,20 @@ def sintetizar(total_s, escenas, voz_x, estilo="pop"):
                     tono(sfx, ts + rng.uniform(0, 0.6), rng.uniform(2500, 5000), 3000, 0.06, 0.08, 0.02)
             elif a == "tachar":
                 ruido(sfx, ts, 0.25, 0.3, 2, "swell")
+            elif a == "golpes":
+                # Golpes en una puerta de madera: impacto grave + crujido corto, separados 0.3 s.
+                for q in range(int(ev.get("veces", 3))):
+                    tq = ts + q * 0.3
+                    tono(sfx, tq, 190, 85, 0.25, 1.6, 0.045); tono(sfx, tq, 95, 60, 0.3, 1.2, 0.07)
+                    ruido(sfx, tq, 0.06, 0.9, 6)
+            elif a == "timbre":
+                # Tono de llamada saliente: 425 Hz, 1 s sonando y 3 s de silencio.
+                for q in range(int(ev.get("veces", 2))):
+                    tq = ts + q * 2.0
+                    i0 = int(tq * SR); n_ = min(int(1.0 * SR), N - i0)
+                    if n_ > 0:
+                        x = np.arange(n_) / SR
+                        sfx[i0:i0 + n_] += np.sin(2 * np.pi * 425 * x) * 0.22 * np.minimum(1, np.minimum(x, 1.0 - x) * 40)
             elif a == "titulo":
                 ruido(sfx, ts - 0.1, 0.2, 0.2, 10, "swell")
 
