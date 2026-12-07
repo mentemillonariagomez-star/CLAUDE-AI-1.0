@@ -62,8 +62,10 @@ def barrido(t0, dur, vol):  # "whoosh" de corte
 
 
 # --- música: 100 BPM, La menor, oscura -> luminosa en la segunda mitad ---
-BPM = 100; beat = 60 / BPM; compas = beat * 4
-prog = [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]  # Am F C G
+# el guion puede pedir otra mezcla: "musica": {"bpm": 92, "transponer": 5}
+_m = g.get("musica", {})
+BPM = _m.get("bpm", 100); beat = 60 / BPM; compas = beat * 4
+prog = [[n + _m.get("transponer", 0) for n in ac] for ac in [[57, 60, 64], [53, 57, 60], [48, 52, 55], [55, 59, 62]]]  # Am F C G
 mitad = FIN * 0.48
 k = 0; tb = 0.0
 while tb < FIN:

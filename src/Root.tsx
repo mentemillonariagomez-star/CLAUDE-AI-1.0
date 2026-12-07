@@ -13,7 +13,7 @@ import {
 import { Perfil } from "./Perfil/Perfil";
 import { BannerCien, PerfilCien } from "./Canal/Canal";
 import { ChismeConsola, DURACION_CONSOLA } from "./Chisme/Chisme";
-import { Azucar100DiasVoz, DURACION_AZUCAR_VOZ, DURACION_PASOS_VOZ, DURACION_PLANCHA, DURACION_PLANCHA_VOZ, Pasos100DiasVoz, Plancha100Dias, Plancha100DiasVoz } from "./Cuerpo100/Cuerpo100";
+import { Azucar100DiasVoz, DURACION_AZUCAR_VOZ, DURACION_PASOS_VOZ, DURACION_PLANCHA, DURACION_PLANCHA_VOZ, DURACION_PLANCHA2_VOZ, Pasos100DiasVoz, Plancha2100DiasVoz, Plancha100Dias, Plancha100DiasVoz } from "./Cuerpo100/Cuerpo100";
 import { ViralDeNadaATodo } from "./Viral/Viral";
 import { MiPrimerVideo } from "./MiPrimerVideo/MiPrimerVideo";
 import { Logo } from "./HelloWorld/Logo";
@@ -134,6 +134,14 @@ export const RemotionRoot: React.FC = () => {
           id="Pasos100DiasVoz"
           component={Pasos100DiasVoz}
           durationInFrames={DURACION_PASOS_VOZ}
+          fps={30}
+          width={1080}
+          height={1920}
+        />
+        <Composition
+          id="Plancha2100DiasVoz"
+          component={Plancha2100DiasVoz}
+          durationInFrames={DURACION_PLANCHA2_VOZ}
           fps={30}
           width={1080}
           height={1920}

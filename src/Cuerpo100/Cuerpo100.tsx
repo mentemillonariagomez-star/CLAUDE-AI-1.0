@@ -9,6 +9,7 @@ import azucarVoz from "./azucar-voz.json";
 import pasosVoz from "./pasos-voz.json";
 import plancha from "./plancha.json";
 import planchaVoz from "./plancha-voz.json";
+import plancha2Voz from "./plancha2-voz.json";
 
 type Toma = {
   dur: number;
@@ -32,13 +33,14 @@ type Toma = {
   golpePalabra?: number;
 };
 
-type Guion = { habito: string; subtitulo: string; grafica: string; voz?: boolean; metrica?: string; cartel?: string; tomas: Toma[] };
+type Guion = { habito: string; subtitulo: string; grafica: string; voz?: boolean; metrica?: string; cartel?: string; musica?: { bpm?: number; transponer?: number }; tomas: Toma[] };
 
 export const duracion = (g: Guion) => g.tomas.reduce((a, t) => a + t.dur, 0);
 export const DURACION_PLANCHA = duracion(plancha);
 export const DURACION_PLANCHA_VOZ = duracion(planchaVoz);
 export const DURACION_AZUCAR_VOZ = duracion(azucarVoz);
 export const DURACION_PASOS_VOZ = duracion(pasosVoz);
+export const DURACION_PLANCHA2_VOZ = duracion(plancha2Voz);
 
 const COLORES: Record<string, string> = {
   blanco: "#ffffff",
@@ -192,4 +194,5 @@ export const Plancha100Dias = () => <Video100Dias guion={plancha} slug="plancha"
 export const Plancha100DiasVoz = () => <Video100Dias guion={planchaVoz} slug="plancha-voz" />;
 export const Azucar100DiasVoz = () => <Video100Dias guion={azucarVoz} slug="azucar-voz" />;
 export const Pasos100DiasVoz = () => <Video100Dias guion={pasosVoz} slug="pasos-voz" />;
+export const Plancha2100DiasVoz = () => <Video100Dias guion={plancha2Voz} slug="plancha2-voz" />;
 

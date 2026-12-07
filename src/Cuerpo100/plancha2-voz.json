@@ -1,0 +1,236 @@
+{
+ "habito": "1 MIN DE PLANCHA",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "SEGUNDOS AGUANTADOS",
+ "tomas": [
+  {
+   "dur": 48,
+   "escena": "sala",
+   "pose": "plancha",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "cara": "esfuerzo",
+   "titulo": "¿Y SI HACES PLANCHA\n100 DÍAS?",
+   "color": "oro",
+   "palabra": 0
+  },
+  {
+   "dur": 44,
+   "escena": "sala",
+   "pose": "plancha",
+   "dia": 1,
+   "t": [
+    5,
+    6
+   ],
+   "cara": "esfuerzo",
+   "rayos": true,
+   "zoom": 1.0,
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "palabra": 6
+  },
+  {
+   "dur": 70,
+   "escena": "sala",
+   "pose": "plancha",
+   "dia": 1,
+   "t": [
+    13,
+    15
+   ],
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "zoom": 1.05,
+   "titulo": "DÍA 1: TODO TIEMBLA.",
+   "color": "rojo",
+   "palabra": 9
+  },
+  {
+   "dur": 68,
+   "escena": "musculo",
+   "modo": "limite",
+   "titulo": "FIBRAS AL LÍMITE.",
+   "color": "rojo",
+   "etiqueta": "ABDOMEN · FIBRAS MUSCULARES",
+   "palabra": 15
+  },
+  {
+   "dur": 68,
+   "escena": "sala",
+   "pose": "plancha",
+   "pose2": "suelo",
+   "dia": 1,
+   "t": [
+    17,
+    18
+   ],
+   "cara": "rendido",
+   "tiembla": 1.4,
+   "titulo": "18 SEGUNDOS.",
+   "color": "rojo",
+   "golpe": 8,
+   "palabra": 21
+  },
+  {
+   "dur": 88,
+   "escena": "sala",
+   "pose": "pie",
+   "pose2": "plancha",
+   "dia": 2,
+   "t": [
+    0,
+    0
+   ],
+   "cara": "serio",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "palabra": 28
+  },
+  {
+   "dur": 55,
+   "escena": "columna",
+   "modo": "despierta",
+   "titulo": "CORE: DESPIERTA.",
+   "color": "cian",
+   "etiqueta": "CORE · COLUMNA LUMBAR",
+   "palabra": 36
+  },
+  {
+   "dur": 36,
+   "escena": "sala",
+   "pose": "plancha",
+   "dia": 12,
+   "t": [
+    31,
+    32
+   ],
+   "cara": "esfuerzo",
+   "tiembla": 0.4,
+   "rayos": true,
+   "zoom": 1.05,
+   "titulo": "CADA DÍA.",
+   "color": "blanco",
+   "palabra": 41
+  },
+  {
+   "dur": 31,
+   "escena": "hoja",
+   "dia": 30,
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 43
+  },
+  {
+   "dur": 92,
+   "escena": "musculo",
+   "modo": "repara",
+   "titulo": "MÁS FUERTES.",
+   "color": "oro",
+   "etiqueta": "ABDOMEN · FIBRAS REPARADAS",
+   "palabra": 45
+  },
+  {
+   "dur": 34,
+   "escena": "sala",
+   "pose": "plancha",
+   "dia": 45,
+   "t": [
+    47,
+    48
+   ],
+   "cara": "tranquilo",
+   "zoom": 1.05,
+   "titulo": "YA NO TIEMBLAS.",
+   "color": "blanco",
+   "palabra": 54
+  },
+  {
+   "dur": 36,
+   "escena": "hoja",
+   "dia": 60,
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 57
+  },
+  {
+   "dur": 53,
+   "escena": "columna",
+   "modo": "blindada",
+   "titulo": "ESPALDA BLINDADA.",
+   "color": "cian",
+   "etiqueta": "CORE · COLUMNA LUMBAR",
+   "palabra": 59
+  },
+  {
+   "dur": 28,
+   "escena": "hoja",
+   "dia": 100,
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 63
+  },
+  {
+   "dur": 44,
+   "escena": "sala",
+   "pose": "plancha",
+   "dia": 100,
+   "t": [
+    59,
+    60
+   ],
+   "cara": "sonrisa",
+   "zoom": 1.08,
+   "meta": true,
+   "titulo": "1 MINUTO\nCOMPLETO.",
+   "color": "blanco",
+   "palabra": 65
+  },
+  {
+   "dur": 36,
+   "escena": "fantasma",
+   "titulo": "EL MISMO MINUTO.",
+   "color": "oro",
+   "palabra": 68,
+   "pose": "plancha"
+  },
+  {
+   "dur": 49,
+   "escena": "sala",
+   "pose": "pie",
+   "pose2": "fuerza",
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "cara": "sonrisa",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "palabra": 71
+  },
+  {
+   "dur": 57,
+   "escena": "sala",
+   "pose": "pie",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cara": "serio",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "palabra": 76
+  }
+ ],
+ "cartel": "1 MIN PLANCHA",
+ "musica": {
+  "bpm": 92,
+  "transponer": 5
+ },
+ "voz": true
+}
