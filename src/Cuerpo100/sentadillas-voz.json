@@ -1,0 +1,243 @@
+{
+ "habito": "100 SENTADILLAS",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "SENTADILLAS SEGUIDAS",
+ "metrica": "reps",
+ "cartel": "100 SENTADILLAS",
+ "tomas": [
+  {
+   "dur": 38,
+   "escena": "sala",
+   "titulo": "100 SENTADILLAS\nAL DÍA",
+   "color": "blanco",
+   "palabra": 0,
+   "pose": "sentadillas",
+   "dia": 1,
+   "t": [
+    0,
+    4
+   ],
+   "cara": "serio"
+  },
+  {
+   "dur": 46,
+   "escena": "sala",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "palabra": 4,
+   "pose": "sentadillas",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    4,
+    8
+   ],
+   "cara": "esfuerzo",
+   "zoom": 1.05
+  },
+  {
+   "dur": 64,
+   "escena": "sala",
+   "titulo": "TE ARDEN LOS MUSLOS.",
+   "color": "rojo",
+   "palabra": 7,
+   "pose": "sentadillas",
+   "tiembla": 1,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    22,
+    28
+   ]
+  },
+  {
+   "dur": 39,
+   "escena": "musculo",
+   "titulo": "TODO TIEMBLA.",
+   "color": "rojo",
+   "palabra": 13,
+   "modo": "limite",
+   "etiqueta": "MUSLOS · FIBRAS MUSCULARES"
+  },
+  {
+   "dur": 64,
+   "escena": "sala",
+   "titulo": "ME RINDO.",
+   "color": "blanco",
+   "palabra": 17,
+   "pose": "sentadillas",
+   "pose2": "caido",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    38,
+    40
+   ],
+   "golpe": 41,
+   "golpePalabra": 23
+  },
+  {
+   "dur": 72,
+   "escena": "sala",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "palabra": 24,
+   "pose": "sentadillas",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    6
+   ]
+  },
+  {
+   "dur": 51,
+   "escena": "sala",
+   "titulo": "GLÚTEOS: DESPIERTAN.",
+   "color": "cian",
+   "palabra": 32,
+   "pose": "sentadillas",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 8,
+   "t": [
+    44,
+    50
+   ]
+  },
+  {
+   "dur": 26,
+   "escena": "sala",
+   "titulo": "CADA DÍA.",
+   "color": "blanco",
+   "palabra": 37,
+   "pose": "sentadillas",
+   "cara": "esfuerzo",
+   "dia": 12,
+   "t": [
+    50,
+    56
+   ]
+  },
+  {
+   "dur": 30,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 39,
+   "dia": 30
+  },
+  {
+   "dur": 61,
+   "escena": "musculo",
+   "titulo": "PIERNAS MÁS FUERTES.",
+   "color": "oro",
+   "palabra": 41,
+   "modo": "repara",
+   "etiqueta": "MUSLOS · FIBRAS REPARADAS"
+  },
+  {
+   "dur": 31,
+   "escena": "sala",
+   "titulo": "YA NO ARDEN.",
+   "color": "blanco",
+   "palabra": 47,
+   "pose": "sentadillas",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    80,
+    86
+   ]
+  },
+  {
+   "dur": 33,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 51,
+   "dia": 60
+  },
+  {
+   "dur": 47,
+   "escena": "escaleras",
+   "titulo": "ESCALERAS: FÁCIL.",
+   "color": "oro",
+   "palabra": 53,
+   "etiqueta": "PIERNAS · FUERZA"
+  },
+  {
+   "dur": 53,
+   "escena": "columna",
+   "titulo": "ESPALDA BAJA: FUERTE.",
+   "color": "cian",
+   "palabra": 57,
+   "modo": "blindada",
+   "etiqueta": "ESPALDA BAJA · LUMBAR"
+  },
+  {
+   "dur": 30,
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "palabra": 63,
+   "dia": 100
+  },
+  {
+   "dur": 54,
+   "escena": "sala",
+   "titulo": "100 SEGUIDAS.",
+   "color": "blanco",
+   "palabra": 65,
+   "pose": "sentadillas",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    94,
+    100
+   ]
+  },
+  {
+   "dur": 36,
+   "escena": "fantasma",
+   "titulo": "LAS MISMAS SENTADILLAS.",
+   "color": "oro",
+   "palabra": 68,
+   "pose": "sentadillas",
+   "dia": 100
+  },
+  {
+   "dur": 51,
+   "escena": "sala",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "palabra": 71,
+   "pose": "pie",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true
+  },
+  {
+   "dur": 54,
+   "escena": "sala",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "palabra": 76,
+   "pose": "pie",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ]
+  }
+ ],
+ "voz": true
+}

@@ -22,6 +22,7 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 | `Azucar100DiasVoz` (sin azúcar, voz) | 9:16 · 38 s | [src/Cuerpo100](src/Cuerpo100) | [scripts/cuerpo/voces](scripts/cuerpo/voces) · [public/cuerpo/azucar-voz](public/cuerpo/azucar-voz) |
 | `Pasos100DiasVoz` (10.000 pasos, voz) | 9:16 · 35 s | [src/Cuerpo100](src/Cuerpo100) | [scripts/cuerpo/voces](scripts/cuerpo/voces) · [public/cuerpo/pasos-voz](public/cuerpo/pasos-voz) |
 | `Plancha2100DiasVoz` (plancha v2, voz) | 9:16 · 31 s | [src/Cuerpo100](src/Cuerpo100) | [scripts/cuerpo/voces](scripts/cuerpo/voces) · [public/cuerpo/plancha2-voz](public/cuerpo/plancha2-voz) |
+| `Sentadillas100DiasVoz` (100 sentadillas, voz) | 9:16 · 31 s | [src/Cuerpo100](src/Cuerpo100) | [scripts/cuerpo/voces](scripts/cuerpo/voces) · [public/cuerpo/sentadillas-voz](public/cuerpo/sentadillas-voz) |
 | **Trucos de tiendas** | | | |
 | `TrucoPrecio999` | 9:16 · 33 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/precio999](scripts/serie/precio999) · [public/serie/precio999](public/serie/precio999) |
 | `TrucoSenuelo` | 9:16 · 35 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/senuelo](scripts/serie/senuelo) · [public/serie/senuelo](public/serie/senuelo) |

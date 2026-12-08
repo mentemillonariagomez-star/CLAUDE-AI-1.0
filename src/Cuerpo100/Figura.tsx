@@ -87,6 +87,37 @@ POSES.sentado = {
   manoB: [360, 1320],
 };
 
+// Sentadilla abajo (cadera atrás, brazos al frente) y sentado en el suelo tras rendirse
+POSES.sentadilla = {
+  cabeza: [600, 995],
+  cuello: [560, 1075],
+  cadera: [440, 1300],
+  rodillaA: [600, 1318],
+  pieA: [584, 1500],
+  rodillaB: [590, 1326],
+  pieB: [566, 1500],
+  codoA: [680, 1090],
+  manoA: [810, 1100],
+  codoB: [672, 1102],
+  manoB: [800, 1116],
+};
+POSES.caido = {
+  cabeza: [548, 1150],
+  cuello: [570, 1235],
+  cadera: [630, 1470],
+  rodillaA: [772, 1378],
+  pieA: [892, 1500],
+  rodillaB: [760, 1388],
+  pieB: [876, 1500],
+  codoA: [542, 1352],
+  manoA: [516, 1480],
+  codoB: [554, 1346],
+  manoB: [534, 1478],
+};
+
+// Ciclo de sentadillas: de pie -> abajo -> de pie (una repetición cada ~1,5 s)
+export const sentadillas = (frame: number, ritmo = 0.14): Pose => mezclar(POSES.pie, POSES.sentadilla, (1 - Math.cos(frame * ritmo)) / 2);
+
 // Ciclo de caminar en el sitio (vista lateral, mirando a la derecha)
 export const caminar = (frame: number, ritmo = 0.32): Pose => {
   const f = frame * ritmo;

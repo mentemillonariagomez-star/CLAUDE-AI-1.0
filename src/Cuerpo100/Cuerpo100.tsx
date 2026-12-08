@@ -2,7 +2,7 @@
 // Las tomas salen de un JSON (p. ej. plancha.json): cambiar el hábito = cambiar el JSON.
 import { AbsoluteFill, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
-import { caminar, Cara, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
+import { caminar, Cara, sentadillas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
 import { ANTON, Columna, Crono, H, Hoja, logrado, Metrica, Musculo, Sala, W } from "./Escenas";
 import { Cerebro, Corazon, Escaleras, Glucosa, Objeto, Paladar } from "./Escenas2";
 import azucarVoz from "./azucar-voz.json";
@@ -10,6 +10,7 @@ import pasosVoz from "./pasos-voz.json";
 import plancha from "./plancha.json";
 import planchaVoz from "./plancha-voz.json";
 import plancha2Voz from "./plancha2-voz.json";
+import sentadillasVoz from "./sentadillas-voz.json";
 
 type Toma = {
   dur: number;
@@ -41,6 +42,7 @@ export const DURACION_PLANCHA_VOZ = duracion(planchaVoz);
 export const DURACION_AZUCAR_VOZ = duracion(azucarVoz);
 export const DURACION_PASOS_VOZ = duracion(pasosVoz);
 export const DURACION_PLANCHA2_VOZ = duracion(plancha2Voz);
+export const DURACION_SENTADILLAS_VOZ = duracion(sentadillasVoz);
 
 const COLORES: Record<string, string> = {
   blanco: "#ffffff",
@@ -90,12 +92,12 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   let hud: React.ReactNode = null;
   if (toma.escena === "sala" || toma.escena === "fantasma") {
     const fantasma = toma.escena === "fantasma";
-    const poseDe = (n: string): Pose => (n === "camina" ? caminar(frame) : POSES[n]);
+    const poseDe = (n: string, f = frame): Pose => (n === "camina" ? caminar(f) : n === "sentadillas" ? sentadillas(f) : POSES[n]);
     const a = poseDe(toma.pose ?? "plancha");
     const b = poseDe(toma.pose2 ?? toma.pose ?? "plancha");
     const inicio = toma.golpe ?? 3;
     const mezcla = toma.pose2 ? spring({ frame: frame - inicio, fps, config: { damping: toma.golpe ? 9 : 14, stiffness: toma.golpe ? 220 : 120 } }) : 0;
-    const cae = toma.pose2 === "suelo" || toma.pose2 === "sentado";
+    const cae = toma.pose2 === "suelo" || toma.pose2 === "sentado" || toma.pose2 === "caido";
     const pose = fantasma ? a : mezclar(a, b, mezcla);
     const tiembla = cae && mezcla > 0.5 ? 0 : (toma.tiembla ?? 0);
     const [t0, t1] = toma.t ?? [0, 0];
@@ -111,7 +113,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
             <FiltrosFigura />
             {fantasma ? (
               <g transform="translate(-60 -330) scale(1.12)">
-                <Figura pose={toma.pose === "camina" ? caminar(frame + 7, 0.25) : a} frame={frame} tiembla={1.2} fantasma />
+                <Figura pose={toma.pose === "camina" ? caminar(frame + 7, 0.25) : poseDe(toma.pose ?? "plancha", frame + 9)} frame={frame} tiembla={1.2} fantasma />
               </g>
             ) : null}
             <Objeto tipo={toma.objeto} frame={frame} />
@@ -195,4 +197,5 @@ export const Plancha100DiasVoz = () => <Video100Dias guion={planchaVoz} slug="pl
 export const Azucar100DiasVoz = () => <Video100Dias guion={azucarVoz} slug="azucar-voz" />;
 export const Pasos100DiasVoz = () => <Video100Dias guion={pasosVoz} slug="pasos-voz" />;
 export const Plancha2100DiasVoz = () => <Video100Dias guion={plancha2Voz} slug="plancha2-voz" />;
+export const Sentadillas100DiasVoz = () => <Video100Dias guion={sentadillasVoz} slug="sentadillas-voz" />;
 

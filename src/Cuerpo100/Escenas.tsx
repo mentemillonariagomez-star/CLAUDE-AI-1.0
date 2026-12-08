@@ -15,14 +15,14 @@ export const segundos = (d: number) => Math.min(60, Math.round(19 + 41 * Math.po
 export const reloj = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 // Métrica del hábito: tiempo (segundos), pasos o antojos (0-10, baja con los días)
-export type Metrica = "tiempo" | "pasos" | "antojos";
+export type Metrica = "tiempo" | "pasos" | "antojos" | "reps";
 export const valorDia = (m: Metrica, d: number) =>
-  m === "pasos" ? Math.min(10000, Math.round((5000 + 5000 * Math.pow(Math.min(1, (d - 1) / 70), 0.6)) / 100) * 100) : m === "antojos" ? Math.max(0, Math.round(10 * (1 - Math.pow((d - 1) / 99, 0.45)))) : segundos(d);
-export const formato = (m: Metrica, v: number) => (m === "pasos" ? Math.round(v).toLocaleString("es-ES").replace(/\s/g, ".") : m === "antojos" ? `${Math.round(v)}/10` : reloj(v));
-export const metaMetrica = (m: Metrica) => (m === "pasos" ? "/10.000" : m === "antojos" ? "ANTOJOS" : "/1:00");
-export const logrado = (m: Metrica, v: number) => (m === "pasos" ? v >= 10000 : m === "antojos" ? v <= 0 : v >= 60);
-export const fraccion = (m: Metrica, v: number) => (m === "pasos" ? v / 10000 : m === "antojos" ? v / 10 : v / 60);
-const normGrafica = (m: Metrica, v: number) => (m === "pasos" ? (v - 4000) / 6000 : m === "antojos" ? v / 10 : (v - 15) / 45);
+  m === "reps" ? Math.min(100, Math.round(40 + 60 * Math.pow(Math.min(1, (d - 1) / 70), 0.7))) : m === "pasos" ? Math.min(10000, Math.round((5000 + 5000 * Math.pow(Math.min(1, (d - 1) / 70), 0.6)) / 100) * 100) : m === "antojos" ? Math.max(0, Math.round(10 * (1 - Math.pow((d - 1) / 99, 0.45)))) : segundos(d);
+export const formato = (m: Metrica, v: number) => (m === "reps" ? `${Math.round(v)}` : m === "pasos" ? Math.round(v).toLocaleString("es-ES").replace(/\s/g, ".") : m === "antojos" ? `${Math.round(v)}/10` : reloj(v));
+export const metaMetrica = (m: Metrica) => (m === "reps" ? "/100" : m === "pasos" ? "/10.000" : m === "antojos" ? "ANTOJOS" : "/1:00");
+export const logrado = (m: Metrica, v: number) => (m === "reps" ? v >= 100 : m === "pasos" ? v >= 10000 : m === "antojos" ? v <= 0 : v >= 60);
+export const fraccion = (m: Metrica, v: number) => (m === "reps" ? v / 100 : m === "pasos" ? v / 10000 : m === "antojos" ? v / 10 : v / 60);
+const normGrafica = (m: Metrica, v: number) => (m === "reps" ? (v - 30) / 70 : m === "pasos" ? (v - 4000) / 6000 : m === "antojos" ? v / 10 : (v - 15) / 45);
 
 export const Ladrillos: React.FC<{ id: string; color?: string }> = ({ id, color = "#2a2c30" }) => (
   <>
