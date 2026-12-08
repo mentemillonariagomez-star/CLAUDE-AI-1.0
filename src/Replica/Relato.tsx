@@ -6,6 +6,8 @@ import { Audio } from "@remotion/media";
 import { AbsoluteFill, Sequence, staticFile, useCurrentFrame } from "remotion";
 import { azar, resorte, tramo } from "./anim";
 import { MONO, SANS, SERIF } from "./estilo";
+import { Cubo, Escenario3D, EXTRANO, LUCIA, Personaje, Sombra } from "./Bloques";
+import type { Pose } from "./Bloques";
 import type { DatosVideo, EscenaDatos, Evento, Palabra } from "./tipos";
 
 const CALIDA = "#ffb45a";
@@ -314,6 +316,65 @@ const LunaCta = () => {
   );
 };
 
+// ---------- personajes 3D de bloques ----------
+const Sala = () => (
+  <AbsoluteFill style={{ background: "linear-gradient(180deg, #2a1c14 0%, #3a281c 62%, #1c130d 62%, #120c08 100%)" }}>
+    <div style={{ position: "absolute", left: 600, top: 260, width: 330, height: 460, background: "linear-gradient(180deg, #050a16, #10203a)", boxShadow: "inset 0 0 0 16px #1e140e" }}>
+      <div style={{ position: "absolute", left: 157, top: 0, width: 16, height: 460, background: "#1e140e" }} />
+      <div style={{ position: "absolute", left: 220, top: 70, width: 50, height: 50, borderRadius: 25, background: "#e8e4d6" }} />
+    </div>
+    <Luz x={190} y={560} r={360} fuerza={0.6} />
+    <div style={{ position: "absolute", left: 140, top: 470, width: 100, height: 90, borderRadius: "50px 50px 8px 8px", background: "linear-gradient(180deg, #ffd9a0, #e9963f)" }} />
+    <div style={{ position: "absolute", left: 184, top: 560, width: 12, height: 420, background: "#140d08" }} />
+    {[0, 1, 2, 3].map((i) => (
+      <div key={i} style={{ position: "absolute", left: 80 + i * 70, top: 330 - i * 4, width: 46, height: 120 + i * 6, background: ["#5a2a22", "#2a4a5a", "#6a5a2a", "#3a2a4a"][i] }} />
+    ))}
+  </AbsoluteFill>
+);
+
+const Actores = ({ plano, pose, golpes }: { readonly plano: string; readonly pose?: Pose; readonly golpes: readonly number[] }) => {
+  if (plano === "porche")
+    return (
+      <>
+        <Sombra x={590} y={1390} w={340} />
+        <Escenario3D>
+          <Personaje a={EXTRANO} pose="golpea" golpes={golpes} x={590} y={1390} ry={-58} escala={0.95} luz={0.85} />
+        </Escenario3D>
+      </>
+    );
+  if (plano === "dentro")
+    return (
+      <>
+        <Sombra x={330} y={1640} w={340} />
+        <Escenario3D>
+          <Personaje a={LUCIA} pose={pose ?? "quieto"} x={330} y={1640} ry={160} escala={1.0} luz={0.8} />
+        </Escenario3D>
+      </>
+    );
+  if (plano === "cocina")
+    return (
+      <>
+        <Sombra x={360} y={1700} w={360} />
+        <Escenario3D>
+          <Personaje a={LUCIA} pose="telefono" x={360} y={1700} ry={28} escala={1.1} luz={0.9} />
+        </Escenario3D>
+      </>
+    );
+  if (plano === "sala")
+    return (
+      <>
+        <Escenario3D>
+          <Cubo w={820} h={130} d={300} x={540} y={1330} color="#4a5a3a" luz={0.8} />
+          <Cubo w={820} h={260} d={80} x={540} y={1170} z={-150} color="#4a5a3a" luz={0.8} />
+          <Cubo w={90} h={220} d={300} x={175} y={1250} color="#4a5a3a" luz={0.8} />
+          <Cubo w={90} h={220} d={300} x={905} y={1250} color="#4a5a3a" luz={0.8} />
+          <Personaje a={LUCIA} pose={pose ?? "sentada"} x={560} y={1270} z={20} ry={18} escala={1.05} luz={0.95} />
+        </Escenario3D>
+      </>
+    );
+  return null;
+};
+
 // ---------- subtítulos ----------
 const grupos = (palabras: readonly Palabra[]) => {
   const out: Palabra[][] = [];
@@ -344,7 +405,7 @@ const Subtitulos = ({ e }: { readonly e: EscenaDatos }) => {
         position: "absolute",
         left: 70,
         right: 70,
-        top: 1440,
+        top: 1560,
         textAlign: "center",
         fontFamily: SANS,
         fontWeight: 800,
@@ -387,12 +448,14 @@ const Escena = ({ e, i, n }: { readonly e: EscenaDatos; readonly i: number; read
   const dx = sacudida(f, e.eventos);
   const zoom = 1.02 + 0.07 * tramo(f, 0, e.dur + 5);
   const fundido = i > 0 ? 1 - tramo(f, 0, 8) : 1 - tramo(f, 0, 12);
+  const golpes = e.eventos.filter((v) => v.accion === "golpes").flatMap((v) => Array.from({ length: Number(v.veces ?? 3) }, (_, k) => v.f + k * 9));
   const contesta = e.eventos.find((v) => v.accion === "contesta")?.f ?? null;
   const suena = e.eventos.some((v) => v.accion === "timbre" && f >= v.f);
   const ultima = i === n - 1;
   let fondo;
   if (plano === "puerta") fondo = <Puerta dx={dx} />;
-  else if (plano === "porche") fondo = <Porche figura />;
+  else if (plano === "porche") fondo = <Porche figura={false} />;
+  else if (plano === "sala") fondo = <Sala />;
   else if (plano === "vacio") fondo = <Porche figura={false} />;
   else if (plano === "dentro") fondo = <Dentro dx={dx} eventos={e.eventos} />;
   else if (plano === "cocina") fondo = <Cocina suena={suena} />;
@@ -401,11 +464,14 @@ const Escena = ({ e, i, n }: { readonly e: EscenaDatos; readonly i: number; read
   else fondo = <Casa />;
   return (
     <AbsoluteFill>
-      <AbsoluteFill style={{ scale: String(zoom), translate: `${dx * 0.3}px 0` }}>{fondo}</AbsoluteFill>
+      <AbsoluteFill style={{ scale: String(zoom), translate: `${dx * 0.3}px 0` }}>
+        {fondo}
+        <Actores plano={plano} pose={(e.widget.pose as Pose | undefined) ?? undefined} golpes={golpes} />
+      </AbsoluteFill>
       <AbsoluteFill style={{ boxShadow: "inset 0 0 380px rgba(0,0,0,0.9)" }} />
       <Grano />
       {i === 0 && typeof e.widget.titulo === "string" ? <Titular texto={e.widget.titulo} /> : null}
-      {!ultima && <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 68%, rgba(0,0,0,0.6) 76%, rgba(0,0,0,0.6) 86%, transparent 94%)" }} />}
+      {!ultima && <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 74%, rgba(0,0,0,0.6) 80%, rgba(0,0,0,0.6) 90%, transparent 97%)" }} />}
       {!ultima && <Subtitulos e={e} />}
       <AbsoluteFill style={{ background: "#000", opacity: fundido }} />
     </AbsoluteFill>
