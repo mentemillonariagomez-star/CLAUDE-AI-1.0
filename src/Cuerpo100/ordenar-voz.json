@@ -1,0 +1,593 @@
+{
+ "habito": "ORDENAR 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS ORDENANDO",
+ "cartel": "ORDENAR 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 2,
+  "meta": 10,
+  "sufijo": "/10 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "10 MIN DE ORDEN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "MINUTOS ORDENANDO",
+   "objeto": "desorden",
+   "objetoB": "orden",
+   "dur": 84,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 70,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿POR DÓNDE EMPIEZO?",
+   "color": "rojo",
+   "objeto": "desorden",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 73,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "TODO TE DA FLOJERA.",
+   "color": "rojo",
+   "objeto": "desorden",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 37,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MINUTO 2: LO DEJAS.",
+   "color": "blanco",
+   "pose2": "sentado",
+   "objeto": "desorden",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "golpe": 40,
+   "dur": 62,
+   "palabra": 27,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "agacharse",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "desorden",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 81,
+   "palabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ESCRITORIO LIMPIO.",
+   "color": "cian",
+   "objeto": "orden",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    8,
+    10
+   ],
+   "dur": 86,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LA CASA SE\nORDENA SOLA.",
+   "color": "blanco",
+   "objeto": "orden",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 92,
+   "palabra": 50
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO BUSCAS\nLAS LLAVES.",
+   "color": "blanco",
+   "objeto": "orden",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 45,
+   "palabra": 58
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MENTE LIGERA.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · SIN RUIDO",
+   "dia": 60,
+   "revela": true,
+   "dur": 108,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "1.000 MINUTOS\nDE ORDEN.",
+   "color": "blanco",
+   "objeto": "orden",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 70,
+   "palabra": 76
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA CASA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "orden",
+   "dur": 31,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 45,
+   "palabra": 86
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    2,
+    2
+   ],
+   "cta": true,
+   "dur": 83,
+   "palabra": 91
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "10",
+   "f": 2
+  },
+  {
+   "w": "minutos",
+   "f": 8
+  },
+  {
+   "w": "de",
+   "f": 19
+  },
+  {
+   "w": "orden",
+   "f": 22
+  },
+  {
+   "w": "al",
+   "f": 31
+  },
+  {
+   "w": "día",
+   "f": 34
+  },
+  {
+   "w": "durante",
+   "f": 41
+  },
+  {
+   "w": "100",
+   "f": 56
+  },
+  {
+   "w": "días.",
+   "f": 65
+  },
+  {
+   "w": "El",
+   "f": 87
+  },
+  {
+   "w": "día",
+   "f": 91
+  },
+  {
+   "w": "60",
+   "f": 100
+  },
+  {
+   "w": "no",
+   "f": 121
+  },
+  {
+   "w": "te",
+   "f": 125
+  },
+  {
+   "w": "lo",
+   "f": 128
+  },
+  {
+   "w": "esperas.",
+   "f": 131
+  },
+  {
+   "w": "Día",
+   "f": 157
+  },
+  {
+   "w": "1:",
+   "f": 165
+  },
+  {
+   "w": "no",
+   "f": 182
+  },
+  {
+   "w": "sabes",
+   "f": 187
+  },
+  {
+   "w": "por",
+   "f": 196
+  },
+  {
+   "w": "dónde",
+   "f": 200
+  },
+  {
+   "w": "empezar,",
+   "f": 207
+  },
+  {
+   "w": "todo",
+   "f": 230
+  },
+  {
+   "w": "te",
+   "f": 237
+  },
+  {
+   "w": "da",
+   "f": 240
+  },
+  {
+   "w": "flojera",
+   "f": 244
+  },
+  {
+   "w": "y",
+   "f": 267
+  },
+  {
+   "w": "a",
+   "f": 270
+  },
+  {
+   "w": "los",
+   "f": 272
+  },
+  {
+   "w": "2",
+   "f": 276
+  },
+  {
+   "w": "minutos",
+   "f": 281
+  },
+  {
+   "w": "lo",
+   "f": 303
+  },
+  {
+   "w": "dejas.",
+   "f": 307
+  },
+  {
+   "w": "Pero",
+   "f": 329
+  },
+  {
+   "w": "al",
+   "f": 334
+  },
+  {
+   "w": "día",
+   "f": 338
+  },
+  {
+   "w": "siguiente",
+   "f": 345
+  },
+  {
+   "w": "lo",
+   "f": 368
+  },
+  {
+   "w": "intentas",
+   "f": 371
+  },
+  {
+   "w": "otra",
+   "f": 386
+  },
+  {
+   "w": "vez.",
+   "f": 392
+  },
+  {
+   "w": "Día",
+   "f": 410
+  },
+  {
+   "w": "7:",
+   "f": 418
+  },
+  {
+   "w": "tu",
+   "f": 437
+  },
+  {
+   "w": "escritorio",
+   "f": 440
+  },
+  {
+   "w": "por",
+   "f": 457
+  },
+  {
+   "w": "fin",
+   "f": 463
+  },
+  {
+   "w": "está",
+   "f": 467
+  },
+  {
+   "w": "limpio.",
+   "f": 473
+  },
+  {
+   "w": "Día",
+   "f": 496
+  },
+  {
+   "w": "30:",
+   "f": 502
+  },
+  {
+   "w": "tu",
+   "f": 524
+  },
+  {
+   "w": "casa",
+   "f": 529
+  },
+  {
+   "w": "se",
+   "f": 538
+  },
+  {
+   "w": "mantiene",
+   "f": 541
+  },
+  {
+   "w": "ordenada",
+   "f": 554
+  },
+  {
+   "w": "sola.",
+   "f": 569
+  },
+  {
+   "w": "Ya",
+   "f": 588
+  },
+  {
+   "w": "no",
+   "f": 591
+  },
+  {
+   "w": "buscas",
+   "f": 595
+  },
+  {
+   "w": "las",
+   "f": 605
+  },
+  {
+   "w": "llaves.",
+   "f": 609
+  },
+  {
+   "w": "Y",
+   "f": 631
+  },
+  {
+   "w": "el",
+   "f": 633
+  },
+  {
+   "w": "día",
+   "f": 637
+  },
+  {
+   "w": "60,",
+   "f": 649
+  },
+  {
+   "w": "tu",
+   "f": 667
+  },
+  {
+   "w": "mente",
+   "f": 670
+  },
+  {
+   "w": "se",
+   "f": 680
+  },
+  {
+   "w": "siente",
+   "f": 684
+  },
+  {
+   "w": "tan",
+   "f": 693
+  },
+  {
+   "w": "ligera",
+   "f": 698
+  },
+  {
+   "w": "como",
+   "f": 711
+  },
+  {
+   "w": "tu",
+   "f": 716
+  },
+  {
+   "w": "casa.",
+   "f": 721
+  },
+  {
+   "w": "Día",
+   "f": 741
+  },
+  {
+   "w": "100:",
+   "f": 748
+  },
+  {
+   "w": "1.000",
+   "f": 766
+  },
+  {
+   "w": "minutos",
+   "f": 774
+  },
+  {
+   "w": "de",
+   "f": 786
+  },
+  {
+   "w": "orden.",
+   "f": 790
+  },
+  {
+   "w": "La",
+   "f": 811
+  },
+  {
+   "w": "misma",
+   "f": 814
+  },
+  {
+   "w": "casa,",
+   "f": 823
+  },
+  {
+   "w": "pero",
+   "f": 842
+  },
+  {
+   "w": "tú",
+   "f": 849
+  },
+  {
+   "w": "ya",
+   "f": 855
+  },
+  {
+   "w": "eres",
+   "f": 860
+  },
+  {
+   "w": "otro.",
+   "f": 867
+  },
+  {
+   "w": "Comenta",
+   "f": 887
+  },
+  {
+   "w": "\"yo\"",
+   "f": 899
+  },
+  {
+   "w": "si",
+   "f": 910
+  },
+  {
+   "w": "empiezas",
+   "f": 913
+  },
+  {
+   "w": "hoy.",
+   "f": 926
+  }
+ ]
+}

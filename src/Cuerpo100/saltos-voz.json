@@ -1,0 +1,537 @@
+{
+ "habito": "100 SALTOS",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "SALTOS SEGUIDOS",
+ "cartel": "100 SALTOS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 30,
+  "meta": 100,
+  "sufijo": "/100"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "100 SALTOS DE TIJERA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "tijeras",
+   "etiqueta": "SALTOS SEGUIDOS",
+   "dur": 85,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 63,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "tijeras",
+   "titulo": "TE FALTA EL AIRE.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    12
+   ],
+   "dur": 58,
+   "palabra": 16
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ARDEN LAS PANTORRILLAS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "PANTORRILLAS · ÁCIDO",
+   "dia": 1,
+   "dur": 46,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "tijeras",
+   "titulo": "SALTO 30: TE DETIENES.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    25,
+    30
+   ],
+   "golpe": 47,
+   "dur": 74,
+   "palabra": 26,
+   "golpePalabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "tijeras",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    15
+   ],
+   "dur": 76,
+   "palabra": 33
+  },
+  {
+   "escena": "corazon",
+   "titulo": "EL CORAZÓN SE\nRECUPERA RÁPIDO.",
+   "color": "cian",
+   "modo": "fuerte",
+   "etiqueta": "CORAZÓN · RECUPERACIÓN",
+   "dia": 7,
+   "dur": 88,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "tijeras",
+   "titulo": "100 SEGUIDOS.",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    90,
+    100
+   ],
+   "dur": 69,
+   "palabra": 49
+  },
+  {
+   "escena": "sala",
+   "pose": "tijeras",
+   "titulo": "YA NO TE DETIENES.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 35,
+   "palabra": 54
+  },
+  {
+   "escena": "columna",
+   "titulo": "HUESOS MÁS FUERTES.",
+   "color": "oro",
+   "modo": "blindada",
+   "etiqueta": "HUESOS · DENSIDAD",
+   "dia": 60,
+   "revela": true,
+   "dur": 95,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "tijeras",
+   "titulo": "10.000 SALTOS.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 61,
+   "palabra": 68
+  },
+  {
+   "escena": "fantasma",
+   "pose": "tijeras",
+   "titulo": "LA MISMA SALA.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 73
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 76
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    30,
+    30
+   ],
+   "cta": true,
+   "dur": 92,
+   "palabra": 81
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Cien",
+   "f": 2
+  },
+  {
+   "w": "saltos",
+   "f": 10
+  },
+  {
+   "w": "de",
+   "f": 21
+  },
+  {
+   "w": "tijera",
+   "f": 25
+  },
+  {
+   "w": "al",
+   "f": 35
+  },
+  {
+   "w": "día",
+   "f": 39
+  },
+  {
+   "w": "durante",
+   "f": 47
+  },
+  {
+   "w": "100",
+   "f": 61
+  },
+  {
+   "w": "días.",
+   "f": 67
+  },
+  {
+   "w": "El",
+   "f": 88
+  },
+  {
+   "w": "día",
+   "f": 93
+  },
+  {
+   "w": "60",
+   "f": 105
+  },
+  {
+   "w": "no",
+   "f": 116
+  },
+  {
+   "w": "te",
+   "f": 120
+  },
+  {
+   "w": "lo",
+   "f": 123
+  },
+  {
+   "w": "esperas.",
+   "f": 125
+  },
+  {
+   "w": "Día",
+   "f": 151
+  },
+  {
+   "w": "1:",
+   "f": 159
+  },
+  {
+   "w": "te",
+   "f": 176
+  },
+  {
+   "w": "falta",
+   "f": 180
+  },
+  {
+   "w": "el",
+   "f": 188
+  },
+  {
+   "w": "aire,",
+   "f": 191
+  },
+  {
+   "w": "te",
+   "f": 209
+  },
+  {
+   "w": "arden",
+   "f": 213
+  },
+  {
+   "w": "las",
+   "f": 221
+  },
+  {
+   "w": "pantorrillas",
+   "f": 225
+  },
+  {
+   "w": "y",
+   "f": 255
+  },
+  {
+   "w": "en",
+   "f": 258
+  },
+  {
+   "w": "el",
+   "f": 261
+  },
+  {
+   "w": "salto",
+   "f": 266
+  },
+  {
+   "w": "30",
+   "f": 286
+  },
+  {
+   "w": "te",
+   "f": 298
+  },
+  {
+   "w": "detienes.",
+   "f": 302
+  },
+  {
+   "w": "Pero",
+   "f": 329
+  },
+  {
+   "w": "al",
+   "f": 333
+  },
+  {
+   "w": "día",
+   "f": 337
+  },
+  {
+   "w": "siguiente",
+   "f": 343
+  },
+  {
+   "w": "lo",
+   "f": 361
+  },
+  {
+   "w": "intentas",
+   "f": 364
+  },
+  {
+   "w": "otra",
+   "f": 379
+  },
+  {
+   "w": "vez.",
+   "f": 386
+  },
+  {
+   "w": "Día",
+   "f": 405
+  },
+  {
+   "w": "7:",
+   "f": 412
+  },
+  {
+   "w": "tu",
+   "f": 433
+  },
+  {
+   "w": "corazón",
+   "f": 436
+  },
+  {
+   "w": "se",
+   "f": 447
+  },
+  {
+   "w": "recupera",
+   "f": 451
+  },
+  {
+   "w": "más",
+   "f": 465
+  },
+  {
+   "w": "rápido.",
+   "f": 471
+  },
+  {
+   "w": "Día",
+   "f": 493
+  },
+  {
+   "w": "30:",
+   "f": 503
+  },
+  {
+   "w": "haces",
+   "f": 522
+  },
+  {
+   "w": "100",
+   "f": 532
+  },
+  {
+   "w": "seguidos,",
+   "f": 538
+  },
+  {
+   "w": "ya",
+   "f": 562
+  },
+  {
+   "w": "no",
+   "f": 565
+  },
+  {
+   "w": "te",
+   "f": 568
+  },
+  {
+   "w": "detienes.",
+   "f": 571
+  },
+  {
+   "w": "Y",
+   "f": 595
+  },
+  {
+   "w": "el",
+   "f": 597
+  },
+  {
+   "w": "día",
+   "f": 602
+  },
+  {
+   "w": "60,",
+   "f": 612
+  },
+  {
+   "w": "tus",
+   "f": 632
+  },
+  {
+   "w": "huesos",
+   "f": 638
+  },
+  {
+   "w": "se",
+   "f": 647
+  },
+  {
+   "w": "vuelven",
+   "f": 651
+  },
+  {
+   "w": "más",
+   "f": 661
+  },
+  {
+   "w": "fuertes.",
+   "f": 668
+  },
+  {
+   "w": "Día",
+   "f": 692
+  },
+  {
+   "w": "100:",
+   "f": 699
+  },
+  {
+   "w": "10.000",
+   "f": 716
+  },
+  {
+   "w": "saltos.",
+   "f": 729
+  },
+  {
+   "w": "La",
+   "f": 753
+  },
+  {
+   "w": "misma",
+   "f": 756
+  },
+  {
+   "w": "sala,",
+   "f": 765
+  },
+  {
+   "w": "pero",
+   "f": 783
+  },
+  {
+   "w": "tú",
+   "f": 789
+  },
+  {
+   "w": "ya",
+   "f": 795
+  },
+  {
+   "w": "eres",
+   "f": 800
+  },
+  {
+   "w": "otro.",
+   "f": 807
+  },
+  {
+   "w": "Comenta",
+   "f": 826
+  },
+  {
+   "w": "\"yo\"",
+   "f": 844
+  },
+  {
+   "w": "si",
+   "f": 861
+  },
+  {
+   "w": "empiezas",
+   "f": 863
+  },
+  {
+   "w": "hoy.",
+   "f": 875
+  }
+ ]
+}

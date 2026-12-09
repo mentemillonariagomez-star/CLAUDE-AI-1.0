@@ -1,0 +1,207 @@
+{
+ "habito": "UN PIE 1 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "TIEMPO EN UN PIE",
+ "cartel": "UN PIE 1 MIN",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 10,
+  "meta": 60,
+  "sufijo": "/1:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "1 MINUTO EN UN PIE\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pared",
+   "pose2": "unPie",
+   "etiqueta": "EN UN PIE",
+   "objeto": "pared",
+   "caraB": "tranquilo",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "TE TAMBALEAS.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1.6,
+   "dia": 1,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 30,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "BUSCAS LA PARED.",
+   "color": "rojo",
+   "objeto": "pared",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    5,
+    8
+   ],
+   "dur": 30,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "10 SEGUNDOS:\nOTRO PIE.",
+   "color": "blanco",
+   "pose2": "pie",
+   "cara": "rendido",
+   "tiembla": 1.4,
+   "dia": 1,
+   "t": [
+    8,
+    10
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 2,
+   "t": [
+    0,
+    15
+   ],
+   "dur": 30,
+   "palabra": 33
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TOBILLOS FIRMES.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "TOBILLOS · ESTABILIDAD",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "EL MINUTO COMPLETO.",
+   "color": "blanco",
+   "cara": "serio",
+   "dia": 30,
+   "t": [
+    50,
+    60
+   ],
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "YA NO BUSCAS\nLA PARED.",
+   "color": "blanco",
+   "objeto": "pared",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "CON LOS OJOS\nCERRADOS.",
+   "color": "oro",
+   "cara": "tranquilo",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    60,
+    60
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "EQUILIBRIO DE ACERO.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "unPie",
+   "titulo": "EL MISMO PIE.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 82
+  }
+ ]
+}

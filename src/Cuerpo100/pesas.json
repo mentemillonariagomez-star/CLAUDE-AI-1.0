@@ -1,0 +1,204 @@
+{
+ "habito": "PESAS 15 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "KG POR MANO",
+ "cartel": "PESAS 15 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 10,
+  "sufijo": "KG"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "15 MIN DE PESAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "curlAbajo",
+   "pose2": "curl",
+   "etiqueta": "KG POR MANO",
+   "mano": "mancuernas",
+   "cara": "rendido",
+   "caraB": "esfuerzo",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "PESAN UNA TONELADA.",
+   "color": "rojo",
+   "mano": "mancuernas",
+   "cara": "esfuerzo",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE TIEMBLAN\nLOS BRAZOS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "BÍCEPS · AL LÍMITE",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "REPETICIÓN 8:\nLAS SUELTAS.",
+   "color": "blanco",
+   "pose2": "curlAbajo",
+   "mano": "mancuernas",
+   "cara": "rendido",
+   "tiembla": 1.4,
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 27,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "mano": "mancuernas",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 34
+  },
+  {
+   "escena": "musculo",
+   "titulo": "MÚSCULOS QUE\nNO CONOCÍAS.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "MÚSCULO · REPARACIÓN",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "SUBES EL PESO.",
+   "color": "blanco",
+   "mano": "mancuernas",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    7,
+    8
+   ],
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "YA NO TIEMBLAS.",
+   "color": "blanco",
+   "mano": "mancuernas",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 30,
+   "palabra": 60
+  },
+  {
+   "escena": "musculo",
+   "titulo": "QUEMAS MÁS AUNQUE\nESTÉS SENTADO.",
+   "color": "oro",
+   "modo": "repara",
+   "etiqueta": "METABOLISMO · ACELERADO",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "EL DOBLE DE FUERZA.",
+   "color": "blanco",
+   "mano": "mancuernas",
+   "cara": "sonrisa",
+   "rayos": true,
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 75
+  },
+  {
+   "escena": "fantasma",
+   "pose": "curl",
+   "titulo": "LAS MISMAS PESAS.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 89
+  }
+ ]
+}

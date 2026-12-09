@@ -1,0 +1,580 @@
+{
+ "habito": "BOXEO DE SOMBRA",
+ "subtitulo": "5 MIN · 100 DÍAS",
+ "grafica": "TIEMPO BOXEANDO",
+ "cartel": "BOXEO DE SOMBRA",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 120,
+  "meta": 300,
+  "sufijo": "/5:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "BOXEO DE SOMBRA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentado",
+   "pose2": "boxeo",
+   "etiqueta": "MINUTOS BOXEANDO",
+   "caraB": "esfuerzo",
+   "dur": 102,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 67,
+   "palabra": 11
+  },
+  {
+   "escena": "sala",
+   "pose": "boxeo",
+   "titulo": "SE CANSAN LOS BRAZOS.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    40
+   ],
+   "dur": 67,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "guardia",
+   "titulo": "BAJAS LA GUARDIA.",
+   "color": "rojo",
+   "pose2": "pie",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    60,
+    100
+   ],
+   "dur": 34,
+   "palabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "boxeo",
+   "titulo": "MINUTO 2: TE SIENTAS.",
+   "color": "blanco",
+   "pose2": "sentado",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    110,
+    120
+   ],
+   "golpe": 28,
+   "dur": 64,
+   "palabra": 28,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "boxeo",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    30
+   ],
+   "dur": 74,
+   "palabra": 35
+  },
+  {
+   "escena": "sala",
+   "pose": "boxeo",
+   "titulo": "GOLPES MÁS RÁPIDOS.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 7,
+   "t": [
+    150,
+    170
+   ],
+   "dur": 86,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "boxeo",
+   "titulo": "5 MINUTOS CON\nLA GUARDIA ARRIBA.",
+   "color": "blanco",
+   "cara": "serio",
+   "dia": 30,
+   "t": [
+    280,
+    300
+   ],
+   "dur": 101,
+   "palabra": 50
+  },
+  {
+   "escena": "sala",
+   "pose": "guardia",
+   "titulo": "YA NO TE SIENTAS.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    300,
+    300
+   ],
+   "dur": 36,
+   "palabra": 59
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "SUELTAS TODO\nEL ESTRÉS.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · CERO ESTRÉS",
+   "dia": 60,
+   "revela": true,
+   "dur": 119,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "boxeo",
+   "titulo": "50.000 GOLPES.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    300,
+    300
+   ],
+   "dur": 61,
+   "palabra": 76
+  },
+  {
+   "escena": "fantasma",
+   "pose": "boxeo",
+   "titulo": "LA MISMA ESQUINA.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 33,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    300,
+    300
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    120,
+    120
+   ],
+   "cta": true,
+   "dur": 91,
+   "palabra": 89
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Cinco",
+   "f": 2
+  },
+  {
+   "w": "minutos",
+   "f": 11
+  },
+  {
+   "w": "de",
+   "f": 22
+  },
+  {
+   "w": "boxeo",
+   "f": 26
+  },
+  {
+   "w": "de",
+   "f": 38
+  },
+  {
+   "w": "sombra",
+   "f": 42
+  },
+  {
+   "w": "al",
+   "f": 51
+  },
+  {
+   "w": "día",
+   "f": 55
+  },
+  {
+   "w": "durante",
+   "f": 63
+  },
+  {
+   "w": "100",
+   "f": 76
+  },
+  {
+   "w": "días.",
+   "f": 83
+  },
+  {
+   "w": "El",
+   "f": 105
+  },
+  {
+   "w": "día",
+   "f": 109
+  },
+  {
+   "w": "60",
+   "f": 120
+  },
+  {
+   "w": "no",
+   "f": 138
+  },
+  {
+   "w": "te",
+   "f": 142
+  },
+  {
+   "w": "lo",
+   "f": 145
+  },
+  {
+   "w": "esperas.",
+   "f": 148
+  },
+  {
+   "w": "Día",
+   "f": 172
+  },
+  {
+   "w": "1:",
+   "f": 179
+  },
+  {
+   "w": "se",
+   "f": 196
+  },
+  {
+   "w": "te",
+   "f": 200
+  },
+  {
+   "w": "cansan",
+   "f": 203
+  },
+  {
+   "w": "los",
+   "f": 212
+  },
+  {
+   "w": "brazos,",
+   "f": 217
+  },
+  {
+   "w": "bajas",
+   "f": 239
+  },
+  {
+   "w": "la",
+   "f": 249
+  },
+  {
+   "w": "guardia",
+   "f": 252
+  },
+  {
+   "w": "y",
+   "f": 273
+  },
+  {
+   "w": "al",
+   "f": 275
+  },
+  {
+   "w": "minuto",
+   "f": 279
+  },
+  {
+   "w": "2",
+   "f": 289
+  },
+  {
+   "w": "te",
+   "f": 296
+  },
+  {
+   "w": "sientas",
+   "f": 301
+  },
+  {
+   "w": "jadeando.",
+   "f": 311
+  },
+  {
+   "w": "Pero",
+   "f": 337
+  },
+  {
+   "w": "al",
+   "f": 341
+  },
+  {
+   "w": "día",
+   "f": 345
+  },
+  {
+   "w": "siguiente",
+   "f": 351
+  },
+  {
+   "w": "lo",
+   "f": 369
+  },
+  {
+   "w": "intentas",
+   "f": 372
+  },
+  {
+   "w": "otra",
+   "f": 387
+  },
+  {
+   "w": "vez.",
+   "f": 393
+  },
+  {
+   "w": "Día",
+   "f": 411
+  },
+  {
+   "w": "7:",
+   "f": 418
+  },
+  {
+   "w": "tus",
+   "f": 437
+  },
+  {
+   "w": "golpes",
+   "f": 443
+  },
+  {
+   "w": "salen",
+   "f": 458
+  },
+  {
+   "w": "más",
+   "f": 467
+  },
+  {
+   "w": "rápidos.",
+   "f": 472
+  },
+  {
+   "w": "Día",
+   "f": 497
+  },
+  {
+   "w": "30:",
+   "f": 505
+  },
+  {
+   "w": "aguantas",
+   "f": 526
+  },
+  {
+   "w": "5",
+   "f": 539
+  },
+  {
+   "w": "minutos",
+   "f": 548
+  },
+  {
+   "w": "con",
+   "f": 560
+  },
+  {
+   "w": "la",
+   "f": 563
+  },
+  {
+   "w": "guardia",
+   "f": 567
+  },
+  {
+   "w": "arriba,",
+   "f": 577
+  },
+  {
+   "w": "ya",
+   "f": 598
+  },
+  {
+   "w": "no",
+   "f": 602
+  },
+  {
+   "w": "te",
+   "f": 605
+  },
+  {
+   "w": "sientas.",
+   "f": 609
+  },
+  {
+   "w": "Y",
+   "f": 632
+  },
+  {
+   "w": "el",
+   "f": 634
+  },
+  {
+   "w": "día",
+   "f": 638
+  },
+  {
+   "w": "60:",
+   "f": 649
+  },
+  {
+   "w": "sueltas",
+   "f": 667
+  },
+  {
+   "w": "todo",
+   "f": 680
+  },
+  {
+   "w": "el",
+   "f": 686
+  },
+  {
+   "w": "estrés",
+   "f": 689
+  },
+  {
+   "w": "del",
+   "f": 698
+  },
+  {
+   "w": "día",
+   "f": 703
+  },
+  {
+   "w": "en",
+   "f": 714
+  },
+  {
+   "w": "5",
+   "f": 719
+  },
+  {
+   "w": "minutos.",
+   "f": 728
+  },
+  {
+   "w": "Día",
+   "f": 753
+  },
+  {
+   "w": "100:",
+   "f": 761
+  },
+  {
+   "w": "50.000",
+   "f": 779
+  },
+  {
+   "w": "golpes,",
+   "f": 791
+  },
+  {
+   "w": "la",
+   "f": 814
+  },
+  {
+   "w": "misma",
+   "f": 818
+  },
+  {
+   "w": "esquina,",
+   "f": 825
+  },
+  {
+   "w": "pero",
+   "f": 847
+  },
+  {
+   "w": "tú",
+   "f": 853
+  },
+  {
+   "w": "ya",
+   "f": 857
+  },
+  {
+   "w": "eres",
+   "f": 862
+  },
+  {
+   "w": "otro.",
+   "f": 871
+  },
+  {
+   "w": "Comenta",
+   "f": 890
+  },
+  {
+   "w": "\"yo\"",
+   "f": 903
+  },
+  {
+   "w": "si",
+   "f": 922
+  },
+  {
+   "w": "empiezas",
+   "f": 925
+  },
+  {
+   "w": "hoy.",
+   "f": 938
+  }
+ ]
+}

@@ -1,0 +1,208 @@
+{
+ "habito": "SIN CELULAR AL DESPERTAR",
+ "subtitulo": "1 HORA · 100 DÍAS",
+ "grafica": "MINUTOS SIN CELULAR",
+ "cartel": "SIN CELULAR AL DESPERTAR",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 60,
+  "sufijo": "/60 MIN",
+  "etiqueta": "SIN CEL"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "SIN CELULAR\nAL DESPERTAR",
+   "color": "blanco",
+   "pose": "acostadoCel",
+   "pose2": "fuerza",
+   "etiqueta": "MINUTOS SIN CELULAR",
+   "objeto": "cama-cel",
+   "objetoB": "idea",
+   "cara": "serio",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "acostadoCel",
+   "titulo": "LO BUSCAS SIN\nABRIR LOS OJOS.",
+   "color": "rojo",
+   "objeto": "cama-cel",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 19
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "ANSIEDAD.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · ANSIEDAD",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 28
+  },
+  {
+   "escena": "sala",
+   "pose": "acostadoCel",
+   "titulo": "MINUTO 10: MENSAJES.",
+   "color": "blanco",
+   "objeto": "cama-cel",
+   "cara": "rendido",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 31,
+   "golpePalabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MAÑANAS TRANQUILAS.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · CALMA",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "DESAYUNAS SIN PANTALLA.",
+   "color": "blanco",
+   "objeto": "silla+huevos",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    40,
+    60
+   ],
+   "dur": 30,
+   "palabra": 55
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LO BUSCAS.",
+   "color": "blanco",
+   "objeto": "celular-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 30,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TUS MEJORES IDEAS\nANTES DE LAS 8.",
+   "color": "oro",
+   "objeto": "idea",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    60,
+    60
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 HORAS\nRECUPERADAS.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 30,
+   "palabra": 79
+  },
+  {
+   "escena": "fantasma",
+   "pose": "acostado",
+   "titulo": "EL MISMO DESPERTADOR.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "cama",
+   "dur": 30,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 87
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 92
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "habito": "PROTEÍNA AL DESAYUNO",
+ "subtitulo": "100 DÍAS",
+ "grafica": "GRAMOS DE PROTEÍNA",
+ "cartel": "PROTEÍNA AL DESAYUNO",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 30,
+  "sufijo": "G",
+  "etiqueta": "PROTEÍNA"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "PROTEÍNA EN EL\nDESAYUNO",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "GRAMOS DE PROTEÍNA",
+   "objeto": "pan-dulce",
+   "objetoB": "huevos",
+   "dur": 85,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 64,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "NO TIENES TIEMPO.",
+   "color": "rojo",
+   "objeto": "taza",
+   "cara": "esfuerzo",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 57,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "NO TIENES HAMBRE.",
+   "color": "rojo",
+   "objeto": "huevos",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 31,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MEDIA MAÑANA:\nPAN DULCE.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "pan-dulce",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 32,
+   "dur": 71,
+   "palabra": 22,
+   "golpePalabra": 27
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "huevos",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    10,
+    20
+   ],
+   "dur": 77,
+   "palabra": 31
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "SIN HAMBRE FEROZ.",
+   "color": "cian",
+   "modo": "estable",
+   "etiqueta": "GLUCOSA · ESTABLE",
+   "dia": 7,
+   "dur": 96,
+   "palabra": 39
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MENOS ANTOJOS\nDE DULCE.",
+   "color": "blanco",
+   "modo": "calma",
+   "etiqueta": "ANTOJOS · BAJAN",
+   "dia": 30,
+   "dur": 78,
+   "palabra": 49
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PICAS.",
+   "color": "blanco",
+   "objeto": "pan-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 50,
+   "palabra": 56
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ENERGÍA SIN CAFÉ.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "objeto": "taza-no",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    30,
+    30
+   ],
+   "revela": true,
+   "dur": 121,
+   "palabra": 63
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DESAYUNOS.",
+   "color": "blanco",
+   "objeto": "huevos",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 78,
+   "palabra": 74
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO SARTÉN.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "huevos",
+   "dur": 34,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    30,
+    30
+   ],
+   "meta": true,
+   "dur": 44,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 97,
+   "palabra": 89
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Proteína",
+   "f": 2
+  },
+  {
+   "w": "en",
+   "f": 15
+  },
+  {
+   "w": "el",
+   "f": 19
+  },
+  {
+   "w": "desayuno",
+   "f": 22
+  },
+  {
+   "w": "durante",
+   "f": 47
+  },
+  {
+   "w": "100",
+   "f": 59
+  },
+  {
+   "w": "días.",
+   "f": 66
+  },
+  {
+   "w": "El",
+   "f": 88
+  },
+  {
+   "w": "día",
+   "f": 92
+  },
+  {
+   "w": "60",
+   "f": 103
+  },
+  {
+   "w": "no",
+   "f": 117
+  },
+  {
+   "w": "te",
+   "f": 121
+  },
+  {
+   "w": "lo",
+   "f": 124
+  },
+  {
+   "w": "esperas.",
+   "f": 127
+  },
+  {
+   "w": "Día",
+   "f": 152
+  },
+  {
+   "w": "1:",
+   "f": 160
+  },
+  {
+   "w": "no",
+   "f": 177
+  },
+  {
+   "w": "tienes",
+   "f": 181
+  },
+  {
+   "w": "tiempo,",
+   "f": 189
+  },
+  {
+   "w": "no",
+   "f": 209
+  },
+  {
+   "w": "tienes",
+   "f": 212
+  },
+  {
+   "w": "hambre",
+   "f": 220
+  },
+  {
+   "w": "y",
+   "f": 240
+  },
+  {
+   "w": "a",
+   "f": 243
+  },
+  {
+   "w": "media",
+   "f": 246
+  },
+  {
+   "w": "mañana",
+   "f": 254
+  },
+  {
+   "w": "te",
+   "f": 267
+  },
+  {
+   "w": "comes",
+   "f": 272
+  },
+  {
+   "w": "un",
+   "f": 281
+  },
+  {
+   "w": "pan",
+   "f": 285
+  },
+  {
+   "w": "dulce.",
+   "f": 290
+  },
+  {
+   "w": "Pero",
+   "f": 311
+  },
+  {
+   "w": "al",
+   "f": 316
+  },
+  {
+   "w": "día",
+   "f": 320
+  },
+  {
+   "w": "siguiente",
+   "f": 326
+  },
+  {
+   "w": "lo",
+   "f": 344
+  },
+  {
+   "w": "intentas",
+   "f": 347
+  },
+  {
+   "w": "otra",
+   "f": 363
+  },
+  {
+   "w": "vez.",
+   "f": 370
+  },
+  {
+   "w": "Día",
+   "f": 388
+  },
+  {
+   "w": "7:",
+   "f": 395
+  },
+  {
+   "w": "llegas",
+   "f": 415
+  },
+  {
+   "w": "a",
+   "f": 424
+  },
+  {
+   "w": "la",
+   "f": 426
+  },
+  {
+   "w": "comida",
+   "f": 430
+  },
+  {
+   "w": "sin",
+   "f": 444
+  },
+  {
+   "w": "un",
+   "f": 450
+  },
+  {
+   "w": "hambre",
+   "f": 454
+  },
+  {
+   "w": "feroz.",
+   "f": 463
+  },
+  {
+   "w": "Día",
+   "f": 484
+  },
+  {
+   "w": "30:",
+   "f": 491
+  },
+  {
+   "w": "tus",
+   "f": 512
+  },
+  {
+   "w": "antojos",
+   "f": 517
+  },
+  {
+   "w": "de",
+   "f": 530
+  },
+  {
+   "w": "dulce",
+   "f": 532
+  },
+  {
+   "w": "bajan,",
+   "f": 542
+  },
+  {
+   "w": "ya",
+   "f": 562
+  },
+  {
+   "w": "no",
+   "f": 566
+  },
+  {
+   "w": "picas",
+   "f": 569
+  },
+  {
+   "w": "a",
+   "f": 577
+  },
+  {
+   "w": "media",
+   "f": 580
+  },
+  {
+   "w": "mañana.",
+   "f": 587
+  },
+  {
+   "w": "Y",
+   "f": 609
+  },
+  {
+   "w": "el",
+   "f": 612
+  },
+  {
+   "w": "día",
+   "f": 616
+  },
+  {
+   "w": "60:",
+   "f": 633
+  },
+  {
+   "w": "tu",
+   "f": 651
+  },
+  {
+   "w": "energía",
+   "f": 655
+  },
+  {
+   "w": "dura",
+   "f": 668
+  },
+  {
+   "w": "toda",
+   "f": 676
+  },
+  {
+   "w": "la",
+   "f": 682
+  },
+  {
+   "w": "mañana",
+   "f": 686
+  },
+  {
+   "w": "sin",
+   "f": 708
+  },
+  {
+   "w": "café.",
+   "f": 713
+  },
+  {
+   "w": "Día",
+   "f": 733
+  },
+  {
+   "w": "100:",
+   "f": 740
+  },
+  {
+   "w": "100",
+   "f": 759
+  },
+  {
+   "w": "desayunos",
+   "f": 764
+  },
+  {
+   "w": "que",
+   "f": 779
+  },
+  {
+   "w": "te",
+   "f": 782
+  },
+  {
+   "w": "cambiaron.",
+   "f": 785
+  },
+  {
+   "w": "El",
+   "f": 811
+  },
+  {
+   "w": "mismo",
+   "f": 815
+  },
+  {
+   "w": "sartén,",
+   "f": 825
+  },
+  {
+   "w": "pero",
+   "f": 845
+  },
+  {
+   "w": "tú",
+   "f": 853
+  },
+  {
+   "w": "ya",
+   "f": 858
+  },
+  {
+   "w": "eres",
+   "f": 862
+  },
+  {
+   "w": "otro.",
+   "f": 870
+  },
+  {
+   "w": "Comenta",
+   "f": 889
+  },
+  {
+   "w": "\"yo\"",
+   "f": 913
+  },
+  {
+   "w": "si",
+   "f": 929
+  },
+  {
+   "w": "empiezas",
+   "f": 932
+  },
+  {
+   "w": "hoy.",
+   "f": 944
+  }
+ ]
+}

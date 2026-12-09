@@ -1,0 +1,209 @@
+{
+ "habito": "SIESTA 20 MIN",
+ "subtitulo": "100 DÍAS",
+ "grafica": "MINUTOS DE SIESTA",
+ "cartel": "SIESTA 20 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 20,
+  "sufijo": "/20 MIN",
+  "etiqueta": "SIESTA"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "SIESTA DE 20 MIN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "acostadoCel",
+   "pose2": "acostado",
+   "etiqueta": "MINUTOS DORMIDO",
+   "objeto": "cama-cel",
+   "objetoB": "cama+zzz",
+   "cara": "serio",
+   "caraB": "tranquilo",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "NO TE DUERMES.",
+   "color": "rojo",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "acostadoCel",
+   "titulo": "MIRAS EL CELULAR.",
+   "color": "rojo",
+   "objeto": "cama-cel",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MÁS CANSADO.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "cara": "rendido",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 22,
+   "golpePalabra": 26
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cama",
+   "cara": "tranquilo",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 30,
+   "palabra": 27
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "DORMIDO EN 5 MINUTOS.",
+   "color": "cian",
+   "objeto": "cama+zzz",
+   "cara": "tranquilo",
+   "dia": 7,
+   "t": [
+    5,
+    15
+   ],
+   "dur": 30,
+   "palabra": 35
+  },
+  {
+   "escena": "reloj",
+   "titulo": "20 MINUTOS,\nSIN ALARMA.",
+   "color": "blanco",
+   "hora": "3:20 PM",
+   "modo": "dia",
+   "etiqueta": "3:20 PM · DESPIERTAS",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "YA NO MIRAS\nEL CELULAR.",
+   "color": "blanco",
+   "objeto": "cama+zzz",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU TARDE RINDE\nCOMO MAÑANA.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · RECARGADO",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 56
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "33 HORAS DE DESCANSO.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoLee",
+   "titulo": "EL MISMO SOFÁ.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "sofa",
+   "dur": 30,
+   "palabra": 73
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 76
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 81
+  }
+ ]
+}

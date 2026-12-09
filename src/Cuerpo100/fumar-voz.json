@@ -1,0 +1,547 @@
+{
+ "habito": "DEJAR DE FUMAR",
+ "subtitulo": "100 DÍAS",
+ "grafica": "CIGARROS EVITADOS",
+ "cartel": "DEJAR DE FUMAR",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 2000,
+  "etiqueta": "EVITADOS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DEJAR DE FUMAR\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "CIGARROS EVITADOS",
+   "objeto": "cigarros",
+   "objetoB": "cigarros-no",
+   "dur": 64,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 67,
+   "palabra": 6
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE TIEMBLAN LAS MANOS.",
+   "color": "rojo",
+   "objeto": "cigarros",
+   "tiembla": 1.4,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 65,
+   "palabra": 13
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MAL HUMOR.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · ABSTINENCIA",
+   "dia": 1,
+   "dur": 36,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DE NOCHE: TE FUMAS UNO.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "mano": "cigarro",
+   "objeto": "cigarros",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 25,
+   "dur": 53,
+   "palabra": 23,
+   "golpePalabra": 28
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cigarros-no",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 74,
+   "palabra": 30
+  },
+  {
+   "escena": "paladar",
+   "titulo": "LA COMIDA VUELVE\nA SABER.",
+   "color": "cian",
+   "etiqueta": "PALADAR · SABOR",
+   "dia": 7,
+   "dur": 83,
+   "palabra": 38
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "ESCALERAS SIN TOSER.",
+   "color": "blanco",
+   "etiqueta": "PULMONES · MÁS AIRE",
+   "dia": 30,
+   "dur": 82,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO BUSCAS\nEL ENCENDEDOR.",
+   "color": "blanco",
+   "objeto": "cigarros-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    900,
+    900
+   ],
+   "dur": 51,
+   "palabra": 52
+  },
+  {
+   "escena": "organo",
+   "titulo": "TUS PULMONES SE\nLIMPIAN SOLOS.",
+   "color": "oro",
+   "organo": "pulmones",
+   "modo": "bien",
+   "etiqueta": "PULMONES · LIMPIEZA",
+   "dia": 60,
+   "revela": true,
+   "dur": 105,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "2.000 CIGARROS\nQUE NO FUMASTE.",
+   "color": "blanco",
+   "objeto": "cigarros-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    2000,
+    2000
+   ],
+   "dur": 84,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO CAFÉ.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "taza",
+   "dur": 33,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    2000,
+    2000
+   ],
+   "meta": true,
+   "dur": 54,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 100,
+   "palabra": 83
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Dejar",
+   "f": 2
+  },
+  {
+   "w": "de",
+   "f": 10
+  },
+  {
+   "w": "fumar",
+   "f": 14
+  },
+  {
+   "w": "durante",
+   "f": 23
+  },
+  {
+   "w": "100",
+   "f": 37
+  },
+  {
+   "w": "días.",
+   "f": 45
+  },
+  {
+   "w": "El",
+   "f": 67
+  },
+  {
+   "w": "día",
+   "f": 71
+  },
+  {
+   "w": "60",
+   "f": 83
+  },
+  {
+   "w": "no",
+   "f": 98
+  },
+  {
+   "w": "te",
+   "f": 103
+  },
+  {
+   "w": "lo",
+   "f": 105
+  },
+  {
+   "w": "esperas.",
+   "f": 108
+  },
+  {
+   "w": "Día",
+   "f": 134
+  },
+  {
+   "w": "1:",
+   "f": 143
+  },
+  {
+   "w": "te",
+   "f": 160
+  },
+  {
+   "w": "tiemblan",
+   "f": 164
+  },
+  {
+   "w": "las",
+   "f": 174
+  },
+  {
+   "w": "manos,",
+   "f": 179
+  },
+  {
+   "w": "estás",
+   "f": 199
+  },
+  {
+   "w": "de",
+   "f": 208
+  },
+  {
+   "w": "mal",
+   "f": 211
+  },
+  {
+   "w": "humor",
+   "f": 215
+  },
+  {
+   "w": "y",
+   "f": 235
+  },
+  {
+   "w": "en",
+   "f": 237
+  },
+  {
+   "w": "la",
+   "f": 241
+  },
+  {
+   "w": "noche",
+   "f": 243
+  },
+  {
+   "w": "te",
+   "f": 255
+  },
+  {
+   "w": "fumas",
+   "f": 260
+  },
+  {
+   "w": "uno.",
+   "f": 271
+  },
+  {
+   "w": "Pero",
+   "f": 288
+  },
+  {
+   "w": "al",
+   "f": 293
+  },
+  {
+   "w": "día",
+   "f": 297
+  },
+  {
+   "w": "siguiente",
+   "f": 304
+  },
+  {
+   "w": "lo",
+   "f": 320
+  },
+  {
+   "w": "intentas",
+   "f": 323
+  },
+  {
+   "w": "otra",
+   "f": 337
+  },
+  {
+   "w": "vez.",
+   "f": 343
+  },
+  {
+   "w": "Día",
+   "f": 362
+  },
+  {
+   "w": "7:",
+   "f": 369
+  },
+  {
+   "w": "la",
+   "f": 389
+  },
+  {
+   "w": "comida",
+   "f": 393
+  },
+  {
+   "w": "vuelve",
+   "f": 407
+  },
+  {
+   "w": "a",
+   "f": 415
+  },
+  {
+   "w": "tener",
+   "f": 417
+  },
+  {
+   "w": "sabor.",
+   "f": 425
+  },
+  {
+   "w": "Día",
+   "f": 445
+  },
+  {
+   "w": "30:",
+   "f": 452
+  },
+  {
+   "w": "subes",
+   "f": 475
+  },
+  {
+   "w": "escaleras",
+   "f": 483
+  },
+  {
+   "w": "sin",
+   "f": 500
+  },
+  {
+   "w": "toser.",
+   "f": 506
+  },
+  {
+   "w": "Ya",
+   "f": 527
+  },
+  {
+   "w": "no",
+   "f": 531
+  },
+  {
+   "w": "buscas",
+   "f": 535
+  },
+  {
+   "w": "el",
+   "f": 545
+  },
+  {
+   "w": "encendedor.",
+   "f": 548
+  },
+  {
+   "w": "Y",
+   "f": 575
+  },
+  {
+   "w": "el",
+   "f": 578
+  },
+  {
+   "w": "día",
+   "f": 582
+  },
+  {
+   "w": "60:",
+   "f": 593
+  },
+  {
+   "w": "tus",
+   "f": 611
+  },
+  {
+   "w": "pulmones",
+   "f": 616
+  },
+  {
+   "w": "empiezan",
+   "f": 631
+  },
+  {
+   "w": "a",
+   "f": 644
+  },
+  {
+   "w": "limpiarse",
+   "f": 646
+  },
+  {
+   "w": "solos.",
+   "f": 662
+  },
+  {
+   "w": "Día",
+   "f": 683
+  },
+  {
+   "w": "100:",
+   "f": 691
+  },
+  {
+   "w": "2.000",
+   "f": 709
+  },
+  {
+   "w": "cigarros",
+   "f": 721
+  },
+  {
+   "w": "que",
+   "f": 734
+  },
+  {
+   "w": "no",
+   "f": 737
+  },
+  {
+   "w": "fumaste.",
+   "f": 742
+  },
+  {
+   "w": "El",
+   "f": 767
+  },
+  {
+   "w": "mismo",
+   "f": 771
+  },
+  {
+   "w": "café,",
+   "f": 781
+  },
+  {
+   "w": "pero",
+   "f": 800
+  },
+  {
+   "w": "tú",
+   "f": 807
+  },
+  {
+   "w": "ya",
+   "f": 822
+  },
+  {
+   "w": "eres",
+   "f": 826
+  },
+  {
+   "w": "otro.",
+   "f": 835
+  },
+  {
+   "w": "Comenta",
+   "f": 854
+  },
+  {
+   "w": "\"yo\"",
+   "f": 878
+  },
+  {
+   "w": "si",
+   "f": 896
+  },
+  {
+   "w": "empiezas",
+   "f": 899
+  },
+  {
+   "w": "hoy.",
+   "f": 911
+  }
+ ]
+}

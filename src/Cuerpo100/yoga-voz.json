@@ -1,0 +1,586 @@
+{
+ "habito": "YOGA 15 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS DE YOGA",
+ "cartel": "YOGA 15 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 15,
+  "sufijo": "/15 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "15 MIN DE YOGA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "caido",
+   "pose2": "arbol",
+   "etiqueta": "MINUTOS DE YOGA",
+   "objeto": "esterilla",
+   "caraB": "tranquilo",
+   "dur": 84,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 61,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "NO LLEGAS NI A\nTUS RODILLAS.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 76,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "perro",
+   "titulo": "TE TIEMBLAN\nLOS BRAZOS.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "tiembla": 1.5,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 40,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "arbol",
+   "titulo": "SEGUNDA POSTURA:\nAL SUELO.",
+   "color": "blanco",
+   "pose2": "caido",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "golpe": 39,
+   "dur": 60,
+   "palabra": 28,
+   "golpePalabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "yoga",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 86,
+   "palabra": 35
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "RESPIRAS MÁS LENTO.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · CALMA",
+   "dia": 7,
+   "dur": 82,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "guerrero",
+   "titulo": "SIN TEMBLAR.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    10,
+    15
+   ],
+   "dur": 87,
+   "palabra": 50
+  },
+  {
+   "escena": "sala",
+   "pose": "arbol",
+   "titulo": "YA NO TE CAES.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 34,
+   "palabra": 57
+  },
+  {
+   "escena": "columna",
+   "titulo": "ADIÓS DOLOR\nDE ESPALDA.",
+   "color": "oro",
+   "modo": "blindada",
+   "etiqueta": "COLUMNA · SIN DOLOR",
+   "dia": 60,
+   "revela": true,
+   "dur": 125,
+   "palabra": 62
+  },
+  {
+   "escena": "sala",
+   "pose": "yoga",
+   "titulo": "25 HORAS DE YOGA.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 75,
+   "palabra": 75
+  },
+  {
+   "escena": "fantasma",
+   "pose": "arbol",
+   "titulo": "EL MISMO TAPETE.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 34,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    15,
+    15
+   ],
+   "meta": true,
+   "dur": 42,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 84,
+   "palabra": 89
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "15",
+   "f": 2
+  },
+  {
+   "w": "minutos",
+   "f": 11
+  },
+  {
+   "w": "de",
+   "f": 22
+  },
+  {
+   "w": "yoga",
+   "f": 26
+  },
+  {
+   "w": "al",
+   "f": 33
+  },
+  {
+   "w": "día",
+   "f": 36
+  },
+  {
+   "w": "durante",
+   "f": 46
+  },
+  {
+   "w": "100",
+   "f": 59
+  },
+  {
+   "w": "días.",
+   "f": 66
+  },
+  {
+   "w": "El",
+   "f": 87
+  },
+  {
+   "w": "día",
+   "f": 91
+  },
+  {
+   "w": "60",
+   "f": 101
+  },
+  {
+   "w": "no",
+   "f": 115
+  },
+  {
+   "w": "te",
+   "f": 118
+  },
+  {
+   "w": "lo",
+   "f": 122
+  },
+  {
+   "w": "esperas.",
+   "f": 124
+  },
+  {
+   "w": "Día",
+   "f": 148
+  },
+  {
+   "w": "1:",
+   "f": 157
+  },
+  {
+   "w": "no",
+   "f": 174
+  },
+  {
+   "w": "llegas",
+   "f": 178
+  },
+  {
+   "w": "ni",
+   "f": 188
+  },
+  {
+   "w": "a",
+   "f": 191
+  },
+  {
+   "w": "tus",
+   "f": 193
+  },
+  {
+   "w": "rodillas,",
+   "f": 199
+  },
+  {
+   "w": "te",
+   "f": 224
+  },
+  {
+   "w": "tiemblan",
+   "f": 227
+  },
+  {
+   "w": "los",
+   "f": 237
+  },
+  {
+   "w": "brazos",
+   "f": 242
+  },
+  {
+   "w": "y",
+   "f": 264
+  },
+  {
+   "w": "en",
+   "f": 266
+  },
+  {
+   "w": "la",
+   "f": 269
+  },
+  {
+   "w": "segunda",
+   "f": 273
+  },
+  {
+   "w": "postura",
+   "f": 284
+  },
+  {
+   "w": "te",
+   "f": 299
+  },
+  {
+   "w": "caes.",
+   "f": 303
+  },
+  {
+   "w": "Pero",
+   "f": 324
+  },
+  {
+   "w": "al",
+   "f": 333
+  },
+  {
+   "w": "día",
+   "f": 337
+  },
+  {
+   "w": "siguiente",
+   "f": 344
+  },
+  {
+   "w": "lo",
+   "f": 368
+  },
+  {
+   "w": "intentas",
+   "f": 371
+  },
+  {
+   "w": "otra",
+   "f": 385
+  },
+  {
+   "w": "vez.",
+   "f": 392
+  },
+  {
+   "w": "Día",
+   "f": 410
+  },
+  {
+   "w": "7:",
+   "f": 417
+  },
+  {
+   "w": "tu",
+   "f": 437
+  },
+  {
+   "w": "respiración",
+   "f": 440
+  },
+  {
+   "w": "se",
+   "f": 458
+  },
+  {
+   "w": "vuelve",
+   "f": 461
+  },
+  {
+   "w": "lenta.",
+   "f": 470
+  },
+  {
+   "w": "Día",
+   "f": 492
+  },
+  {
+   "w": "30:",
+   "f": 499
+  },
+  {
+   "w": "aguantas",
+   "f": 521
+  },
+  {
+   "w": "la",
+   "f": 536
+  },
+  {
+   "w": "postura",
+   "f": 539
+  },
+  {
+   "w": "sin",
+   "f": 551
+  },
+  {
+   "w": "temblar.",
+   "f": 556
+  },
+  {
+   "w": "Ya",
+   "f": 579
+  },
+  {
+   "w": "no",
+   "f": 583
+  },
+  {
+   "w": "te",
+   "f": 586
+  },
+  {
+   "w": "caes.",
+   "f": 590
+  },
+  {
+   "w": "Y",
+   "f": 610
+  },
+  {
+   "w": "el",
+   "f": 613
+  },
+  {
+   "w": "día",
+   "f": 616
+  },
+  {
+   "w": "60,",
+   "f": 626
+  },
+  {
+   "w": "el",
+   "f": 645
+  },
+  {
+   "w": "dolor",
+   "f": 649
+  },
+  {
+   "w": "de",
+   "f": 657
+  },
+  {
+   "w": "espalda",
+   "f": 659
+  },
+  {
+   "w": "que",
+   "f": 671
+  },
+  {
+   "w": "tenías",
+   "f": 675
+  },
+  {
+   "w": "desde",
+   "f": 686
+  },
+  {
+   "w": "hace",
+   "f": 693
+  },
+  {
+   "w": "años",
+   "f": 700
+  },
+  {
+   "w": "desaparece.",
+   "f": 708
+  },
+  {
+   "w": "Día",
+   "f": 738
+  },
+  {
+   "w": "100:",
+   "f": 746
+  },
+  {
+   "w": "25",
+   "f": 764
+  },
+  {
+   "w": "horas",
+   "f": 781
+  },
+  {
+   "w": "de",
+   "f": 789
+  },
+  {
+   "w": "yoga.",
+   "f": 793
+  },
+  {
+   "w": "El",
+   "f": 813
+  },
+  {
+   "w": "mismo",
+   "f": 816
+  },
+  {
+   "w": "tapete,",
+   "f": 825
+  },
+  {
+   "w": "pero",
+   "f": 847
+  },
+  {
+   "w": "tú",
+   "f": 854
+  },
+  {
+   "w": "ya",
+   "f": 859
+  },
+  {
+   "w": "eres",
+   "f": 862
+  },
+  {
+   "w": "otro.",
+   "f": 869
+  },
+  {
+   "w": "Comenta",
+   "f": 889
+  },
+  {
+   "w": "\"yo\"",
+   "f": 903
+  },
+  {
+   "w": "si",
+   "f": 916
+  },
+  {
+   "w": "empiezas",
+   "f": 919
+  },
+  {
+   "w": "hoy.",
+   "f": 931
+  }
+ ]
+}

@@ -1,0 +1,210 @@
+{
+ "habito": "ORDENAR 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS ORDENANDO",
+ "cartel": "ORDENAR 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 2,
+  "meta": 10,
+  "sufijo": "/10 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "10 MIN DE ORDEN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "MINUTOS ORDENANDO",
+   "objeto": "desorden",
+   "objetoB": "orden",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿POR DÓNDE EMPIEZO?",
+   "color": "rojo",
+   "objeto": "desorden",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "TODO TE DA FLOJERA.",
+   "color": "rojo",
+   "objeto": "desorden",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MINUTO 2: LO DEJAS.",
+   "color": "blanco",
+   "pose2": "sentado",
+   "objeto": "desorden",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 27,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "agacharse",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "desorden",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 30,
+   "palabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ESCRITORIO LIMPIO.",
+   "color": "cian",
+   "objeto": "orden",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    8,
+    10
+   ],
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LA CASA SE\nORDENA SOLA.",
+   "color": "blanco",
+   "objeto": "orden",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO BUSCAS\nLAS LLAVES.",
+   "color": "blanco",
+   "objeto": "orden",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MENTE LIGERA.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · SIN RUIDO",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "1.000 MINUTOS\nDE ORDEN.",
+   "color": "blanco",
+   "objeto": "orden",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 76
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA CASA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "orden",
+   "dur": 30,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 86
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    2,
+    2
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 91
+  }
+ ]
+}

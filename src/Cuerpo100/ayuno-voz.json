@@ -1,0 +1,562 @@
+{
+ "habito": "AYUNO 16 H",
+ "subtitulo": "100 DÍAS",
+ "grafica": "HORAS DE AYUNO",
+ "cartel": "AYUNO 16 H",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 16,
+  "sufijo": "/16 H"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "AYUNO DE 16 HORAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "HORAS DE AYUNO",
+   "objeto": "refri",
+   "dur": 84,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 70,
+   "palabra": 7
+  },
+  {
+   "escena": "organo",
+   "titulo": "TE RUGE EL ESTÓMAGO.",
+   "color": "rojo",
+   "organo": "estomago",
+   "modo": "mal",
+   "etiqueta": "ESTÓMAGO · HAMBRE",
+   "dia": 1,
+   "dur": 61,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "TE DUELE LA CABEZA.",
+   "color": "rojo",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    6,
+    8
+   ],
+   "dur": 36,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "10 PM: ABRES EL REFRI.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "refri",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    8,
+    8
+   ],
+   "golpe": 38,
+   "dur": 80,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "refri",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 81,
+   "palabra": 32
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "EL HAMBRE SE\nCALMA SOLA.",
+   "color": "cian",
+   "modo": "estable",
+   "etiqueta": "GLUCOSA · ESTABLE",
+   "dia": 7,
+   "dur": 74,
+   "palabra": 40
+  },
+  {
+   "escena": "reloj",
+   "titulo": "MEDIODÍA SIN ANSIEDAD.",
+   "color": "blanco",
+   "hora": "12:00 PM",
+   "modo": "dia",
+   "etiqueta": "12:00 · TRANQUILO",
+   "dia": 30,
+   "dur": 87,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PICAS\nENTRE COMIDAS.",
+   "color": "blanco",
+   "objeto": "refri",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    16,
+    16
+   ],
+   "dur": 49,
+   "palabra": 54
+  },
+  {
+   "escena": "organo",
+   "titulo": "QUEMAS GRASA\nCOMO ENERGÍA.",
+   "color": "oro",
+   "organo": "higado",
+   "modo": "bien",
+   "etiqueta": "HÍGADO · QUEMA GRASA",
+   "dia": 60,
+   "revela": true,
+   "dur": 117,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "1.600 HORAS DE AYUNO.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    16,
+    16
+   ],
+   "dur": 81,
+   "palabra": 72
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO RELOJ.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 33,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    16,
+    16
+   ],
+   "meta": true,
+   "dur": 45,
+   "palabra": 82
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 82,
+   "palabra": 87
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Ayuno",
+   "f": 2
+  },
+  {
+   "w": "de",
+   "f": 12
+  },
+  {
+   "w": "16",
+   "f": 15
+  },
+  {
+   "w": "horas",
+   "f": 31
+  },
+  {
+   "w": "durante",
+   "f": 44
+  },
+  {
+   "w": "100",
+   "f": 58
+  },
+  {
+   "w": "días.",
+   "f": 65
+  },
+  {
+   "w": "El",
+   "f": 87
+  },
+  {
+   "w": "día",
+   "f": 91
+  },
+  {
+   "w": "60",
+   "f": 102
+  },
+  {
+   "w": "no",
+   "f": 121
+  },
+  {
+   "w": "te",
+   "f": 125
+  },
+  {
+   "w": "lo",
+   "f": 129
+  },
+  {
+   "w": "esperas.",
+   "f": 131
+  },
+  {
+   "w": "Día",
+   "f": 157
+  },
+  {
+   "w": "1:",
+   "f": 164
+  },
+  {
+   "w": "te",
+   "f": 181
+  },
+  {
+   "w": "ruge",
+   "f": 184
+  },
+  {
+   "w": "el",
+   "f": 191
+  },
+  {
+   "w": "estómago,",
+   "f": 194
+  },
+  {
+   "w": "te",
+   "f": 218
+  },
+  {
+   "w": "duele",
+   "f": 221
+  },
+  {
+   "w": "la",
+   "f": 229
+  },
+  {
+   "w": "cabeza",
+   "f": 231
+  },
+  {
+   "w": "y",
+   "f": 254
+  },
+  {
+   "w": "a",
+   "f": 256
+  },
+  {
+   "w": "las",
+   "f": 259
+  },
+  {
+   "w": "10",
+   "f": 262
+  },
+  {
+   "w": "PM",
+   "f": 268
+  },
+  {
+   "w": "abres",
+   "f": 292
+  },
+  {
+   "w": "el",
+   "f": 301
+  },
+  {
+   "w": "refrigerador.",
+   "f": 304
+  },
+  {
+   "w": "Pero",
+   "f": 334
+  },
+  {
+   "w": "al",
+   "f": 339
+  },
+  {
+   "w": "día",
+   "f": 343
+  },
+  {
+   "w": "siguiente",
+   "f": 349
+  },
+  {
+   "w": "lo",
+   "f": 371
+  },
+  {
+   "w": "intentas",
+   "f": 374
+  },
+  {
+   "w": "otra",
+   "f": 389
+  },
+  {
+   "w": "vez.",
+   "f": 396
+  },
+  {
+   "w": "Día",
+   "f": 415
+  },
+  {
+   "w": "7:",
+   "f": 423
+  },
+  {
+   "w": "tu",
+   "f": 443
+  },
+  {
+   "w": "hambre",
+   "f": 446
+  },
+  {
+   "w": "se",
+   "f": 456
+  },
+  {
+   "w": "calma",
+   "f": 461
+  },
+  {
+   "w": "sola.",
+   "f": 470
+  },
+  {
+   "w": "Día",
+   "f": 489
+  },
+  {
+   "w": "30:",
+   "f": 497
+  },
+  {
+   "w": "llegas",
+   "f": 519
+  },
+  {
+   "w": "al",
+   "f": 527
+  },
+  {
+   "w": "mediodía",
+   "f": 531
+  },
+  {
+   "w": "sin",
+   "f": 546
+  },
+  {
+   "w": "ansiedad.",
+   "f": 550
+  },
+  {
+   "w": "Ya",
+   "f": 576
+  },
+  {
+   "w": "no",
+   "f": 579
+  },
+  {
+   "w": "picas",
+   "f": 584
+  },
+  {
+   "w": "entre",
+   "f": 591
+  },
+  {
+   "w": "comidas.",
+   "f": 598
+  },
+  {
+   "w": "Y",
+   "f": 622
+  },
+  {
+   "w": "el",
+   "f": 625
+  },
+  {
+   "w": "día",
+   "f": 628
+  },
+  {
+   "w": "60,",
+   "f": 640
+  },
+  {
+   "w": "tu",
+   "f": 658
+  },
+  {
+   "w": "cuerpo",
+   "f": 663
+  },
+  {
+   "w": "aprende",
+   "f": 675
+  },
+  {
+   "w": "a",
+   "f": 685
+  },
+  {
+   "w": "usar",
+   "f": 687
+  },
+  {
+   "w": "la",
+   "f": 696
+  },
+  {
+   "w": "grasa",
+   "f": 699
+  },
+  {
+   "w": "como",
+   "f": 710
+  },
+  {
+   "w": "energía.",
+   "f": 716
+  },
+  {
+   "w": "Día",
+   "f": 742
+  },
+  {
+   "w": "100:",
+   "f": 749
+  },
+  {
+   "w": "1.600",
+   "f": 767
+  },
+  {
+   "w": "horas",
+   "f": 790
+  },
+  {
+   "w": "de",
+   "f": 798
+  },
+  {
+   "w": "ayuno.",
+   "f": 801
+  },
+  {
+   "w": "El",
+   "f": 823
+  },
+  {
+   "w": "mismo",
+   "f": 826
+  },
+  {
+   "w": "reloj,",
+   "f": 836
+  },
+  {
+   "w": "pero",
+   "f": 856
+  },
+  {
+   "w": "tú",
+   "f": 862
+  },
+  {
+   "w": "ya",
+   "f": 869
+  },
+  {
+   "w": "eres",
+   "f": 874
+  },
+  {
+   "w": "otro.",
+   "f": 881
+  },
+  {
+   "w": "Comenta",
+   "f": 901
+  },
+  {
+   "w": "\"yo\"",
+   "f": 913
+  },
+  {
+   "w": "si",
+   "f": 924
+  },
+  {
+   "w": "empiezas",
+   "f": 927
+  },
+  {
+   "w": "hoy.",
+   "f": 940
+  }
+ ]
+}

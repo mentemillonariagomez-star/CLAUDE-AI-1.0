@@ -1,0 +1,558 @@
+{
+ "habito": "UN PIE 1 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "TIEMPO EN UN PIE",
+ "cartel": "UN PIE 1 MIN",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 10,
+  "meta": 60,
+  "sufijo": "/1:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "1 MINUTO EN UN PIE\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pared",
+   "pose2": "unPie",
+   "etiqueta": "EN UN PIE",
+   "objeto": "pared",
+   "caraB": "tranquilo",
+   "dur": 79,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 73,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "TE TAMBALEAS.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1.6,
+   "dia": 1,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 54,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "BUSCAS LA PARED.",
+   "color": "rojo",
+   "objeto": "pared",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    5,
+    8
+   ],
+   "dur": 26,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "10 SEGUNDOS:\nOTRO PIE.",
+   "color": "blanco",
+   "pose2": "pie",
+   "cara": "rendido",
+   "tiembla": 1.4,
+   "dia": 1,
+   "t": [
+    8,
+    10
+   ],
+   "golpe": 37,
+   "dur": 73,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 2,
+   "t": [
+    0,
+    15
+   ],
+   "dur": 80,
+   "palabra": 33
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TOBILLOS FIRMES.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "TOBILLOS · ESTABILIDAD",
+   "dia": 7,
+   "dur": 83,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "EL MINUTO COMPLETO.",
+   "color": "blanco",
+   "cara": "serio",
+   "dia": 30,
+   "t": [
+    50,
+    60
+   ],
+   "dur": 84,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "YA NO BUSCAS\nLA PARED.",
+   "color": "blanco",
+   "objeto": "pared",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 44,
+   "palabra": 54
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "CON LOS OJOS\nCERRADOS.",
+   "color": "oro",
+   "cara": "tranquilo",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    60,
+    60
+   ],
+   "revela": true,
+   "dur": 92,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "unPie",
+   "titulo": "EQUILIBRIO DE ACERO.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 64,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "unPie",
+   "titulo": "EL MISMO PIE.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "meta": true,
+   "dur": 54,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "cta": true,
+   "dur": 98,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Un",
+   "f": 2
+  },
+  {
+   "w": "minuto",
+   "f": 5
+  },
+  {
+   "w": "en",
+   "f": 17
+  },
+  {
+   "w": "un",
+   "f": 21
+  },
+  {
+   "w": "pie",
+   "f": 25
+  },
+  {
+   "w": "al",
+   "f": 29
+  },
+  {
+   "w": "día",
+   "f": 33
+  },
+  {
+   "w": "durante",
+   "f": 40
+  },
+  {
+   "w": "100",
+   "f": 53
+  },
+  {
+   "w": "días.",
+   "f": 60
+  },
+  {
+   "w": "El",
+   "f": 82
+  },
+  {
+   "w": "día",
+   "f": 86
+  },
+  {
+   "w": "60",
+   "f": 103
+  },
+  {
+   "w": "no",
+   "f": 121
+  },
+  {
+   "w": "te",
+   "f": 125
+  },
+  {
+   "w": "lo",
+   "f": 128
+  },
+  {
+   "w": "esperas.",
+   "f": 131
+  },
+  {
+   "w": "Día",
+   "f": 155
+  },
+  {
+   "w": "1:",
+   "f": 163
+  },
+  {
+   "w": "te",
+   "f": 180
+  },
+  {
+   "w": "tambaleas,",
+   "f": 183
+  },
+  {
+   "w": "buscas",
+   "f": 209
+  },
+  {
+   "w": "la",
+   "f": 219
+  },
+  {
+   "w": "pared",
+   "f": 223
+  },
+  {
+   "w": "y",
+   "f": 235
+  },
+  {
+   "w": "a",
+   "f": 237
+  },
+  {
+   "w": "los",
+   "f": 239
+  },
+  {
+   "w": "10",
+   "f": 243
+  },
+  {
+   "w": "segundos",
+   "f": 249
+  },
+  {
+   "w": "pones",
+   "f": 272
+  },
+  {
+   "w": "el",
+   "f": 281
+  },
+  {
+   "w": "otro",
+   "f": 285
+  },
+  {
+   "w": "pie.",
+   "f": 292
+  },
+  {
+   "w": "Pero",
+   "f": 308
+  },
+  {
+   "w": "al",
+   "f": 314
+  },
+  {
+   "w": "día",
+   "f": 317
+  },
+  {
+   "w": "siguiente",
+   "f": 323
+  },
+  {
+   "w": "lo",
+   "f": 345
+  },
+  {
+   "w": "intentas",
+   "f": 349
+  },
+  {
+   "w": "otra",
+   "f": 363
+  },
+  {
+   "w": "vez.",
+   "f": 370
+  },
+  {
+   "w": "Día",
+   "f": 388
+  },
+  {
+   "w": "7:",
+   "f": 395
+  },
+  {
+   "w": "tus",
+   "f": 416
+  },
+  {
+   "w": "tobillos",
+   "f": 422
+  },
+  {
+   "w": "se",
+   "f": 434
+  },
+  {
+   "w": "vuelven",
+   "f": 438
+  },
+  {
+   "w": "firmes.",
+   "f": 449
+  },
+  {
+   "w": "Día",
+   "f": 471
+  },
+  {
+   "w": "30:",
+   "f": 479
+  },
+  {
+   "w": "aguantas",
+   "f": 500
+  },
+  {
+   "w": "el",
+   "f": 515
+  },
+  {
+   "w": "minuto",
+   "f": 519
+  },
+  {
+   "w": "completo.",
+   "f": 531
+  },
+  {
+   "w": "Ya",
+   "f": 555
+  },
+  {
+   "w": "no",
+   "f": 559
+  },
+  {
+   "w": "buscas",
+   "f": 562
+  },
+  {
+   "w": "la",
+   "f": 572
+  },
+  {
+   "w": "pared.",
+   "f": 575
+  },
+  {
+   "w": "Y",
+   "f": 596
+  },
+  {
+   "w": "el",
+   "f": 599
+  },
+  {
+   "w": "día",
+   "f": 604
+  },
+  {
+   "w": "60",
+   "f": 615
+  },
+  {
+   "w": "lo",
+   "f": 635
+  },
+  {
+   "w": "haces",
+   "f": 638
+  },
+  {
+   "w": "con",
+   "f": 647
+  },
+  {
+   "w": "los",
+   "f": 651
+  },
+  {
+   "w": "ojos",
+   "f": 657
+  },
+  {
+   "w": "cerrados.",
+   "f": 665
+  },
+  {
+   "w": "Día",
+   "f": 691
+  },
+  {
+   "w": "100:",
+   "f": 698
+  },
+  {
+   "w": "equilibrio",
+   "f": 716
+  },
+  {
+   "w": "de",
+   "f": 731
+  },
+  {
+   "w": "acero.",
+   "f": 735
+  },
+  {
+   "w": "El",
+   "f": 755
+  },
+  {
+   "w": "mismo",
+   "f": 759
+  },
+  {
+   "w": "pie,",
+   "f": 769
+  },
+  {
+   "w": "pero",
+   "f": 785
+  },
+  {
+   "w": "tú",
+   "f": 792
+  },
+  {
+   "w": "ya",
+   "f": 808
+  },
+  {
+   "w": "eres",
+   "f": 813
+  },
+  {
+   "w": "otro.",
+   "f": 821
+  },
+  {
+   "w": "Comenta",
+   "f": 839
+  },
+  {
+   "w": "\"yo\"",
+   "f": 863
+  },
+  {
+   "w": "si",
+   "f": 879
+  },
+  {
+   "w": "empiezas",
+   "f": 882
+  },
+  {
+   "w": "hoy.",
+   "f": 895
+  }
+ ]
+}

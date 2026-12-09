@@ -314,7 +314,7 @@ export const Organo: React.FC<{ frame: number; tipo: string; modo: string; etiqu
 
 // ---------- RELOJ (horas de sueño / despertar) ----------
 export const Reloj: React.FC<{ frame: number; hora: string; modo: string; etiqueta: string }> = ({ frame, hora, modo, etiqueta }) => {
-  const [h, m] = hora.split(":").map(Number);
+  const [h, m] = hora.split(":").map((x) => parseInt(x));
   const gira = interpolate(frame, [0, 16], [-40, 0], { extrapolateRight: "clamp" });
   const aM = ((m ?? 0) / 60) * 360 + gira * 4;
   const aH = ((h % 12) / 12) * 360 + ((m ?? 0) / 60) * 30 + gira;
@@ -336,7 +336,7 @@ export const Reloj: React.FC<{ frame: number; hora: string; modo: string; etique
       <line x1="540" y1="960" x2={540 + Math.sin((aM * Math.PI) / 180) * 250} y2={960 - Math.cos((aM * Math.PI) / 180) * 250} stroke="#c0392b" strokeWidth="12" strokeLinecap="round" />
       <circle cx="540" cy="960" r="20" fill="#1b1d24" />
       <text x="540" y="1420" textAnchor="middle" fontFamily={MONO} fontWeight="700" fontSize="80" fill={dia ? "#ffd27a" : "#b6a6ff"}>
-        {hora} {dia ? "AM" : ""}
+        {/M$/.test(hora) ? hora : `${hora} ${dia ? "AM" : ""}`}
       </text>
       {!dia
         ? [0, 1, 2].map((i) => (

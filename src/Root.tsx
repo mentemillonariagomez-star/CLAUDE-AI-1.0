@@ -15,6 +15,7 @@ import { BannerCien, PerfilCien } from "./Canal/Canal";
 import { ChismeConsola, DURACION_CONSOLA } from "./Chisme/Chisme";
 import { SERIE_DICIEMBRE } from "./Cuerpo100/serieDiciembre";
 import { SERIE_ENERO } from "./Cuerpo100/serieEnero";
+import { SERIE_FEBRERO } from "./Cuerpo100/serieFebrero";
 import { Azucar100DiasVoz, duracion, Guion, Video100Dias, DURACION_AZUCAR_VOZ, DURACION_PASOS_VOZ, DURACION_PLANCHA, DURACION_PLANCHA_VOZ, DURACION_PLANCHA2_VOZ, DURACION_SENTADILLAS_VOZ, Pasos100DiasVoz, Plancha2100DiasVoz, Sentadillas100DiasVoz, Plancha100Dias, Plancha100DiasVoz } from "./Cuerpo100/Cuerpo100";
 import { ViralDeNadaATodo } from "./Viral/Viral";
 import { MiPrimerVideo } from "./MiPrimerVideo/MiPrimerVideo";
@@ -156,7 +157,7 @@ export const RemotionRoot: React.FC = () => {
           width={1080}
           height={1920}
         />
-        {[...SERIE_DICIEMBRE, ...SERIE_ENERO].map((v) => (
+        {[...SERIE_DICIEMBRE, ...SERIE_ENERO, ...SERIE_FEBRERO].map((v) => (
           <Composition
             key={v.id}
             id={v.id}

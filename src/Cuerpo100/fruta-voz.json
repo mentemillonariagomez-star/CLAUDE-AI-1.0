@@ -1,0 +1,556 @@
+{
+ "habito": "2 FRUTAS",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "FRUTAS AL DÍA",
+ "cartel": "2 FRUTAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 2,
+  "sufijo": "/2"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "2 FRUTAS AL DÍA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "FRUTAS AL DÍA",
+   "objeto": "galletas",
+   "objetoB": "frutero",
+   "dur": 64,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 67,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "SE TE OLVIDA.",
+   "color": "rojo",
+   "objeto": "frutero",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 51,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "FLOJERA DE PELARLA.",
+   "color": "rojo",
+   "objeto": "frutero",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 40,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "EN LA TARDE: GALLETAS.",
+   "color": "blanco",
+   "objeto": "silla+galletas",
+   "cara": "rendido",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 26,
+   "dur": 67,
+   "palabra": 23,
+   "golpePalabra": 28
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "frutero",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 76,
+   "palabra": 31
+  },
+  {
+   "escena": "organo",
+   "titulo": "VAS MEJOR AL BAÑO.",
+   "color": "cian",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "DIGESTIÓN · FIBRA",
+   "dia": 7,
+   "dur": 64,
+   "palabra": 39
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MANZANA EN VEZ\nDE DULCE.",
+   "color": "blanco",
+   "modo": "calma",
+   "etiqueta": "ANTOJOS · BAJO CONTROL",
+   "dia": 30,
+   "dur": 101,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO SE TE OLVIDA.",
+   "color": "blanco",
+   "objeto": "frutero",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 39,
+   "palabra": 57
+  },
+  {
+   "escena": "corazon",
+   "titulo": "TE ENFERMAS MENOS\nQUE NUNCA.",
+   "color": "oro",
+   "modo": "fuerte",
+   "etiqueta": "DEFENSAS · AL MÁXIMO",
+   "dia": 60,
+   "revela": true,
+   "dur": 87,
+   "palabra": 63
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "200 FRUTAS.",
+   "color": "blanco",
+   "objeto": "frutero",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 66,
+   "palabra": 71
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO FRUTERO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "frutero",
+   "dur": 35,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    2,
+    2
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 99,
+   "palabra": 83
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Dos",
+   "f": 2
+  },
+  {
+   "w": "frutas",
+   "f": 7
+  },
+  {
+   "w": "al",
+   "f": 17
+  },
+  {
+   "w": "día",
+   "f": 21
+  },
+  {
+   "w": "durante",
+   "f": 27
+  },
+  {
+   "w": "100",
+   "f": 39
+  },
+  {
+   "w": "días.",
+   "f": 46
+  },
+  {
+   "w": "El",
+   "f": 67
+  },
+  {
+   "w": "día",
+   "f": 70
+  },
+  {
+   "w": "60",
+   "f": 82
+  },
+  {
+   "w": "no",
+   "f": 100
+  },
+  {
+   "w": "te",
+   "f": 104
+  },
+  {
+   "w": "lo",
+   "f": 106
+  },
+  {
+   "w": "esperas.",
+   "f": 109
+  },
+  {
+   "w": "Día",
+   "f": 134
+  },
+  {
+   "w": "1:",
+   "f": 142
+  },
+  {
+   "w": "se",
+   "f": 159
+  },
+  {
+   "w": "te",
+   "f": 162
+  },
+  {
+   "w": "olvida,",
+   "f": 164
+  },
+  {
+   "w": "te",
+   "f": 185
+  },
+  {
+   "w": "da",
+   "f": 188
+  },
+  {
+   "w": "flojera",
+   "f": 193
+  },
+  {
+   "w": "pelarla",
+   "f": 203
+  },
+  {
+   "w": "y",
+   "f": 225
+  },
+  {
+   "w": "en",
+   "f": 227
+  },
+  {
+   "w": "la",
+   "f": 231
+  },
+  {
+   "w": "tarde",
+   "f": 234
+  },
+  {
+   "w": "te",
+   "f": 246
+  },
+  {
+   "w": "comes",
+   "f": 251
+  },
+  {
+   "w": "unas",
+   "f": 260
+  },
+  {
+   "w": "galletas.",
+   "f": 267
+  },
+  {
+   "w": "Pero",
+   "f": 292
+  },
+  {
+   "w": "al",
+   "f": 297
+  },
+  {
+   "w": "día",
+   "f": 301
+  },
+  {
+   "w": "siguiente",
+   "f": 307
+  },
+  {
+   "w": "lo",
+   "f": 326
+  },
+  {
+   "w": "intentas",
+   "f": 329
+  },
+  {
+   "w": "otra",
+   "f": 344
+  },
+  {
+   "w": "vez.",
+   "f": 350
+  },
+  {
+   "w": "Día",
+   "f": 368
+  },
+  {
+   "w": "7:",
+   "f": 376
+  },
+  {
+   "w": "vas",
+   "f": 396
+  },
+  {
+   "w": "mejor",
+   "f": 401
+  },
+  {
+   "w": "al",
+   "f": 409
+  },
+  {
+   "w": "baño.",
+   "f": 412
+  },
+  {
+   "w": "Día",
+   "f": 432
+  },
+  {
+   "w": "30:",
+   "f": 440
+  },
+  {
+   "w": "se",
+   "f": 461
+  },
+  {
+   "w": "te",
+   "f": 464
+  },
+  {
+   "w": "antoja",
+   "f": 467
+  },
+  {
+   "w": "una",
+   "f": 477
+  },
+  {
+   "w": "manzana",
+   "f": 482
+  },
+  {
+   "w": "en",
+   "f": 494
+  },
+  {
+   "w": "vez",
+   "f": 499
+  },
+  {
+   "w": "de",
+   "f": 505
+  },
+  {
+   "w": "un",
+   "f": 508
+  },
+  {
+   "w": "dulce.",
+   "f": 512
+  },
+  {
+   "w": "Ya",
+   "f": 533
+  },
+  {
+   "w": "no",
+   "f": 537
+  },
+  {
+   "w": "se",
+   "f": 541
+  },
+  {
+   "w": "te",
+   "f": 544
+  },
+  {
+   "w": "olvida.",
+   "f": 547
+  },
+  {
+   "w": "Y",
+   "f": 569
+  },
+  {
+   "w": "el",
+   "f": 572
+  },
+  {
+   "w": "día",
+   "f": 575
+  },
+  {
+   "w": "60:",
+   "f": 588
+  },
+  {
+   "w": "te",
+   "f": 606
+  },
+  {
+   "w": "enfermas",
+   "f": 609
+  },
+  {
+   "w": "menos",
+   "f": 626
+  },
+  {
+   "w": "que",
+   "f": 635
+  },
+  {
+   "w": "nunca.",
+   "f": 639
+  },
+  {
+   "w": "Día",
+   "f": 659
+  },
+  {
+   "w": "100:",
+   "f": 667
+  },
+  {
+   "w": "200",
+   "f": 685
+  },
+  {
+   "w": "frutas.",
+   "f": 701
+  },
+  {
+   "w": "El",
+   "f": 725
+  },
+  {
+   "w": "mismo",
+   "f": 729
+  },
+  {
+   "w": "frutero,",
+   "f": 739
+  },
+  {
+   "w": "pero",
+   "f": 760
+  },
+  {
+   "w": "tú",
+   "f": 766
+  },
+  {
+   "w": "ya",
+   "f": 772
+  },
+  {
+   "w": "eres",
+   "f": 777
+  },
+  {
+   "w": "otro.",
+   "f": 784
+  },
+  {
+   "w": "Comenta",
+   "f": 803
+  },
+  {
+   "w": "\"yo\"",
+   "f": 827
+  },
+  {
+   "w": "si",
+   "f": 843
+  },
+  {
+   "w": "empiezas",
+   "f": 847
+  },
+  {
+   "w": "hoy.",
+   "f": 860
+  }
+ ]
+}

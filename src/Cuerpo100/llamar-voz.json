@@ -1,0 +1,573 @@
+{
+ "habito": "LLAMAR A QUIEN QUIERES",
+ "subtitulo": "CADA DÍA · 100 DÍAS",
+ "grafica": "MINUTOS DE LLAMADA",
+ "cartel": "LLAMAR A QUIEN QUIERES",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 1,
+  "meta": 20,
+  "sufijo": "MIN",
+  "etiqueta": "LLAMADA"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "LLAMAR A ALGUIEN\nQUE QUIERES",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "telefono",
+   "etiqueta": "MINUTOS DE LLAMADA",
+   "objeto": "silla",
+   "objetoB": "corazones",
+   "mano": "telefono",
+   "soloB": true,
+   "cara": "serio",
+   "dur": 87,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 65,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "telefono",
+   "titulo": "NO SABES QUÉ DECIR.",
+   "color": "rojo",
+   "mano": "telefono",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 63,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "telefono",
+   "titulo": "TE DA PENA.",
+   "color": "rojo",
+   "mano": "telefono",
+   "cara": "rendido",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 24,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "telefono",
+   "titulo": "CUELGAS EN 1 MINUTO.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla",
+   "mano": "telefono",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "golpe": 4,
+   "dur": 44,
+   "palabra": 26,
+   "golpePalabra": 27
+  },
+  {
+   "escena": "sala",
+   "pose": "telefono",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "mano": "telefono",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    2,
+    3
+   ],
+   "dur": 81,
+   "palabra": 31
+  },
+  {
+   "escena": "sala",
+   "pose": "telefono",
+   "titulo": "LLAMADAS MÁS LARGAS.",
+   "color": "cian",
+   "mano": "telefono",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    5,
+    8
+   ],
+   "dur": 72,
+   "palabra": 39
+  },
+  {
+   "escena": "sala",
+   "pose": "telefono",
+   "titulo": "AHORA TE LLAMAN A TI.",
+   "color": "blanco",
+   "mano": "telefono",
+   "objeto": "corazones",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 79,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "telefono",
+   "titulo": "YA NO TE DA PENA.",
+   "color": "blanco",
+   "mano": "telefono",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 35,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MENOS SOLO\nQUE NUNCA.",
+   "color": "oro",
+   "objeto": "amigos+corazones",
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    20,
+    20
+   ],
+   "revela": true,
+   "dur": 92,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "telefono",
+   "titulo": "100 LLAMADAS DE ORO.",
+   "color": "blanco",
+   "mano": "telefono",
+   "objeto": "corazones",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 77,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "telefono",
+   "titulo": "EL MISMO TELÉFONO.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 29,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 46,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "cta": true,
+   "dur": 89,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Llamar",
+   "f": 2
+  },
+  {
+   "w": "a",
+   "f": 10
+  },
+  {
+   "w": "alguien",
+   "f": 12
+  },
+  {
+   "w": "que",
+   "f": 21
+  },
+  {
+   "w": "quieres",
+   "f": 26
+  },
+  {
+   "w": "cada",
+   "f": 35
+  },
+  {
+   "w": "día",
+   "f": 42
+  },
+  {
+   "w": "durante",
+   "f": 49
+  },
+  {
+   "w": "100",
+   "f": 62
+  },
+  {
+   "w": "días.",
+   "f": 69
+  },
+  {
+   "w": "El",
+   "f": 90
+  },
+  {
+   "w": "día",
+   "f": 94
+  },
+  {
+   "w": "60",
+   "f": 106
+  },
+  {
+   "w": "no",
+   "f": 121
+  },
+  {
+   "w": "te",
+   "f": 125
+  },
+  {
+   "w": "lo",
+   "f": 128
+  },
+  {
+   "w": "esperas.",
+   "f": 131
+  },
+  {
+   "w": "Día",
+   "f": 155
+  },
+  {
+   "w": "1:",
+   "f": 164
+  },
+  {
+   "w": "no",
+   "f": 182
+  },
+  {
+   "w": "sabes",
+   "f": 187
+  },
+  {
+   "w": "qué",
+   "f": 194
+  },
+  {
+   "w": "decir,",
+   "f": 197
+  },
+  {
+   "w": "te",
+   "f": 218
+  },
+  {
+   "w": "da",
+   "f": 221
+  },
+  {
+   "w": "pena",
+   "f": 225
+  },
+  {
+   "w": "y",
+   "f": 242
+  },
+  {
+   "w": "cuelgas",
+   "f": 246
+  },
+  {
+   "w": "en",
+   "f": 256
+  },
+  {
+   "w": "1",
+   "f": 260
+  },
+  {
+   "w": "minuto.",
+   "f": 263
+  },
+  {
+   "w": "Pero",
+   "f": 286
+  },
+  {
+   "w": "al",
+   "f": 291
+  },
+  {
+   "w": "día",
+   "f": 295
+  },
+  {
+   "w": "siguiente",
+   "f": 302
+  },
+  {
+   "w": "lo",
+   "f": 324
+  },
+  {
+   "w": "intentas",
+   "f": 327
+  },
+  {
+   "w": "otra",
+   "f": 342
+  },
+  {
+   "w": "vez.",
+   "f": 349
+  },
+  {
+   "w": "Día",
+   "f": 367
+  },
+  {
+   "w": "7:",
+   "f": 374
+  },
+  {
+   "w": "las",
+   "f": 394
+  },
+  {
+   "w": "llamadas",
+   "f": 399
+  },
+  {
+   "w": "duran",
+   "f": 411
+  },
+  {
+   "w": "más.",
+   "f": 419
+  },
+  {
+   "w": "Día",
+   "f": 439
+  },
+  {
+   "w": "30:",
+   "f": 445
+  },
+  {
+   "w": "ahora",
+   "f": 466
+  },
+  {
+   "w": "te",
+   "f": 476
+  },
+  {
+   "w": "llaman",
+   "f": 479
+  },
+  {
+   "w": "ellos",
+   "f": 488
+  },
+  {
+   "w": "primero,",
+   "f": 496
+  },
+  {
+   "w": "ya",
+   "f": 518
+  },
+  {
+   "w": "no",
+   "f": 522
+  },
+  {
+   "w": "te",
+   "f": 525
+  },
+  {
+   "w": "da",
+   "f": 528
+  },
+  {
+   "w": "pena.",
+   "f": 532
+  },
+  {
+   "w": "Y",
+   "f": 550
+  },
+  {
+   "w": "el",
+   "f": 553
+  },
+  {
+   "w": "día",
+   "f": 556
+  },
+  {
+   "w": "60:",
+   "f": 568
+  },
+  {
+   "w": "te",
+   "f": 586
+  },
+  {
+   "w": "sientes",
+   "f": 590
+  },
+  {
+   "w": "menos",
+   "f": 603
+  },
+  {
+   "w": "solo",
+   "f": 613
+  },
+  {
+   "w": "que",
+   "f": 621
+  },
+  {
+   "w": "nunca.",
+   "f": 625
+  },
+  {
+   "w": "Día",
+   "f": 645
+  },
+  {
+   "w": "100:",
+   "f": 653
+  },
+  {
+   "w": "100",
+   "f": 671
+  },
+  {
+   "w": "llamadas",
+   "f": 677
+  },
+  {
+   "w": "que",
+   "f": 689
+  },
+  {
+   "w": "valieron",
+   "f": 693
+  },
+  {
+   "w": "oro.",
+   "f": 704
+  },
+  {
+   "w": "El",
+   "f": 722
+  },
+  {
+   "w": "mismo",
+   "f": 725
+  },
+  {
+   "w": "teléfono,",
+   "f": 733
+  },
+  {
+   "w": "pero",
+   "f": 751
+  },
+  {
+   "w": "tú",
+   "f": 757
+  },
+  {
+   "w": "ya",
+   "f": 767
+  },
+  {
+   "w": "eres",
+   "f": 771
+  },
+  {
+   "w": "otro.",
+   "f": 778
+  },
+  {
+   "w": "Comenta",
+   "f": 797
+  },
+  {
+   "w": "\"yo\"",
+   "f": 809
+  },
+  {
+   "w": "si",
+   "f": 827
+  },
+  {
+   "w": "empiezas",
+   "f": 830
+  },
+  {
+   "w": "hoy.",
+   "f": 843
+  }
+ ]
+}

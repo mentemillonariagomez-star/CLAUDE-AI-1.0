@@ -1,0 +1,566 @@
+{
+ "habito": "50 PUENTES",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "PUENTES SEGUIDOS",
+ "cartel": "50 PUENTES",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 20,
+  "meta": 50,
+  "sufijo": "/50"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "50 PUENTES DE GLÚTEO\n100 DÍAS",
+   "color": "blanco",
+   "pose": "puenteAbajo",
+   "pose2": "puenteArriba",
+   "etiqueta": "PUENTES SEGUIDOS",
+   "objeto": "esterilla",
+   "dur": 104,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 78,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "puentes",
+   "titulo": "TE ARDE LA\nESPALDA BAJA.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    8
+   ],
+   "dur": 71,
+   "palabra": 16
+  },
+  {
+   "escena": "musculo",
+   "titulo": "EL GLÚTEO NO\nSE ACTIVA.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "GLÚTEO · DORMIDO",
+   "dia": 1,
+   "dur": 41,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "puentes",
+   "titulo": "PUENTE 20: AL SUELO.",
+   "color": "blanco",
+   "pose2": "puenteAbajo",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    18,
+    20
+   ],
+   "golpe": 38,
+   "dur": 74,
+   "palabra": 27,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "puentes",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 83,
+   "palabra": 37
+  },
+  {
+   "escena": "musculo",
+   "titulo": "GLÚTEOS DESPIERTOS.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "GLÚTEO · ACTIVO",
+   "dia": 7,
+   "dur": 87,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "puentes",
+   "titulo": "50 SIN PARAR.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    45,
+    50
+   ],
+   "dur": 79,
+   "palabra": 52
+  },
+  {
+   "escena": "columna",
+   "titulo": "YA NO TE DUELE\nLA ESPALDA.",
+   "color": "blanco",
+   "modo": "blindada",
+   "etiqueta": "ESPALDA BAJA · FUERTE",
+   "dia": 45,
+   "dur": 47,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LOS PANTALONES TE\nQUEDAN DIFERENTE.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    50,
+    50
+   ],
+   "revela": true,
+   "dur": 93,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "puentes",
+   "titulo": "5.000 PUENTES.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    50,
+    50
+   ],
+   "dur": 59,
+   "palabra": 73
+  },
+  {
+   "escena": "fantasma",
+   "pose": "puentes",
+   "titulo": "EL MISMO TAPETE.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 35,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    50,
+    50
+   ],
+   "meta": true,
+   "dur": 44,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    20,
+    20
+   ],
+   "cta": true,
+   "dur": 90,
+   "palabra": 86
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Cincuenta",
+   "f": 2
+  },
+  {
+   "w": "puentes",
+   "f": 18
+  },
+  {
+   "w": "de",
+   "f": 29
+  },
+  {
+   "w": "glúteo",
+   "f": 33
+  },
+  {
+   "w": "al",
+   "f": 44
+  },
+  {
+   "w": "día",
+   "f": 47
+  },
+  {
+   "w": "durante",
+   "f": 58
+  },
+  {
+   "w": "100",
+   "f": 74
+  },
+  {
+   "w": "días.",
+   "f": 82
+  },
+  {
+   "w": "El",
+   "f": 107
+  },
+  {
+   "w": "día",
+   "f": 111
+  },
+  {
+   "w": "60",
+   "f": 128
+  },
+  {
+   "w": "no",
+   "f": 147
+  },
+  {
+   "w": "te",
+   "f": 152
+  },
+  {
+   "w": "lo",
+   "f": 156
+  },
+  {
+   "w": "esperas.",
+   "f": 159
+  },
+  {
+   "w": "Día",
+   "f": 185
+  },
+  {
+   "w": "uno:",
+   "f": 194
+  },
+  {
+   "w": "te",
+   "f": 211
+  },
+  {
+   "w": "arde",
+   "f": 216
+  },
+  {
+   "w": "la",
+   "f": 223
+  },
+  {
+   "w": "espalda",
+   "f": 225
+  },
+  {
+   "w": "baja,",
+   "f": 237
+  },
+  {
+   "w": "no",
+   "f": 256
+  },
+  {
+   "w": "sientes",
+   "f": 261
+  },
+  {
+   "w": "el",
+   "f": 271
+  },
+  {
+   "w": "glúteo",
+   "f": 274
+  },
+  {
+   "w": "y",
+   "f": 297
+  },
+  {
+   "w": "en",
+   "f": 299
+  },
+  {
+   "w": "el",
+   "f": 302
+  },
+  {
+   "w": "puente",
+   "f": 306
+  },
+  {
+   "w": "20",
+   "f": 316
+  },
+  {
+   "w": "te",
+   "f": 332
+  },
+  {
+   "w": "quedas",
+   "f": 335
+  },
+  {
+   "w": "en",
+   "f": 344
+  },
+  {
+   "w": "el",
+   "f": 347
+  },
+  {
+   "w": "suelo,",
+   "f": 351
+  },
+  {
+   "w": "pero",
+   "f": 371
+  },
+  {
+   "w": "al",
+   "f": 376
+  },
+  {
+   "w": "día",
+   "f": 380
+  },
+  {
+   "w": "siguiente",
+   "f": 387
+  },
+  {
+   "w": "lo",
+   "f": 411
+  },
+  {
+   "w": "intentas",
+   "f": 413
+  },
+  {
+   "w": "otra",
+   "f": 429
+  },
+  {
+   "w": "vez.",
+   "f": 435
+  },
+  {
+   "w": "Día",
+   "f": 454
+  },
+  {
+   "w": "siete:",
+   "f": 463
+  },
+  {
+   "w": "tus",
+   "f": 483
+  },
+  {
+   "w": "glúteos",
+   "f": 489
+  },
+  {
+   "w": "por",
+   "f": 500
+  },
+  {
+   "w": "fin",
+   "f": 506
+  },
+  {
+   "w": "despiertan.",
+   "f": 512
+  },
+  {
+   "w": "Día",
+   "f": 541
+  },
+  {
+   "w": "30:",
+   "f": 551
+  },
+  {
+   "w": "haces",
+   "f": 570
+  },
+  {
+   "w": "50",
+   "f": 590
+  },
+  {
+   "w": "sin",
+   "f": 597
+  },
+  {
+   "w": "parar.",
+   "f": 602
+  },
+  {
+   "w": "Ya",
+   "f": 620
+  },
+  {
+   "w": "no",
+   "f": 623
+  },
+  {
+   "w": "te",
+   "f": 627
+  },
+  {
+   "w": "duele",
+   "f": 630
+  },
+  {
+   "w": "la",
+   "f": 638
+  },
+  {
+   "w": "espalda.",
+   "f": 640
+  },
+  {
+   "w": "Y",
+   "f": 664
+  },
+  {
+   "w": "el",
+   "f": 667
+  },
+  {
+   "w": "día",
+   "f": 670
+  },
+  {
+   "w": "60,",
+   "f": 682
+  },
+  {
+   "w": "los",
+   "f": 700
+  },
+  {
+   "w": "pantalones",
+   "f": 706
+  },
+  {
+   "w": "te",
+   "f": 722
+  },
+  {
+   "w": "quedan",
+   "f": 725
+  },
+  {
+   "w": "diferente.",
+   "f": 734
+  },
+  {
+   "w": "Día",
+   "f": 760
+  },
+  {
+   "w": "100:",
+   "f": 768
+  },
+  {
+   "w": "5.000",
+   "f": 787
+  },
+  {
+   "w": "puentes.",
+   "f": 794
+  },
+  {
+   "w": "El",
+   "f": 819
+  },
+  {
+   "w": "mismo",
+   "f": 823
+  },
+  {
+   "w": "tapete,",
+   "f": 832
+  },
+  {
+   "w": "pero",
+   "f": 854
+  },
+  {
+   "w": "tú",
+   "f": 861
+  },
+  {
+   "w": "ya",
+   "f": 867
+  },
+  {
+   "w": "eres",
+   "f": 872
+  },
+  {
+   "w": "otro.",
+   "f": 879
+  },
+  {
+   "w": "Comenta",
+   "f": 898
+  },
+  {
+   "w": "\"yo\"",
+   "f": 910
+  },
+  {
+   "w": "si",
+   "f": 927
+  },
+  {
+   "w": "empiezas",
+   "f": 931
+  },
+  {
+   "w": "hoy.",
+   "f": 944
+  }
+ ]
+}

@@ -1,0 +1,200 @@
+{
+ "habito": "MENOS SAL",
+ "subtitulo": "100 DÍAS",
+ "grafica": "GRAMOS DE SAL AL DÍA",
+ "cartel": "MENOS SAL",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 5,
+  "sufijo": "G",
+  "etiqueta": "SAL"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "MENOS SAL\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "GRAMOS DE SAL AL DÍA",
+   "objeto": "salero-echa",
+   "objetoB": "salero-no",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "TODO TE SABE A NADA.",
+   "color": "rojo",
+   "objeto": "silla+salero",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "BUSCAS EL SALERO.",
+   "color": "rojo",
+   "objeto": "salero",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "UN PUÑADO DE SAL.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "salero-echa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    10,
+    14
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 22,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "salero-no",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    10,
+    9
+   ],
+   "dur": 30,
+   "palabra": 30
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TOBILLOS DESHINCHADOS.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "TOBILLOS · SIN RETENCIÓN",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 38
+  },
+  {
+   "escena": "paladar",
+   "titulo": "LA COMIDA DE LA\nCALLE: SALADÍSIMA.",
+   "color": "blanco",
+   "etiqueta": "PALADAR · SE REINICIA",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO BUSCAS\nEL SALERO.",
+   "color": "blanco",
+   "objeto": "salero-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 55
+  },
+  {
+   "escena": "corazon",
+   "titulo": "TU PRESIÓN BAJA.",
+   "color": "oro",
+   "modo": "fuerte",
+   "etiqueta": "PRESIÓN · NORMAL",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 61
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS CUIDANDO\nTU CORAZÓN.",
+   "color": "blanco",
+   "objeto": "salero-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 68
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO SALERO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "salero",
+   "dur": 30,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    5,
+    5
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 83
+  }
+ ]
+}

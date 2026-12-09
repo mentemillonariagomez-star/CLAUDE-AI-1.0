@@ -1,0 +1,567 @@
+{
+ "habito": "DOMINADAS",
+ "subtitulo": "CADA DÍA · 100 DÍAS",
+ "grafica": "DOMINADAS SEGUIDAS",
+ "cartel": "DOMINADAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 10,
+  "sufijo": "/10"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DOMINADAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "colgado",
+   "pose2": "dominadaArriba",
+   "etiqueta": "DOMINADAS",
+   "objeto": "barra",
+   "dur": 88,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 68,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "colgado",
+   "titulo": "TE CUELGAS DE LA BARRA.",
+   "color": "rojo",
+   "objeto": "barra",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 62,
+   "palabra": 14
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TIRAS CON TODO.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "ESPALDA · DORSALES",
+   "dia": 1,
+   "dur": 33,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "colgado",
+   "titulo": "NI 1 CENTÍMETRO.",
+   "color": "blanco",
+   "pose2": "caido",
+   "objeto": "barra",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 7,
+   "dur": 43,
+   "palabra": 24,
+   "golpePalabra": 26
+  },
+  {
+   "escena": "sala",
+   "pose": "colgado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "barra",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 2,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 73,
+   "palabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "colgado",
+   "titulo": "TUS MANOS YA\nNO RESBALAN.",
+   "color": "cian",
+   "objeto": "barra",
+   "cara": "serio",
+   "dia": 7,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 83,
+   "palabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "dominadas",
+   "titulo": "¡TU PRIMERA DOMINADA!",
+   "color": "blanco",
+   "objeto": "barra",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 92,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "dominadas",
+   "titulo": "YA NO TE QUEDAS\nCOLGADO.",
+   "color": "blanco",
+   "objeto": "barra",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    1,
+    4
+   ],
+   "dur": 42,
+   "palabra": 53
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ESPALDA MÁS ANCHA.",
+   "color": "oro",
+   "modo": "repara",
+   "etiqueta": "ESPALDA · DORSALES",
+   "dia": 60,
+   "revela": true,
+   "dur": 98,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "dominadas",
+   "titulo": "10 DOMINADAS SEGUIDAS.",
+   "color": "blanco",
+   "objeto": "barra",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    9,
+    10
+   ],
+   "dur": 75,
+   "palabra": 71
+  },
+  {
+   "escena": "fantasma",
+   "pose": "colgado",
+   "titulo": "LA MISMA BARRA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "barra",
+   "dur": 31,
+   "palabra": 76
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 54,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 91,
+   "palabra": 84
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Practicar",
+   "f": 2
+  },
+  {
+   "w": "dominadas",
+   "f": 16
+  },
+  {
+   "w": "cada",
+   "f": 34
+  },
+  {
+   "w": "día",
+   "f": 41
+  },
+  {
+   "w": "durante",
+   "f": 48
+  },
+  {
+   "w": "100",
+   "f": 61
+  },
+  {
+   "w": "días.",
+   "f": 69
+  },
+  {
+   "w": "El",
+   "f": 91
+  },
+  {
+   "w": "día",
+   "f": 95
+  },
+  {
+   "w": "60",
+   "f": 107
+  },
+  {
+   "w": "no",
+   "f": 126
+  },
+  {
+   "w": "te",
+   "f": 130
+  },
+  {
+   "w": "lo",
+   "f": 133
+  },
+  {
+   "w": "esperas.",
+   "f": 135
+  },
+  {
+   "w": "Día",
+   "f": 159
+  },
+  {
+   "w": "1:",
+   "f": 166
+  },
+  {
+   "w": "te",
+   "f": 183
+  },
+  {
+   "w": "cuelgas",
+   "f": 187
+  },
+  {
+   "w": "de",
+   "f": 196
+  },
+  {
+   "w": "la",
+   "f": 200
+  },
+  {
+   "w": "barra,",
+   "f": 202
+  },
+  {
+   "w": "tiras",
+   "f": 221
+  },
+  {
+   "w": "con",
+   "f": 230
+  },
+  {
+   "w": "todo",
+   "f": 236
+  },
+  {
+   "w": "y",
+   "f": 254
+  },
+  {
+   "w": "no",
+   "f": 257
+  },
+  {
+   "w": "subes",
+   "f": 261
+  },
+  {
+   "w": "ni",
+   "f": 271
+  },
+  {
+   "w": "1",
+   "f": 274
+  },
+  {
+   "w": "centímetro.",
+   "f": 278
+  },
+  {
+   "w": "Pero",
+   "f": 297
+  },
+  {
+   "w": "al",
+   "f": 302
+  },
+  {
+   "w": "día",
+   "f": 305
+  },
+  {
+   "w": "siguiente",
+   "f": 312
+  },
+  {
+   "w": "lo",
+   "f": 327
+  },
+  {
+   "w": "intentas",
+   "f": 329
+  },
+  {
+   "w": "otra",
+   "f": 345
+  },
+  {
+   "w": "vez.",
+   "f": 351
+  },
+  {
+   "w": "Día",
+   "f": 370
+  },
+  {
+   "w": "7:",
+   "f": 377
+  },
+  {
+   "w": "tus",
+   "f": 398
+  },
+  {
+   "w": "manos",
+   "f": 403
+  },
+  {
+   "w": "ya",
+   "f": 416
+  },
+  {
+   "w": "no",
+   "f": 420
+  },
+  {
+   "w": "se",
+   "f": 423
+  },
+  {
+   "w": "resbalan.",
+   "f": 427
+  },
+  {
+   "w": "Día",
+   "f": 453
+  },
+  {
+   "w": "30:",
+   "f": 460
+  },
+  {
+   "w": "haces",
+   "f": 482
+  },
+  {
+   "w": "tu",
+   "f": 491
+  },
+  {
+   "w": "primera",
+   "f": 495
+  },
+  {
+   "w": "dominada",
+   "f": 506
+  },
+  {
+   "w": "completa.",
+   "f": 520
+  },
+  {
+   "w": "Ya",
+   "f": 545
+  },
+  {
+   "w": "no",
+   "f": 548
+  },
+  {
+   "w": "te",
+   "f": 551
+  },
+  {
+   "w": "quedas",
+   "f": 555
+  },
+  {
+   "w": "colgado.",
+   "f": 562
+  },
+  {
+   "w": "Y",
+   "f": 585
+  },
+  {
+   "w": "el",
+   "f": 587
+  },
+  {
+   "w": "día",
+   "f": 591
+  },
+  {
+   "w": "60,",
+   "f": 600
+  },
+  {
+   "w": "tu",
+   "f": 621
+  },
+  {
+   "w": "espalda",
+   "f": 624
+  },
+  {
+   "w": "se",
+   "f": 637
+  },
+  {
+   "w": "ve",
+   "f": 640
+  },
+  {
+   "w": "más",
+   "f": 644
+  },
+  {
+   "w": "ancha",
+   "f": 649
+  },
+  {
+   "w": "en",
+   "f": 656
+  },
+  {
+   "w": "el",
+   "f": 659
+  },
+  {
+   "w": "espejo.",
+   "f": 662
+  },
+  {
+   "w": "Día",
+   "f": 685
+  },
+  {
+   "w": "100:",
+   "f": 692
+  },
+  {
+   "w": "10",
+   "f": 711
+  },
+  {
+   "w": "dominadas",
+   "f": 720
+  },
+  {
+   "w": "seguidas.",
+   "f": 735
+  },
+  {
+   "w": "La",
+   "f": 760
+  },
+  {
+   "w": "misma",
+   "f": 764
+  },
+  {
+   "w": "barra,",
+   "f": 772
+  },
+  {
+   "w": "pero",
+   "f": 791
+  },
+  {
+   "w": "tú",
+   "f": 798
+  },
+  {
+   "w": "ya",
+   "f": 813
+  },
+  {
+   "w": "eres",
+   "f": 818
+  },
+  {
+   "w": "otro.",
+   "f": 826
+  },
+  {
+   "w": "Comenta",
+   "f": 845
+  },
+  {
+   "w": "\"yo\"",
+   "f": 859
+  },
+  {
+   "w": "si",
+   "f": 878
+  },
+  {
+   "w": "empiezas",
+   "f": 880
+  },
+  {
+   "w": "hoy.",
+   "f": 893
+  }
+ ]
+}

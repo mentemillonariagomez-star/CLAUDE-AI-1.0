@@ -113,7 +113,7 @@ const Orden: React.FC = () => (
     <path d="M760 1440 l 200 0" stroke="#f4f1ea" strokeWidth="30" />
   </g>
 );
-const Burbuja: React.FC<{ frame: number; texto: string; color: string; x?: number; y?: number }> = ({ frame, texto, color, x = 760, y = 700 }) => {
+const Burbuja: React.FC<{ frame: number; texto: string; color: string; x?: number; y?: number }> = ({ frame, texto, color, x = 760, y = 830 }) => {
   const s = interpolate(frame, [2, 10], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return (
     <g transform={`translate(${x} ${y}) scale(${s}) rotate(${Math.sin(frame / 4) * 3})`}>
@@ -199,7 +199,7 @@ export const Objeto5: React.FC<{ tipo?: string; frame: number }> = ({ tipo, fram
       return (
         <g>
           <Burbuja frame={frame} texto="#@%!" color="#ff3b5c" />
-          <Tache x={760} y={710} k={sale} />
+          <Tache x={760} y={840} k={sale} />
         </g>
       );
     case "idea":

@@ -1,0 +1,207 @@
+{
+ "habito": "YOGA 15 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS DE YOGA",
+ "cartel": "YOGA 15 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 15,
+  "sufijo": "/15 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "15 MIN DE YOGA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "caido",
+   "pose2": "arbol",
+   "etiqueta": "MINUTOS DE YOGA",
+   "objeto": "esterilla",
+   "caraB": "tranquilo",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "NO LLEGAS NI A\nTUS RODILLAS.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "perro",
+   "titulo": "TE TIEMBLAN\nLOS BRAZOS.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "tiembla": 1.5,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 30,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "arbol",
+   "titulo": "SEGUNDA POSTURA:\nAL SUELO.",
+   "color": "blanco",
+   "pose2": "caido",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 28,
+   "golpePalabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "yoga",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 30,
+   "palabra": 35
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "RESPIRAS MÁS LENTO.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · CALMA",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "guerrero",
+   "titulo": "SIN TEMBLAR.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    10,
+    15
+   ],
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "sala",
+   "pose": "arbol",
+   "titulo": "YA NO TE CAES.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "columna",
+   "titulo": "ADIÓS DOLOR\nDE ESPALDA.",
+   "color": "oro",
+   "modo": "blindada",
+   "etiqueta": "COLUMNA · SIN DOLOR",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "sala",
+   "pose": "yoga",
+   "titulo": "25 HORAS DE YOGA.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 30,
+   "palabra": 75
+  },
+  {
+   "escena": "fantasma",
+   "pose": "arbol",
+   "titulo": "EL MISMO TAPETE.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    15,
+    15
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 89
+  }
+ ]
+}

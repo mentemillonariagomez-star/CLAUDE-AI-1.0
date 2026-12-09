@@ -1,12 +1,14 @@
 // Formato "Qué le pasa a tu cuerpo si haces X durante 100 días".
 // Las tomas salen de un JSON (p. ej. plancha.json): cambiar el hábito = cambiar el JSON.
-import { AbsoluteFill, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, interpolate, random, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
-import { abdominales, burpees, caminar, Cara, correr, estirar, flexiones, pedalear, saltar, sentadillas, zancadas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
-import { ANTON, Columna, Crono, Cuenta, H, Hoja, logrado, Metrica, Musculo, Sala, W } from "./Escenas";
+import { abdominales, bailar, boxeo, burpees, caminar, curl, dominadas, puentes, rasguear, tijeras, yoga, Cara, correr, estirar, flexiones, pedalear, saltar, sentadillas, zancadas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
+import { ANTON, Columna, EtiquetaY, Crono, Cuenta, H, Hoja, logrado, Metrica, Musculo, Sala, W } from "./Escenas";
 import { Cerebro, Corazon, Escaleras, Glucosa, Objeto, Paladar } from "./Escenas2";
 import { Objeto3, Organo, Reloj } from "./Escenas3";
 import { Objeto4 } from "./Escenas4";
+import { Accesorio, Objeto5, Ojo } from "./Escenas5";
+import { BarraDias, Candado, Comenta, Flash, Palabra, Revela, Subtitulos, Versus } from "./Pro";
 import azucarVoz from "./azucar-voz.json";
 import pasosVoz from "./pasos-voz.json";
 import plancha from "./plancha.json";
@@ -36,9 +38,15 @@ type Toma = {
   organo?: string;
   hora?: string;
   golpePalabra?: number;
+  mano?: string;
+  revela?: boolean;
+  cta?: boolean;
+  caraB?: string;
+  objetoB?: string;
+  soloB?: boolean;
 };
 
-export type Guion = { habito: string; subtitulo: string; grafica: string; voz?: boolean; metrica?: string; cuenta?: Cuenta; cartel?: string; musica?: { bpm?: number; transponer?: number }; tomas: Toma[] };
+export type Guion = { habito: string; subtitulo: string; grafica: string; voz?: boolean; metrica?: string; cuenta?: Cuenta; cartel?: string; musica?: { bpm?: number; transponer?: number }; tomas: Toma[]; pro?: boolean; palabras?: Palabra[] };
 
 export const duracion = (g: Guion) => g.tomas.reduce((a, t) => a + t.dur, 0);
 export const DURACION_PLANCHA = duracion(plancha);
@@ -85,6 +93,13 @@ const Titulo: React.FC<{ texto: string; color: string }> = ({ texto, color }) =>
   );
 };
 
+const CICLOS: Record<string, (f: number) => Pose> = {
+  camina: (f) => caminar(f), sentadillas: (f) => sentadillas(f), flexiones: (f) => flexiones(f), salta: (f) => saltar(f),
+  estira: (f) => estirar(f, "tocar"), "estira-poco": (f) => estirar(f, "agacharse"), corre: (f) => correr(f), abdominales: (f) => abdominales(f),
+  burpees: (f) => burpees(f), zancadas: (f) => zancadas(f), bici: (f) => pedalear(f), dominadas, yoga, tijeras, boxeo, bailar, puentes, curl, rasguear,
+};
+const poseNombre = (n: string, f: number): Pose => (CICLOS[n] ? CICLOS[n](f) : POSES[n]);
+
 const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -96,8 +111,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   let hud: React.ReactNode = null;
   if (toma.escena === "sala" || toma.escena === "fantasma") {
     const fantasma = toma.escena === "fantasma";
-    const poseDe = (n: string, f = frame): Pose =>
-      n === "camina" ? caminar(f) : n === "sentadillas" ? sentadillas(f) : n === "flexiones" ? flexiones(f) : n === "salta" ? saltar(f) : n === "estira" ? estirar(f, "tocar") : n === "estira-poco" ? estirar(f, "agacharse") : n === "corre" ? correr(f) : n === "abdominales" ? abdominales(f) : n === "burpees" ? burpees(f) : n === "zancadas" ? zancadas(f) : n === "bici" ? pedalear(f) : POSES[n];
+    const poseDe = (n: string, f = frame) => poseNombre(n, f);
     const a = poseDe(toma.pose ?? "plancha");
     const b = poseDe(toma.pose2 ?? toma.pose ?? "plancha");
     const inicio = toma.golpe ?? 3;
@@ -126,9 +140,11 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
                 <Objeto tipo={o} frame={frame} />
                 <Objeto3 tipo={o} frame={frame} />
                 <Objeto4 tipo={o} frame={frame} />
+                <Objeto5 tipo={o} frame={frame} />
               </g>
             ))}
             {fig}
+            {toma.mano && !fantasma ? <Accesorio tipo={toma.mano} pose={pose} frame={frame} /> : null}
             {toma.pose2 === "fuerza" ? <Destellos frame={frame} /> : null}
           </Sala>
         </AbsoluteFill>
@@ -143,6 +159,20 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
         fallo={(cae && frame > (toma.golpe ?? 0)) || (toma.cara === "rendido" && !cae)}
       />
     );
+  } else if (toma.escena === "versus") {
+    const c = guion.cuenta;
+    const extra = (o?: string) => (o ? o.split("+").map((x) => <g key={x}><Objeto tipo={x} frame={frame} /><Objeto3 tipo={x} frame={frame} /><Objeto4 tipo={x} frame={frame} /><Objeto5 tipo={x} frame={frame} /></g>) : null);
+    const pa = poseNombre(toma.pose ?? "caido", frame);
+    const pb = poseNombre(toma.pose2 ?? "fuerza", frame);
+    contenido = (
+      <Versus frame={frame} a={pa} b={pb} caraA={(toma.cara ?? "rendido") as Cara} caraB={(toma.caraB ?? "sonrisa") as Cara} metrica={(c ?? guion.metrica ?? "tiempo") as Metrica} ini={c?.ini ?? 0} meta={c?.meta ?? 0} sufijo={toma.etiqueta}
+        extraA={<>{extra(toma.objeto)}{toma.mano && !toma.soloB ? <Accesorio tipo={toma.mano} pose={pa} frame={frame} /> : null}</>}
+        extraB={<>{extra(toma.objetoB ?? toma.objeto)}{toma.mano ? <Accesorio tipo={toma.mano} pose={pb} frame={frame} /> : null}</>} />
+    );
+  } else if (toma.escena === "candado") {
+    contenido = <Candado frame={frame} />;
+  } else if (toma.escena === "ojo") {
+    contenido = <Ojo frame={frame} modo={toma.modo ?? ""} etiqueta={toma.etiqueta ?? ""} />;
   } else if (toma.escena === "musculo") {
     contenido = <Musculo frame={frame} modo={toma.modo ?? ""} etiqueta={toma.etiqueta ?? ""} />;
   } else if (toma.escena === "columna") {
@@ -166,14 +196,23 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   }
 
   const sala = toma.escena === "sala" || toma.escena === "fantasma";
-  const plancha = ["plancha", "flexiones", "acostado", "acostadoCel", "abdominales", "abdoAbajo"].includes(toma.pose ?? "") || (toma.escena === "fantasma" && !toma.pose);
-  const base = sala ? (plancha ? 1.2 : 1.3) : 1;
-  const foco = sala ? (plancha ? "51% 66%" : "50% 64%") : "50% 55%";
+  const plancha = ["plancha", "flexiones", "acostado", "acostadoCel", "abdominales", "abdoAbajo", "puentes", "puenteAbajo", "puenteArriba"].includes(toma.pose ?? "") || (toma.escena === "fantasma" && !toma.pose);
+  const alto = sala && ["colgado", "dominadas"].includes(toma.pose ?? "");
+  const base = sala ? (alto ? 1.05 : plancha ? 1.2 : 1.3) : 1;
+  const foco = sala ? (alto ? "50% 85%" : plancha ? "51% 66%" : "50% 64%") : "50% 55%";
+  const dg = frame - (toma.golpe ?? 1e9);
+  const sacude = guion.pro && dg >= 0 && dg < 10 ? (10 - dg) * 2.4 : 0;
+  const sx = sacude ? (random(`sx${frame}`) - 0.5) * sacude * 2 : 0;
+  const sy = sacude ? (random(`sy${frame}`) - 0.5) * sacude * 2 : 0;
+  const versus = toma.escena === "versus" || toma.escena === "candado";
+  const sube = guion.pro && !sala && !versus ? -115 : guion.pro && plancha && toma.escena === "sala" ? -75 : 0;
   return (
     <AbsoluteFill style={{ backgroundColor: "#111" }}>
-      <AbsoluteFill style={{ transform: `scale(${zoom * base})`, transformOrigin: foco }}>{contenido}</AbsoluteFill>
-      {hud}
+      <AbsoluteFill style={{ transform: `translate(${sx}px, ${sy + sube}px) scale(${versus ? 1 : zoom * base})`, transformOrigin: foco }}>{contenido}</AbsoluteFill>
+      {toma.cta ? null : hud}
       <Titulo texto={toma.titulo} color={toma.color} />
+      {toma.revela ? <Revela /> : null}
+      {toma.cta ? <Comenta /> : null}
     </AbsoluteFill>
   );
 };
@@ -188,8 +227,48 @@ const Destellos: React.FC<{ frame: number }> = ({ frame }) => (
   </g>
 );
 
+const Progreso: React.FC<{ guion: Guion }> = ({ guion }) => {
+  const frame = useCurrentFrame();
+  let desde = 0, previo = 1, dia = 1, inicio = 0, mostrar = false;
+  for (const t of guion.tomas) {
+    const d = t.escena === "versus" || t.escena === "candado" ? 1 : t.dia ?? (t.escena === "fantasma" ? 100 : previo);
+    if (frame >= desde && frame < desde + t.dur) {
+      mostrar = !(t.escena === "versus" || t.escena === "candado" || t.escena === "hoja" || t.cta);
+      dia = d; inicio = desde;
+      break;
+    }
+    previo = d; desde += t.dur;
+  }
+  if (!mostrar) return null;
+  const v = interpolate(frame - inicio, [0, 14], [previo, dia], { extrapolateRight: "clamp" });
+  return <BarraDias dia={v} />;
+};
+
 export const Video100Dias: React.FC<{ guion: Guion; slug: string }> = ({ guion, slug }) => {
   let desde = 0;
+  if (guion.pro) {
+    let d2 = 0;
+    return (
+      <EtiquetaY.Provider value={1540}>
+        <AbsoluteFill style={{ backgroundColor: "#111", width: W, height: H }}>
+          {guion.tomas.map((toma, i) => {
+            const el = (
+              <Sequence key={i} from={d2} durationInFrames={toma.dur}>
+                <TomaVista toma={toma} guion={guion} />
+                {i > 0 ? <Flash /> : null}
+              </Sequence>
+            );
+            d2 += toma.dur;
+            return el;
+          })}
+          <Progreso guion={guion} />
+          {guion.palabras ? <Subtitulos palabras={guion.palabras} /> : null}
+          <Audio src={staticFile(`cuerpo/${slug}/musica-y-efectos.wav`)} />
+          {guion.voz ? <Audio src={staticFile(`cuerpo/${slug}/narracion.wav`)} /> : null}
+        </AbsoluteFill>
+      </EtiquetaY.Provider>
+    );
+  }
   return (
     <AbsoluteFill style={{ backgroundColor: "#111", width: W, height: H }}>
       {guion.tomas.map((toma, i) => {

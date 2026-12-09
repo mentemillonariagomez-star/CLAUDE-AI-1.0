@@ -1,0 +1,555 @@
+{
+ "habito": "MENOS SAL",
+ "subtitulo": "100 DÍAS",
+ "grafica": "GRAMOS DE SAL AL DÍA",
+ "cartel": "MENOS SAL",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 5,
+  "sufijo": "G",
+  "etiqueta": "SAL"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "MENOS SAL\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "GRAMOS DE SAL AL DÍA",
+   "objeto": "salero-echa",
+   "objetoB": "salero-no",
+   "dur": 54,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 63,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "TODO TE SABE A NADA.",
+   "color": "rojo",
+   "objeto": "silla+salero",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 64,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "BUSCAS EL SALERO.",
+   "color": "rojo",
+   "objeto": "salero",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 36,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "UN PUÑADO DE SAL.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "salero-echa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    10,
+    14
+   ],
+   "golpe": 38,
+   "dur": 61,
+   "palabra": 22,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "salero-no",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    10,
+    9
+   ],
+   "dur": 74,
+   "palabra": 30
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TOBILLOS DESHINCHADOS.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "TOBILLOS · SIN RETENCIÓN",
+   "dia": 7,
+   "dur": 76,
+   "palabra": 38
+  },
+  {
+   "escena": "paladar",
+   "titulo": "LA COMIDA DE LA\nCALLE: SALADÍSIMA.",
+   "color": "blanco",
+   "etiqueta": "PALADAR · SE REINICIA",
+   "dia": 30,
+   "dur": 108,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO BUSCAS\nEL SALERO.",
+   "color": "blanco",
+   "objeto": "salero-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 46,
+   "palabra": 55
+  },
+  {
+   "escena": "corazon",
+   "titulo": "TU PRESIÓN BAJA.",
+   "color": "oro",
+   "modo": "fuerte",
+   "etiqueta": "PRESIÓN · NORMAL",
+   "dia": 60,
+   "revela": true,
+   "dur": 84,
+   "palabra": 61
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS CUIDANDO\nTU CORAZÓN.",
+   "color": "blanco",
+   "objeto": "salero-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 82,
+   "palabra": 68
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO SALERO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "salero",
+   "dur": 36,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    5,
+    5
+   ],
+   "meta": true,
+   "dur": 52,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "cta": true,
+   "dur": 87,
+   "palabra": 83
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Menos",
+   "f": 2
+  },
+  {
+   "w": "sal",
+   "f": 11
+  },
+  {
+   "w": "durante",
+   "f": 17
+  },
+  {
+   "w": "100",
+   "f": 30
+  },
+  {
+   "w": "días.",
+   "f": 37
+  },
+  {
+   "w": "El",
+   "f": 57
+  },
+  {
+   "w": "día",
+   "f": 61
+  },
+  {
+   "w": "60",
+   "f": 73
+  },
+  {
+   "w": "no",
+   "f": 85
+  },
+  {
+   "w": "te",
+   "f": 89
+  },
+  {
+   "w": "lo",
+   "f": 92
+  },
+  {
+   "w": "esperas.",
+   "f": 95
+  },
+  {
+   "w": "Día",
+   "f": 120
+  },
+  {
+   "w": "1:",
+   "f": 128
+  },
+  {
+   "w": "todo",
+   "f": 146
+  },
+  {
+   "w": "te",
+   "f": 153
+  },
+  {
+   "w": "sabe",
+   "f": 157
+  },
+  {
+   "w": "a",
+   "f": 163
+  },
+  {
+   "w": "nada.",
+   "f": 165
+  },
+  {
+   "w": "Buscas",
+   "f": 184
+  },
+  {
+   "w": "el",
+   "f": 195
+  },
+  {
+   "w": "salero",
+   "f": 199
+  },
+  {
+   "w": "y",
+   "f": 220
+  },
+  {
+   "w": "en",
+   "f": 222
+  },
+  {
+   "w": "la",
+   "f": 225
+  },
+  {
+   "w": "cena",
+   "f": 228
+  },
+  {
+   "w": "le",
+   "f": 239
+  },
+  {
+   "w": "pones",
+   "f": 243
+  },
+  {
+   "w": "un",
+   "f": 253
+  },
+  {
+   "w": "puñado.",
+   "f": 258
+  },
+  {
+   "w": "Pero",
+   "f": 281
+  },
+  {
+   "w": "al",
+   "f": 286
+  },
+  {
+   "w": "día",
+   "f": 289
+  },
+  {
+   "w": "siguiente",
+   "f": 295
+  },
+  {
+   "w": "lo",
+   "f": 311
+  },
+  {
+   "w": "intentas",
+   "f": 314
+  },
+  {
+   "w": "otra",
+   "f": 329
+  },
+  {
+   "w": "vez.",
+   "f": 335
+  },
+  {
+   "w": "Día",
+   "f": 355
+  },
+  {
+   "w": "7:",
+   "f": 362
+  },
+  {
+   "w": "tus",
+   "f": 381
+  },
+  {
+   "w": "tobillos",
+   "f": 387
+  },
+  {
+   "w": "se",
+   "f": 400
+  },
+  {
+   "w": "deshinchan.",
+   "f": 403
+  },
+  {
+   "w": "Día",
+   "f": 431
+  },
+  {
+   "w": "30:",
+   "f": 438
+  },
+  {
+   "w": "la",
+   "f": 460
+  },
+  {
+   "w": "comida",
+   "f": 464
+  },
+  {
+   "w": "de",
+   "f": 473
+  },
+  {
+   "w": "la",
+   "f": 476
+  },
+  {
+   "w": "calle",
+   "f": 479
+  },
+  {
+   "w": "te",
+   "f": 490
+  },
+  {
+   "w": "sabe",
+   "f": 495
+  },
+  {
+   "w": "demasiado",
+   "f": 501
+  },
+  {
+   "w": "salada.",
+   "f": 517
+  },
+  {
+   "w": "Ya",
+   "f": 539
+  },
+  {
+   "w": "no",
+   "f": 543
+  },
+  {
+   "w": "buscas",
+   "f": 547
+  },
+  {
+   "w": "el",
+   "f": 556
+  },
+  {
+   "w": "salero.",
+   "f": 560
+  },
+  {
+   "w": "Y",
+   "f": 582
+  },
+  {
+   "w": "el",
+   "f": 585
+  },
+  {
+   "w": "día",
+   "f": 589
+  },
+  {
+   "w": "60:",
+   "f": 605
+  },
+  {
+   "w": "tu",
+   "f": 620
+  },
+  {
+   "w": "presión",
+   "f": 624
+  },
+  {
+   "w": "arterial",
+   "f": 635
+  },
+  {
+   "w": "baja.",
+   "f": 648
+  },
+  {
+   "w": "Día",
+   "f": 669
+  },
+  {
+   "w": "100:",
+   "f": 677
+  },
+  {
+   "w": "100",
+   "f": 695
+  },
+  {
+   "w": "días",
+   "f": 702
+  },
+  {
+   "w": "cuidando",
+   "f": 711
+  },
+  {
+   "w": "tu",
+   "f": 723
+  },
+  {
+   "w": "corazón.",
+   "f": 727
+  },
+  {
+   "w": "El",
+   "f": 751
+  },
+  {
+   "w": "mismo",
+   "f": 756
+  },
+  {
+   "w": "salero,",
+   "f": 765
+  },
+  {
+   "w": "pero",
+   "f": 787
+  },
+  {
+   "w": "tú",
+   "f": 793
+  },
+  {
+   "w": "ya",
+   "f": 808
+  },
+  {
+   "w": "eres",
+   "f": 813
+  },
+  {
+   "w": "otro.",
+   "f": 821
+  },
+  {
+   "w": "Comenta",
+   "f": 839
+  },
+  {
+   "w": "\"yo\"",
+   "f": 851
+  },
+  {
+   "w": "si",
+   "f": 868
+  },
+  {
+   "w": "empiezas",
+   "f": 871
+  },
+  {
+   "w": "hoy.",
+   "f": 884
+  }
+ ]
+}

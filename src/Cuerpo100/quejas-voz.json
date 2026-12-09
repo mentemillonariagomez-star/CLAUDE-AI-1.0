@@ -1,0 +1,567 @@
+{
+ "habito": "CERO QUEJAS",
+ "subtitulo": "100 DÍAS",
+ "grafica": "QUEJAS AL DÍA",
+ "cartel": "CERO QUEJAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 30,
+  "meta": 0,
+  "sufijo": "/DÍA",
+  "etiqueta": "QUEJAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "CERO QUEJAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "fuerza",
+   "etiqueta": "QUEJAS AL DÍA",
+   "objeto": "queja",
+   "objetoB": "queja-no",
+   "cara": "esfuerzo",
+   "dur": 57,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 63,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE QUEJAS DEL TRÁFICO.",
+   "color": "rojo",
+   "objeto": "queja",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    5,
+    12
+   ],
+   "dur": 60,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DEL CLIMA...",
+   "color": "rojo",
+   "objeto": "queja",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    12,
+    20
+   ],
+   "dur": 25,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "PIERDES LA CUENTA.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "queja",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    20,
+    30
+   ],
+   "golpe": 39,
+   "dur": 76,
+   "palabra": 20,
+   "golpePalabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    25,
+    25
+   ],
+   "dur": 83,
+   "palabra": 28
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "NOTAS CADA QUEJA.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ATENCIÓN",
+   "dia": 7,
+   "dur": 93,
+   "palabra": 36
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "SOLUCIONES,\nNO CULPABLES.",
+   "color": "blanco",
+   "objeto": "idea",
+   "cara": "serio",
+   "dia": 30,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 97,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO TE QUEJAS\nPOR TODO.",
+   "color": "blanco",
+   "objeto": "queja-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 47,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LA GENTE QUIERE\nESTAR CERCA DE TI.",
+   "color": "oro",
+   "objeto": "amigos+corazones",
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    1,
+    1
+   ],
+   "revela": true,
+   "dur": 99,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS SIN QUEJARTE.",
+   "color": "blanco",
+   "objeto": "queja-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 78,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO TRÁFICO.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 37,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 44,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    30,
+    30
+   ],
+   "cta": true,
+   "dur": 90,
+   "palabra": 83
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Cero",
+   "f": 2
+  },
+  {
+   "w": "quejas",
+   "f": 10
+  },
+  {
+   "w": "durante",
+   "f": 20
+  },
+  {
+   "w": "100",
+   "f": 32
+  },
+  {
+   "w": "días.",
+   "f": 38
+  },
+  {
+   "w": "El",
+   "f": 60
+  },
+  {
+   "w": "día",
+   "f": 64
+  },
+  {
+   "w": "60",
+   "f": 75
+  },
+  {
+   "w": "no",
+   "f": 88
+  },
+  {
+   "w": "te",
+   "f": 92
+  },
+  {
+   "w": "lo",
+   "f": 95
+  },
+  {
+   "w": "esperas.",
+   "f": 98
+  },
+  {
+   "w": "Día",
+   "f": 123
+  },
+  {
+   "w": "1:",
+   "f": 130
+  },
+  {
+   "w": "te",
+   "f": 148
+  },
+  {
+   "w": "quejas",
+   "f": 151
+  },
+  {
+   "w": "del",
+   "f": 159
+  },
+  {
+   "w": "tráfico,",
+   "f": 163
+  },
+  {
+   "w": "del",
+   "f": 183
+  },
+  {
+   "w": "clima",
+   "f": 188
+  },
+  {
+   "w": "y",
+   "f": 208
+  },
+  {
+   "w": "antes",
+   "f": 211
+  },
+  {
+   "w": "del",
+   "f": 218
+  },
+  {
+   "w": "mediodía",
+   "f": 223
+  },
+  {
+   "w": "ya",
+   "f": 242
+  },
+  {
+   "w": "perdiste",
+   "f": 247
+  },
+  {
+   "w": "la",
+   "f": 259
+  },
+  {
+   "w": "cuenta.",
+   "f": 262
+  },
+  {
+   "w": "Pero",
+   "f": 284
+  },
+  {
+   "w": "al",
+   "f": 290
+  },
+  {
+   "w": "día",
+   "f": 292
+  },
+  {
+   "w": "siguiente",
+   "f": 298
+  },
+  {
+   "w": "lo",
+   "f": 322
+  },
+  {
+   "w": "intentas",
+   "f": 325
+  },
+  {
+   "w": "otra",
+   "f": 341
+  },
+  {
+   "w": "vez.",
+   "f": 348
+  },
+  {
+   "w": "Día",
+   "f": 367
+  },
+  {
+   "w": "7:",
+   "f": 374
+  },
+  {
+   "w": "notas",
+   "f": 394
+  },
+  {
+   "w": "cada",
+   "f": 405
+  },
+  {
+   "w": "queja",
+   "f": 412
+  },
+  {
+   "w": "antes",
+   "f": 424
+  },
+  {
+   "w": "de",
+   "f": 433
+  },
+  {
+   "w": "decirla.",
+   "f": 435
+  },
+  {
+   "w": "Día",
+   "f": 460
+  },
+  {
+   "w": "30:",
+   "f": 467
+  },
+  {
+   "w": "buscas",
+   "f": 489
+  },
+  {
+   "w": "soluciones",
+   "f": 499
+  },
+  {
+   "w": "en",
+   "f": 518
+  },
+  {
+   "w": "vez",
+   "f": 522
+  },
+  {
+   "w": "de",
+   "f": 527
+  },
+  {
+   "w": "culpables.",
+   "f": 531
+  },
+  {
+   "w": "Ya",
+   "f": 557
+  },
+  {
+   "w": "no",
+   "f": 561
+  },
+  {
+   "w": "te",
+   "f": 565
+  },
+  {
+   "w": "quejas",
+   "f": 568
+  },
+  {
+   "w": "por",
+   "f": 578
+  },
+  {
+   "w": "todo.",
+   "f": 583
+  },
+  {
+   "w": "Y",
+   "f": 601
+  },
+  {
+   "w": "el",
+   "f": 604
+  },
+  {
+   "w": "día",
+   "f": 607
+  },
+  {
+   "w": "60:",
+   "f": 620
+  },
+  {
+   "w": "la",
+   "f": 639
+  },
+  {
+   "w": "gente",
+   "f": 644
+  },
+  {
+   "w": "quiere",
+   "f": 655
+  },
+  {
+   "w": "estar",
+   "f": 662
+  },
+  {
+   "w": "cerca",
+   "f": 673
+  },
+  {
+   "w": "de",
+   "f": 683
+  },
+  {
+   "w": "ti.",
+   "f": 687
+  },
+  {
+   "w": "Día",
+   "f": 703
+  },
+  {
+   "w": "100:",
+   "f": 712
+  },
+  {
+   "w": "100",
+   "f": 731
+  },
+  {
+   "w": "días",
+   "f": 738
+  },
+  {
+   "w": "sin",
+   "f": 750
+  },
+  {
+   "w": "quejarte.",
+   "f": 755
+  },
+  {
+   "w": "El",
+   "f": 781
+  },
+  {
+   "w": "mismo",
+   "f": 785
+  },
+  {
+   "w": "tráfico,",
+   "f": 795
+  },
+  {
+   "w": "pero",
+   "f": 818
+  },
+  {
+   "w": "tú",
+   "f": 826
+  },
+  {
+   "w": "ya",
+   "f": 831
+  },
+  {
+   "w": "eres",
+   "f": 835
+  },
+  {
+   "w": "otro.",
+   "f": 843
+  },
+  {
+   "w": "Comenta",
+   "f": 862
+  },
+  {
+   "w": "\"yo\"",
+   "f": 875
+  },
+  {
+   "w": "si",
+   "f": 893
+  },
+  {
+   "w": "empiezas",
+   "f": 896
+  },
+  {
+   "w": "hoy.",
+   "f": 908
+  }
+ ]
+}

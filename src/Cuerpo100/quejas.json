@@ -1,0 +1,212 @@
+{
+ "habito": "CERO QUEJAS",
+ "subtitulo": "100 DÍAS",
+ "grafica": "QUEJAS AL DÍA",
+ "cartel": "CERO QUEJAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 30,
+  "meta": 0,
+  "sufijo": "/DÍA",
+  "etiqueta": "QUEJAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "CERO QUEJAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "fuerza",
+   "etiqueta": "QUEJAS AL DÍA",
+   "objeto": "queja",
+   "objetoB": "queja-no",
+   "cara": "esfuerzo",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE QUEJAS DEL TRÁFICO.",
+   "color": "rojo",
+   "objeto": "queja",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    5,
+    12
+   ],
+   "dur": 30,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DEL CLIMA...",
+   "color": "rojo",
+   "objeto": "queja",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    12,
+    20
+   ],
+   "dur": 30,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "PIERDES LA CUENTA.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "queja",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    20,
+    30
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 20,
+   "golpePalabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    25,
+    25
+   ],
+   "dur": 30,
+   "palabra": 28
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "NOTAS CADA QUEJA.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ATENCIÓN",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 36
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "SOLUCIONES,\nNO CULPABLES.",
+   "color": "blanco",
+   "objeto": "idea",
+   "cara": "serio",
+   "dia": 30,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO TE QUEJAS\nPOR TODO.",
+   "color": "blanco",
+   "objeto": "queja-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LA GENTE QUIERE\nESTAR CERCA DE TI.",
+   "color": "oro",
+   "objeto": "amigos+corazones",
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    1,
+    1
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS SIN QUEJARTE.",
+   "color": "blanco",
+   "objeto": "queja-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO TRÁFICO.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    30,
+    30
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 83
+  }
+ ]
+}

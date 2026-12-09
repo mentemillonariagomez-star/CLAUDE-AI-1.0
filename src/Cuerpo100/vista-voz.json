@@ -1,0 +1,596 @@
+{
+ "habito": "DESCANSAR LA VISTA",
+ "subtitulo": "CADA 20 MIN · 100 DÍAS",
+ "grafica": "DESCANSOS AL DÍA",
+ "cartel": "DESCANSAR LA VISTA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 24,
+  "sufijo": "/DÍA",
+  "etiqueta": "DESCANSOS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DESCANSAR LA VISTA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "recto",
+   "etiqueta": "DESCANSOS AL DÍA",
+   "objeto": "silla+pantalla-roja",
+   "objetoB": "silla+pantalla",
+   "caraB": "tranquilo",
+   "dur": 108,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 67,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "SE TE OLVIDA.",
+   "color": "rojo",
+   "objeto": "silla+pantalla",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 56,
+   "palabra": 16
+  },
+  {
+   "escena": "ojo",
+   "titulo": "TE ARDEN LOS OJOS.",
+   "color": "rojo",
+   "modo": "mal",
+   "etiqueta": "OJOS · IRRITADOS",
+   "dia": 1,
+   "dur": 38,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "DE NOCHE: DOLOR\nDE CABEZA.",
+   "color": "blanco",
+   "objeto": "silla+pantalla-roja",
+   "cara": "rendido",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 23,
+   "dur": 58,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+pantalla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    6
+   ],
+   "dur": 77,
+   "palabra": 33
+  },
+  {
+   "escena": "ojo",
+   "titulo": "OJOS SIN ROJO.",
+   "color": "cian",
+   "modo": "bien",
+   "etiqueta": "OJOS · LIMPIOS",
+   "dia": 7,
+   "dur": 86,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "MIRAS A LO LEJOS.",
+   "color": "blanco",
+   "objeto": "silla+pantalla",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    20,
+    24
+   ],
+   "dur": 82,
+   "palabra": 50
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "YA NO TE DUELE\nLA CABEZA.",
+   "color": "blanco",
+   "modo": "calma",
+   "etiqueta": "CABEZA · SIN DOLOR",
+   "dia": 45,
+   "dur": 47,
+   "palabra": 58
+  },
+  {
+   "escena": "ojo",
+   "titulo": "8 HORAS DE PANTALLA,\nOJOS FRESCOS.",
+   "color": "oro",
+   "modo": "bien",
+   "etiqueta": "OJOS · DESCANSADOS",
+   "dia": 60,
+   "revela": true,
+   "dur": 168,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "2.000 DESCANSOS.",
+   "color": "blanco",
+   "objeto": "silla+pantalla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    24,
+    24
+   ],
+   "dur": 65,
+   "palabra": 82
+  },
+  {
+   "escena": "fantasma",
+   "pose": "recto",
+   "titulo": "LA MISMA PANTALLA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla+pantalla",
+   "dur": 36,
+   "palabra": 87
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    24,
+    24
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 90
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 90,
+   "palabra": 95
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Descansar",
+   "f": 2
+  },
+  {
+   "w": "la",
+   "f": 17
+  },
+  {
+   "w": "vista",
+   "f": 20
+  },
+  {
+   "w": "cada",
+   "f": 29
+  },
+  {
+   "w": "20",
+   "f": 38
+  },
+  {
+   "w": "minutos",
+   "f": 45
+  },
+  {
+   "w": "durante",
+   "f": 68
+  },
+  {
+   "w": "100",
+   "f": 81
+  },
+  {
+   "w": "días.",
+   "f": 89
+  },
+  {
+   "w": "El",
+   "f": 111
+  },
+  {
+   "w": "día",
+   "f": 115
+  },
+  {
+   "w": "60",
+   "f": 131
+  },
+  {
+   "w": "no",
+   "f": 143
+  },
+  {
+   "w": "te",
+   "f": 148
+  },
+  {
+   "w": "lo",
+   "f": 151
+  },
+  {
+   "w": "esperas.",
+   "f": 153
+  },
+  {
+   "w": "Día",
+   "f": 178
+  },
+  {
+   "w": "1:",
+   "f": 187
+  },
+  {
+   "w": "se",
+   "f": 205
+  },
+  {
+   "w": "te",
+   "f": 208
+  },
+  {
+   "w": "olvida,",
+   "f": 212
+  },
+  {
+   "w": "te",
+   "f": 234
+  },
+  {
+   "w": "arden",
+   "f": 238
+  },
+  {
+   "w": "los",
+   "f": 246
+  },
+  {
+   "w": "ojos",
+   "f": 251
+  },
+  {
+   "w": "y",
+   "f": 272
+  },
+  {
+   "w": "en",
+   "f": 274
+  },
+  {
+   "w": "la",
+   "f": 277
+  },
+  {
+   "w": "noche",
+   "f": 280
+  },
+  {
+   "w": "te",
+   "f": 290
+  },
+  {
+   "w": "duele",
+   "f": 295
+  },
+  {
+   "w": "la",
+   "f": 303
+  },
+  {
+   "w": "cabeza.",
+   "f": 307
+  },
+  {
+   "w": "Pero",
+   "f": 330
+  },
+  {
+   "w": "al",
+   "f": 335
+  },
+  {
+   "w": "día",
+   "f": 339
+  },
+  {
+   "w": "siguiente",
+   "f": 345
+  },
+  {
+   "w": "lo",
+   "f": 359
+  },
+  {
+   "w": "intentas",
+   "f": 362
+  },
+  {
+   "w": "otra",
+   "f": 381
+  },
+  {
+   "w": "vez.",
+   "f": 388
+  },
+  {
+   "w": "Día",
+   "f": 407
+  },
+  {
+   "w": "7:",
+   "f": 415
+  },
+  {
+   "w": "tus",
+   "f": 434
+  },
+  {
+   "w": "ojos",
+   "f": 440
+  },
+  {
+   "w": "ya",
+   "f": 452
+  },
+  {
+   "w": "no",
+   "f": 455
+  },
+  {
+   "w": "se",
+   "f": 458
+  },
+  {
+   "w": "ponen",
+   "f": 462
+  },
+  {
+   "w": "rojos.",
+   "f": 471
+  },
+  {
+   "w": "Día",
+   "f": 493
+  },
+  {
+   "w": "30:",
+   "f": 499
+  },
+  {
+   "w": "miras",
+   "f": 521
+  },
+  {
+   "w": "a",
+   "f": 530
+  },
+  {
+   "w": "lo",
+   "f": 532
+  },
+  {
+   "w": "lejos",
+   "f": 535
+  },
+  {
+   "w": "sin",
+   "f": 544
+  },
+  {
+   "w": "pensarlo.",
+   "f": 550
+  },
+  {
+   "w": "Ya",
+   "f": 575
+  },
+  {
+   "w": "no",
+   "f": 579
+  },
+  {
+   "w": "te",
+   "f": 581
+  },
+  {
+   "w": "duele",
+   "f": 585
+  },
+  {
+   "w": "la",
+   "f": 593
+  },
+  {
+   "w": "cabeza.",
+   "f": 596
+  },
+  {
+   "w": "Y",
+   "f": 620
+  },
+  {
+   "w": "el",
+   "f": 622
+  },
+  {
+   "w": "día",
+   "f": 626
+  },
+  {
+   "w": "60:",
+   "f": 637
+  },
+  {
+   "w": "terminas",
+   "f": 656
+  },
+  {
+   "w": "el",
+   "f": 669
+  },
+  {
+   "w": "día",
+   "f": 673
+  },
+  {
+   "w": "sin",
+   "f": 680
+  },
+  {
+   "w": "ojos",
+   "f": 685
+  },
+  {
+   "w": "cansados,",
+   "f": 693
+  },
+  {
+   "w": "aunque",
+   "f": 718
+  },
+  {
+   "w": "trabajes",
+   "f": 725
+  },
+  {
+   "w": "8",
+   "f": 737
+  },
+  {
+   "w": "horas",
+   "f": 745
+  },
+  {
+   "w": "frente",
+   "f": 753
+  },
+  {
+   "w": "a",
+   "f": 760
+  },
+  {
+   "w": "la",
+   "f": 762
+  },
+  {
+   "w": "pantalla.",
+   "f": 765
+  },
+  {
+   "w": "Día",
+   "f": 790
+  },
+  {
+   "w": "100:",
+   "f": 798
+  },
+  {
+   "w": "2.000",
+   "f": 816
+  },
+  {
+   "w": "descansos.",
+   "f": 827
+  },
+  {
+   "w": "La",
+   "f": 855
+  },
+  {
+   "w": "misma",
+   "f": 858
+  },
+  {
+   "w": "pantalla,",
+   "f": 867
+  },
+  {
+   "w": "pero",
+   "f": 891
+  },
+  {
+   "w": "tú",
+   "f": 897
+  },
+  {
+   "w": "ya",
+   "f": 904
+  },
+  {
+   "w": "eres",
+   "f": 908
+  },
+  {
+   "w": "otro.",
+   "f": 915
+  },
+  {
+   "w": "Comenta",
+   "f": 934
+  },
+  {
+   "w": "\"yo\"",
+   "f": 946
+  },
+  {
+   "w": "si",
+   "f": 964
+  },
+  {
+   "w": "empiezas",
+   "f": 967
+  },
+  {
+   "w": "hoy.",
+   "f": 981
+  }
+ ]
+}

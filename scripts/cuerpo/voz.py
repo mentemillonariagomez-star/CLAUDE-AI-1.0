@@ -91,5 +91,7 @@ for i, t in enumerate(guion["tomas"]):
         gp = t.get("golpePalabra", t["palabra"] + 2)
         toma["golpe"] = max(3, round((nuevo(pal[gp]["start"]) - LEAD) * FPS) - inicios[i])
     nuevo_guion["tomas"].append(toma)
+if guion.get("pro"):  # subtítulos palabra a palabra
+    nuevo_guion["palabras"] = [{"w": w["text"], "f": round(nuevo(w["start"]) * FPS)} for w in pal]
 json.dump(nuevo_guion, open(RAIZ / f"src/Cuerpo100/{slug}-voz.json", "w"), ensure_ascii=False, indent=1)
 print(f"voz {dur_voz:.2f}s · video {fin / FPS:.2f}s ({fin} frames)")

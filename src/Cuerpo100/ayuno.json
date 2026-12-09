@@ -1,0 +1,195 @@
+{
+ "habito": "AYUNO 16 H",
+ "subtitulo": "100 DÍAS",
+ "grafica": "HORAS DE AYUNO",
+ "cartel": "AYUNO 16 H",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 16,
+  "sufijo": "/16 H"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "AYUNO DE 16 HORAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "HORAS DE AYUNO",
+   "objeto": "refri",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "organo",
+   "titulo": "TE RUGE EL ESTÓMAGO.",
+   "color": "rojo",
+   "organo": "estomago",
+   "modo": "mal",
+   "etiqueta": "ESTÓMAGO · HAMBRE",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "TE DUELE LA CABEZA.",
+   "color": "rojo",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    6,
+    8
+   ],
+   "dur": 30,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "10 PM: ABRES EL REFRI.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "refri",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    8,
+    8
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "refri",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "EL HAMBRE SE\nCALMA SOLA.",
+   "color": "cian",
+   "modo": "estable",
+   "etiqueta": "GLUCOSA · ESTABLE",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "reloj",
+   "titulo": "MEDIODÍA SIN ANSIEDAD.",
+   "color": "blanco",
+   "hora": "12:00 PM",
+   "modo": "dia",
+   "etiqueta": "12:00 · TRANQUILO",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PICAS\nENTRE COMIDAS.",
+   "color": "blanco",
+   "objeto": "refri",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    16,
+    16
+   ],
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "organo",
+   "titulo": "QUEMAS GRASA\nCOMO ENERGÍA.",
+   "color": "oro",
+   "organo": "higado",
+   "modo": "bien",
+   "etiqueta": "HÍGADO · QUEMA GRASA",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "1.600 HORAS DE AYUNO.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    16,
+    16
+   ],
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO RELOJ.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    16,
+    16
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 82
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 87
+  }
+ ]
+}

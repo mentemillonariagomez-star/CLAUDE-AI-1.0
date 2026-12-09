@@ -1,0 +1,571 @@
+{
+ "habito": "GUITARRA 15 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS TOCANDO",
+ "cartel": "GUITARRA 15 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 15,
+  "sufijo": "/15 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "15 MIN DE GUITARRA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "rasguear",
+   "etiqueta": "MINUTOS TOCANDO",
+   "objeto": "silla",
+   "objetoB": "silla+notas",
+   "mano": "guitarra",
+   "dur": 90,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 67,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "TE DUELEN LOS DEDOS.",
+   "color": "rojo",
+   "objeto": "silla",
+   "mano": "guitarra",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 64,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "NO SUENA NADA.",
+   "color": "rojo",
+   "objeto": "silla",
+   "mano": "guitarra",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    3
+   ],
+   "dur": 30,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "guitarra",
+   "titulo": "MINUTO 5: LA GUARDAS.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    4,
+    5
+   ],
+   "golpe": 39,
+   "dur": 64,
+   "palabra": 25,
+   "golpePalabra": 31
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla",
+   "mano": "guitarra",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 82,
+   "palabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "TUS PRIMEROS ACORDES.",
+   "color": "cian",
+   "objeto": "silla+notas",
+   "mano": "guitarra",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    5,
+    10
+   ],
+   "dur": 84,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "TU PRIMERA CANCIÓN.",
+   "color": "blanco",
+   "objeto": "silla+notas",
+   "mano": "guitarra",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 91,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "YA NO DUELEN\nLOS DEDOS.",
+   "color": "blanco",
+   "objeto": "silla+notas",
+   "mano": "guitarra",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 51,
+   "palabra": 54
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TOCAS SIN MIRAR\nTUS MANOS.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · MEMORIA MUSCULAR",
+   "dia": 60,
+   "revela": true,
+   "dur": 84,
+   "palabra": 61
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "25 HORAS TOCANDO.",
+   "color": "blanco",
+   "objeto": "silla+notas",
+   "mano": "guitarra",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 76,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "rasguear",
+   "titulo": "LA MISMA GUITARRA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla",
+   "dur": 34,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    15,
+    15
+   ],
+   "meta": true,
+   "dur": 50,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 81,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "15",
+   "f": 2
+  },
+  {
+   "w": "minutos",
+   "f": 11
+  },
+  {
+   "w": "de",
+   "f": 23
+  },
+  {
+   "w": "guitarra",
+   "f": 26
+  },
+  {
+   "w": "al",
+   "f": 37
+  },
+  {
+   "w": "día",
+   "f": 41
+  },
+  {
+   "w": "durante",
+   "f": 49
+  },
+  {
+   "w": "100",
+   "f": 63
+  },
+  {
+   "w": "días.",
+   "f": 71
+  },
+  {
+   "w": "El",
+   "f": 93
+  },
+  {
+   "w": "día",
+   "f": 97
+  },
+  {
+   "w": "60",
+   "f": 109
+  },
+  {
+   "w": "no",
+   "f": 127
+  },
+  {
+   "w": "te",
+   "f": 131
+  },
+  {
+   "w": "lo",
+   "f": 133
+  },
+  {
+   "w": "esperas.",
+   "f": 136
+  },
+  {
+   "w": "Día",
+   "f": 160
+  },
+  {
+   "w": "1:",
+   "f": 167
+  },
+  {
+   "w": "te",
+   "f": 184
+  },
+  {
+   "w": "duelen",
+   "f": 188
+  },
+  {
+   "w": "los",
+   "f": 198
+  },
+  {
+   "w": "dedos,",
+   "f": 202
+  },
+  {
+   "w": "no",
+   "f": 224
+  },
+  {
+   "w": "suena",
+   "f": 228
+  },
+  {
+   "w": "nada",
+   "f": 235
+  },
+  {
+   "w": "y",
+   "f": 254
+  },
+  {
+   "w": "a",
+   "f": 256
+  },
+  {
+   "w": "los",
+   "f": 259
+  },
+  {
+   "w": "5",
+   "f": 263
+  },
+  {
+   "w": "minutos",
+   "f": 272
+  },
+  {
+   "w": "la",
+   "f": 289
+  },
+  {
+   "w": "guardas.",
+   "f": 293
+  },
+  {
+   "w": "Pero",
+   "f": 318
+  },
+  {
+   "w": "al",
+   "f": 323
+  },
+  {
+   "w": "día",
+   "f": 327
+  },
+  {
+   "w": "siguiente",
+   "f": 333
+  },
+  {
+   "w": "lo",
+   "f": 357
+  },
+  {
+   "w": "intentas",
+   "f": 359
+  },
+  {
+   "w": "otra",
+   "f": 374
+  },
+  {
+   "w": "vez.",
+   "f": 381
+  },
+  {
+   "w": "Día",
+   "f": 400
+  },
+  {
+   "w": "7:",
+   "f": 407
+  },
+  {
+   "w": "te",
+   "f": 427
+  },
+  {
+   "w": "salen",
+   "f": 431
+  },
+  {
+   "w": "tus",
+   "f": 441
+  },
+  {
+   "w": "primeros",
+   "f": 446
+  },
+  {
+   "w": "acordes.",
+   "f": 459
+  },
+  {
+   "w": "Día",
+   "f": 484
+  },
+  {
+   "w": "30:",
+   "f": 491
+  },
+  {
+   "w": "tocas",
+   "f": 513
+  },
+  {
+   "w": "tu",
+   "f": 524
+  },
+  {
+   "w": "primera",
+   "f": 527
+  },
+  {
+   "w": "canción",
+   "f": 539
+  },
+  {
+   "w": "completa.",
+   "f": 550
+  },
+  {
+   "w": "Ya",
+   "f": 575
+  },
+  {
+   "w": "no",
+   "f": 580
+  },
+  {
+   "w": "te",
+   "f": 584
+  },
+  {
+   "w": "duelen",
+   "f": 587
+  },
+  {
+   "w": "los",
+   "f": 597
+  },
+  {
+   "w": "dedos",
+   "f": 602
+  },
+  {
+   "w": "y",
+   "f": 623
+  },
+  {
+   "w": "el",
+   "f": 626
+  },
+  {
+   "w": "día",
+   "f": 629
+  },
+  {
+   "w": "60",
+   "f": 641
+  },
+  {
+   "w": "tocas",
+   "f": 660
+  },
+  {
+   "w": "sin",
+   "f": 671
+  },
+  {
+   "w": "mirar",
+   "f": 676
+  },
+  {
+   "w": "tus",
+   "f": 684
+  },
+  {
+   "w": "manos.",
+   "f": 689
+  },
+  {
+   "w": "Día",
+   "f": 710
+  },
+  {
+   "w": "100:",
+   "f": 718
+  },
+  {
+   "w": "25",
+   "f": 736
+  },
+  {
+   "w": "horas",
+   "f": 753
+  },
+  {
+   "w": "tocando.",
+   "f": 762
+  },
+  {
+   "w": "La",
+   "f": 786
+  },
+  {
+   "w": "misma",
+   "f": 789
+  },
+  {
+   "w": "guitarra,",
+   "f": 797
+  },
+  {
+   "w": "pero",
+   "f": 820
+  },
+  {
+   "w": "tú",
+   "f": 827
+  },
+  {
+   "w": "ya",
+   "f": 838
+  },
+  {
+   "w": "eres",
+   "f": 843
+  },
+  {
+   "w": "otro.",
+   "f": 850
+  },
+  {
+   "w": "Comenta",
+   "f": 870
+  },
+  {
+   "w": "\"yo\"",
+   "f": 882
+  },
+  {
+   "w": "si",
+   "f": 893
+  },
+  {
+   "w": "empiezas",
+   "f": 896
+  },
+  {
+   "w": "hoy.",
+   "f": 909
+  }
+ ]
+}

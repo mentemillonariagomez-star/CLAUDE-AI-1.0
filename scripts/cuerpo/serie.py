@@ -352,7 +352,7 @@ def construir(h):
         if "golpeEn" in t:
             t["golpePalabra"] = buscar(t.pop("golpeEn"), i)
         tomas.append(t); cur = i
-    g = {k: d[k] for k in ("habito", "subtitulo", "grafica", "cartel", "cuenta")}
+    g = {k: d[k] for k in ("habito", "subtitulo", "grafica", "cartel", "cuenta", "pro") if k in d}
     g["tomas"] = tomas
     json.dump(g, open(RAIZ / f"src/Cuerpo100/{h}.json", "w"), ensure_ascii=False, indent=1)
     subprocess.run(["python3", "scripts/cuerpo/voz.py", h, f"scripts/cuerpo/voces/{h}.mp3"], check=True, cwd=RAIZ)

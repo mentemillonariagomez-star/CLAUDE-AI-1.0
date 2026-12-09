@@ -1,0 +1,562 @@
+{
+ "habito": "BAILAR 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS BAILANDO",
+ "cartel": "BAILAR 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 3,
+  "meta": 10,
+  "sufijo": "/10 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "BAILAR 10 MIN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentado",
+   "pose2": "bailar",
+   "etiqueta": "MINUTOS BAILANDO",
+   "objetoB": "notas",
+   "dur": 90,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 62,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE DA VERGÜENZA.",
+   "color": "rojo",
+   "cara": "rendido",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 55,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "bailar",
+   "titulo": "TE ENREDAS\nCON LOS PIES.",
+   "color": "rojo",
+   "objeto": "notas",
+   "cara": "esfuerzo",
+   "tiembla": 1.1,
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 43,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "bailar",
+   "titulo": "MINUTO 3: TE SIENTAS.",
+   "color": "blanco",
+   "pose2": "sentado",
+   "objeto": "notas",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "golpe": 38,
+   "dur": 62,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "bailar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "notas",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    4
+   ],
+   "dur": 79,
+   "palabra": 31
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU ÁNIMO SUBE.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · DOPAMINA",
+   "dia": 7,
+   "dur": 79,
+   "palabra": 39
+  },
+  {
+   "escena": "sala",
+   "pose": "bailar",
+   "titulo": "SIGUES EL RITMO.",
+   "color": "blanco",
+   "objeto": "notas",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    8,
+    10
+   ],
+   "dur": 79,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "bailar",
+   "titulo": "YA NO TE DA\nVERGÜENZA.",
+   "color": "blanco",
+   "objeto": "notas",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 40,
+   "palabra": 53
+  },
+  {
+   "escena": "sala",
+   "pose": "bailar",
+   "titulo": "NADIE TE RECONOCE.",
+   "color": "oro",
+   "objeto": "notas+amigos",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    10,
+    10
+   ],
+   "revela": true,
+   "dur": 99,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "bailar",
+   "titulo": "1.000 MINUTOS\nBAILANDO.",
+   "color": "blanco",
+   "objeto": "notas",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 67,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "bailar",
+   "titulo": "LA MISMA CANCIÓN.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "notas",
+   "dur": 33,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 54,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    3,
+    3
+   ],
+   "cta": true,
+   "dur": 101,
+   "palabra": 83
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Bailar",
+   "f": 2
+  },
+  {
+   "w": "10",
+   "f": 13
+  },
+  {
+   "w": "minutos",
+   "f": 21
+  },
+  {
+   "w": "al",
+   "f": 32
+  },
+  {
+   "w": "día",
+   "f": 35
+  },
+  {
+   "w": "durante",
+   "f": 52
+  },
+  {
+   "w": "100",
+   "f": 64
+  },
+  {
+   "w": "días.",
+   "f": 72
+  },
+  {
+   "w": "El",
+   "f": 93
+  },
+  {
+   "w": "día",
+   "f": 97
+  },
+  {
+   "w": "60",
+   "f": 109
+  },
+  {
+   "w": "no",
+   "f": 123
+  },
+  {
+   "w": "te",
+   "f": 127
+  },
+  {
+   "w": "lo",
+   "f": 129
+  },
+  {
+   "w": "esperas.",
+   "f": 131
+  },
+  {
+   "w": "Día",
+   "f": 155
+  },
+  {
+   "w": "uno:",
+   "f": 163
+  },
+  {
+   "w": "te",
+   "f": 179
+  },
+  {
+   "w": "da",
+   "f": 183
+  },
+  {
+   "w": "vergüenza,",
+   "f": 186
+  },
+  {
+   "w": "te",
+   "f": 210
+  },
+  {
+   "w": "enredas",
+   "f": 213
+  },
+  {
+   "w": "con",
+   "f": 225
+  },
+  {
+   "w": "los",
+   "f": 229
+  },
+  {
+   "w": "pies",
+   "f": 234
+  },
+  {
+   "w": "y",
+   "f": 253
+  },
+  {
+   "w": "al",
+   "f": 256
+  },
+  {
+   "w": "minuto",
+   "f": 259
+  },
+  {
+   "w": "tres",
+   "f": 269
+  },
+  {
+   "w": "te",
+   "f": 287
+  },
+  {
+   "w": "sientas.",
+   "f": 291
+  },
+  {
+   "w": "Pero",
+   "f": 315
+  },
+  {
+   "w": "al",
+   "f": 320
+  },
+  {
+   "w": "día",
+   "f": 323
+  },
+  {
+   "w": "siguiente",
+   "f": 329
+  },
+  {
+   "w": "lo",
+   "f": 352
+  },
+  {
+   "w": "intentas",
+   "f": 355
+  },
+  {
+   "w": "otra",
+   "f": 370
+  },
+  {
+   "w": "vez.",
+   "f": 376
+  },
+  {
+   "w": "Día",
+   "f": 394
+  },
+  {
+   "w": "siete:",
+   "f": 401
+  },
+  {
+   "w": "tu",
+   "f": 421
+  },
+  {
+   "w": "ánimo",
+   "f": 425
+  },
+  {
+   "w": "sube",
+   "f": 435
+  },
+  {
+   "w": "cada",
+   "f": 443
+  },
+  {
+   "w": "mañana.",
+   "f": 450
+  },
+  {
+   "w": "Día",
+   "f": 473
+  },
+  {
+   "w": "30:",
+   "f": 479
+  },
+  {
+   "w": "sigues",
+   "f": 501
+  },
+  {
+   "w": "el",
+   "f": 511
+  },
+  {
+   "w": "ritmo",
+   "f": 515
+  },
+  {
+   "w": "sin",
+   "f": 526
+  },
+  {
+   "w": "pensar,",
+   "f": 531
+  },
+  {
+   "w": "ya",
+   "f": 552
+  },
+  {
+   "w": "no",
+   "f": 555
+  },
+  {
+   "w": "te",
+   "f": 559
+  },
+  {
+   "w": "da",
+   "f": 561
+  },
+  {
+   "w": "vergüenza.",
+   "f": 564
+  },
+  {
+   "w": "Y",
+   "f": 590
+  },
+  {
+   "w": "el",
+   "f": 592
+  },
+  {
+   "w": "día",
+   "f": 595
+  },
+  {
+   "w": "60:",
+   "f": 603
+  },
+  {
+   "w": "sales",
+   "f": 624
+  },
+  {
+   "w": "a",
+   "f": 632
+  },
+  {
+   "w": "bailar",
+   "f": 634
+  },
+  {
+   "w": "y",
+   "f": 648
+  },
+  {
+   "w": "nadie",
+   "f": 652
+  },
+  {
+   "w": "te",
+   "f": 661
+  },
+  {
+   "w": "reconoce.",
+   "f": 665
+  },
+  {
+   "w": "Día",
+   "f": 691
+  },
+  {
+   "w": "100:",
+   "f": 697
+  },
+  {
+   "w": "1.000",
+   "f": 715
+  },
+  {
+   "w": "minutos",
+   "f": 721
+  },
+  {
+   "w": "bailando.",
+   "f": 733
+  },
+  {
+   "w": "La",
+   "f": 758
+  },
+  {
+   "w": "misma",
+   "f": 761
+  },
+  {
+   "w": "canción,",
+   "f": 769
+  },
+  {
+   "w": "pero",
+   "f": 791
+  },
+  {
+   "w": "tú",
+   "f": 798
+  },
+  {
+   "w": "ya",
+   "f": 814
+  },
+  {
+   "w": "eres",
+   "f": 818
+  },
+  {
+   "w": "otro.",
+   "f": 826
+  },
+  {
+   "w": "Comenta",
+   "f": 845
+  },
+  {
+   "w": "\"yo\"",
+   "f": 868
+  },
+  {
+   "w": "si",
+   "f": 886
+  },
+  {
+   "w": "empiezas",
+   "f": 890
+  },
+  {
+   "w": "hoy.",
+   "f": 903
+  }
+ ]
+}

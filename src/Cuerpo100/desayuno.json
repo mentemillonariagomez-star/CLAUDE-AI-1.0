@@ -1,0 +1,209 @@
+{
+ "habito": "PROTEÍNA AL DESAYUNO",
+ "subtitulo": "100 DÍAS",
+ "grafica": "GRAMOS DE PROTEÍNA",
+ "cartel": "PROTEÍNA AL DESAYUNO",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 30,
+  "sufijo": "G",
+  "etiqueta": "PROTEÍNA"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "PROTEÍNA EN EL\nDESAYUNO",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "GRAMOS DE PROTEÍNA",
+   "objeto": "pan-dulce",
+   "objetoB": "huevos",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "NO TIENES TIEMPO.",
+   "color": "rojo",
+   "objeto": "taza",
+   "cara": "esfuerzo",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "NO TIENES HAMBRE.",
+   "color": "rojo",
+   "objeto": "huevos",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MEDIA MAÑANA:\nPAN DULCE.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "pan-dulce",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 22,
+   "golpePalabra": 27
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "huevos",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    10,
+    20
+   ],
+   "dur": 30,
+   "palabra": 31
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "SIN HAMBRE FEROZ.",
+   "color": "cian",
+   "modo": "estable",
+   "etiqueta": "GLUCOSA · ESTABLE",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 39
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MENOS ANTOJOS\nDE DULCE.",
+   "color": "blanco",
+   "modo": "calma",
+   "etiqueta": "ANTOJOS · BAJAN",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 49
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PICAS.",
+   "color": "blanco",
+   "objeto": "pan-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 30,
+   "palabra": 56
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ENERGÍA SIN CAFÉ.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "objeto": "taza-no",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    30,
+    30
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 63
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DESAYUNOS.",
+   "color": "blanco",
+   "objeto": "huevos",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO SARTÉN.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "huevos",
+   "dur": 30,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    30,
+    30
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 89
+  }
+ ]
+}

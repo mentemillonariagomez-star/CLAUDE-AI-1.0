@@ -1,0 +1,583 @@
+{
+ "habito": "PESAS 15 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "KG POR MANO",
+ "cartel": "PESAS 15 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 10,
+  "sufijo": "KG"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "15 MIN DE PESAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "curlAbajo",
+   "pose2": "curl",
+   "etiqueta": "KG POR MANO",
+   "mano": "mancuernas",
+   "cara": "rendido",
+   "caraB": "esfuerzo",
+   "dur": 89,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 79,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "PESAN UNA TONELADA.",
+   "color": "rojo",
+   "mano": "mancuernas",
+   "cara": "esfuerzo",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 78,
+   "palabra": 16
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE TIEMBLAN\nLOS BRAZOS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "BÍCEPS · AL LÍMITE",
+   "dia": 1,
+   "dur": 34,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "REPETICIÓN 8:\nLAS SUELTAS.",
+   "color": "blanco",
+   "pose2": "curlAbajo",
+   "mano": "mancuernas",
+   "cara": "rendido",
+   "tiembla": 1.4,
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "golpe": 48,
+   "dur": 72,
+   "palabra": 27,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "mano": "mancuernas",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 80,
+   "palabra": 34
+  },
+  {
+   "escena": "musculo",
+   "titulo": "MÚSCULOS QUE\nNO CONOCÍAS.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "MÚSCULO · REPARACIÓN",
+   "dia": 7,
+   "dur": 100,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "SUBES EL PESO.",
+   "color": "blanco",
+   "mano": "mancuernas",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    7,
+    8
+   ],
+   "dur": 83,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "YA NO TIEMBLAS.",
+   "color": "blanco",
+   "mano": "mancuernas",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 33,
+   "palabra": 60
+  },
+  {
+   "escena": "musculo",
+   "titulo": "QUEMAS MÁS AUNQUE\nESTÉS SENTADO.",
+   "color": "oro",
+   "modo": "repara",
+   "etiqueta": "METABOLISMO · ACELERADO",
+   "dia": 60,
+   "revela": true,
+   "dur": 123,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "curl",
+   "titulo": "EL DOBLE DE FUERZA.",
+   "color": "blanco",
+   "mano": "mancuernas",
+   "cara": "sonrisa",
+   "rayos": true,
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 63,
+   "palabra": 75
+  },
+  {
+   "escena": "fantasma",
+   "pose": "curl",
+   "titulo": "LAS MISMAS PESAS.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 37,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 46,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "cta": true,
+   "dur": 92,
+   "palabra": 89
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "15",
+   "f": 2
+  },
+  {
+   "w": "minutos",
+   "f": 10
+  },
+  {
+   "w": "de",
+   "f": 22
+  },
+  {
+   "w": "pesas",
+   "f": 26
+  },
+  {
+   "w": "al",
+   "f": 35
+  },
+  {
+   "w": "día",
+   "f": 39
+  },
+  {
+   "w": "durante",
+   "f": 49
+  },
+  {
+   "w": "100",
+   "f": 62
+  },
+  {
+   "w": "días.",
+   "f": 69
+  },
+  {
+   "w": "El",
+   "f": 92
+  },
+  {
+   "w": "día",
+   "f": 97
+  },
+  {
+   "w": "60",
+   "f": 113
+  },
+  {
+   "w": "no",
+   "f": 134
+  },
+  {
+   "w": "te",
+   "f": 139
+  },
+  {
+   "w": "lo",
+   "f": 141
+  },
+  {
+   "w": "esperas.",
+   "f": 144
+  },
+  {
+   "w": "Día",
+   "f": 171
+  },
+  {
+   "w": "1:",
+   "f": 179
+  },
+  {
+   "w": "las",
+   "f": 197
+  },
+  {
+   "w": "mancuernas",
+   "f": 202
+  },
+  {
+   "w": "pesan",
+   "f": 218
+  },
+  {
+   "w": "1",
+   "f": 229
+  },
+  {
+   "w": "tonelada.",
+   "f": 234
+  },
+  {
+   "w": "Te",
+   "f": 249
+  },
+  {
+   "w": "tiemblan",
+   "f": 253
+  },
+  {
+   "w": "los",
+   "f": 263
+  },
+  {
+   "w": "brazos",
+   "f": 268
+  },
+  {
+   "w": "y",
+   "f": 283
+  },
+  {
+   "w": "en",
+   "f": 285
+  },
+  {
+   "w": "la",
+   "f": 288
+  },
+  {
+   "w": "repetición",
+   "f": 291
+  },
+  {
+   "w": "ocho",
+   "f": 319
+  },
+  {
+   "w": "las",
+   "f": 326
+  },
+  {
+   "w": "sueltas.",
+   "f": 331
+  },
+  {
+   "w": "Pero",
+   "f": 355
+  },
+  {
+   "w": "al",
+   "f": 361
+  },
+  {
+   "w": "día",
+   "f": 364
+  },
+  {
+   "w": "siguiente",
+   "f": 371
+  },
+  {
+   "w": "lo",
+   "f": 390
+  },
+  {
+   "w": "intentas",
+   "f": 393
+  },
+  {
+   "w": "otra",
+   "f": 409
+  },
+  {
+   "w": "vez.",
+   "f": 416
+  },
+  {
+   "w": "Día",
+   "f": 435
+  },
+  {
+   "w": "7:",
+   "f": 442
+  },
+  {
+   "w": "te",
+   "f": 462
+  },
+  {
+   "w": "duelen",
+   "f": 465
+  },
+  {
+   "w": "músculos",
+   "f": 476
+  },
+  {
+   "w": "que",
+   "f": 489
+  },
+  {
+   "w": "no",
+   "f": 493
+  },
+  {
+   "w": "sabías",
+   "f": 496
+  },
+  {
+   "w": "que",
+   "f": 507
+  },
+  {
+   "w": "tenías.",
+   "f": 511
+  },
+  {
+   "w": "Día",
+   "f": 535
+  },
+  {
+   "w": "30:",
+   "f": 542
+  },
+  {
+   "w": "subes",
+   "f": 564
+  },
+  {
+   "w": "el",
+   "f": 572
+  },
+  {
+   "w": "peso",
+   "f": 576
+  },
+  {
+   "w": "de",
+   "f": 583
+  },
+  {
+   "w": "las",
+   "f": 586
+  },
+  {
+   "w": "mancuernas,",
+   "f": 590
+  },
+  {
+   "w": "ya",
+   "f": 618
+  },
+  {
+   "w": "no",
+   "f": 622
+  },
+  {
+   "w": "tiemblas.",
+   "f": 626
+  },
+  {
+   "w": "Y",
+   "f": 649
+  },
+  {
+   "w": "el",
+   "f": 651
+  },
+  {
+   "w": "día",
+   "f": 654
+  },
+  {
+   "w": "60,",
+   "f": 665
+  },
+  {
+   "w": "tu",
+   "f": 683
+  },
+  {
+   "w": "cuerpo",
+   "f": 688
+  },
+  {
+   "w": "quema",
+   "f": 701
+  },
+  {
+   "w": "más",
+   "f": 709
+  },
+  {
+   "w": "energía",
+   "f": 714
+  },
+  {
+   "w": "aunque",
+   "f": 734
+  },
+  {
+   "w": "estés",
+   "f": 742
+  },
+  {
+   "w": "sentado.",
+   "f": 751
+  },
+  {
+   "w": "Día",
+   "f": 774
+  },
+  {
+   "w": "100:",
+   "f": 781
+  },
+  {
+   "w": "el",
+   "f": 800
+  },
+  {
+   "w": "doble",
+   "f": 805
+  },
+  {
+   "w": "de",
+   "f": 813
+  },
+  {
+   "w": "fuerza.",
+   "f": 817
+  },
+  {
+   "w": "Las",
+   "f": 837
+  },
+  {
+   "w": "mismas",
+   "f": 843
+  },
+  {
+   "w": "pesas,",
+   "f": 853
+  },
+  {
+   "w": "pero",
+   "f": 874
+  },
+  {
+   "w": "tú",
+   "f": 881
+  },
+  {
+   "w": "ya",
+   "f": 887
+  },
+  {
+   "w": "eres",
+   "f": 892
+  },
+  {
+   "w": "otro.",
+   "f": 900
+  },
+  {
+   "w": "Comenta",
+   "f": 920
+  },
+  {
+   "w": "\"yo\"",
+   "f": 933
+  },
+  {
+   "w": "si",
+   "f": 951
+  },
+  {
+   "w": "empiezas",
+   "f": 954
+  },
+  {
+   "w": "hoy.",
+   "f": 968
+  }
+ ]
+}

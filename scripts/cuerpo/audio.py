@@ -101,6 +101,26 @@ for t0, toma in cortes:
     if toma["escena"] == "columna" and toma.get("modo") == "blindada":
         tono(sfx, t0 + 0.1, nota(88), 1.0, 0.08, a=0.2, d=0.5)
 
+# --- formato PRO: golpe de entrada, glitch del candado, subida y golpe en la revelación ---
+if g.get("pro"):
+    bombo(0.0, 1.2); ruido(sfx, 0.0, 0.5, 0.4, 0.12, agudo=False)
+    for t0, toma in cortes:
+        if toma["escena"] == "candado":
+            for j in range(5):
+                ruido(sfx, t0 + 0.05 + j * 0.07, 0.04, 0.35, 0.015)
+            tono(sfx, t0 + 0.05, 70, 1.2, 0.5, a=0.01, d=0.8, arm=(1, 0.5))
+        if toma.get("revela"):
+            n = int(1.4 * SR); i0 = max(0, int(t0 * SR) - n); n = int(t0 * SR) - i0
+            if n > 0:
+                x = np.arange(n) / SR; f = 200 * 2 ** (x / (n / SR) * 3)
+                sube = np.linspace(0, 1, n) ** 2
+                sfx[i0:i0 + n] += (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.12 + rng.standard_normal(n) * 0.08) * sube
+            bombo(t0 + 0.03, 1.4); ruido(sfx, t0 + 0.03, 0.6, 0.6, 0.18, agudo=False)
+            for j, n_ in enumerate([72, 79, 84, 88]):
+                tono(sfx, t0 + 0.08 + j * 0.05, nota(n_), 1.4, 0.12, d=0.7)
+        if toma.get("cta"):
+            tono(sfx, t0 + 0.15, nota(84), 0.3, 0.2, d=0.12); tono(sfx, t0 + 0.25, nota(91), 0.4, 0.2, d=0.2)
+
 # --- si hay narración: bajar música/efectos mientras se habla (ducking) ---
 voz_wav = RAIZ / f"public/cuerpo/{slug}/narracion.wav"
 if g.get("voz") and voz_wav.exists():

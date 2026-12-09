@@ -1,0 +1,599 @@
+{
+ "habito": "SIN CELULAR AL DESPERTAR",
+ "subtitulo": "1 HORA · 100 DÍAS",
+ "grafica": "MINUTOS SIN CELULAR",
+ "cartel": "SIN CELULAR AL DESPERTAR",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 60,
+  "sufijo": "/60 MIN",
+  "etiqueta": "SIN CEL"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "SIN CELULAR\nAL DESPERTAR",
+   "color": "blanco",
+   "pose": "acostadoCel",
+   "pose2": "fuerza",
+   "etiqueta": "MINUTOS SIN CELULAR",
+   "objeto": "cama-cel",
+   "objetoB": "idea",
+   "cara": "serio",
+   "dur": 115,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 70,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "acostadoCel",
+   "titulo": "LO BUSCAS SIN\nABRIR LOS OJOS.",
+   "color": "rojo",
+   "objeto": "cama-cel",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 80,
+   "palabra": 19
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "ANSIEDAD.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · ANSIEDAD",
+   "dia": 1,
+   "dur": 37,
+   "palabra": 28
+  },
+  {
+   "escena": "sala",
+   "pose": "acostadoCel",
+   "titulo": "MINUTO 10: MENSAJES.",
+   "color": "blanco",
+   "objeto": "cama-cel",
+   "cara": "rendido",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "golpe": 50,
+   "dur": 91,
+   "palabra": 31,
+   "golpePalabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 74,
+   "palabra": 40
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MAÑANAS TRANQUILAS.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · CALMA",
+   "dia": 7,
+   "dur": 89,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "DESAYUNAS SIN PANTALLA.",
+   "color": "blanco",
+   "objeto": "silla+huevos",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    40,
+    60
+   ],
+   "dur": 77,
+   "palabra": 55
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LO BUSCAS.",
+   "color": "blanco",
+   "objeto": "celular-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 52,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TUS MEJORES IDEAS\nANTES DE LAS 8.",
+   "color": "oro",
+   "objeto": "idea",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    60,
+    60
+   ],
+   "revela": true,
+   "dur": 115,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 HORAS\nRECUPERADAS.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 68,
+   "palabra": 79
+  },
+  {
+   "escena": "fantasma",
+   "pose": "acostado",
+   "titulo": "EL MISMO DESPERTADOR.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "cama",
+   "dur": 41,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "meta": true,
+   "dur": 42,
+   "palabra": 87
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 91,
+   "palabra": 92
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Nada",
+   "f": 2
+  },
+  {
+   "w": "de",
+   "f": 10
+  },
+  {
+   "w": "celular",
+   "f": 13
+  },
+  {
+   "w": "en",
+   "f": 28
+  },
+  {
+   "w": "la",
+   "f": 32
+  },
+  {
+   "w": "primera",
+   "f": 36
+  },
+  {
+   "w": "hora",
+   "f": 46
+  },
+  {
+   "w": "del",
+   "f": 53
+  },
+  {
+   "w": "día",
+   "f": 58
+  },
+  {
+   "w": "durante",
+   "f": 76
+  },
+  {
+   "w": "100",
+   "f": 89
+  },
+  {
+   "w": "días.",
+   "f": 96
+  },
+  {
+   "w": "El",
+   "f": 118
+  },
+  {
+   "w": "día",
+   "f": 122
+  },
+  {
+   "w": "60",
+   "f": 134
+  },
+  {
+   "w": "no",
+   "f": 153
+  },
+  {
+   "w": "te",
+   "f": 157
+  },
+  {
+   "w": "lo",
+   "f": 160
+  },
+  {
+   "w": "esperas.",
+   "f": 163
+  },
+  {
+   "w": "Día",
+   "f": 188
+  },
+  {
+   "w": "1:",
+   "f": 195
+  },
+  {
+   "w": "lo",
+   "f": 212
+  },
+  {
+   "w": "buscas",
+   "f": 216
+  },
+  {
+   "w": "antes",
+   "f": 226
+  },
+  {
+   "w": "de",
+   "f": 233
+  },
+  {
+   "w": "abrir",
+   "f": 236
+  },
+  {
+   "w": "los",
+   "f": 244
+  },
+  {
+   "w": "ojos,",
+   "f": 249
+  },
+  {
+   "w": "te",
+   "f": 268
+  },
+  {
+   "w": "sientes",
+   "f": 272
+  },
+  {
+   "w": "ansioso",
+   "f": 281
+  },
+  {
+   "w": "y",
+   "f": 305
+  },
+  {
+   "w": "a",
+   "f": 308
+  },
+  {
+   "w": "los",
+   "f": 310
+  },
+  {
+   "w": "10",
+   "f": 314
+  },
+  {
+   "w": "minutos",
+   "f": 320
+  },
+  {
+   "w": "ya",
+   "f": 343
+  },
+  {
+   "w": "estás",
+   "f": 346
+  },
+  {
+   "w": "revisando",
+   "f": 355
+  },
+  {
+   "w": "mensajes.",
+   "f": 369
+  },
+  {
+   "w": "Pero",
+   "f": 396
+  },
+  {
+   "w": "al",
+   "f": 401
+  },
+  {
+   "w": "día",
+   "f": 404
+  },
+  {
+   "w": "siguiente",
+   "f": 411
+  },
+  {
+   "w": "lo",
+   "f": 428
+  },
+  {
+   "w": "intentas",
+   "f": 430
+  },
+  {
+   "w": "otra",
+   "f": 446
+  },
+  {
+   "w": "vez.",
+   "f": 452
+  },
+  {
+   "w": "Día",
+   "f": 470
+  },
+  {
+   "w": "7:",
+   "f": 478
+  },
+  {
+   "w": "tus",
+   "f": 497
+  },
+  {
+   "w": "mañanas",
+   "f": 503
+  },
+  {
+   "w": "se",
+   "f": 517
+  },
+  {
+   "w": "vuelven",
+   "f": 520
+  },
+  {
+   "w": "tranquilas.",
+   "f": 531
+  },
+  {
+   "w": "Día",
+   "f": 559
+  },
+  {
+   "w": "30:",
+   "f": 566
+  },
+  {
+   "w": "desayunas",
+   "f": 587
+  },
+  {
+   "w": "sin",
+   "f": 607
+  },
+  {
+   "w": "pantalla.",
+   "f": 611
+  },
+  {
+   "w": "Ya",
+   "f": 636
+  },
+  {
+   "w": "no",
+   "f": 640
+  },
+  {
+   "w": "lo",
+   "f": 643
+  },
+  {
+   "w": "buscas",
+   "f": 646
+  },
+  {
+   "w": "al",
+   "f": 656
+  },
+  {
+   "w": "despertar.",
+   "f": 659
+  },
+  {
+   "w": "Y",
+   "f": 685
+  },
+  {
+   "w": "el",
+   "f": 688
+  },
+  {
+   "w": "día",
+   "f": 691
+  },
+  {
+   "w": "60:",
+   "f": 706
+  },
+  {
+   "w": "tienes",
+   "f": 725
+  },
+  {
+   "w": "tus",
+   "f": 734
+  },
+  {
+   "w": "mejores",
+   "f": 740
+  },
+  {
+   "w": "ideas",
+   "f": 753
+  },
+  {
+   "w": "antes",
+   "f": 766
+  },
+  {
+   "w": "de",
+   "f": 775
+  },
+  {
+   "w": "las",
+   "f": 778
+  },
+  {
+   "w": "8",
+   "f": 783
+  },
+  {
+   "w": "AM",
+   "f": 791
+  },
+  {
+   "w": "Día",
+   "f": 803
+  },
+  {
+   "w": "100:",
+   "f": 810
+  },
+  {
+   "w": "100",
+   "f": 827
+  },
+  {
+   "w": "horas",
+   "f": 832
+  },
+  {
+   "w": "recuperadas.",
+   "f": 841
+  },
+  {
+   "w": "El",
+   "f": 871
+  },
+  {
+   "w": "mismo",
+   "f": 876
+  },
+  {
+   "w": "despertador,",
+   "f": 884
+  },
+  {
+   "w": "pero",
+   "f": 912
+  },
+  {
+   "w": "tú",
+   "f": 918
+  },
+  {
+   "w": "ya",
+   "f": 924
+  },
+  {
+   "w": "eres",
+   "f": 928
+  },
+  {
+   "w": "otro.",
+   "f": 936
+  },
+  {
+   "w": "Comenta",
+   "f": 954
+  },
+  {
+   "w": "\"yo\"",
+   "f": 966
+  },
+  {
+   "w": "si",
+   "f": 984
+  },
+  {
+   "w": "empiezas",
+   "f": 987
+  },
+  {
+   "w": "hoy.",
+   "f": 1001
+  }
+ ]
+}

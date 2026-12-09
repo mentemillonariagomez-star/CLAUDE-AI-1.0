@@ -1,0 +1,197 @@
+{
+ "habito": "DESCANSAR LA VISTA",
+ "subtitulo": "CADA 20 MIN · 100 DÍAS",
+ "grafica": "DESCANSOS AL DÍA",
+ "cartel": "DESCANSAR LA VISTA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 24,
+  "sufijo": "/DÍA",
+  "etiqueta": "DESCANSOS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DESCANSAR LA VISTA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "recto",
+   "etiqueta": "DESCANSOS AL DÍA",
+   "objeto": "silla+pantalla-roja",
+   "objetoB": "silla+pantalla",
+   "caraB": "tranquilo",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "SE TE OLVIDA.",
+   "color": "rojo",
+   "objeto": "silla+pantalla",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "ojo",
+   "titulo": "TE ARDEN LOS OJOS.",
+   "color": "rojo",
+   "modo": "mal",
+   "etiqueta": "OJOS · IRRITADOS",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "DE NOCHE: DOLOR\nDE CABEZA.",
+   "color": "blanco",
+   "objeto": "silla+pantalla-roja",
+   "cara": "rendido",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+pantalla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    6
+   ],
+   "dur": 30,
+   "palabra": 33
+  },
+  {
+   "escena": "ojo",
+   "titulo": "OJOS SIN ROJO.",
+   "color": "cian",
+   "modo": "bien",
+   "etiqueta": "OJOS · LIMPIOS",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "MIRAS A LO LEJOS.",
+   "color": "blanco",
+   "objeto": "silla+pantalla",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    20,
+    24
+   ],
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "YA NO TE DUELE\nLA CABEZA.",
+   "color": "blanco",
+   "modo": "calma",
+   "etiqueta": "CABEZA · SIN DOLOR",
+   "dia": 45,
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "ojo",
+   "titulo": "8 HORAS DE PANTALLA,\nOJOS FRESCOS.",
+   "color": "oro",
+   "modo": "bien",
+   "etiqueta": "OJOS · DESCANSADOS",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "2.000 DESCANSOS.",
+   "color": "blanco",
+   "objeto": "silla+pantalla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    24,
+    24
+   ],
+   "dur": 30,
+   "palabra": 82
+  },
+  {
+   "escena": "fantasma",
+   "pose": "recto",
+   "titulo": "LA MISMA PANTALLA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla+pantalla",
+   "dur": 30,
+   "palabra": 87
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    24,
+    24
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 90
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 95
+  }
+ ]
+}

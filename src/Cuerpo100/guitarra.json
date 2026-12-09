@@ -1,0 +1,220 @@
+{
+ "habito": "GUITARRA 15 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS TOCANDO",
+ "cartel": "GUITARRA 15 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 15,
+  "sufijo": "/15 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "15 MIN DE GUITARRA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "rasguear",
+   "etiqueta": "MINUTOS TOCANDO",
+   "objeto": "silla",
+   "objetoB": "silla+notas",
+   "mano": "guitarra",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "TE DUELEN LOS DEDOS.",
+   "color": "rojo",
+   "objeto": "silla",
+   "mano": "guitarra",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "NO SUENA NADA.",
+   "color": "rojo",
+   "objeto": "silla",
+   "mano": "guitarra",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    3
+   ],
+   "dur": 30,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "guitarra",
+   "titulo": "MINUTO 5: LA GUARDAS.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    4,
+    5
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 25,
+   "golpePalabra": 31
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla",
+   "mano": "guitarra",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "TUS PRIMEROS ACORDES.",
+   "color": "cian",
+   "objeto": "silla+notas",
+   "mano": "guitarra",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    5,
+    10
+   ],
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "TU PRIMERA CANCIÓN.",
+   "color": "blanco",
+   "objeto": "silla+notas",
+   "mano": "guitarra",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "YA NO DUELEN\nLOS DEDOS.",
+   "color": "blanco",
+   "objeto": "silla+notas",
+   "mano": "guitarra",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TOCAS SIN MIRAR\nTUS MANOS.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · MEMORIA MUSCULAR",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 61
+  },
+  {
+   "escena": "sala",
+   "pose": "rasguear",
+   "titulo": "25 HORAS TOCANDO.",
+   "color": "blanco",
+   "objeto": "silla+notas",
+   "mano": "guitarra",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "rasguear",
+   "titulo": "LA MISMA GUITARRA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla",
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    15,
+    15
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 82
+  }
+ ]
+}

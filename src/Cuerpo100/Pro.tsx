@@ -1,7 +1,8 @@
 // Capa de edición "PRO" (serie de febrero): subtítulos karaoke, barra de 100 días,
 // flash en cada corte, candado del día 60 (gancho) y su revelación, y llamada a comentar.
 import { AbsoluteFill, interpolate, random, spring, useCurrentFrame, useVideoConfig } from "remotion";
-import { ANTON, MONO } from "./Escenas";
+import { ANTON, formato, Metrica, MONO } from "./Escenas";
+import { Cara, Figura, FiltrosFigura, Pose } from "./Figura";
 
 export type Palabra = { w: string; f: number };
 
@@ -41,7 +42,7 @@ export const Subtitulos: React.FC<{ palabras: Palabra[] }> = ({ palabras }) => {
           gap: "0 22px",
           maxWidth: 960,
           transform: `scale(${interpolate(entra, [0, 1], [0.7, 1])})`,
-          opacity: interpolate(entra, [0, 0.3], [0, 1], { extrapolateRight: "clamp" }),
+          opacity: interpolate(entra, [0, 0.3], [0.5, 1], { extrapolateRight: "clamp" }),
         }}
       >
         {gr.map((p, i) => {
@@ -186,10 +187,71 @@ export const Comenta: React.FC = () => {
   const s = spring({ frame: frame - 4, fps, config: { damping: 8, stiffness: 180 } });
   const bota = Math.abs(Math.sin(frame / 5)) * 14;
   return (
-    <div style={{ position: "absolute", top: 1180 - bota, width: "100%", display: "flex", justifyContent: "center", transform: `scale(${s})` }}>
+    <div style={{ position: "absolute", top: 1150 - bota, width: "100%", display: "flex", justifyContent: "center", transform: `scale(${s})` }}>
       <div style={{ background: "#ffe14d", border: "8px solid #000", borderRadius: 40, padding: "14px 44px", fontFamily: ANTON, fontSize: 76, color: "#0b0b0d", boxShadow: "0 14px 0 #000", transform: "rotate(-3deg)" }}>
         COMENTA “YO” ➜
       </div>
     </div>
+  );
+};
+
+// ---------- gancho visual: DÍA 1 contra DÍA 100 ----------
+const Lado: React.FC<{ x: number; pose: Pose; frame: number; cara: Cara; color: string; dia: string; valor: string; extra?: React.ReactNode; entra: number; fuerte?: boolean; unidad?: string }> = ({ x, pose, frame, cara, color, dia, valor, extra, entra, fuerte, unidad }) => {
+  const s = 0.6;
+  return (
+    <g opacity={entra}>
+      <g transform={`translate(${x - 540 * s} ${1170 - 1500 * s + (1 - entra) * 120}) scale(${s})`}>
+        {extra}
+        <Figura pose={pose} frame={frame} cara={cara} tiembla={fuerte ? 0 : 1.1} rayos={fuerte} />
+      </g>
+      <rect x={x - 215} y={1195} width={430} height={220} rx="26" fill="rgba(0,0,0,0.78)" stroke={color} strokeWidth="6" />
+      <text x={x} y={1262} textAnchor="middle" fontFamily={ANTON} fontSize="60" fill={color}>
+        {dia}
+      </text>
+      <text x={x} y={1356} textAnchor="middle" fontFamily={ANTON} fontSize="92" fill="#fff">
+        {valor}
+      </text>
+      {unidad ? (
+        <text x={x} y={1398} textAnchor="middle" fontFamily={MONO} fontWeight="700" fontSize="24" fill="rgba(255,255,255,0.75)">
+          {unidad}
+        </text>
+      ) : null}
+    </g>
+  );
+};
+
+export const Versus: React.FC<{ frame: number; a: Pose; b: Pose; caraA?: Cara; caraB?: Cara; metrica: Metrica; ini: number; meta: number; sufijo?: string; extraA?: React.ReactNode; extraB?: React.ReactNode }> = ({ frame, a, b, caraA = "rendido", caraB = "sonrisa", metrica, ini, meta, sufijo = "", extraA, extraB }) => {
+  const { fps } = useVideoConfig();
+  const ea = spring({ frame, fps, config: { damping: 12, stiffness: 220 } });
+  const eb = spring({ frame: frame - 5, fps, config: { damping: 12, stiffness: 220 } });
+  const vs = spring({ frame: frame - 9, fps, config: { damping: 7, stiffness: 260 } });
+  const fmt = (v: number) => formato(metrica, v);
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#0b0b0d" }}>
+      <svg width={1080} height={1920} viewBox="0 0 1080 1920">
+        <defs>
+          <linearGradient id="vsRojo" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#3a0b14" />
+            <stop offset="1" stopColor="#14060a" />
+          </linearGradient>
+          <linearGradient id="vsOro" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stopColor="#3b2a08" />
+            <stop offset="1" stopColor="#120d04" />
+          </linearGradient>
+        </defs>
+        <polygon points="0,0 590,0 490,1920 0,1920" fill="url(#vsRojo)" />
+        <polygon points="590,0 1080,0 1080,1920 490,1920" fill="url(#vsOro)" />
+        <line x1="590" y1="0" x2="490" y2="1920" stroke="#fff" strokeWidth="8" />
+        <FiltrosFigura />
+        <Lado x={280} pose={a} frame={frame} cara={caraA} color="#ff5a6e" dia="DÍA 1" valor={fmt(ini)} extra={extraA} entra={ea} unidad={sufijo} />
+        <Lado x={810} pose={b} frame={frame} cara={caraB} color="#ffd27a" dia="DÍA 100" valor={fmt(meta)} extra={extraB} entra={eb} fuerte unidad={sufijo} />
+        <g transform={`translate(540 860) scale(${vs}) rotate(${-8 + Math.sin(frame / 4) * 3})`}>
+          <circle r="92" fill="#fff" stroke="#000" strokeWidth="10" />
+          <text y="36" textAnchor="middle" fontFamily={ANTON} fontSize="104" fill="#0b0b0d">
+            VS
+          </text>
+        </g>
+      </svg>
+    </AbsoluteFill>
   );
 };

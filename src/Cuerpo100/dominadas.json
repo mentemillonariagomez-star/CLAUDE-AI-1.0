@@ -1,0 +1,208 @@
+{
+ "habito": "DOMINADAS",
+ "subtitulo": "CADA DÍA · 100 DÍAS",
+ "grafica": "DOMINADAS SEGUIDAS",
+ "cartel": "DOMINADAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 10,
+  "sufijo": "/10"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DOMINADAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "colgado",
+   "pose2": "dominadaArriba",
+   "etiqueta": "DOMINADAS",
+   "objeto": "barra",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "colgado",
+   "titulo": "TE CUELGAS DE LA BARRA.",
+   "color": "rojo",
+   "objeto": "barra",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TIRAS CON TODO.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "ESPALDA · DORSALES",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "colgado",
+   "titulo": "NI 1 CENTÍMETRO.",
+   "color": "blanco",
+   "pose2": "caido",
+   "objeto": "barra",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 24,
+   "golpePalabra": 26
+  },
+  {
+   "escena": "sala",
+   "pose": "colgado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "barra",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 2,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "colgado",
+   "titulo": "TUS MANOS YA\nNO RESBALAN.",
+   "color": "cian",
+   "objeto": "barra",
+   "cara": "serio",
+   "dia": 7,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "dominadas",
+   "titulo": "¡TU PRIMERA DOMINADA!",
+   "color": "blanco",
+   "objeto": "barra",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "dominadas",
+   "titulo": "YA NO TE QUEDAS\nCOLGADO.",
+   "color": "blanco",
+   "objeto": "barra",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    1,
+    4
+   ],
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ESPALDA MÁS ANCHA.",
+   "color": "oro",
+   "modo": "repara",
+   "etiqueta": "ESPALDA · DORSALES",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "dominadas",
+   "titulo": "10 DOMINADAS SEGUIDAS.",
+   "color": "blanco",
+   "objeto": "barra",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    9,
+    10
+   ],
+   "dur": 30,
+   "palabra": 71
+  },
+  {
+   "escena": "fantasma",
+   "pose": "colgado",
+   "titulo": "LA MISMA BARRA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "barra",
+   "dur": 30,
+   "palabra": 76
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 84
+  }
+ ]
+}
