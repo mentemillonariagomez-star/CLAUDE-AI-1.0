@@ -1,0 +1,225 @@
+{
+ "habito": "CORRER 20 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS CORRIENDO",
+ "cartel": "CORRER",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 180,
+  "meta": 1200,
+  "sufijo": "/20:00"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "CORRER 20 MIN\nAL DÍA",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    20,
+    40
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 5
+  },
+  {
+   "escena": "organo",
+   "titulo": "TE ARDEN LOS PULMONES.",
+   "color": "rojo",
+   "organo": "pulmones",
+   "modo": "mal",
+   "etiqueta": "PULMONES · SIN AIRE",
+   "dur": 30,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "TE DUELE EL COSTADO.",
+   "color": "rojo",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    100,
+    160
+   ],
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "MINUTO 3: TE DETIENES.",
+   "color": "blanco",
+   "pose2": "caido",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    175,
+    180
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 18,
+   "golpePalabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    40
+   ],
+   "dur": 30,
+   "palabra": 25
+  },
+  {
+   "escena": "corazon",
+   "titulo": "TU CORAZÓN SE HACE FUERTE.",
+   "color": "cian",
+   "modo": "fuerte",
+   "etiqueta": "CORAZÓN · BOMBEO",
+   "dur": 30,
+   "palabra": 33
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "10 MINUTOS SEGUIDOS.",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "dia": 30,
+   "t": [
+    590,
+    600
+   ],
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "YA NO TE DETIENES.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    800,
+    820
+   ],
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "musculo",
+   "titulo": "PIERNAS LIGERAS.\nDUERMES MEJOR.",
+   "color": "oro",
+   "modo": "repara",
+   "etiqueta": "PIERNAS · RESISTENCIA",
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "20 MINUTOS SIN PARAR.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    1190,
+    1200
+   ],
+   "dur": 30,
+   "palabra": 61
+  },
+  {
+   "escena": "fantasma",
+   "pose": "corre",
+   "titulo": "LA MISMA CALLE.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    1200,
+    1200
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 68
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    180,
+    180
+   ],
+   "dur": 30,
+   "palabra": 73
+  }
+ ]
+}

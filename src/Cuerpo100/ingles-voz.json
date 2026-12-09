@@ -1,0 +1,234 @@
+{
+ "habito": "15 MIN DE INGLÉS",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS DE INGLÉS",
+ "cartel": "INGLÉS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 1500,
+  "sufijo": "MIN",
+  "etiqueta": "INGLÉS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "15 MINUTOS\nDE INGLÉS",
+   "color": "blanco",
+   "objeto": "sofa+sofa-cel",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 53,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "sofa+sofa-cel",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 43,
+   "palabra": 6
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "NO ENTIENDES NADA.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · IDIOMA NUEVO",
+   "dur": 61,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "TE DA PENA HABLAR.",
+   "color": "rojo",
+   "objeto": "sofa+sofa-cel",
+   "tiembla": 0.6,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    3,
+    4
+   ],
+   "dur": 29,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "MINUTO 5: LA CIERRAS.",
+   "color": "blanco",
+   "objeto": "sofa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 69,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "sofa+sofa-cel",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    5,
+    10
+   ],
+   "dur": 82,
+   "palabra": 26
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "RECONOCES PALABRAS.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · VOCABULARIO",
+   "dur": 69,
+   "palabra": 34
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "ENTIENDES CANCIONES.",
+   "color": "blanco",
+   "objeto": "sofa+sofa-cel",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    440,
+    450
+   ],
+   "dur": 44,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO TE DA PENA.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    650,
+    675
+   ],
+   "dur": 36,
+   "palabra": 44
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 31,
+   "palabra": 49
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "SERIES SIN SUBTÍTULOS.",
+   "color": "oro",
+   "objeto": "sofa+sofa-cel",
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    890,
+    900
+   ],
+   "dur": 66,
+   "palabra": 51
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 27,
+   "palabra": 57
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "1.500 MINUTOS.",
+   "color": "blanco",
+   "objeto": "sofa+sofa-cel",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    1490,
+    1500
+   ],
+   "dur": 55,
+   "palabra": 59
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoLee",
+   "titulo": "EL MISMO IDIOMA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "sofa+sofa-cel",
+   "dur": 33,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    1500,
+    1500
+   ],
+   "meta": true,
+   "dur": 47,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 57,
+   "palabra": 72
+  }
+ ],
+ "voz": true
+}

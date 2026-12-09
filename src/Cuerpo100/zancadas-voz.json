@@ -1,0 +1,231 @@
+{
+ "habito": "30 ZANCADAS",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "ZANCADAS SEGUIDAS",
+ "cartel": "30 ZANCADAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 30,
+  "sufijo": "/30"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "zancadas",
+   "titulo": "30 ZANCADAS\nAL DÍA",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    3
+   ],
+   "dur": 47,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "zancadas",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    3,
+    6
+   ],
+   "zoom": 1.05,
+   "dur": 42,
+   "palabra": 4
+  },
+  {
+   "escena": "sala",
+   "pose": "zancadas",
+   "titulo": "PIERDES EL EQUILIBRIO.",
+   "color": "rojo",
+   "tiembla": 1.4,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    6,
+    8
+   ],
+   "dur": 66,
+   "palabra": 7
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE ARDEN LAS PIERNAS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "PIERNAS · GLÚTEOS",
+   "dur": 40,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "zancadas",
+   "titulo": "ZANCADA 10: TE DETIENES.",
+   "color": "blanco",
+   "pose2": "caido",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    9,
+    10
+   ],
+   "golpe": 41,
+   "dur": 67,
+   "palabra": 16,
+   "golpePalabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "zancadas",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 79,
+   "palabra": 23
+  },
+  {
+   "escena": "musculo",
+   "titulo": "PIERNAS Y GLÚTEOS DESPIERTAN.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "PIERNAS · FIBRAS REPARADAS",
+   "dur": 83,
+   "palabra": 31
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 29,
+   "palabra": 39
+  },
+  {
+   "escena": "sala",
+   "pose": "zancadas",
+   "titulo": "YA NO PIERDES EL EQUILIBRIO.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    18,
+    20
+   ],
+   "dur": 46,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "zancadas",
+   "titulo": "YA NO TE DETIENES.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    22,
+    24
+   ],
+   "dur": 37,
+   "palabra": 46
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "CAMINAS MÁS SEGURO.",
+   "color": "oro",
+   "rayos": true,
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    27,
+    27
+   ],
+   "dur": 96,
+   "palabra": 52
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 25,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "zancadas",
+   "titulo": "30 SEGUIDAS.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    28,
+    30
+   ],
+   "dur": 50,
+   "palabra": 62
+  },
+  {
+   "escena": "fantasma",
+   "pose": "zancadas",
+   "titulo": "EL MISMO PASILLO.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 36,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    30,
+    30
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 68
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 80,
+   "palabra": 73
+  }
+ ],
+ "voz": true
+}

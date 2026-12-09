@@ -1,0 +1,230 @@
+{
+ "habito": "VERDURAS",
+ "subtitulo": "EN CADA COMIDA · 100 DÍAS",
+ "grafica": "COMIDAS CON VERDURAS",
+ "cartel": "VERDURAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 300,
+  "sufijo": "/300",
+  "etiqueta": "COMIDAS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "VERDURAS EN\nCADA COMIDA",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 48,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "zoom": 1.05,
+   "dur": 44,
+   "palabra": 4
+  },
+  {
+   "escena": "paladar",
+   "titulo": "NO TE SABEN A NADA.",
+   "color": "rojo",
+   "etiqueta": "LENGUA · SABOR",
+   "dur": 64,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LAS HACES A UN LADO.",
+   "color": "rojo",
+   "objeto": "ensalada",
+   "tiembla": 0.6,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "EN LA CENA: SOLO PAPAS.",
+   "color": "blanco",
+   "objeto": "papas",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 86,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "ensalada",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    3
+   ],
+   "dur": 83,
+   "palabra": 29
+  },
+  {
+   "escena": "organo",
+   "titulo": "TU INTESTINO TRABAJA MEJOR.",
+   "color": "cian",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "INTESTINO · FIBRA",
+   "dur": 64,
+   "palabra": 37
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE LLENAS MÁS RÁPIDO.",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    88,
+    90
+   ],
+   "dur": 41,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LAS APARTAS.",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    133,
+    135
+   ],
+   "dur": 44,
+   "palabra": 49
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 36,
+   "palabra": 56
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "DIGESTIÓN LIGERA.\nMEJOR PIEL.",
+   "color": "oro",
+   "modo": "estable",
+   "etiqueta": "SANGRE · NUTRIENTES",
+   "dur": 77,
+   "palabra": 58
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 25,
+   "palabra": 68
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "300 COMIDAS CON VERDURAS.",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    300,
+    300
+   ],
+   "dur": 60,
+   "palabra": 70
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO PLATO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "ensalada",
+   "dur": 31,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    300,
+    300
+   ],
+   "meta": true,
+   "dur": 41,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 56,
+   "palabra": 82
+  }
+ ],
+ "voz": true
+}

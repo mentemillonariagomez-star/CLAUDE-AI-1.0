@@ -1,0 +1,229 @@
+{
+ "habito": "COMER SIN PANTALLA",
+ "subtitulo": "DESPACIO · 100 DÍAS",
+ "grafica": "MINUTOS POR COMIDA",
+ "cartel": "SIN PANTALLA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 20,
+  "sufijo": "MIN",
+  "etiqueta": "COMIENDO"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "COMER SIN\nPANTALLA",
+   "color": "blanco",
+   "objeto": "silla+ensalada",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "silla+ensalada",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 4
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "COMES EN 5 MINUTOS.",
+   "color": "rojo",
+   "objeto": "silla+ensalada",
+   "tiembla": 0.6,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "BUSCAS EL CELULAR.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · DISTRACCIÓN",
+   "dur": 30,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "SEGUNDO BOCADO: VIDEOS.",
+   "color": "blanco",
+   "objeto": "silla+ensalada-cel",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+ensalada",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    6,
+    8
+   ],
+   "dur": 30,
+   "palabra": 24
+  },
+  {
+   "escena": "organo",
+   "titulo": "TU ESTÓMAGO AVISA: LLENO.",
+   "color": "cian",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "ESTÓMAGO · SACIEDAD",
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "20 MINUTOS, SIN PRISA.",
+   "color": "blanco",
+   "objeto": "silla+ensalada",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    19,
+    20
+   ],
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "YA NO BUSCAS EL CELULAR.",
+   "color": "blanco",
+   "objeto": "silla+ensalada",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 51
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "COMES MENOS.\nSIN PESADEZ.",
+   "color": "oro",
+   "modo": "estable",
+   "etiqueta": "SANGRE · SACIEDAD",
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "CADA COMIDA, SIN PANTALLA.",
+   "color": "blanco",
+   "objeto": "silla+ensalada",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoCome",
+   "titulo": "LA MISMA COMIDA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla+ensalada",
+   "dur": 30,
+   "palabra": 66
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 74
+  }
+ ]
+}

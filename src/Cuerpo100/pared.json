@@ -1,0 +1,231 @@
+{
+ "habito": "SENTADILLA EN PARED",
+ "subtitulo": "1 MIN AL DÍA · 100 DÍAS",
+ "grafica": "SEGUNDOS AGUANTANDO",
+ "cartel": "PARED",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 15,
+  "meta": 60,
+  "sufijo": "/1:00"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "1 MINUTO DE\nSENTADILLA EN PARED",
+   "color": "blanco",
+   "objeto": "pared",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    2
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "pared",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    2,
+    4
+   ],
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "TE TIEMBLAN LAS PIERNAS.",
+   "color": "rojo",
+   "objeto": "pared",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    5,
+    9
+   ],
+   "dur": 30,
+   "palabra": 12
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE ARDEN LOS MUSLOS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "PIERNAS · CUÁDRICEPS",
+   "dur": 30,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "15 SEGUNDOS: AL SUELO.",
+   "color": "blanco",
+   "pose2": "caido",
+   "objeto": "pared",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    14,
+    15
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 22,
+   "golpePalabra": 28
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "pared",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "musculo",
+   "titulo": "PIERNAS QUE AGUANTAN.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "PIERNAS · FIBRAS REPARADAS",
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "40 SEGUNDOS.",
+   "color": "blanco",
+   "objeto": "pared",
+   "cara": "esfuerzo",
+   "dia": 30,
+   "t": [
+    36,
+    40
+   ],
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "YA NO TIEMBLAS.",
+   "color": "blanco",
+   "objeto": "pared",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    46,
+    50
+   ],
+   "dur": 30,
+   "palabra": 51
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "RODILLAS FIRMES.\nESCALERAS SIN DOLOR.",
+   "color": "oro",
+   "etiqueta": "RODILLAS · ESTABLES",
+   "dur": 30,
+   "palabra": 56
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pared",
+   "titulo": "1 MINUTO COMPLETO.",
+   "color": "blanco",
+   "objeto": "pared",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    57,
+    60
+   ],
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pared",
+   "titulo": "LA MISMA PARED.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "pared",
+   "dur": 30,
+   "palabra": 70
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 73
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 30,
+   "palabra": 78
+  }
+ ]
+}

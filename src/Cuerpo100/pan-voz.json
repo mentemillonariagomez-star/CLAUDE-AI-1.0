@@ -1,0 +1,231 @@
+{
+ "habito": "SIN PAN BLANCO",
+ "subtitulo": "100 DÍAS",
+ "grafica": "NIVEL DE ANTOJOS",
+ "cartel": "SIN PAN BLANCO",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 0,
+  "sufijo": "/10",
+  "etiqueta": "ANTOJOS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "CERO PAN BLANCO",
+   "color": "blanco",
+   "objeto": "pan-no",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 19,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "pan",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "zoom": 1.05,
+   "dur": 44,
+   "palabra": 3
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "HUELES PAN RECIÉN HECHO.",
+   "color": "rojo",
+   "objeto": "pan",
+   "tiembla": 0.8,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 73,
+   "palabra": 6
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "SE TE ANTOJA CON TODO.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · ANTOJO",
+   "dur": 35,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "EN LA CENA: PAN DULCE.",
+   "color": "blanco",
+   "objeto": "pan-dulce",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 63,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "pan-no",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    9,
+    8
+   ],
+   "dur": 77,
+   "palabra": 28
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "TU AZÚCAR SE CALMA.",
+   "color": "cian",
+   "modo": "estable",
+   "etiqueta": "SANGRE · GLUCOSA",
+   "dur": 76,
+   "palabra": 36
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 29,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MENOS SUEÑO AL COMER.",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    4,
+    3
+   ],
+   "dur": 48,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LO EXTRAÑAS.",
+   "color": "blanco",
+   "objeto": "pan-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    2,
+    1
+   ],
+   "dur": 36,
+   "palabra": 53
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "organo",
+   "titulo": "PANZA DESINFLADA.\nENERGÍA ESTABLE.",
+   "color": "oro",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "ESTÓMAGO · DESINFLAMADO",
+   "dur": 89,
+   "palabra": 59
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 25,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS SIN PAN BLANCO.",
+   "color": "blanco",
+   "objeto": "pan-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 53,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA MESA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "pan",
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 42,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 55,
+   "palabra": 82
+  }
+ ],
+ "voz": true
+}

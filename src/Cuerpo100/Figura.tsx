@@ -338,3 +338,49 @@ export const FiltrosFigura = () => (
     </filter>
   </defs>
 );
+
+// ---- poses y ciclos de la serie de enero ----
+POSES.abdoAbajo = { cabeza: [370,1452], cuello: [455,1470], cadera: [690,1478], rodillaA: [815,1360], pieA: [920,1496], rodillaB: [805,1366], pieB: [908,1498], codoA: [430,1392], manoA: [382,1430], codoB: [420,1402], manoB: [372,1438] };
+POSES.abdoArriba = { cabeza: [432,1262], cuello: [502,1320], cadera: [690,1478], rodillaA: [815,1360], pieA: [920,1496], rodillaB: [805,1366], pieB: [908,1498], codoA: [474,1212], manoA: [436,1248], codoB: [464,1222], manoB: [426,1256] };
+POSES.pared = { cabeza: [440, 1005], cuello: [440, 1090], cadera: [440, 1330], rodillaA: [640, 1335], pieA: [640, 1500], rodillaB: [630, 1340], pieB: [628, 1500], codoA: [520, 1210], manoA: [610, 1300], codoB: [510, 1216], manoB: [600, 1306] };
+POSES.zancada = { cabeza: [520, 930], cuello: [520, 1018], cadera: [520, 1270], rodillaA: [690, 1300], pieA: [702, 1500], rodillaB: [458, 1446], pieB: [330, 1500], codoA: [566, 1150], manoA: [548, 1262], codoB: [478, 1150], manoB: [496, 1262] };
+POSES.recto = { ...POSES.sentado, cabeza: [522, 990], cuello: [522, 1080], cadera: [520, 1340], codoA: [560, 1216], manoA: [640, 1290], codoB: [548, 1222], manoB: [628, 1300] };
+POSES.encorvado = { ...POSES.sentado, cabeza: [666, 1092], cuello: [596, 1140], cadera: [520, 1340], codoA: [610, 1262], manoA: [700, 1276], codoB: [598, 1268], manoB: [688, 1284] };
+POSES.sentadoCome = { ...POSES.recto, codoA: [610, 1214], manoA: [716, 1246], codoB: [596, 1222], manoB: [700, 1254] };
+POSES.saltoArriba = (() => {
+  const r = {} as Pose;
+  (Object.keys(POSES.fuerza) as (keyof Pose)[]).forEach((k) => (r[k] = [POSES.fuerza[k][0], POSES.fuerza[k][1] - 90]));
+  return r;
+})();
+
+const suave = (t: number) => t * t * (3 - 2 * t);
+// Recorre una secuencia de poses en bucle (una vuelta cada `periodo` fotogramas)
+export const ciclo = (frame: number, seq: Pose[], periodo: number): Pose => {
+  const t = ((frame % periodo) / periodo) * (seq.length - 1);
+  const i = Math.floor(t);
+  return mezclar(seq[i], seq[Math.min(seq.length - 1, i + 1)], suave(t - i));
+};
+export const abdominales = (frame: number, ritmo = 0.2): Pose => mezclar(POSES.abdoAbajo, POSES.abdoArriba, (1 - Math.cos(frame * ritmo)) / 2);
+export const zancadas = (frame: number, ritmo = 0.13): Pose => mezclar(POSES.pie, POSES.zancada, (1 - Math.cos(frame * ritmo)) / 2);
+export const burpees = (frame: number): Pose => ciclo(frame, [POSES.pie, POSES.sentadilla, POSES.plancha, POSES.plancha, POSES.sentadilla, POSES.pie, POSES.saltoArriba, POSES.pie], 72);
+export const correr = (frame: number): Pose => {
+  const p = caminar(frame, 0.62);
+  return { ...p, cabeza: [p.cabeza[0] + 34, p.cabeza[1] + 6], cuello: [p.cuello[0] + 26, p.cuello[1] + 4] };
+};
+// Pedalear: la cadera sobre el sillín y los pies girando alrededor de los pedales
+export const pedalear = (frame: number): Pose => {
+  const cadera: P = [470, 1160];
+  const C: P = [540, 1360];
+  const pierna = (fase: number): [P, P] => {
+    const a = frame * 0.22 + fase;
+    const pie: P = [C[0] + Math.cos(a) * 72, C[1] + Math.sin(a) * 72];
+    const dx = pie[0] - cadera[0], dy = pie[1] - cadera[1];
+    const d = Math.min(355, Math.hypot(dx, dy));
+    const off = Math.acos(Math.min(1, d / 2 / 180));
+    const ang = Math.atan2(dy, dx) - off;
+    return [[cadera[0] + Math.cos(ang) * 180, cadera[1] + Math.sin(ang) * 180], pie];
+  };
+  const [rodillaA, pieA] = pierna(0);
+  const [rodillaB, pieB] = pierna(Math.PI);
+  return { cabeza: [612, 862], cuello: [566, 940], cadera, rodillaA, pieA, rodillaB, pieB, codoA: [650, 1004], manoA: [722, 1064], codoB: [636, 1012], manoB: [708, 1072] };
+};

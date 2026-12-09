@@ -1,0 +1,231 @@
+{
+ "habito": "SOL DE LA MAÑANA",
+ "subtitulo": "10 MIN · 100 DÍAS",
+ "grafica": "MINUTOS AL SOL",
+ "cartel": "SOL",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 120,
+  "meta": 600,
+  "sufijo": "/10:00"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "10 MINUTOS\nDE SOL",
+   "color": "blanco",
+   "objeto": "sol",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "sol",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    20,
+    40
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "reloj",
+   "titulo": "TIENES PRISA.",
+   "color": "rojo",
+   "hora": "7:00",
+   "modo": "dia",
+   "etiqueta": "MAÑANA · SIN TIEMPO",
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "HACE FRÍO.",
+   "color": "rojo",
+   "objeto": "sol-frio",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    60,
+    100
+   ],
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MINUTO 2: ADENTRO.",
+   "color": "blanco",
+   "objeto": "sol-frio",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    115,
+    120
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "sol",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    60
+   ],
+   "dur": 30,
+   "palabra": 25
+  },
+  {
+   "escena": "reloj",
+   "titulo": "TU RELOJ SE AJUSTA.",
+   "color": "cian",
+   "hora": "6:30",
+   "modo": "dia",
+   "etiqueta": "CUERPO · RELOJ INTERNO",
+   "dur": 30,
+   "palabra": 33
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 39
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DESPIERTAS CON ENERGÍA.",
+   "color": "oro",
+   "objeto": "sol",
+   "rayos": true,
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    400,
+    420
+   ],
+   "dur": 30,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO TE METES.",
+   "color": "blanco",
+   "objeto": "sol",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    500,
+    520
+   ],
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "DUERMES MEJOR.\nTU ÁNIMO SUBE.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ÁNIMO",
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 56
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "10 MINUTOS DE SOL.",
+   "color": "blanco",
+   "objeto": "sol",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    590,
+    600
+   ],
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO SOL.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "sol",
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    600,
+    600
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 30,
+   "palabra": 72
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "habito": "BICICLETA 20 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS PEDALEANDO",
+ "cartel": "BICICLETA",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 300,
+  "meta": 1200,
+  "sufijo": "/20:00"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "bici",
+   "titulo": "20 MINUTOS\nDE BICICLETA",
+   "color": "blanco",
+   "objeto": "bici",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 55,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "bici",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "bici",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    20,
+    40
+   ],
+   "dur": 40,
+   "palabra": 6
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE ARDEN LOS MUSLOS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "PIERNAS · CUÁDRICEPS",
+   "dur": 64,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "bici",
+   "titulo": "TE DUELE EL ASIENTO.",
+   "color": "rojo",
+   "objeto": "bici",
+   "tiembla": 1,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    200,
+    260
+   ],
+   "dur": 33,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "bici",
+   "titulo": "MINUTO 5: TE BAJAS.",
+   "color": "blanco",
+   "pose2": "pie",
+   "objeto": "bici",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    295,
+    300
+   ],
+   "golpe": 32,
+   "dur": 55,
+   "palabra": 19,
+   "golpePalabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "bici",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "bici",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    40
+   ],
+   "dur": 85,
+   "palabra": 26
+  },
+  {
+   "escena": "corazon",
+   "titulo": "CORAZÓN Y PIERNAS: FUERTES.",
+   "color": "cian",
+   "modo": "fuerte",
+   "etiqueta": "CORAZÓN · BOMBEO",
+   "dur": 88,
+   "palabra": 34
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 31,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "bici",
+   "titulo": "SUBES LA LOMA.",
+   "color": "blanco",
+   "objeto": "bici",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 30,
+   "t": [
+    700,
+    720
+   ],
+   "dur": 51,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "bici",
+   "titulo": "YA NO TE DUELE.",
+   "color": "blanco",
+   "objeto": "bici",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    900,
+    920
+   ],
+   "dur": 33,
+   "palabra": 50
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 31,
+   "palabra": 54
+  },
+  {
+   "escena": "organo",
+   "titulo": "RODILLAS SANAS.\nRESPIRAS MEJOR.",
+   "color": "oro",
+   "organo": "pulmones",
+   "modo": "bien",
+   "etiqueta": "PULMONES · CAPACIDAD",
+   "dur": 79,
+   "palabra": 56
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 26,
+   "palabra": 63
+  },
+  {
+   "escena": "sala",
+   "pose": "bici",
+   "titulo": "20 MINUTOS SIN PARAR.",
+   "color": "blanco",
+   "objeto": "bici",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    1190,
+    1200
+   ],
+   "dur": 43,
+   "palabra": 65
+  },
+  {
+   "escena": "fantasma",
+   "pose": "bici",
+   "titulo": "LA MISMA BICI.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "bici",
+   "dur": 31,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    1200,
+    1200
+   ],
+   "meta": true,
+   "dur": 45,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    300,
+    300
+   ],
+   "dur": 54,
+   "palabra": 77
+  }
+ ],
+ "voz": true
+}

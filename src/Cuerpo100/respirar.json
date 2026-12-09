@@ -1,0 +1,228 @@
+{
+ "habito": "RESPIRAR 5 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "TIEMPO RESPIRANDO",
+ "cartel": "RESPIRAR",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 60,
+  "meta": 300,
+  "sufijo": "/5:00"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "RESPIRAR PROFUNDO\n5 MINUTOS",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 1,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    20
+   ],
+   "dur": 30,
+   "palabra": 6
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "TE ABURRES.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "tiembla": 0.6,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    20,
+    40
+   ],
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TE DISTRAES.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · RUIDO MENTAL",
+   "dur": 30,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "MINUTO 1: EL CELULAR.",
+   "color": "blanco",
+   "objeto": "esterilla+celular-mesa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    58,
+    60
+   ],
+   "dur": 30,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 30,
+   "palabra": 22
+  },
+  {
+   "escena": "organo",
+   "titulo": "PULMONES LLENOS.",
+   "color": "cian",
+   "organo": "pulmones",
+   "modo": "bien",
+   "etiqueta": "PULMONES · RESPIRACIÓN",
+   "dur": 30,
+   "palabra": 30
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 37
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "CALMA EN SEGUNDOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    150,
+    160
+   ],
+   "dur": 30,
+   "palabra": 39
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "YA NO TE DISTRAES.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    220,
+    230
+   ],
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MENOS ANSIEDAD.\nDUERMES RÁPIDO.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · CALMA",
+   "dur": 30,
+   "palabra": 49
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 55
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "5 MINUTOS DE CALMA.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    295,
+    300
+   ],
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "fantasma",
+   "pose": "meditar",
+   "titulo": "EL MISMO AIRE.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    300,
+    300
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 30,
+   "palabra": 70
+  }
+ ]
+}

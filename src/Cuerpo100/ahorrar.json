@@ -1,0 +1,229 @@
+{
+ "habito": "AHORRAR $1",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "DÓLARES AHORRADOS",
+ "cartel": "AHORRAR",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "sufijo": "/$100",
+  "etiqueta": "$"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "GUARDAR 1 DÓLAR\nAL DÍA",
+   "color": "blanco",
+   "objeto": "alcancia-quieta",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "alcancia",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "VES ALGO QUE TE GUSTA.",
+   "color": "rojo",
+   "objeto": "alcancia-quieta",
+   "tiembla": 0.6,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 8
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "SACAS LA CARTERA.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · IMPULSO",
+   "dur": 30,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE LO GASTAS.",
+   "color": "blanco",
+   "objeto": "cartera",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    0
+   ],
+   "dur": 30,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "alcancia",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 29
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "APRENDES A ESPERAR.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · PACIENCIA",
+   "dur": 30,
+   "palabra": 37
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "$30 GUARDADOS.",
+   "color": "blanco",
+   "objeto": "alcancia",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    29,
+    30
+   ],
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO GASTAS POR IMPULSO.",
+   "color": "blanco",
+   "objeto": "alcancia-quieta",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    44,
+    45
+   ],
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MENOS ESTRÉS.\nDUERMES TRANQUILO.",
+   "color": "oro",
+   "modo": "sueno",
+   "etiqueta": "CEREBRO · CALMA",
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "$100 AHORRADOS.",
+   "color": "blanco",
+   "objeto": "alcancia",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO SUELDO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "alcancia",
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 70
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 75
+  }
+ ]
+}

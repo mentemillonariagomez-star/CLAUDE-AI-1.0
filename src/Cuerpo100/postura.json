@@ -1,0 +1,230 @@
+{
+ "habito": "ESPALDA RECTA",
+ "subtitulo": "100 DÍAS",
+ "grafica": "MINUTOS CON LA ESPALDA RECTA",
+ "cartel": "ESPALDA RECTA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 480,
+  "sufijo": "MIN",
+  "etiqueta": "RECTO"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "SENTARTE CON\nLA ESPALDA RECTA",
+   "color": "blanco",
+   "objeto": "silla",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "silla",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 30,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "TE ENCORVAS SIN DARTE CUENTA.",
+   "color": "rojo",
+   "pose2": "encorvado",
+   "objeto": "silla",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "dur": 30,
+   "palabra": 8
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE CANSA LA ESPALDA.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "ESPALDA · MÚSCULOS",
+   "dur": 30,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "MINUTO 5: JOROBADO.",
+   "color": "blanco",
+   "objeto": "silla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "pose2": "recto",
+   "objeto": "silla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 30,
+   "palabra": 28
+  },
+  {
+   "escena": "columna",
+   "titulo": "TUS MÚSCULOS TE SOSTIENEN.",
+   "color": "cian",
+   "modo": "despierta",
+   "etiqueta": "ESPALDA · MÚSCULOS",
+   "dur": 30,
+   "palabra": 36
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "TE ENDEREZAS SOLO.",
+   "color": "blanco",
+   "pose2": "recto",
+   "objeto": "silla",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    120,
+    130
+   ],
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "YA NO TE ENCORVAS.",
+   "color": "blanco",
+   "objeto": "silla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    200,
+    220
+   ],
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "columna",
+   "titulo": "ADIÓS DOLOR DE CUELLO.",
+   "color": "oro",
+   "modo": "blindada",
+   "etiqueta": "CUELLO · SIN DOLOR",
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "RECTA TODO EL DÍA.",
+   "color": "blanco",
+   "objeto": "silla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    470,
+    480
+   ],
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "recto",
+   "titulo": "LA MISMA SILLA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla",
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    480,
+    480
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 80
+  }
+ ]
+}

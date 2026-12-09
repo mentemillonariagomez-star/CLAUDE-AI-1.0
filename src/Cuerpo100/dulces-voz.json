@@ -1,0 +1,229 @@
+{
+ "habito": "SIN DULCES",
+ "subtitulo": "100 DÍAS",
+ "grafica": "NIVEL DE ANTOJOS",
+ "cartel": "SIN DULCES",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 0,
+  "sufijo": "/10",
+  "etiqueta": "ANTOJOS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "CERO DULCES",
+   "color": "blanco",
+   "objeto": "chocolate-no",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 18,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "chocolate",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "zoom": 1.05,
+   "dur": 40,
+   "palabra": 2
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "VES UN CHOCOLATE.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · ANTOJO",
+   "dur": 59,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE TIEMBLA LA MANO.",
+   "color": "rojo",
+   "objeto": "chocolate",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 34,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE LO COMES.",
+   "color": "blanco",
+   "objeto": "chocolate",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 70,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "chocolate-no",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    9,
+    8
+   ],
+   "dur": 79,
+   "palabra": 24
+  },
+  {
+   "escena": "paladar",
+   "titulo": "SIENTES EL SABOR REAL.",
+   "color": "cian",
+   "etiqueta": "LENGUA · SABOR",
+   "dur": 83,
+   "palabra": 32
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LA FRUTA SABE DULCE.",
+   "color": "blanco",
+   "objeto": "fruta",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 46,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LOS EXTRAÑAS.",
+   "color": "blanco",
+   "objeto": "chocolate-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    2,
+    1
+   ],
+   "dur": 39,
+   "palabra": 47
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 29,
+   "palabra": 51
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "MENOS ANTOJOS.\nMÁS ENERGÍA.",
+   "color": "oro",
+   "modo": "estable",
+   "etiqueta": "SANGRE · GLUCOSA",
+   "dur": 83,
+   "palabra": 53
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 26,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS SIN DULCES.",
+   "color": "blanco",
+   "objeto": "chocolate-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 43,
+   "palabra": 62
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA TIENDA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "chocolate",
+   "dur": 31,
+   "palabra": 66
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 46,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 54,
+   "palabra": 74
+  }
+ ],
+ "voz": true
+}

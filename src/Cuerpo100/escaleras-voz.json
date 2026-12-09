@@ -1,0 +1,218 @@
+{
+ "habito": "SUBIR ESCALERAS",
+ "subtitulo": "SIN ELEVADOR · 100 DÍAS",
+ "grafica": "PISOS SIN PARAR",
+ "cartel": "ESCALERAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 3,
+  "meta": 10,
+  "sufijo": "/10 PISOS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "SUBIR POR\nLAS ESCALERAS",
+   "color": "blanco",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 77,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    2,
+    2
+   ],
+   "zoom": 1.05,
+   "dur": 45,
+   "palabra": 7
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "TE ARDEN LAS PIERNAS.",
+   "color": "rojo",
+   "etiqueta": "PIERNAS · CUÁDRICEPS",
+   "dur": 69,
+   "palabra": 10
+  },
+  {
+   "escena": "organo",
+   "titulo": "TE FALTA EL AIRE.",
+   "color": "rojo",
+   "organo": "pulmones",
+   "modo": "mal",
+   "etiqueta": "PULMONES · RESPIRACIÓN",
+   "dur": 31,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "PISO 3: ELEVADOR.",
+   "color": "blanco",
+   "pose2": "caido",
+   "cara": "rendido",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "golpe": 35,
+   "dur": 73,
+   "palabra": 20,
+   "golpePalabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    3
+   ],
+   "dur": 81,
+   "palabra": 28
+  },
+  {
+   "escena": "musculo",
+   "titulo": "PIERNAS MÁS FUERTES.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "PIERNAS · FIBRAS REPARADAS",
+   "dur": 73,
+   "palabra": 36
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "PISO 5 SIN AHOGO.",
+   "color": "oro",
+   "etiqueta": "PULMONES · RESPIRACIÓN",
+   "dur": 42,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "YA NO TE AHOGAS.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    6,
+    7
+   ],
+   "dur": 33,
+   "palabra": 48
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "SUBES HABLANDO.",
+   "color": "oro",
+   "rayos": true,
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 61,
+   "palabra": 54
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 26,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "10 PISOS SIN PARAR.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    9,
+    10
+   ],
+   "dur": 41,
+   "palabra": 60
+  },
+  {
+   "escena": "fantasma",
+   "pose": "camina",
+   "titulo": "LAS MISMAS ESCALERAS.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 40,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 46,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 55,
+   "palabra": 72
+  }
+ ],
+ "voz": true
+}

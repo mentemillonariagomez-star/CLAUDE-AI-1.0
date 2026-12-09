@@ -1,0 +1,231 @@
+{
+ "habito": "CENAR ANTES DE LAS 8",
+ "subtitulo": "100 DÍAS",
+ "grafica": "HORA DE LA ÚLTIMA COMIDA",
+ "cartel": "CENAR TEMPRANO",
+ "cuenta": {
+  "fmt": "hora",
+  "ini": 1380,
+  "meta": 1200,
+  "etiqueta": "CENA"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "CENAR ANTES\nDE LAS 8 PM",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    1380,
+    1380
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    1380,
+    1380
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 6
+  },
+  {
+   "escena": "reloj",
+   "titulo": "TE DA HAMBRE TARDE.",
+   "color": "rojo",
+   "hora": "10:00",
+   "modo": "noche",
+   "etiqueta": "NOCHE · HAMBRE",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ABRES EL REFRI.",
+   "color": "rojo",
+   "objeto": "refri",
+   "tiembla": 0.6,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1380,
+    1380
+   ],
+   "dur": 30,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "11 PM: UN SÁNDWICH.",
+   "color": "blanco",
+   "objeto": "pan",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1380,
+    1380
+   ],
+   "dur": 30,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "ensalada",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1260,
+    1230
+   ],
+   "dur": 30,
+   "palabra": 28
+  },
+  {
+   "escena": "organo",
+   "titulo": "TU ESTÓMAGO DESCANSA.",
+   "color": "cian",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "ESTÓMAGO · DIGESTIÓN",
+   "dur": 30,
+   "palabra": 36
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "DUERMES LIGERO.",
+   "color": "blanco",
+   "objeto": "cama-zzz",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    1215,
+    1210
+   ],
+   "dur": 30,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO ASALTAS EL REFRI.",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    1205,
+    1200
+   ],
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "organo",
+   "titulo": "MENOS ACIDEZ.\nHAMBRE DE VERDAD.",
+   "color": "oro",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "ESTÓMAGO · SIN ACIDEZ",
+   "dur": 30,
+   "palabra": 55
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 NOCHES.",
+   "color": "blanco",
+   "objeto": "ensalada",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    1200,
+    1200
+   ],
+   "dur": 30,
+   "palabra": 66
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA COCINA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "ensalada",
+   "dur": 30,
+   "palabra": 71
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    1200,
+    1200
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    1380,
+    1380
+   ],
+   "dur": 30,
+   "palabra": 79
+  }
+ ]
+}

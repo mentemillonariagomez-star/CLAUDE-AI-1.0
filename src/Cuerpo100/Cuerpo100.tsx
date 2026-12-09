@@ -2,10 +2,11 @@
 // Las tomas salen de un JSON (p. ej. plancha.json): cambiar el hábito = cambiar el JSON.
 import { AbsoluteFill, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
-import { caminar, Cara, estirar, flexiones, saltar, sentadillas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
+import { abdominales, burpees, caminar, Cara, correr, estirar, flexiones, pedalear, saltar, sentadillas, zancadas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
 import { ANTON, Columna, Crono, Cuenta, H, Hoja, logrado, Metrica, Musculo, Sala, W } from "./Escenas";
 import { Cerebro, Corazon, Escaleras, Glucosa, Objeto, Paladar } from "./Escenas2";
 import { Objeto3, Organo, Reloj } from "./Escenas3";
+import { Objeto4 } from "./Escenas4";
 import azucarVoz from "./azucar-voz.json";
 import pasosVoz from "./pasos-voz.json";
 import plancha from "./plancha.json";
@@ -96,7 +97,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   if (toma.escena === "sala" || toma.escena === "fantasma") {
     const fantasma = toma.escena === "fantasma";
     const poseDe = (n: string, f = frame): Pose =>
-      n === "camina" ? caminar(f) : n === "sentadillas" ? sentadillas(f) : n === "flexiones" ? flexiones(f) : n === "salta" ? saltar(f) : n === "estira" ? estirar(f, "tocar") : n === "estira-poco" ? estirar(f, "agacharse") : POSES[n];
+      n === "camina" ? caminar(f) : n === "sentadillas" ? sentadillas(f) : n === "flexiones" ? flexiones(f) : n === "salta" ? saltar(f) : n === "estira" ? estirar(f, "tocar") : n === "estira-poco" ? estirar(f, "agacharse") : n === "corre" ? correr(f) : n === "abdominales" ? abdominales(f) : n === "burpees" ? burpees(f) : n === "zancadas" ? zancadas(f) : n === "bici" ? pedalear(f) : POSES[n];
     const a = poseDe(toma.pose ?? "plancha");
     const b = poseDe(toma.pose2 ?? toma.pose ?? "plancha");
     const inicio = toma.golpe ?? 3;
@@ -124,6 +125,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
               <g key={o}>
                 <Objeto tipo={o} frame={frame} />
                 <Objeto3 tipo={o} frame={frame} />
+                <Objeto4 tipo={o} frame={frame} />
               </g>
             ))}
             {fig}
@@ -164,7 +166,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   }
 
   const sala = toma.escena === "sala" || toma.escena === "fantasma";
-  const plancha = ["plancha", "flexiones", "acostado", "acostadoCel"].includes(toma.pose ?? "") || (toma.escena === "fantasma" && !toma.pose);
+  const plancha = ["plancha", "flexiones", "acostado", "acostadoCel", "abdominales", "abdoAbajo"].includes(toma.pose ?? "") || (toma.escena === "fantasma" && !toma.pose);
   const base = sala ? (plancha ? 1.2 : 1.3) : 1;
   const foco = sala ? (plancha ? "51% 66%" : "50% 64%") : "50% 55%";
   return (

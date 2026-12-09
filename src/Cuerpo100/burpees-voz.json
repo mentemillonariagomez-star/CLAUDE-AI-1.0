@@ -1,0 +1,225 @@
+{
+ "habito": "20 BURPEES",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "BURPEES SEGUIDOS",
+ "cartel": "20 BURPEES",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 20,
+  "sufijo": "/20"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "burpees",
+   "titulo": "20 BURPEES\nAL DÍA",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    2
+   ],
+   "dur": 39,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "burpees",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "zoom": 1.05,
+   "dur": 41,
+   "palabra": 4
+  },
+  {
+   "escena": "organo",
+   "titulo": "TE FALTA EL AIRE.",
+   "color": "rojo",
+   "organo": "pulmones",
+   "modo": "mal",
+   "etiqueta": "PULMONES · SIN AIRE",
+   "dur": 57,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "burpees",
+   "titulo": "TE TIEMBLAN LOS BRAZOS.",
+   "color": "rojo",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    3,
+    4
+   ],
+   "dur": 40,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "burpees",
+   "titulo": "BURPEE 5: AL SUELO.",
+   "color": "blanco",
+   "pose2": "suelo",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    4,
+    5
+   ],
+   "golpe": 41,
+   "dur": 73,
+   "palabra": 17,
+   "golpePalabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "burpees",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    4
+   ],
+   "dur": 76,
+   "palabra": 26
+  },
+  {
+   "escena": "corazon",
+   "titulo": "TODO TU CUERPO TRABAJA.",
+   "color": "cian",
+   "modo": "fuerte",
+   "etiqueta": "CORAZÓN · RESISTENCIA",
+   "dur": 66,
+   "palabra": 34
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 28,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "burpees",
+   "titulo": "12 SEGUIDOS.",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "dia": 30,
+   "t": [
+    10,
+    12
+   ],
+   "dur": 42,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "burpees",
+   "titulo": "YA NO TE TIRAS AL SUELO.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    15,
+    16
+   ],
+   "dur": 42,
+   "palabra": 46
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 31,
+   "palabra": 52
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "ESCALERAS Y BOLSAS: FÁCIL.",
+   "color": "oro",
+   "etiqueta": "CUERPO · FUERZA ÚTIL",
+   "dur": 79,
+   "palabra": 54
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 24,
+   "palabra": 61
+  },
+  {
+   "escena": "sala",
+   "pose": "burpees",
+   "titulo": "20 SIN PARAR.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    19,
+    20
+   ],
+   "dur": 48,
+   "palabra": 63
+  },
+  {
+   "escena": "fantasma",
+   "pose": "burpees",
+   "titulo": "EL MISMO CUARTO.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 33,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 70
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 53,
+   "palabra": 75
+  }
+ ],
+ "voz": true
+}

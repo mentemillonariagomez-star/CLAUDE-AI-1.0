@@ -1,0 +1,231 @@
+{
+ "habito": "HACER LA CAMA",
+ "subtitulo": "CADA MAÑANA · 100 DÍAS",
+ "grafica": "CAMAS HECHAS",
+ "cartel": "HACER LA CAMA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "sufijo": "/100",
+  "etiqueta": "CAMAS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "HACER LA CAMA\nCADA MAÑANA",
+   "color": "blanco",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 48,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "cama",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 42,
+   "palabra": 6
+  },
+  {
+   "escena": "reloj",
+   "titulo": "TIENES PRISA.",
+   "color": "rojo",
+   "hora": "7:45",
+   "modo": "dia",
+   "etiqueta": "MAÑANA · SIN TIEMPO",
+   "dur": 56,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE DA FLOJERA.",
+   "color": "rojo",
+   "objeto": "cama",
+   "tiembla": 0.6,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 25,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "LA DEJAS A MEDIAS.",
+   "color": "blanco",
+   "pose2": "pie",
+   "objeto": "cama",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 86,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 75,
+   "palabra": 24
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "EMPIEZAS CON ALGO HECHO.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · LOGRO",
+   "dur": 59,
+   "palabra": 32
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 29,
+   "palabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "LA HACES SIN PENSAR.",
+   "color": "blanco",
+   "objeto": "cama",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    29,
+    30
+   ],
+   "dur": 36,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO TE DA FLOJERA.",
+   "color": "blanco",
+   "objeto": "cama",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    44,
+    45
+   ],
+   "dur": 37,
+   "palabra": 44
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 49
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "CUARTO EN ORDEN.\nCABEZA TAMBIÉN.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ORDEN",
+   "dur": 75,
+   "palabra": 51
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 25,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 CAMAS HECHAS.",
+   "color": "blanco",
+   "objeto": "cama",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 41,
+   "palabra": 62
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA CAMA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "cama",
+   "dur": 29,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 45,
+   "palabra": 68
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 53,
+   "palabra": 73
+  }
+ ],
+ "voz": true
+}

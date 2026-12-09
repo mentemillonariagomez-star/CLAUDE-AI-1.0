@@ -1,0 +1,228 @@
+{
+ "habito": "ESCRIBIR UN DIARIO",
+ "subtitulo": "5 MIN AL DÍA · 100 DÍAS",
+ "grafica": "LÍNEAS ESCRITAS AL DÍA",
+ "cartel": "DIARIO",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 3,
+  "meta": 20,
+  "sufijo": "/20",
+  "etiqueta": "LÍNEAS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "ESCRIBIR 5 MIN\nEN UN DIARIO",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno-blanco",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 77,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 44,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "LA HOJA EN BLANCO.",
+   "color": "rojo",
+   "objeto": "sofa+cuaderno-blanco",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 70,
+   "palabra": 11
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "NO SABES QUÉ PONER.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · BLOQUEO",
+   "dur": 36,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "LÍNEA 3: LO CIERRAS.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 72,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "sofa+cuaderno",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    4
+   ],
+   "dur": 79,
+   "palabra": 31
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU MENTE SE ORDENA.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ORDEN",
+   "dur": 65,
+   "palabra": 39
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 29,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "LAS PALABRAS SALEN SOLAS.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    12,
+    14
+   ],
+   "dur": 52,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "YA NO TE BLOQUEAS.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    16,
+    18
+   ],
+   "dur": 35,
+   "palabra": 50
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "ENTIENDES LO QUE SIENTES.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · EMOCIONES",
+   "dur": 78,
+   "palabra": 56
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 25,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "UN CUADERNO LLENO.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 39,
+   "palabra": 66
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoLee",
+   "titulo": "LA MISMA PLUMA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "sofa+cuaderno",
+   "dur": 31,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 54,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 55,
+   "palabra": 77
+  }
+ ],
+ "voz": true
+}

@@ -1,0 +1,232 @@
+{
+ "habito": "SIN CAFÉ",
+ "subtitulo": "100 DÍAS",
+ "grafica": "GANAS DE CAFÉ",
+ "cartel": "SIN CAFÉ",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 0,
+  "sufijo": "/10",
+  "etiqueta": "GANAS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "CERO CAFÉ",
+   "color": "blanco",
+   "objeto": "taza-no",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 14,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "taza",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "zoom": 1.05,
+   "dur": 40,
+   "palabra": 2
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TE DUELE LA CABEZA.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · ABSTINENCIA",
+   "dur": 62,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "BOSTEZAS TODO EL DÍA.",
+   "color": "rojo",
+   "objeto": "taza",
+   "tiembla": 0.6,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 41,
+   "palabra": 11
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "10 AM: PIDES UN CAFÉ.",
+   "color": "blanco",
+   "objeto": "taza",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 82,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "taza-no",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    9,
+    8
+   ],
+   "dur": 78,
+   "palabra": 26
+  },
+  {
+   "escena": "reloj",
+   "titulo": "DESPIERTAS SOLO.",
+   "color": "cian",
+   "hora": "6:30",
+   "modo": "dia",
+   "etiqueta": "CUERPO · RELOJ INTERNO",
+   "dur": 62,
+   "palabra": 34
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 29,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ENERGÍA SIN TAZA.",
+   "color": "oro",
+   "objeto": "taza-no",
+   "rayos": true,
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 50,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LO EXTRAÑAS.",
+   "color": "blanco",
+   "objeto": "vaso",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    2,
+    1
+   ],
+   "dur": 39,
+   "palabra": 46
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 31,
+   "palabra": 50
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "SUEÑO PROFUNDO.\nMENOS NERVIOS.",
+   "color": "oro",
+   "modo": "sueno",
+   "etiqueta": "CEREBRO · DESCANSO",
+   "dur": 87,
+   "palabra": 52
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 27,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS SIN CAFÉ.",
+   "color": "blanco",
+   "objeto": "taza-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 46,
+   "palabra": 61
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA MAÑANA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "taza",
+   "dur": 34,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 45,
+   "palabra": 68
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 56,
+   "palabra": 73
+  }
+ ],
+ "voz": true
+}
