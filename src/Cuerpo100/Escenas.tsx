@@ -1,3 +1,4 @@
+import { createContext, useContext } from "react";
 // Fondos y escenas del formato "100 días": sala, músculo, columna y hoja de registro.
 import { interpolate, random, spring } from "remotion";
 import { loadFont as loadAnton } from "@remotion/google-fonts/Anton";
@@ -298,14 +299,19 @@ export const Columna: React.FC<{ frame: number; fps: number; modo: string; etiqu
   );
 };
 
-export const Etiqueta: React.FC<{ texto: string }> = ({ texto }) => (
-  <g>
-    <text x="70" y="1580" fontFamily={MONO} fontSize="24" fill="#ffffff" opacity="0.75" letterSpacing="4">
-      {texto}
-    </text>
-    <line x1="70" y1="1596" x2="200" y2="1596" stroke="#fff" strokeOpacity="0.5" strokeWidth="2" />
-  </g>
-);
+// En el formato PRO los subtítulos ocupan la franja baja: la etiqueta baja un poco
+export const EtiquetaY = createContext(1580);
+export const Etiqueta: React.FC<{ texto: string }> = ({ texto }) => {
+  const y = useContext(EtiquetaY);
+  return (
+    <g>
+      <text x="70" y={y} fontFamily={MONO} fontSize="24" fill="#ffffff" opacity="0.75" letterSpacing="4">
+        {texto}
+      </text>
+      <line x1="70" y1={y + 16} x2="200" y2={y + 16} stroke="#fff" strokeOpacity="0.5" strokeWidth="2" />
+    </g>
+  );
+};
 
 // ---------- HOJA DE REGISTRO ----------
 export const Hoja: React.FC<{ frame: number; fps: number; dia: number; habito: string; subtitulo: string; grafica: string; metrica?: Metrica }> = ({ frame, fps, dia, habito, subtitulo, grafica, metrica = "tiempo" }) => {

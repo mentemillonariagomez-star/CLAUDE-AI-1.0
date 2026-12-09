@@ -384,3 +384,41 @@ export const pedalear = (frame: number): Pose => {
   const [rodillaB, pieB] = pierna(Math.PI);
   return { cabeza: [612, 862], cuello: [566, 940], cadera, rodillaA, pieA, rodillaB, pieB, codoA: [650, 1004], manoA: [722, 1064], codoB: [636, 1012], manoB: [708, 1072] };
 };
+
+// ---- poses y ciclos de la serie de febrero ----
+POSES.dominadaArriba = { cabeza: [540, 585], cuello: [540, 668], cadera: [540, 918], rodillaA: [566, 1078], pieA: [500, 1204], rodillaB: [536, 1084], pieB: [470, 1210], codoA: [664, 712], manoA: [612, 634], codoB: [416, 712], manoB: [468, 634] };
+POSES.perro = { cabeza: [800, 1404], cuello: [736, 1326], cadera: [560, 1150], rodillaA: [482, 1325], pieA: [404, 1500], rodillaB: [470, 1328], pieB: [390, 1500], codoA: [806, 1414], manoA: [884, 1497], codoB: [794, 1420], manoB: [868, 1498] };
+POSES.guerrero = { cabeza: [546, 905], cuello: [540, 992], cadera: [540, 1252], rodillaA: [708, 1292], pieA: [724, 1500], rodillaB: [418, 1376], pieB: [300, 1500], codoA: [680, 994], manoA: [812, 994], codoB: [400, 994], manoB: [268, 994] };
+POSES.arbol = { ...POSES.pie, pieA: [546, 1500], rodillaA: [550, 1325], rodillaB: [398, 1262], pieB: [532, 1302], codoA: [596, 776], manoA: [552, 664], codoB: [484, 776], manoB: [528, 664] };
+POSES.unPie = { ...POSES.pie, pieA: [546, 1500], rodillaA: [550, 1325], rodillaB: [700, 1160], pieB: [690, 1330], codoA: [672, 930], manoA: [800, 948], codoB: [408, 930], manoB: [280, 948] };
+POSES.tijeraAbierta = { ...POSES.pie, cadera: [540, 1150], rodillaA: [626, 1322], pieA: [704, 1500], rodillaB: [454, 1322], pieB: [376, 1500], codoA: [668, 812], manoA: [636, 684], codoB: [412, 812], manoB: [444, 684] };
+POSES.guardia = { cabeza: [572, 818], cuello: [560, 902], cadera: [540, 1160], rodillaA: [612, 1330], pieA: [648, 1500], rodillaB: [470, 1330], pieB: [430, 1500], codoA: [650, 1010], manoA: [636, 892], codoB: [598, 1022], manoB: [604, 904] };
+POSES.jabA = { ...POSES.guardia, cabeza: [584, 820], codoA: [700, 916], manoA: [846, 900] };
+POSES.jabB = { ...POSES.guardia, cabeza: [588, 824], cuello: [572, 904], codoB: [690, 928], manoB: [836, 910] };
+POSES.baile1 = { cabeza: [576, 806], cuello: [562, 892], cadera: [520, 1150], rodillaA: [572, 1320], pieA: [602, 1500], rodillaB: [468, 1312], pieB: [446, 1492], codoA: [672, 830], manoA: [722, 716], codoB: [440, 1000], manoB: [470, 1110] };
+POSES.baile2 = { cabeza: [504, 806], cuello: [518, 892], cadera: [560, 1150], rodillaA: [612, 1312], pieA: [634, 1492], rodillaB: [508, 1320], pieB: [478, 1500], codoA: [640, 1000], manoA: [610, 1110], codoB: [408, 830], manoB: [358, 716] };
+POSES.puenteAbajo = { cabeza: [425, 1452], cuello: [510, 1470], cadera: [745, 1478], rodillaA: [870, 1360], pieA: [975, 1496], rodillaB: [860, 1366], pieB: [963, 1498], codoA: [600, 1490], manoA: [700, 1494], codoB: [596, 1492], manoB: [694, 1496] };
+POSES.puenteArriba = { ...POSES.puenteAbajo, cadera: [728, 1338], cuello: [512, 1462], cabeza: [428, 1448] };
+POSES.curlAbajo = { ...POSES.pie, codoA: [572, 1028], manoA: [586, 1160], codoB: [508, 1028], manoB: [494, 1160] };
+POSES.curlArriba = { ...POSES.pie, codoA: [572, 1028], manoA: [612, 904], codoB: [508, 1028], manoB: [470, 904] };
+POSES.telefono = { ...POSES.pie, codoA: [646, 960], manoA: [590, 818] };
+POSES.guitarra = { ...POSES.recto, codoA: [612, 1196], manoA: [628, 1282], codoB: [452, 1160], manoB: [404, 1186] };
+POSES.sentadoTriste = { ...POSES.encorvado, codoA: [640, 1210], manoA: [668, 1120], codoB: [620, 1220], manoB: [650, 1130] };
+
+const desplaza = (p: Pose, dy: number): Pose => {
+  const r = {} as Pose;
+  (Object.keys(p) as (keyof Pose)[]).forEach((k) => (r[k] = [p[k][0], p[k][1] + dy]));
+  return r;
+};
+const vaiven = (frame: number, ritmo: number) => (1 - Math.cos(frame * ritmo)) / 2;
+export const dominadas = (frame: number): Pose => mezclar(POSES.colgado, POSES.dominadaArriba, vaiven(frame, 0.11));
+export const yoga = (frame: number): Pose => ciclo(frame, [POSES.arbol, POSES.arbol, POSES.pie, POSES.guerrero, POSES.guerrero, POSES.pie, POSES.perro, POSES.perro, POSES.pie, POSES.arbol], 240);
+export const tijeras = (frame: number): Pose => {
+  const k = vaiven(frame, 0.36);
+  return desplaza(mezclar(POSES.pie, POSES.tijeraAbierta, k), -Math.sin(k * Math.PI) * 40);
+};
+export const boxeo = (frame: number): Pose => ciclo(frame, [POSES.guardia, POSES.jabA, POSES.guardia, POSES.guardia, POSES.jabB, POSES.guardia, POSES.jabA, POSES.jabA, POSES.guardia], 54);
+export const bailar = (frame: number): Pose => desplaza(mezclar(POSES.baile1, POSES.baile2, vaiven(frame, 0.22)), -Math.abs(Math.sin(frame * 0.44)) * 22);
+export const puentes = (frame: number): Pose => mezclar(POSES.puenteAbajo, POSES.puenteArriba, vaiven(frame, 0.15));
+export const curl = (frame: number): Pose => mezclar(POSES.curlAbajo, POSES.curlArriba, vaiven(frame, 0.16));
+export const rasguear = (frame: number): Pose => ({ ...POSES.guitarra, manoA: [628 + Math.sin(frame * 0.7) * 6, 1282 + Math.sin(frame * 0.7) * 26] });
