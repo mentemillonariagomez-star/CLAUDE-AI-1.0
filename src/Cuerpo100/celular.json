@@ -1,0 +1,223 @@
+{
+ "habito": "SIN CELULAR",
+ "subtitulo": "1 H ANTES DE DORMIR · 100 DÍAS",
+ "grafica": "MINUTOS DE PANTALLA DE NOCHE",
+ "cartel": "SIN CELULAR",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 60,
+  "meta": 0,
+  "sufijo": "MIN",
+  "etiqueta": "PANTALLA"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "CERO CELULAR\nANTES DE DORMIR",
+   "color": "blanco",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "cama",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "TU MANO LO BUSCA.",
+   "color": "rojo",
+   "pose2": "acostadoCel",
+   "objeto": "cama",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "DAS VUELTAS.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · ALERTA",
+   "dur": 30,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "acostadoCel",
+   "titulo": "LO AGARRAS.",
+   "color": "blanco",
+   "objeto": "cama-cel",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    25,
+    30
+   ],
+   "dur": 30,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 30
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU CEREBRO SE APAGA.",
+   "color": "cian",
+   "modo": "sueno",
+   "etiqueta": "CEREBRO · MELATONINA",
+   "dur": 30,
+   "palabra": 38
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 45
+  },
+  {
+   "escena": "reloj",
+   "titulo": "TE DUERMES RÁPIDO.",
+   "color": "cian",
+   "hora": "10:30",
+   "modo": "noche",
+   "etiqueta": "SUEÑO · HORA DE DORMIR",
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "YA NO LO BUSCAS.",
+   "color": "blanco",
+   "objeto": "cama-zzz",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 51
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 55
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "SUEÑO PROFUNDO.",
+   "color": "oro",
+   "modo": "sueno",
+   "etiqueta": "CEREBRO · DESCANSO",
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 63
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "1 HORA SIN PANTALLA.",
+   "color": "blanco",
+   "objeto": "cama-zzz",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "fantasma",
+   "pose": "acostado",
+   "titulo": "LA MISMA CAMA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "cama",
+   "dur": 30,
+   "palabra": 71
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 30,
+   "palabra": 79
+  }
+ ]
+}

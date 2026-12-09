@@ -1,0 +1,218 @@
+{
+ "habito": "MENOS REDES",
+ "subtitulo": "MÁX 30 MIN · 100 DÍAS",
+ "grafica": "MINUTOS EN REDES AL DÍA",
+ "cartel": "MENOS REDES",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 180,
+  "meta": 30,
+  "sufijo": "MIN",
+  "etiqueta": "REDES"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "MÁXIMO 30 MIN\nDE REDES",
+   "color": "blanco",
+   "objeto": "sofa+sofa-cel",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "sofa+sofa-cel",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    20
+   ],
+   "dur": 30,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "LA ABRES SIN DARTE CUENTA.",
+   "color": "rojo",
+   "objeto": "sofa+sofa-cel",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    20,
+    60
+   ],
+   "dur": 30,
+   "palabra": 11
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "3 HORAS DE VIDEOS.",
+   "color": "blanco",
+   "objeto": "sofa+sofa-cel",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    160,
+    180
+   ],
+   "dur": 30,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "sentado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "sofa",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 30,
+   "palabra": 29
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU CEREBRO DEJA DE PEDIR MÁS.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · DOPAMINA",
+   "dur": 30,
+   "palabra": 37
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "TE ABURRES MENOS.",
+   "color": "blanco",
+   "objeto": "sofa+libro",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    50,
+    50
+   ],
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LA ABRES SIN QUERER.",
+   "color": "blanco",
+   "objeto": "celular-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    35,
+    35
+   ],
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 56
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MÁS ENFOQUE. MEJOR SUEÑO.",
+   "color": "oro",
+   "modo": "sueno",
+   "etiqueta": "CEREBRO · ENFOQUE",
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "2 HORAS Y MEDIA LIBRES.",
+   "color": "blanco",
+   "objeto": "celular-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO CELULAR.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "celular-mesa",
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    30,
+    30
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    180,
+    180
+   ],
+   "dur": 30,
+   "palabra": 82
+  }
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "habito": "SIN REFRESCOS",
+ "subtitulo": "100 DÍAS",
+ "grafica": "NIVEL DE ANTOJOS",
+ "cartel": "SIN REFRESCOS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 0,
+  "sufijo": "/10",
+  "etiqueta": "ANTOJOS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "CERO REFRESCOS",
+   "color": "blanco",
+   "objeto": "lata-no",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "lata",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 2
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LA COMIDA NO SABE IGUAL.",
+   "color": "rojo",
+   "objeto": "lata",
+   "tiembla": 0.8,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE DUELE LA CABEZA.",
+   "color": "rojo",
+   "objeto": "dolor",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DÍA 3: ABRES UNA LATA.",
+   "color": "blanco",
+   "objeto": "lata",
+   "cara": "rendido",
+   "dia": 3,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "lata-no",
+   "cara": "serio",
+   "dia": 4,
+   "t": [
+    9,
+    8
+   ],
+   "dur": 30,
+   "palabra": 26
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "SIN MONTAÑAS DE AZÚCAR.",
+   "color": "blanco",
+   "modo": "montana",
+   "etiqueta": "SANGRE · GLUCOSA",
+   "dur": 30,
+   "palabra": 34
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "MÁS ENERGÍA.",
+   "color": "oro",
+   "modo": "estable",
+   "etiqueta": "SANGRE · GLUCOSA",
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LO EXTRAÑAS.",
+   "color": "blanco",
+   "objeto": "fruta",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "organo",
+   "titulo": "TU PANZA TE LO AGRADECE.",
+   "color": "cian",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "ESTÓMAGO · DESINFLAMADO",
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS SIN UNA LATA.",
+   "color": "blanco",
+   "objeto": "lata-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 63
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA COMIDA.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 77
+  }
+ ]
+}

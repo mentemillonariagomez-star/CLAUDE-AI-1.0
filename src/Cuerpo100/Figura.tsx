@@ -115,6 +115,28 @@ POSES.caido = {
   manoB: [534, 1478],
 };
 
+// ---- poses de la serie de diciembre ----
+POSES.planchaAbajo = { cabeza: [852, 1392], cuello: [748, 1432], cadera: [512, 1452], rodillaA: [352, 1470], pieA: [200, 1490], rodillaB: [342, 1474], pieB: [188, 1494], codoA: [700, 1352], manoA: [860, 1494], codoB: [676, 1360], manoB: [832, 1497] };
+POSES.saltoBase = { cabeza: [540, 800], cuello: [540, 890], cadera: [540, 1150], rodillaA: [566, 1322], pieA: [560, 1496], rodillaB: [516, 1322], pieB: [520, 1496], codoA: [618, 1010], manoA: [672, 1120], codoB: [462, 1010], manoB: [408, 1120] };
+POSES.agacharse = { cabeza: [742, 1180], cuello: [672, 1232], cadera: [540, 1150], rodillaA: [556, 1325], pieA: [562, 1500], rodillaB: [526, 1325], pieB: [520, 1500], codoA: [720, 1350], manoA: [640, 1380], codoB: [700, 1356], manoB: [620, 1390] };
+POSES.tocar = { cabeza: [652, 1392], cuello: [616, 1310], cadera: [540, 1150], rodillaA: [556, 1325], pieA: [562, 1500], rodillaB: [526, 1325], pieB: [520, 1500], codoA: [640, 1420], manoA: [626, 1494], codoB: [620, 1424], manoB: [600, 1496] };
+POSES.colgado = { cabeza: [540, 800], cuello: [540, 885], cadera: [540, 1140], rodillaA: [566, 1300], pieA: [500, 1430], rodillaB: [536, 1306], pieB: [470, 1436], codoA: [612, 760], manoA: [612, 634], codoB: [468, 760], manoB: [468, 634] };
+POSES.meditar = { cabeza: [540, 1092], cuello: [540, 1178], cadera: [540, 1432], rodillaA: [690, 1468], pieA: [580, 1492], rodillaB: [390, 1468], pieB: [500, 1492], codoA: [646, 1296], manoA: [688, 1440], codoB: [434, 1296], manoB: [392, 1440] };
+POSES.acostado = { cabeza: [866, 1188], cuello: [776, 1236], cadera: [520, 1252], rodillaA: [354, 1252], pieA: [190, 1256], rodillaB: [350, 1258], pieB: [186, 1262], codoA: [652, 1262], manoA: [540, 1262], codoB: [660, 1266], manoB: [548, 1268] };
+POSES.acostadoCel = { ...POSES.acostado, codoA: [742, 1140], manoA: [820, 1072] };
+POSES.sentadoLee = { ...POSES.sentado, codoA: [560, 1196], manoA: [652, 1130], codoB: [540, 1206], manoB: [640, 1150] };
+
+// Flexiones (sube y baja), salto de cuerda (bota) y estirarse hacia los pies
+export const flexiones = (frame: number, ritmo = 0.2): Pose => mezclar(POSES.plancha, POSES.planchaAbajo, (1 - Math.cos(frame * ritmo)) / 2);
+export const alturaSalto = (frame: number, ritmo = 0.42) => Math.abs(Math.sin(frame * ritmo)) * 70;
+export const saltar = (frame: number): Pose => {
+  const h = alturaSalto(frame);
+  const r = {} as Pose;
+  (Object.keys(POSES.saltoBase) as (keyof Pose)[]).forEach((k) => (r[k] = [POSES.saltoBase[k][0], POSES.saltoBase[k][1] - h]));
+  return r;
+};
+export const estirar = (frame: number, hasta = "tocar"): Pose => mezclar(POSES.pie, POSES[hasta], (1 - Math.cos(frame * 0.12)) / 2);
+
 // Ciclo de sentadillas: de pie -> abajo -> de pie (una repetición cada ~1,5 s)
 export const sentadillas = (frame: number, ritmo = 0.14): Pose => mezclar(POSES.pie, POSES.sentadilla, (1 - Math.cos(frame * ritmo)) / 2);
 

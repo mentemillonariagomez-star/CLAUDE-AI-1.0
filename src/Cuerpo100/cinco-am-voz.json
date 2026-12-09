@@ -1,0 +1,221 @@
+{
+ "habito": "LEVANTARTE A LAS 5",
+ "subtitulo": "100 DÍAS",
+ "grafica": "HORA DE DESPERTAR",
+ "cartel": "5 AM",
+ "cuenta": {
+  "fmt": "hora",
+  "ini": 480,
+  "meta": 300,
+  "sufijo": "AM",
+  "etiqueta": "DESPIERTAS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "LEVANTARTE\nA LAS 5 AM",
+   "color": "blanco",
+   "objeto": "cama-5",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    480,
+    480
+   ],
+   "dur": 49,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "cama-5",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    480,
+    480
+   ],
+   "dur": 47,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "SUENA LA ALARMA.",
+   "color": "rojo",
+   "objeto": "cama-5",
+   "cara": "esfuerzo",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    480,
+    480
+   ],
+   "dur": 60,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "HASTA LAS 8 AM.",
+   "color": "blanco",
+   "objeto": "cama-8",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    480,
+    480
+   ],
+   "dur": 80,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "despertador-5",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    460,
+    450
+   ],
+   "dur": 74,
+   "palabra": 24
+  },
+  {
+   "escena": "reloj",
+   "titulo": "CAMA MÁS TEMPRANO.",
+   "color": "cian",
+   "hora": "9:30",
+   "modo": "noche",
+   "etiqueta": "CUERPO · RELOJ INTERNO",
+   "dur": 75,
+   "palabra": 32
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "reloj",
+   "titulo": "ANTES QUE LA ALARMA.",
+   "color": "oro",
+   "hora": "4:55",
+   "modo": "dia",
+   "etiqueta": "CUERPO · DESPERTAR",
+   "dur": 60,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LA APAGAS.",
+   "color": "blanco",
+   "objeto": "despertador-5",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    320,
+    315
+   ],
+   "dur": 35,
+   "palabra": 48
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 36,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "2 HORAS EXTRA PARA TI.",
+   "color": "oro",
+   "objeto": "sofa+libro",
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    305,
+    305
+   ],
+   "dur": 83,
+   "palabra": 54
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 31,
+   "palabra": 62
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "5 AM, SIN ESFUERZO.",
+   "color": "blanco",
+   "objeto": "despertador-5",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    300,
+    300
+   ],
+   "dur": 66,
+   "palabra": 64
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO DÍA.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 29,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    300,
+    300
+   ],
+   "meta": true,
+   "dur": 49,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    480,
+    480
+   ],
+   "dur": 54,
+   "palabra": 77
+  }
+ ],
+ "voz": true
+}

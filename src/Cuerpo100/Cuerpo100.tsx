@@ -2,9 +2,10 @@
 // Las tomas salen de un JSON (p. ej. plancha.json): cambiar el hábito = cambiar el JSON.
 import { AbsoluteFill, interpolate, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
-import { caminar, Cara, sentadillas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
-import { ANTON, Columna, Crono, H, Hoja, logrado, Metrica, Musculo, Sala, W } from "./Escenas";
+import { caminar, Cara, estirar, flexiones, saltar, sentadillas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
+import { ANTON, Columna, Crono, Cuenta, H, Hoja, logrado, Metrica, Musculo, Sala, W } from "./Escenas";
 import { Cerebro, Corazon, Escaleras, Glucosa, Objeto, Paladar } from "./Escenas2";
+import { Objeto3, Organo, Reloj } from "./Escenas3";
 import azucarVoz from "./azucar-voz.json";
 import pasosVoz from "./pasos-voz.json";
 import plancha from "./plancha.json";
@@ -31,10 +32,12 @@ type Toma = {
   meta?: boolean;
   palabra?: number;
   objeto?: string;
+  organo?: string;
+  hora?: string;
   golpePalabra?: number;
 };
 
-type Guion = { habito: string; subtitulo: string; grafica: string; voz?: boolean; metrica?: string; cartel?: string; musica?: { bpm?: number; transponer?: number }; tomas: Toma[] };
+export type Guion = { habito: string; subtitulo: string; grafica: string; voz?: boolean; metrica?: string; cuenta?: Cuenta; cartel?: string; musica?: { bpm?: number; transponer?: number }; tomas: Toma[] };
 
 export const duracion = (g: Guion) => g.tomas.reduce((a, t) => a + t.dur, 0);
 export const DURACION_PLANCHA = duracion(plancha);
@@ -92,7 +95,8 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   let hud: React.ReactNode = null;
   if (toma.escena === "sala" || toma.escena === "fantasma") {
     const fantasma = toma.escena === "fantasma";
-    const poseDe = (n: string, f = frame): Pose => (n === "camina" ? caminar(f) : n === "sentadillas" ? sentadillas(f) : POSES[n]);
+    const poseDe = (n: string, f = frame): Pose =>
+      n === "camina" ? caminar(f) : n === "sentadillas" ? sentadillas(f) : n === "flexiones" ? flexiones(f) : n === "salta" ? saltar(f) : n === "estira" ? estirar(f, "tocar") : n === "estira-poco" ? estirar(f, "agacharse") : POSES[n];
     const a = poseDe(toma.pose ?? "plancha");
     const b = poseDe(toma.pose2 ?? toma.pose ?? "plancha");
     const inicio = toma.golpe ?? 3;
@@ -102,7 +106,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
     const tiembla = cae && mezcla > 0.5 ? 0 : (toma.tiembla ?? 0);
     const [t0, t1] = toma.t ?? [0, 0];
     const corre = cae ? t0 + (t1 - t0) * Math.min(1, frame / Math.max(1, inicio)) : t0 + (t1 - t0) * k;
-    const metrica = (guion.metrica ?? "tiempo") as Metrica;
+    const metrica = (guion.cuenta ?? guion.metrica ?? "tiempo") as Metrica;
     const dia = toma.dia ?? 100;
     const cara = (toma.cara ?? "serio") as Cara;
     const fig = <Figura pose={pose} frame={frame} cara={fantasma ? "sonrisa" : cara} tiembla={tiembla} rayos={toma.rayos} frente={toma.pose2 === "fuerza" && mezcla > 0.4} />;
@@ -116,7 +120,12 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
                 <Figura pose={toma.pose === "camina" ? caminar(frame + 7, 0.25) : poseDe(toma.pose ?? "plancha", frame + 9)} frame={frame} tiembla={1.2} fantasma />
               </g>
             ) : null}
-            <Objeto tipo={toma.objeto} frame={frame} />
+            {(toma.objeto ?? "").split("+").map((o) => (
+              <g key={o}>
+                <Objeto tipo={o} frame={frame} />
+                <Objeto3 tipo={o} frame={frame} />
+              </g>
+            ))}
             {fig}
             {toma.pose2 === "fuerza" ? <Destellos frame={frame} /> : null}
           </Sala>
@@ -126,7 +135,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
     hud = fantasma ? null : (
       <Crono
         dia={dia}
-        s={metrica === "tiempo" ? Math.round(corre * 100) / 100 : Math.round(corre)}
+        s={typeof metrica === "object" ? corre : metrica === "tiempo" ? Math.round(corre * 100) / 100 : Math.round(corre)}
         metrica={metrica}
         ok={toma.meta || (dia === 100 && logrado(metrica, corre))}
         fallo={(cae && frame > (toma.golpe ?? 0)) || (toma.cara === "rendido" && !cae)}
@@ -137,7 +146,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   } else if (toma.escena === "columna") {
     contenido = <Columna frame={frame} fps={fps} modo={toma.modo ?? ""} etiqueta={toma.etiqueta ?? ""} />;
   } else if (toma.escena === "hoja") {
-    contenido = <Hoja frame={frame} fps={fps} dia={toma.dia ?? 1} habito={guion.habito} subtitulo={guion.subtitulo} grafica={guion.grafica} metrica={(guion.metrica ?? "tiempo") as Metrica} />;
+    contenido = <Hoja frame={frame} fps={fps} dia={toma.dia ?? 1} habito={guion.habito} subtitulo={guion.subtitulo} grafica={guion.grafica} metrica={(guion.cuenta ?? guion.metrica ?? "tiempo") as Metrica} />;
   } else if (toma.escena === "cerebro") {
     contenido = <Cerebro frame={frame} modo={toma.modo ?? ""} etiqueta={toma.etiqueta ?? ""} />;
   } else if (toma.escena === "glucosa") {
@@ -146,12 +155,16 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
     contenido = <Corazon frame={frame} modo={toma.modo ?? ""} etiqueta={toma.etiqueta ?? ""} />;
   } else if (toma.escena === "paladar") {
     contenido = <Paladar frame={frame} fps={fps} etiqueta={toma.etiqueta ?? ""} />;
+  } else if (toma.escena === "organo") {
+    contenido = <Organo frame={frame} tipo={toma.organo ?? "higado"} modo={toma.modo ?? ""} etiqueta={toma.etiqueta ?? ""} />;
+  } else if (toma.escena === "reloj") {
+    contenido = <Reloj frame={frame} hora={toma.hora ?? "5:00"} modo={toma.modo ?? ""} etiqueta={toma.etiqueta ?? ""} />;
   } else if (toma.escena === "escaleras") {
     contenido = <Escaleras frame={frame} etiqueta={toma.etiqueta ?? ""} />;
   }
 
   const sala = toma.escena === "sala" || toma.escena === "fantasma";
-  const plancha = toma.pose === "plancha" || (toma.escena === "fantasma" && !toma.pose);
+  const plancha = ["plancha", "flexiones", "acostado", "acostadoCel"].includes(toma.pose ?? "") || (toma.escena === "fantasma" && !toma.pose);
   const base = sala ? (plancha ? 1.2 : 1.3) : 1;
   const foco = sala ? (plancha ? "51% 66%" : "50% 64%") : "50% 55%";
   return (

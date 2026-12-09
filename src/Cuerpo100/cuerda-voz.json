@@ -1,0 +1,232 @@
+{
+ "habito": "SALTAR LA CUERDA",
+ "subtitulo": "5 MIN AL DÍA · 100 DÍAS",
+ "grafica": "TIEMPO SALTANDO",
+ "cartel": "SALTAR CUERDA",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 60,
+  "meta": 300,
+  "sufijo": "/5:00"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "5 MINUTOS\nDE CUERDA",
+   "color": "blanco",
+   "objeto": "cuerda",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    4
+   ],
+   "dur": 67,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "cuerda",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    4,
+    8
+   ],
+   "zoom": 1.05,
+   "dur": 48,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "TE ENREDAS.",
+   "color": "rojo",
+   "objeto": "cuerda",
+   "tiembla": 1,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    20,
+    30
+   ],
+   "dur": 50,
+   "palabra": 11
+  },
+  {
+   "escena": "organo",
+   "titulo": "TE FALTA EL AIRE.",
+   "color": "rojo",
+   "organo": "pulmones",
+   "modo": "mal",
+   "etiqueta": "PULMONES · RESPIRACIÓN",
+   "dur": 26,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "ME RINDO.",
+   "color": "blanco",
+   "pose2": "caido",
+   "cara": "rendido",
+   "tiembla": 1.3,
+   "dia": 1,
+   "t": [
+    55,
+    60
+   ],
+   "golpe": 35,
+   "dur": 59,
+   "palabra": 19,
+   "golpePalabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cuerda",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 69,
+   "palabra": 25
+  },
+  {
+   "escena": "corazon",
+   "titulo": "TU CORAZÓN BOMBEA MÁS.",
+   "color": "cian",
+   "modo": "fuerte",
+   "etiqueta": "CORAZÓN · BOMBEO",
+   "dur": 75,
+   "palabra": 33
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 31,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "ENCUENTRAS EL RITMO.",
+   "color": "blanco",
+   "objeto": "cuerda",
+   "cara": "esfuerzo",
+   "dia": 30,
+   "t": [
+    150,
+    160
+   ],
+   "dur": 53,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "YA NO TE ENREDAS.",
+   "color": "blanco",
+   "objeto": "cuerda",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    200,
+    210
+   ],
+   "dur": 35,
+   "palabra": 47
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 37,
+   "palabra": 51
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "ESCALERAS: SIN AHOGO.",
+   "color": "oro",
+   "etiqueta": "PULMONES · RESPIRACIÓN",
+   "dur": 57,
+   "palabra": 53
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "5 MINUTOS SIN PARAR.",
+   "color": "blanco",
+   "objeto": "cuerda",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    294,
+    300
+   ],
+   "dur": 51,
+   "palabra": 59
+  },
+  {
+   "escena": "fantasma",
+   "pose": "salta",
+   "titulo": "LA MISMA CUERDA.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 26,
+   "palabra": 63
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    300,
+    300
+   ],
+   "meta": true,
+   "dur": 50,
+   "palabra": 66
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 54,
+   "palabra": 71
+  }
+ ],
+ "voz": true
+}

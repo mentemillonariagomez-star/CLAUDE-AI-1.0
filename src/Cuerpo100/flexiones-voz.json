@@ -1,0 +1,232 @@
+{
+ "habito": "50 FLEXIONES",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "FLEXIONES SEGUIDAS",
+ "cartel": "50 FLEXIONES",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 12,
+  "meta": 50,
+  "sufijo": "/50"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "flexiones",
+   "titulo": "50 FLEXIONES\nAL DÍA",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    3
+   ],
+   "dur": 42,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "flexiones",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    3,
+    6
+   ],
+   "zoom": 1.05,
+   "dur": 46,
+   "palabra": 4
+  },
+  {
+   "escena": "sala",
+   "pose": "flexiones",
+   "titulo": "TE TIEMBLAN LOS BRAZOS.",
+   "color": "rojo",
+   "tiembla": 1.2,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    6,
+    9
+   ],
+   "dur": 63,
+   "palabra": 7
+  },
+  {
+   "escena": "musculo",
+   "titulo": "EL PECHO ARDE.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "PECHO · FIBRAS MUSCULARES",
+   "dur": 27,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "flexiones",
+   "titulo": "FLEXIÓN 12: AL SUELO.",
+   "color": "blanco",
+   "pose2": "suelo",
+   "cara": "rendido",
+   "tiembla": 1.4,
+   "dia": 1,
+   "t": [
+    11,
+    12
+   ],
+   "golpe": 36,
+   "dur": 68,
+   "palabra": 16,
+   "golpePalabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "pose2": "plancha",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 72,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "flexiones",
+   "titulo": "BRAZOS: DESPIERTAN.",
+   "color": "cian",
+   "rayos": true,
+   "cara": "esfuerzo",
+   "dia": 8,
+   "t": [
+    14,
+    18
+   ],
+   "dur": 74,
+   "palabra": 32
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 39
+  },
+  {
+   "escena": "musculo",
+   "titulo": "PECHO MÁS FUERTE.",
+   "color": "oro",
+   "modo": "repara",
+   "etiqueta": "PECHO · FIBRAS REPARADAS",
+   "dur": 58,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "flexiones",
+   "titulo": "YA NO TIEMBLAS.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    36,
+    40
+   ],
+   "dur": 32,
+   "palabra": 47
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 36,
+   "palabra": 50
+  },
+  {
+   "escena": "sala",
+   "pose": "fuerza",
+   "titulo": "LAS BOLSAS: FÁCIL.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 69,
+   "palabra": 52
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 29,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "flexiones",
+   "titulo": "50 SEGUIDAS.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    47,
+    50
+   ],
+   "dur": 59,
+   "palabra": 61
+  },
+  {
+   "escena": "fantasma",
+   "pose": "flexiones",
+   "titulo": "LAS MISMAS FLEXIONES.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 35,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    50,
+    50
+   ],
+   "meta": true,
+   "dur": 50,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    12,
+    12
+   ],
+   "dur": 54,
+   "palabra": 72
+  }
+ ],
+ "voz": true
+}

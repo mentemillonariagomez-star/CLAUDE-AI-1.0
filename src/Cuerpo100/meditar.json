@@ -1,0 +1,222 @@
+{
+ "habito": "MEDITAR 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "TIEMPO EN CALMA",
+ "cartel": "MEDITAR",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 180,
+  "meta": 600,
+  "sufijo": "/10:00"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "10 MINUTOS\nDE MEDITACIÓN",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 1,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    20
+   ],
+   "dur": 30,
+   "palabra": 6
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "TU MENTE NO SE CALLA.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "tiembla": 0.7,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    60,
+    90
+   ],
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TE PICA TODO.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · RUIDO MENTAL",
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "MINUTO 3: ABRES LOS OJOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    175,
+    180
+   ],
+   "dur": 30,
+   "palabra": 19
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 30,
+   "palabra": 26
+  },
+  {
+   "escena": "organo",
+   "titulo": "RESPIRAS MÁS LENTO.",
+   "color": "cian",
+   "organo": "pulmones",
+   "modo": "bien",
+   "etiqueta": "PULMONES · RESPIRACIÓN",
+   "dur": 30,
+   "palabra": 34
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 41
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "EL ESTRÉS BAJA.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ESTRÉS",
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "YA NO TE DESESPERAS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    480,
+    500
+   ],
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MEJOR SUEÑO. MÁS CALMA.",
+   "color": "oro",
+   "modo": "sueno",
+   "etiqueta": "CEREBRO · DESCANSO",
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "meditar",
+   "titulo": "10 MINUTOS EN SILENCIO.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    590,
+    600
+   ],
+   "dur": 30,
+   "palabra": 61
+  },
+  {
+   "escena": "fantasma",
+   "pose": "meditar",
+   "titulo": "EL MISMO SILENCIO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 66
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    600,
+    600
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    180,
+    180
+   ],
+   "dur": 30,
+   "palabra": 74
+  }
+ ]
+}

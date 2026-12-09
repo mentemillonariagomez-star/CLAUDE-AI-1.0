@@ -1,0 +1,220 @@
+{
+ "habito": "SIN COMIDA RÁPIDA",
+ "subtitulo": "100 DÍAS",
+ "grafica": "NIVEL DE ANTOJOS",
+ "cartel": "SIN COMIDA RÁPIDA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 0,
+  "sufijo": "/10",
+  "etiqueta": "ANTOJOS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "CERO COMIDA\nRÁPIDA",
+   "color": "blanco",
+   "objeto": "hamburguesa-no",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "hamburguesa",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 3
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "HUELES PAPAS FRITAS.",
+   "color": "rojo",
+   "objeto": "hamburguesa",
+   "tiembla": 1,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 6
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "PIDES UNA HAMBURGUESA.",
+   "color": "blanco",
+   "objeto": "hamburguesa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 12
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "hamburguesa-no",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    9,
+    8
+   ],
+   "dur": 30,
+   "palabra": 22
+  },
+  {
+   "escena": "organo",
+   "titulo": "TU ESTÓMAGO SE DESINFLAMA.",
+   "color": "cian",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "ESTÓMAGO · INFLAMACIÓN",
+   "dur": 30,
+   "palabra": 30
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 35
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "COCINAS EN CASA.",
+   "color": "blanco",
+   "objeto": "fruta",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 30,
+   "palabra": 37
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LA EXTRAÑAS.",
+   "color": "blanco",
+   "objeto": "hamburguesa-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    2,
+    1
+   ],
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "MÁS ENERGÍA.\nMÁS DINERO.",
+   "color": "oro",
+   "modo": "estable",
+   "etiqueta": "SANGRE · GLUCOSA",
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS COCINANDO.",
+   "color": "blanco",
+   "objeto": "fruta",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA HAMBRE.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 63
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 66
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 71
+  }
+ ]
+}

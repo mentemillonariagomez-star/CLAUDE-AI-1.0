@@ -13,7 +13,8 @@ import {
 import { Perfil } from "./Perfil/Perfil";
 import { BannerCien, PerfilCien } from "./Canal/Canal";
 import { ChismeConsola, DURACION_CONSOLA } from "./Chisme/Chisme";
-import { Azucar100DiasVoz, DURACION_AZUCAR_VOZ, DURACION_PASOS_VOZ, DURACION_PLANCHA, DURACION_PLANCHA_VOZ, DURACION_PLANCHA2_VOZ, DURACION_SENTADILLAS_VOZ, Pasos100DiasVoz, Plancha2100DiasVoz, Sentadillas100DiasVoz, Plancha100Dias, Plancha100DiasVoz } from "./Cuerpo100/Cuerpo100";
+import { SERIE_DICIEMBRE } from "./Cuerpo100/serieDiciembre";
+import { Azucar100DiasVoz, duracion, Guion, Video100Dias, DURACION_AZUCAR_VOZ, DURACION_PASOS_VOZ, DURACION_PLANCHA, DURACION_PLANCHA_VOZ, DURACION_PLANCHA2_VOZ, DURACION_SENTADILLAS_VOZ, Pasos100DiasVoz, Plancha2100DiasVoz, Sentadillas100DiasVoz, Plancha100Dias, Plancha100DiasVoz } from "./Cuerpo100/Cuerpo100";
 import { ViralDeNadaATodo } from "./Viral/Viral";
 import { MiPrimerVideo } from "./MiPrimerVideo/MiPrimerVideo";
 import { Logo } from "./HelloWorld/Logo";
@@ -154,6 +155,18 @@ export const RemotionRoot: React.FC = () => {
           width={1080}
           height={1920}
         />
+        {SERIE_DICIEMBRE.map((v) => (
+          <Composition
+            key={v.id}
+            id={v.id}
+            component={Video100Dias}
+            defaultProps={{ guion: v.guion as unknown as Guion, slug: v.slug }}
+            durationInFrames={duracion(v.guion as unknown as Guion)}
+            fps={30}
+            width={1080}
+            height={1920}
+          />
+        ))}
       </Folder>
       <Folder name="Serie-zerx">
         <Composition

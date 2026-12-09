@@ -14,15 +14,29 @@ export const SUBIR = -90; // la sala se sube para dejar libre la zona de la desc
 export const segundos = (d: number) => Math.min(60, Math.round(19 + 41 * Math.pow(Math.min(1, (d - 1) / 74), 0.7)));
 export const reloj = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
-// Métrica del hábito: tiempo (segundos), pasos o antojos (0-10, baja con los días)
-export type Metrica = "tiempo" | "pasos" | "antojos" | "reps";
+// Métrica del hábito: tiempo (segundos), pasos, antojos (0-10, baja), reps, o una cuenta genérica
+// definida en el guion: {fmt: "seg"|"num"|"dec"|"hora", ini, meta, sufijo?, etiqueta?}
+export type Cuenta = { fmt: "seg" | "num" | "dec" | "hora"; ini: number; meta: number; sufijo?: string; etiqueta?: string };
+export type Metrica = "tiempo" | "pasos" | "antojos" | "reps" | Cuenta;
+const esCuenta = (m: Metrica): m is Cuenta => typeof m === "object";
+const curva = (d: number) => Math.pow(Math.min(1, (d - 1) / 70), 0.7);
+const redondea = (c: Cuenta, v: number) => (c.fmt === "dec" ? Math.round(v * 10) / 10 : c.fmt === "hora" ? Math.round(v / 5) * 5 : Math.round(v));
 export const valorDia = (m: Metrica, d: number) =>
-  m === "reps" ? Math.min(100, Math.round(40 + 60 * Math.pow(Math.min(1, (d - 1) / 70), 0.7))) : m === "pasos" ? Math.min(10000, Math.round((5000 + 5000 * Math.pow(Math.min(1, (d - 1) / 70), 0.6)) / 100) * 100) : m === "antojos" ? Math.max(0, Math.round(10 * (1 - Math.pow((d - 1) / 99, 0.45)))) : segundos(d);
-export const formato = (m: Metrica, v: number) => (m === "reps" ? `${Math.round(v)}` : m === "pasos" ? Math.round(v).toLocaleString("es-ES").replace(/\s/g, ".") : m === "antojos" ? `${Math.round(v)}/10` : reloj(v));
-export const metaMetrica = (m: Metrica) => (m === "reps" ? "/100" : m === "pasos" ? "/10.000" : m === "antojos" ? "ANTOJOS" : "/1:00");
-export const logrado = (m: Metrica, v: number) => (m === "reps" ? v >= 100 : m === "pasos" ? v >= 10000 : m === "antojos" ? v <= 0 : v >= 60);
-export const fraccion = (m: Metrica, v: number) => (m === "reps" ? v / 100 : m === "pasos" ? v / 10000 : m === "antojos" ? v / 10 : v / 60);
-const normGrafica = (m: Metrica, v: number) => (m === "reps" ? (v - 30) / 70 : m === "pasos" ? (v - 4000) / 6000 : m === "antojos" ? v / 10 : (v - 15) / 45);
+  esCuenta(m) ? redondea(m, m.ini + (m.meta - m.ini) * curva(d)) : m === "reps" ? Math.min(100, Math.round(40 + 60 * Math.pow(Math.min(1, (d - 1) / 70), 0.7))) : m === "pasos" ? Math.min(10000, Math.round((5000 + 5000 * Math.pow(Math.min(1, (d - 1) / 70), 0.6)) / 100) * 100) : m === "antojos" ? Math.max(0, Math.round(10 * (1 - Math.pow((d - 1) / 99, 0.45)))) : segundos(d);
+const fmtCuenta = (c: Cuenta, v: number) =>
+  c.fmt === "seg" ? reloj(v) : c.fmt === "dec" ? (Math.round(v * 10) / 10).toFixed(1).replace(".", ",") : c.fmt === "hora" ? `${Math.floor(Math.round(v) / 60)}:${String(Math.round(v) % 60).padStart(2, "0")}` : Math.round(v).toLocaleString("es-ES").replace(/\s/g, ".");
+export const formato = (m: Metrica, v: number) => (esCuenta(m) ? fmtCuenta(m, v) : m === "reps" ? `${Math.round(v)}` : m === "pasos" ? Math.round(v).toLocaleString("es-ES").replace(/\s/g, ".") : m === "antojos" ? `${Math.round(v)}/10` : reloj(v));
+export const metaMetrica = (m: Metrica) => (esCuenta(m) ? m.sufijo ?? "" : m === "reps" ? "/100" : m === "pasos" ? "/10.000" : m === "antojos" ? "ANTOJOS" : "/1:00");
+export const etiquetaMetrica = (m: Metrica) => (esCuenta(m) ? m.etiqueta ?? "" : m === "antojos" ? "ANTOJOS" : "");
+export const logrado = (m: Metrica, v: number) => (esCuenta(m) ? (m.meta >= m.ini ? v >= m.meta - 1e-6 : v <= m.meta + 1e-6) : m === "reps" ? v >= 100 : m === "pasos" ? v >= 10000 : m === "antojos" ? v <= 0 : v >= 60);
+export const fraccion = (m: Metrica, v: number) => (esCuenta(m) ? Math.max(0, m.meta >= m.ini ? v / m.meta : v / m.ini) : m === "reps" ? v / 100 : m === "pasos" ? v / 10000 : m === "antojos" ? v / 10 : v / 60);
+const normGrafica = (m: Metrica, v: number) => {
+  if (esCuenta(m)) {
+    const lo = Math.min(m.ini, m.meta), hi = Math.max(m.ini, m.meta);
+    return 0.1 + (0.8 * (v - lo)) / (hi - lo || 1);
+  }
+  return m === "reps" ? (v - 30) / 70 : m === "pasos" ? (v - 4000) / 6000 : m === "antojos" ? v / 10 : (v - 15) / 45;
+};
 
 export const Ladrillos: React.FC<{ id: string; color?: string }> = ({ id, color = "#2a2c30" }) => (
   <>
@@ -130,14 +144,15 @@ export const Sala: React.FC<{ dia: number; children: React.ReactNode; sombraFig:
 // ---------- CRONÓMETRO / CONTADOR ----------
 export const Crono: React.FC<{ dia: number; s: number; ok?: boolean; fallo?: boolean; metrica?: Metrica }> = ({ dia, s, ok, fallo, metrica = "tiempo" }) => {
   const color = fallo ? "#ff5a6e" : ok ? "#7dffb0" : "#fff";
-  const barra = fallo ? "#ff5a6e" : ok ? "#7dffb0" : metrica === "antojos" ? "#ff9db0" : "#7fe3ff";
+  const baja = metrica === "antojos" || (typeof metrica === "object" && metrica.meta < metrica.ini);
+  const barra = fallo ? "#ff5a6e" : ok ? "#7dffb0" : baja ? "#ff9db0" : "#7fe3ff";
   return (
     <div style={{ position: "absolute", left: 48, top: 1060, minWidth: 330, padding: "18px 24px 20px", borderRadius: 22, background: "rgba(14,16,20,0.82)", border: "2px solid rgba(255,255,255,0.12)", fontFamily: MONO, color: "#fff" }}>
       <div style={{ fontSize: 24, letterSpacing: 3, color: "#7fe3ff" }}>◷ DÍA {dia} / 100</div>
       <div style={{ display: "flex", alignItems: "baseline", gap: 10, marginTop: 4 }}>
-        {metrica === "antojos" ? <span style={{ fontSize: 26, opacity: 0.7, letterSpacing: 2 }}>ANTOJOS</span> : null}
+        {etiquetaMetrica(metrica) ? <span style={{ fontSize: 26, opacity: 0.7, letterSpacing: 2 }}>{etiquetaMetrica(metrica)}</span> : null}
         <span style={{ fontFamily: ANTON, fontSize: 92, lineHeight: 1, color }}>{formato(metrica, s)}</span>
-        {metrica !== "antojos" ? <span style={{ fontSize: 30, opacity: 0.6 }}>{metaMetrica(metrica)}</span> : null}
+        {metrica !== "antojos" && metaMetrica(metrica) ? <span style={{ fontSize: 30, opacity: 0.6 }}>{metaMetrica(metrica)}</span> : null}
         {ok ? <span style={{ fontFamily: ANTON, fontSize: 60, color: "#7dffb0" }}>✓</span> : null}
       </div>
       <div style={{ height: 8, borderRadius: 4, background: "rgba(255,255,255,0.15)", marginTop: 12 }}>
@@ -353,7 +368,7 @@ export const Hoja: React.FC<{ frame: number; fps: number; dia: number; habito: s
         <line x1="190" y1="1410" x2="890" y2="1410" stroke="#b5aa94" strokeWidth="2" strokeDasharray="6 8" />
         <polyline points={visibles.map((p) => p.join(",")).join(" ")} fill="none" stroke="#c0392b" strokeWidth="7" strokeLinejoin="round" strokeLinecap="round" />
         <text x="190" y="1665" fontFamily={ANTON} fontSize="74" fill="#c0392b">
-          {metrica === "antojos" ? `ANTOJOS ${formato(metrica, s)}` : formato(metrica, s)} {logrado(metrica, s) ? "✓" : ""}
+          {etiquetaMetrica(metrica) ? `${etiquetaMetrica(metrica)} ${formato(metrica, s)}` : formato(metrica, s)} {metaMetrica(metrica) && metrica !== "antojos" && !metaMetrica(metrica).startsWith("/") ? metaMetrica(metrica) : ""} {logrado(metrica, s) ? "✓" : ""}
         </text>
       </g>
       <g transform={`translate(${940 + Math.sin(frame / 4) * 6} ${1300 + Math.cos(frame / 5) * 8}) rotate(25)`}>

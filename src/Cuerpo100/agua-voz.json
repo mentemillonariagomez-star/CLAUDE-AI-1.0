@@ -1,0 +1,234 @@
+{
+ "habito": "2 L DE AGUA",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "LITROS AL DÍA",
+ "cartel": "2 L DE AGUA",
+ "cuenta": {
+  "fmt": "dec",
+  "ini": 0.5,
+  "meta": 2.0,
+  "sufijo": "/2 L"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "2 LITROS DE AGUA\nAL DÍA",
+   "color": "blanco",
+   "objeto": "vaso",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0.1,
+    0.3
+   ],
+   "dur": 40,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "vaso",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    0.3,
+    0.4
+   ],
+   "zoom": 1.05,
+   "dur": 48,
+   "palabra": 6
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "AL BAÑO CADA HORA.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0.4,
+    0.5
+   ],
+   "dur": 69,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE ABURRE EL SABOR.",
+   "color": "rojo",
+   "objeto": "vaso",
+   "cara": "esfuerzo",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0.5,
+    0.6
+   ],
+   "dur": 29,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ABRES UN REFRESCO.",
+   "color": "blanco",
+   "objeto": "lata",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0.6,
+    0.6
+   ],
+   "dur": 78,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "vaso",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0.2,
+    0.6
+   ],
+   "dur": 70,
+   "palabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "HIDRATADO DE VERDAD.",
+   "color": "cian",
+   "objeto": "vaso",
+   "rayos": true,
+   "dia": 8,
+   "t": [
+    0.8,
+    1.0
+   ],
+   "dur": 74,
+   "palabra": 38
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 45
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MENOS DOLOR DE CABEZA.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · HIDRATACIÓN",
+   "dur": 42,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PIDES REFRESCO.",
+   "color": "blanco",
+   "objeto": "lata-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    1.7,
+    1.8
+   ],
+   "dur": 38,
+   "palabra": 51
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 32,
+   "palabra": 55
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "MEJOR PIEL,\nMENOS ANTOJOS.",
+   "color": "oro",
+   "modo": "estable",
+   "etiqueta": "SANGRE · GLUCOSA",
+   "dur": 85,
+   "palabra": 57
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 29,
+   "palabra": 66
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "2 LITROS.",
+   "color": "blanco",
+   "objeto": "vaso",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    1.9,
+    2.0
+   ],
+   "dur": 46,
+   "palabra": 68
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA AGUA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "vaso",
+   "dur": 26,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    2.0,
+    2.0
+   ],
+   "meta": true,
+   "dur": 50,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0.5,
+    0.5
+   ],
+   "dur": 54,
+   "palabra": 80
+  }
+ ],
+ "voz": true
+}

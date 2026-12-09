@@ -1,0 +1,225 @@
+{
+ "habito": "CAMINAR AL COMER",
+ "subtitulo": "10 MIN · 100 DÍAS",
+ "grafica": "MINUTOS CAMINANDO AL DÍA",
+ "cartel": "CAMINAR",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 30,
+  "sufijo": "/30 MIN"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "CAMINAR 10 MIN\nDESPUÉS DE COMER",
+   "color": "blanco",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    3
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    3,
+    5
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "TE PESA LA PANZA.",
+   "color": "rojo",
+   "tiembla": 1,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    5,
+    6
+   ],
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "organo",
+   "titulo": "QUIERES EL SOFÁ.",
+   "color": "rojo",
+   "organo": "estomago",
+   "modo": "mal",
+   "etiqueta": "ESTÓMAGO · DIGESTIÓN",
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "ME RINDO.",
+   "color": "blanco",
+   "pose2": "sentado",
+   "objeto": "sofa",
+   "cara": "rendido",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    6,
+    7
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 19,
+   "golpePalabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    5
+   ],
+   "dur": 30,
+   "palabra": 25
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TUS MÚSCULOS USAN EL AZÚCAR.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "PIERNAS · AZÚCAR → ENERGÍA",
+   "dur": 30,
+   "palabra": 33
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "MENOS PESADEZ.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    22,
+    24
+   ],
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "YA NO BUSCAS EL SOFÁ.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    26,
+    27
+   ],
+   "dur": 30,
+   "palabra": 45
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 50
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "ENERGÍA ESTABLE.",
+   "color": "oro",
+   "modo": "estable",
+   "etiqueta": "SANGRE · GLUCOSA",
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "30 MINUTOS EXTRA.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    29,
+    30
+   ],
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "fantasma",
+   "pose": "camina",
+   "titulo": "LA MISMA COMIDA.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    30,
+    30
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 77
+  }
+ ]
+}

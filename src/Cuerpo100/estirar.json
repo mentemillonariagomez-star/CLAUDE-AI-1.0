@@ -1,0 +1,233 @@
+{
+ "habito": "ESTIRAMIENTOS",
+ "subtitulo": "10 MIN AL DÍA · 100 DÍAS",
+ "grafica": "CM HASTA EL SUELO",
+ "cartel": "ESTIRAMIENTOS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 40,
+  "meta": 0,
+  "sufijo": "CM",
+  "etiqueta": "AL SUELO"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "10 MINUTOS DE\nESTIRAMIENTOS",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    42,
+    40
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    40,
+    40
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 6
+  },
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "NO LLEGAS NI A LAS RODILLAS.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "tiembla": 1,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    40,
+    40
+   ],
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TODO TIRA.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "PIERNAS · ISQUIOTIBIALES",
+   "dur": 30,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "agacharse",
+   "titulo": "ME RINDO.",
+   "color": "blanco",
+   "pose2": "caido",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    40,
+    40
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 19,
+   "golpePalabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "estira-poco",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    39,
+    38
+   ],
+   "dur": 30,
+   "palabra": 26
+  },
+  {
+   "escena": "musculo",
+   "titulo": "MÚSCULOS SUELTOS.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "PIERNAS · FIBRAS ELÁSTICAS",
+   "dur": 30,
+   "palabra": 34
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 39
+  },
+  {
+   "escena": "sala",
+   "pose": "estira",
+   "titulo": "TOCAS TUS TOBILLOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    14,
+    12
+   ],
+   "dur": 30,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "estira",
+   "titulo": "YA NO DUELE.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    7,
+    6
+   ],
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "columna",
+   "titulo": "ESPALDA SIN RIGIDEZ.",
+   "color": "cian",
+   "modo": "blindada",
+   "etiqueta": "ESPALDA · COLUMNA",
+   "dur": 30,
+   "palabra": 49
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "sala",
+   "pose": "tocar",
+   "titulo": "MANOS AL SUELO.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "fantasma",
+   "pose": "estira",
+   "titulo": "EL MISMO ESTIRAMIENTO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 68
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    40,
+    40
+   ],
+   "dur": 30,
+   "palabra": 73
+  }
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "habito": "SIN ALCOHOL",
+ "subtitulo": "100 DÍAS",
+ "grafica": "GANAS DE BEBER",
+ "cartel": "SIN ALCOHOL",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 0,
+  "sufijo": "/10",
+  "etiqueta": "GANAS"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "CERO ALCOHOL",
+   "color": "blanco",
+   "objeto": "cerveza-no",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "cerveza",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "zoom": 1.05,
+   "dur": 30,
+   "palabra": 2
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ES VIERNES.",
+   "color": "rojo",
+   "objeto": "cerveza",
+   "tiembla": 0.8,
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 5
+  },
+  {
+   "escena": "organo",
+   "titulo": "TODOS BRINDAN.",
+   "color": "rojo",
+   "organo": "higado",
+   "modo": "mal",
+   "etiqueta": "HÍGADO · SOBRECARGA",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE RINDES.",
+   "color": "blanco",
+   "objeto": "cerveza",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 11
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cerveza-no",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    9,
+    8
+   ],
+   "dur": 30,
+   "palabra": 20
+  },
+  {
+   "escena": "organo",
+   "titulo": "TU HÍGADO DESCANSA.",
+   "color": "cian",
+   "organo": "higado",
+   "modo": "bien",
+   "etiqueta": "HÍGADO · RECUPERACIÓN",
+   "dur": 30,
+   "palabra": 28
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 33
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "SUEÑO PROFUNDO.",
+   "color": "cian",
+   "modo": "sueno",
+   "etiqueta": "CEREBRO · DESCANSO",
+   "dur": 30,
+   "palabra": 35
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LA EXTRAÑAS.",
+   "color": "blanco",
+   "objeto": "cerveza-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    2,
+    1
+   ],
+   "dur": 30,
+   "palabra": 37
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 41
+  },
+  {
+   "escena": "organo",
+   "titulo": "MENOS HINCHAZÓN.\nMÁS DINERO.",
+   "color": "oro",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "CUERPO · INFLAMACIÓN",
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 DÍAS SIN UNA COPA.",
+   "color": "blanco",
+   "objeto": "cerveza-no",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO FIN DE SEMANA.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    0,
+    0
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 70
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "habito": "DORMIR 8 HORAS",
+ "subtitulo": "CADA NOCHE · 100 DÍAS",
+ "grafica": "HORAS DE SUEÑO",
+ "cartel": "DORMIR 8 H",
+ "cuenta": {
+  "fmt": "dec",
+  "ini": 5.5,
+  "meta": 8,
+  "sufijo": "/8 H"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "8 HORAS\nCADA NOCHE",
+   "color": "blanco",
+   "objeto": "cama-zzz",
+   "cara": "tranquilo",
+   "dia": 1,
+   "t": [
+    5.5,
+    5.5
+   ],
+   "dur": 59,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "cama",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    5.5,
+    5.5
+   ],
+   "dur": 47,
+   "palabra": 5
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "MIRAS EL TECHO.",
+   "color": "rojo",
+   "objeto": "cama",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    5.5,
+    5.5
+   ],
+   "dur": 57,
+   "palabra": 8
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "PIENSAS EN TODO.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · ALERTA",
+   "dur": 28,
+   "palabra": 13
+  },
+  {
+   "escena": "reloj",
+   "titulo": "1 AM: DESPIERTO.",
+   "color": "rojo",
+   "hora": "1:00",
+   "modo": "noche",
+   "etiqueta": "SUEÑO · INSOMNIO",
+   "dur": 65,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    6,
+    6
+   ],
+   "dur": 74,
+   "palabra": 23
+  },
+  {
+   "escena": "reloj",
+   "titulo": "TU RELOJ SE AJUSTA.",
+   "color": "cian",
+   "hora": "10:30",
+   "modo": "noche",
+   "etiqueta": "CUERPO · RELOJ INTERNO",
+   "dur": 72,
+   "palabra": 31
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 37
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "A LA MISMA HORA.",
+   "color": "blanco",
+   "objeto": "cama-zzz",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    7,
+    7
+   ],
+   "dur": 48,
+   "palabra": 39
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "YA NO NECESITAS ALARMA.",
+   "color": "blanco",
+   "objeto": "cama",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    7.5,
+    7.5
+   ],
+   "dur": 43,
+   "palabra": 45
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 34,
+   "palabra": 49
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MÁS MEMORIA.\nMEJOR HUMOR.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · MEMORIA",
+   "dur": 90,
+   "palabra": 51
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 29,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "8 HORAS.",
+   "color": "blanco",
+   "objeto": "cama-zzz",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 51,
+   "palabra": 60
+  },
+  {
+   "escena": "fantasma",
+   "pose": "acostado",
+   "titulo": "LA MISMA ALMOHADA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "cama",
+   "dur": 28,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "meta": true,
+   "dur": 55,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5.5,
+    5.5
+   ],
+   "dur": 54,
+   "palabra": 72
+  }
+ ],
+ "voz": true
+}

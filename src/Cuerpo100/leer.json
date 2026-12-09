@@ -1,0 +1,232 @@
+{
+ "habito": "10 PÁGINAS",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "PÁGINAS AL DÍA",
+ "cartel": "10 PÁGINAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 4,
+  "meta": 10,
+  "sufijo": "/10 PÁG"
+ },
+ "tomas": [
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "10 PÁGINAS\nAL DÍA",
+   "color": "blanco",
+   "objeto": "sofa+libro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "DURANTE 100 DÍAS.",
+   "color": "blanco",
+   "objeto": "sofa+libro",
+   "rayos": true,
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "LA MISMA LÍNEA 3 VECES.",
+   "color": "rojo",
+   "objeto": "sofa+libro",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "MIRAS EL CELULAR.",
+   "color": "rojo",
+   "objeto": "sofa+libro-cel",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "dur": 30,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "PÁGINA 4: LO CIERRAS.",
+   "color": "blanco",
+   "objeto": "sofa+libro-cel",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    4,
+    4
+   ],
+   "dur": 30,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "sofa+libro",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    2
+   ],
+   "dur": 30,
+   "palabra": 29
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU CEREBRO SE CONCENTRA.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ATENCIÓN",
+   "dur": 30,
+   "palabra": 37
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 44
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "SIN MIRAR EL TELÉFONO.",
+   "color": "blanco",
+   "objeto": "sofa+libro",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    7,
+    8
+   ],
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "YA NO TE CUESTA.",
+   "color": "blanco",
+   "objeto": "sofa+libro",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    9,
+    10
+   ],
+   "dur": 30,
+   "palabra": 51
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 60,
+   "dur": 30,
+   "palabra": 55
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "MÁS IDEAS.\nHABLAS MEJOR.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · VOCABULARIO",
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "hoja",
+   "titulo": "",
+   "color": "blanco",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 63
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "1.000 PÁGINAS.",
+   "color": "blanco",
+   "objeto": "sofa+libro",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 65
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoLee",
+   "titulo": "EL MISMO LIBRO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "sofa+libro",
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    4,
+    4
+   ],
+   "dur": 30,
+   "palabra": 77
+  }
+ ]
+}
