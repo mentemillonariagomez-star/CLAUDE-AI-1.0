@@ -340,8 +340,8 @@ export const FiltrosFigura = () => (
 );
 
 // ---- poses y ciclos de la serie de enero ----
-POSES.abdoAbajo = { cabeza: [370,1452], cuello: [455,1470], cadera: [690,1478], rodillaA: [815,1360], pieA: [920,1496], rodillaB: [805,1366], pieB: [908,1498], codoA: [430,1392], manoA: [382,1430], codoB: [420,1402], manoB: [372,1438] };
-POSES.abdoArriba = { cabeza: [432,1262], cuello: [502,1320], cadera: [690,1478], rodillaA: [815,1360], pieA: [920,1496], rodillaB: [805,1366], pieB: [908,1498], codoA: [474,1212], manoA: [436,1248], codoB: [464,1222], manoB: [426,1256] };
+POSES.abdoAbajo = { cabeza: [425,1452], cuello: [510,1470], cadera: [745,1478], rodillaA: [870,1360], pieA: [975,1496], rodillaB: [860,1366], pieB: [963,1498], codoA: [485,1392], manoA: [437,1430], codoB: [475,1402], manoB: [427,1438] };
+POSES.abdoArriba = { cabeza: [487,1262], cuello: [557,1320], cadera: [745,1478], rodillaA: [870,1360], pieA: [975,1496], rodillaB: [860,1366], pieB: [963,1498], codoA: [529,1212], manoA: [491,1248], codoB: [519,1222], manoB: [481,1256] };
 POSES.pared = { cabeza: [440, 1005], cuello: [440, 1090], cadera: [440, 1330], rodillaA: [640, 1335], pieA: [640, 1500], rodillaB: [630, 1340], pieB: [628, 1500], codoA: [520, 1210], manoA: [610, 1300], codoB: [510, 1216], manoB: [600, 1306] };
 POSES.zancada = { cabeza: [520, 930], cuello: [520, 1018], cadera: [520, 1270], rodillaA: [690, 1300], pieA: [702, 1500], rodillaB: [458, 1446], pieB: [330, 1500], codoA: [566, 1150], manoA: [548, 1262], codoB: [478, 1150], manoB: [496, 1262] };
 POSES.recto = { ...POSES.sentado, cabeza: [522, 990], cuello: [522, 1080], cadera: [520, 1340], codoA: [560, 1216], manoA: [640, 1290], codoB: [548, 1222], manoB: [628, 1300] };
