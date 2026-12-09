@@ -6,7 +6,7 @@ Uso: python3 scripts/cuerpo/render.py <bundle> <slug>:<CompositionId> [...]
 - Cada fotograma malo se renderiza aparte como imagen y se pega encima con ffmpeg.
 - Comprueba la sincronía con la voz (STT de ElevenLabs) y deja out/<Id>.mp4 y una hoja de contactos.
 """
-import json, subprocess, sys, tempfile
+import difflib, json, subprocess, sys, tempfile
 from pathlib import Path
 import numpy as np
 
@@ -46,10 +46,19 @@ def uno(bundle, slug, cid, tmp):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(vid), "-vn", "-ac", "1", "-ar", "16000", "-b:a", "48k", str(mp3)], check=True)
     stt = json.loads(subprocess.run(["curl", "-s", "https://api.elevenlabs.io/v1/speech-to-text", "-H", "xi-api-key: dummy", "-F", "model_id=scribe_v1", "-F", "language_code=spa", "-F", f"file=@{mp3}"], capture_output=True, text=True).stdout)
     w = [x for x in stt.get("words", []) if x["type"] == "word"]
+    # los índices de "palabra" son del STT original; el STT del video puede partir
+    # distinto ("5:00 a.m." frente a "cinco de la mañana"), así que se alinean
+    orig = RAIZ / f"scripts/cuerpo/voces/{slug.removesuffix('-voz')}.stt.json"
+    norma = lambda s: s.lower().strip(".,:;¿?¡!-")
+    mapa = {i: i for i in range(len(w))}
+    if orig.exists():
+        o = [norma(x["text"]) for x in json.loads(orig.read_text())["words"] if x["type"] == "word"]
+        sm = difflib.SequenceMatcher(None, o, [norma(x["text"]) for x in w], autojunk=False)
+        mapa = {a + i: b + i for a, b, k in sm.get_matching_blocks() for i in range(k)}
     err, ini = [], 0
-    for t in g["tomas"]:
-        if t["palabra"] < len(w):
-            err.append(round(w[t["palabra"]]["start"] - ini / 30, 2))
+    for i, t in enumerate(g["tomas"]):
+        if i and t["palabra"] in mapa:
+            err.append(round(w[mapa[t["palabra"]]]["start"] - ini / 30, 2))
         ini += t["dur"]
     destino = RAIZ / f"out/{cid}.mp4"
     destino.parent.mkdir(exist_ok=True)
