@@ -14,6 +14,26 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 
 | ID | Formato | Código | Guion y audio |
 | --- | --- | --- | --- |
+| **Cubo Curioso** (19 datos curiosos) | | | |
+| `Cubo01Hipo` | 9:16 · 36 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/hipo](public/cubo/hipo) |
+| `Cubo02DedosAgua` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/dedos-agua](public/cubo/dedos-agua) |
+| `Cubo03TronarDedos` | 9:16 · 37 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/tronar-dedos](public/cubo/tronar-dedos) |
+| `Cubo04Suenos` | 9:16 · 36 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/suenos](public/cubo/suenos) |
+| `Cubo05Estornudos` | 9:16 · 33 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/estornudos](public/cubo/estornudos) |
+| `Cubo06PielGallina` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/piel-gallina](public/cubo/piel-gallina) |
+| `Cubo07Corazon` | 9:16 · 32 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/corazon](public/cubo/corazon) |
+| `Cubo08Tripas` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/tripas](public/cubo/tripas) |
+| `Cubo09Huellas` | 9:16 · 31 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/huellas](public/cubo/huellas) |
+| `Cubo10Cebolla` | 9:16 · 31 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/cebolla](public/cubo/cebolla) |
+| `Cubo11Cerebro` | 9:16 · 37 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/cerebro](public/cubo/cerebro) |
+| `Cubo12SuenoComer` | 9:16 · 30 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/sueno-comer](public/cubo/sueno-comer) |
+| `Cubo13Helado` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/helado](public/cubo/helado) |
+| `Cubo14Huesos` | 9:16 · 32 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/huesos](public/cubo/huesos) |
+| `Cubo15PieDormido` | 9:16 · 33 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/pie-dormido](public/cubo/pie-dormido) |
+| `Cubo16Sonrojo` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/sonrojo](public/cubo/sonrojo) |
+| `Cubo17Lengua` | 9:16 · 33 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/lengua](public/cubo/lengua) |
+| `Cubo18Parpadeo` | 9:16 · 35 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/parpadeo](public/cubo/parpadeo) |
+| `Cubo19Cosquillas` | 9:16 · 36 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/cosquillas](public/cubo/cosquillas) |
 | **Trucos de tiendas** | | | |
 | `TrucoPrecio999` | 9:16 · 33 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/precio999](scripts/serie/precio999) · [public/serie/precio999](public/serie/precio999) |
 | `TrucoSenuelo` | 9:16 · 35 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/senuelo](scripts/serie/senuelo) · [public/serie/senuelo](public/serie/senuelo) |
@@ -33,7 +53,7 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 | **Fotos de perfil (PNG)** | | | |
 | `PerfilNegroOro` · `PerfilAmarillo` · `PerfilNeon` | 1080×1080 | [src/Perfil/Perfil.tsx](src/Perfil/Perfil.tsx) | — |
 
-Todos se registran en [src/Root.tsx](src/Root.tsx). Para crear un video nuevo de la serie mira
+Todos se registran en [src/Root.tsx](src/Root.tsx). Para Cubo Curioso mira [scripts/cubo/README.md](scripts/cubo/README.md). Para crear un video nuevo de la serie mira
 [scripts/serie/README.md](scripts/serie/README.md); para la narración, [scripts/viral/README.md](scripts/viral/README.md).
 Si añades un video, agrega también su ID a la lista `TODOS` del flujo de GitHub.
 

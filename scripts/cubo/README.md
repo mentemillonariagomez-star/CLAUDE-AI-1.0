@@ -1,0 +1,24 @@
+# Cubo Curioso
+
+19 videos verticales (9:16, ~30–37 s) de datos curiosos con la mascota del canal: un cubo con cara.
+Cada video sigue el orden de los guiones: pregunta gancho, tres datos y cierre con comentario.
+
+- `videos.json`: los 19 videos (número, ID, título, color de fondo, iconos, palabra para comentar y el texto
+  que se narra, con los números escritos en letras para que la voz los lea bien).
+- Visual: `src/Cubo/CuboCurioso.tsx` (plantilla) y `src/Cubo/lista.ts` (generado).
+- Iconos: [Twemoji](https://github.com/jdecked/twemoji) (CC-BY 4.0) en `public/cubo/emoji/`.
+
+## Rehacer la narración y los tiempos
+
+Voz del canal: Kokoro, mezcla `em_alex` + `am_michael` a velocidad 1.1 (ver `scripts/viral/README.md`
+para instalar Kokoro y sus modelos en `<base>/models`).
+
+```console
+python scripts/cubo/preparar.py <base>                       # <base>/<slug>/guion.json
+python scripts/viral/tts.py <base>/<slug> "$(cat scripts/viral/voz.txt)" 1.1 <base>/<slug>/out
+python scripts/cubo/build.py <base>/<slug> . <slug>          # public/cubo/<slug>/*.wav y src/Cubo/datos/<slug>.ts
+python scripts/cubo/lista.py .                               # src/Cubo/lista.ts
+```
+
+Si grabas tu propia voz, reemplaza los WAV de `<base>/<slug>/out/` (uno por frase, mismos nombres) y vuelve a
+ejecutar `build.py` y `lista.py`.

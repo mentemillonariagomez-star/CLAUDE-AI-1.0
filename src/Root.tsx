@@ -15,12 +15,28 @@ import { ViralDeNadaATodo } from "./Viral/Viral";
 import { MiPrimerVideo } from "./MiPrimerVideo/MiPrimerVideo";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
+import { CuboCurioso } from "./Cubo/CuboCurioso";
+import { VIDEOS as CUBO } from "./Cubo/lista";
 
 // Each <Composition> is an entry in the sidebar!
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Cubo-Curioso">
+        {CUBO.map((v) => (
+          <Composition
+            key={v.id}
+            id={v.id}
+            component={CuboCurioso}
+            durationInFrames={v.duracion}
+            fps={30}
+            width={1080}
+            height={1920}
+            defaultProps={{ v }}
+          />
+        ))}
+      </Folder>
       <Folder name="Perfil-TikTok">
         <Still
           id="PerfilNegroOro"
