@@ -19,7 +19,7 @@ const { fontFamily: BALOO } = loadFont("normal", {
   subsets: ["latin", "latin-ext"],
 });
 
-// Disfraz en prueba (barba, lentes y sombrero): pon true para usarlo en todos los videos.
+// Disfraz en prueba (barba y lentes): pon true para usarlo en todos los videos.
 export const DISFRAZ = false;
 
 const TINTA = "#1B1B2F";
@@ -52,7 +52,9 @@ const ORDEN = ["Gancho", "Dato1", "Dato2", "Dato3", "Cta"] as const;
 const emojiSrc = (e: string) => {
   let cps = Array.from(e).map((c) => c.codePointAt(0)!);
   if (!cps.includes(0x200d)) cps = cps.filter((c) => c !== 0xfe0f);
-  return staticFile(`cubo/emoji/${cps.map((c) => c.toString(16)).join("-")}.svg`);
+  return staticFile(
+    `cubo/emoji/${cps.map((c) => c.toString(16)).join("-")}.svg`,
+  );
 };
 
 const Emoji = ({ e, size }: { readonly e: string; readonly size: number }) => (
@@ -89,7 +91,13 @@ const Fondo = ({ color }: { readonly color: string }) => {
         const s = 40 + random(`t${i}`) * 90;
         const x = random(`x${i}`) * 1080;
         const vel = 0.6 + random(`v${i}`) * 1.2;
-        const y = ((random(`y${i}`) * (height + 300) - frame * vel) % (height + 300) + height + 300) % (height + 300) - 150;
+        const y =
+          ((((random(`y${i}`) * (height + 300) - frame * vel) %
+            (height + 300)) +
+            height +
+            300) %
+            (height + 300)) -
+          150;
         return (
           <div
             key={i}
@@ -160,19 +168,30 @@ export const Cubo = ({
               }}
             />
           </div>
-          {/* cejas */}
-          <div
-            style={{
-              position: "absolute",
-              left: size * cx - ojo * 0.45,
-              top: size * 0.2 - (animo === "curioso" && i === 1 ? size * 0.06 : 0),
-              width: ojo * 0.9,
-              height: borde * 1.1,
-              borderRadius: borde,
-              background: TINTA,
-              rotate: animo === "curioso" ? (i === 0 ? "8deg" : "-14deg") : i === 0 ? "-6deg" : "6deg",
-            }}
-          />
+          {/* cejas (ocultas bajo los lentes del disfraz) */}
+          {disfraz ? null : (
+            <div
+              style={{
+                position: "absolute",
+                left: size * cx - ojo * 0.45,
+                top:
+                  size * 0.2 -
+                  (animo === "curioso" && i === 1 ? size * 0.06 : 0),
+                width: ojo * 0.9,
+                height: borde * 1.1,
+                borderRadius: borde,
+                background: TINTA,
+                rotate:
+                  animo === "curioso"
+                    ? i === 0
+                      ? "8deg"
+                      : "-14deg"
+                    : i === 0
+                      ? "-6deg"
+                      : "6deg",
+              }}
+            />
+          )}
         </div>
       ))}
       {/* mejillas */}
@@ -275,10 +294,15 @@ export const Cubo = ({
   );
 };
 
-// Barba con lentes oscuros (public/cubo/barba.png) y sombrero vaquero con gafas de aviador.
-const Disfraz = ({ size, d }: { readonly size: number; readonly d: number }) => {
+// Barba con lentes oscuros (public/cubo/barba.png).
+const Disfraz = ({
+  size,
+  d,
+}: {
+  readonly size: number;
+  readonly d: number;
+}) => {
   const frame = useCurrentFrame();
-  const W = (size + d) * 1.45;
   return (
     <>
       <Img
@@ -293,34 +317,6 @@ const Disfraz = ({ size, d }: { readonly size: number; readonly d: number }) => 
           filter: "drop-shadow(0 6px 0 rgba(27,27,47,0.35))",
         }}
       />
-      <svg
-        viewBox="0 0 300 170"
-        width={W}
-        style={{
-          position: "absolute",
-          left: (size + d) / 2 - W / 2,
-          top: d + size * 0.06 - (124 / 300) * W,
-          overflow: "visible",
-        }}
-      >
-        {/* ala trasera */}
-        <path d="M 8 118 Q 40 92 150 96 Q 260 92 292 118 Q 270 104 150 108 Q 30 104 8 118 Z" fill="#5A4027" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />
-        {/* copa con hendidura */}
-        <path d="M 72 112 Q 66 52 84 24 Q 118 40 150 22 Q 182 40 216 24 Q 234 52 228 112 Z" fill="#7A5634" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />
-        <path d="M 120 34 Q 150 52 180 34" fill="none" stroke="#5A4027" strokeWidth={6} strokeLinecap="round" />
-        {/* cinta */}
-        <path d="M 70 92 Q 150 104 230 92 L 229 112 Q 150 124 71 112 Z" fill="#2E2A2A" stroke={TINTA} strokeWidth={6} strokeLinejoin="round" />
-        {/* gafas de aviador sobre la cinta */}
-        <rect x={118} y={86} width={64} height={14} rx={6} fill="#4B4B4B" stroke={TINTA} strokeWidth={5} />
-        <circle cx={112} cy={96} r={21} fill="#8A8F96" stroke={TINTA} strokeWidth={6} />
-        <circle cx={112} cy={96} r={13} fill="#6EF07A" />
-        <circle cx={107} cy={91} r={4} fill="white" opacity={0.9} />
-        <circle cx={188} cy={96} r={21} fill="#8A8F96" stroke={TINTA} strokeWidth={6} />
-        <circle cx={188} cy={96} r={13} fill="#F0473B" />
-        <circle cx={183} cy={91} r={4} fill="white" opacity={0.9} />
-        {/* ala delantera curvada */}
-        <path d="M 4 116 Q 20 150 80 140 Q 150 128 220 140 Q 280 150 296 116 Q 290 134 240 128 Q 150 116 60 128 Q 10 134 4 116 Z" fill="#6B4A2C" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />
-      </svg>
     </>
   );
 };
@@ -376,13 +372,37 @@ const Marca = ({ n }: { readonly n: number }) => (
 const Progreso = ({ escenas }: { readonly escenas: VideoCubo["escenas"] }) => {
   const frame = useCurrentFrame();
   return (
-    <div style={{ position: "absolute", top: 40, left: 40, right: 40, display: "flex", gap: 12 }}>
+    <div
+      style={{
+        position: "absolute",
+        top: 40,
+        left: 40,
+        right: 40,
+        display: "flex",
+        gap: 12,
+      }}
+    >
       {ORDEN.map((id) => {
         const e = escenas[id];
         const p = interpolate(frame, [e.from, e.from + e.dur], [0, 1], CLAMP);
         return (
-          <div key={id} style={{ flex: 1, height: 12, borderRadius: 6, background: "rgba(255,255,255,0.35)" }}>
-            <div style={{ width: `${p * 100}%`, height: "100%", borderRadius: 6, background: "white" }} />
+          <div
+            key={id}
+            style={{
+              flex: 1,
+              height: 12,
+              borderRadius: 6,
+              background: "rgba(255,255,255,0.35)",
+            }}
+          >
+            <div
+              style={{
+                width: `${p * 100}%`,
+                height: "100%",
+                borderRadius: 6,
+                background: "white",
+              }}
+            />
           </div>
         );
       })}
@@ -398,7 +418,10 @@ const trozos = (frases: readonly Frase[]) => {
     const n = Math.ceil(pal.length / 6);
     const tam = Math.ceil(pal.length / n);
     for (let i = 0; i < pal.length; i += tam)
-      out.push({ texto: pal.slice(i, i + tam).join(" "), palabras: f.palabras.slice(i, i + tam) });
+      out.push({
+        texto: pal.slice(i, i + tam).join(" "),
+        palabras: f.palabras.slice(i, i + tam),
+      });
   }
   return out;
 };
@@ -412,7 +435,11 @@ const Subtitulos = ({ frases }: { readonly frases: readonly Frase[] }) => {
   });
   const f = lista[k];
   const pal = f.texto.split(" ");
-  const entra = spring({ frame: frame - (f.palabras[0] - 2), fps: 30, config: { damping: 14 } });
+  const entra = spring({
+    frame: frame - (f.palabras[0] - 2),
+    fps: 30,
+    config: { damping: 14 },
+  });
   return (
     <div
       style={{
@@ -472,7 +499,13 @@ const aperturaBoca = (frame: number, frases: readonly Frase[]) => {
   return m;
 };
 
-const Mascota = ({ animo, frases }: { readonly animo: Animo; readonly frases: readonly Frase[] }) => {
+const Mascota = ({
+  animo,
+  frases,
+}: {
+  readonly animo: Animo;
+  readonly frases: readonly Frase[];
+}) => {
   const frame = useCurrentFrame();
   const entra = spring({ frame, fps: 30, config: { damping: 10 } });
   const salto = Math.abs(Math.sin(frame / 7)) * 18;
@@ -582,7 +615,14 @@ const Gancho = ({ v, e }: { readonly v: VideoCubo; readonly e: Escena }) => {
         }}
       >
         <Emoji e={v.emojis[0]} size={300} />
-        <div style={{ position: "absolute", marginLeft: 380, marginTop: -30, rotate: "18deg" }}>
+        <div
+          style={{
+            position: "absolute",
+            marginLeft: 380,
+            marginTop: -30,
+            rotate: "18deg",
+          }}
+        >
           <Emoji e="❓" size={150} />
         </div>
       </div>
@@ -613,7 +653,15 @@ const Gancho = ({ v, e }: { readonly v: VideoCubo; readonly e: Escena }) => {
   );
 };
 
-const Dato = ({ v, e, i }: { readonly v: VideoCubo; readonly e: Escena; readonly i: number }) => (
+const Dato = ({
+  v,
+  e,
+  i,
+}: {
+  readonly v: VideoCubo;
+  readonly e: Escena;
+  readonly i: number;
+}) => (
   <AbsoluteFill>
     <Tarjeta
       emoji={v.emojis[i]}
@@ -652,7 +700,16 @@ const Cierre = ({ v, e }: { readonly v: VideoCubo; readonly e: Escena }) => {
         }}
       >
         <Emoji e="💬" size={170} />
-        <div style={{ fontFamily: BALOO, fontWeight: 800, fontSize: 62, color: TINTA }}>Comenta</div>
+        <div
+          style={{
+            fontFamily: BALOO,
+            fontWeight: 800,
+            fontSize: 62,
+            color: TINTA,
+          }}
+        >
+          Comenta
+        </div>
         <div
           style={{
             fontFamily: BALOO,
