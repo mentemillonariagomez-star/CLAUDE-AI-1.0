@@ -19,6 +19,9 @@ const { fontFamily: BALOO } = loadFont("normal", {
   subsets: ["latin", "latin-ext"],
 });
 
+// Disfraz en prueba (barba, lentes y sombrero): pon true para usarlo en todos los videos.
+export const DISFRAZ = false;
+
 const TINTA = "#1B1B2F";
 const CREMA = "#FFF6DA";
 const AMARILLO = "#FFE066";
@@ -114,11 +117,13 @@ export const Cubo = ({
   animo,
   boca = 0,
   mirar = 0,
+  disfraz = false,
 }: {
   readonly size: number;
   readonly animo: Animo;
   readonly boca?: number;
   readonly mirar?: number;
+  readonly disfraz?: boolean;
 }) => {
   const frame = useCurrentFrame();
   const parpadeo = frame % 96 > 90 ? 0.12 : 1;
@@ -191,7 +196,7 @@ export const Cubo = ({
           style={{
             position: "absolute",
             left: size * 0.33,
-            top: size * 0.62,
+            top: size * (0.62 - (disfraz ? 0.14 : 0)),
             width: size * 0.34,
             height: size * 0.2,
             background: "#E8505B",
@@ -204,7 +209,7 @@ export const Cubo = ({
           style={{
             position: "absolute",
             left: size * 0.45,
-            top: size * 0.66,
+            top: size * (0.66 - (disfraz ? 0.14 : 0)),
             width: size * 0.1,
             height: size * 0.1,
             borderRadius: "50%",
@@ -217,7 +222,7 @@ export const Cubo = ({
           style={{
             position: "absolute",
             left: size * 0.36,
-            top: size * 0.64,
+            top: size * (0.64 - (disfraz ? 0.14 : 0)),
             width: size * 0.28,
             height: size * (0.04 + 0.14 * boca),
             borderRadius: size * 0.1,
@@ -265,7 +270,58 @@ export const Cubo = ({
       >
         {cara}
       </div>
+      {disfraz ? <Disfraz size={size} d={d} /> : null}
     </div>
+  );
+};
+
+// Barba con lentes oscuros (public/cubo/barba.png) y sombrero vaquero con gafas de aviador.
+const Disfraz = ({ size, d }: { readonly size: number; readonly d: number }) => {
+  const frame = useCurrentFrame();
+  const W = (size + d) * 1.45;
+  return (
+    <>
+      <Img
+        src={staticFile("cubo/barba.png")}
+        style={{
+          position: "absolute",
+          left: -size * 0.09,
+          top: d + size * 0.2,
+          width: size * 1.18,
+          rotate: `${Math.sin(frame / 9) * 1.5}deg`,
+          transformOrigin: "50% 10%",
+          filter: "drop-shadow(0 6px 0 rgba(27,27,47,0.35))",
+        }}
+      />
+      <svg
+        viewBox="0 0 300 170"
+        width={W}
+        style={{
+          position: "absolute",
+          left: (size + d) / 2 - W / 2,
+          top: d + size * 0.06 - (124 / 300) * W,
+          overflow: "visible",
+        }}
+      >
+        {/* ala trasera */}
+        <path d="M 8 118 Q 40 92 150 96 Q 260 92 292 118 Q 270 104 150 108 Q 30 104 8 118 Z" fill="#5A4027" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />
+        {/* copa con hendidura */}
+        <path d="M 72 112 Q 66 52 84 24 Q 118 40 150 22 Q 182 40 216 24 Q 234 52 228 112 Z" fill="#7A5634" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />
+        <path d="M 120 34 Q 150 52 180 34" fill="none" stroke="#5A4027" strokeWidth={6} strokeLinecap="round" />
+        {/* cinta */}
+        <path d="M 70 92 Q 150 104 230 92 L 229 112 Q 150 124 71 112 Z" fill="#2E2A2A" stroke={TINTA} strokeWidth={6} strokeLinejoin="round" />
+        {/* gafas de aviador sobre la cinta */}
+        <rect x={118} y={86} width={64} height={14} rx={6} fill="#4B4B4B" stroke={TINTA} strokeWidth={5} />
+        <circle cx={112} cy={96} r={21} fill="#8A8F96" stroke={TINTA} strokeWidth={6} />
+        <circle cx={112} cy={96} r={13} fill="#6EF07A" />
+        <circle cx={107} cy={91} r={4} fill="white" opacity={0.9} />
+        <circle cx={188} cy={96} r={21} fill="#8A8F96" stroke={TINTA} strokeWidth={6} />
+        <circle cx={188} cy={96} r={13} fill="#F0473B" />
+        <circle cx={183} cy={91} r={4} fill="white" opacity={0.9} />
+        {/* ala delantera curvada */}
+        <path d="M 4 116 Q 20 150 80 140 Q 150 128 220 140 Q 280 150 296 116 Q 290 134 240 128 Q 150 116 60 128 Q 10 134 4 116 Z" fill="#6B4A2C" stroke={TINTA} strokeWidth={7} strokeLinejoin="round" />
+      </svg>
+    </>
   );
 };
 
@@ -436,6 +492,7 @@ const Mascota = ({ animo, frases }: { readonly animo: Animo; readonly frases: re
       <Cubo
         size={250}
         animo={animo}
+        disfraz={DISFRAZ}
         boca={aperturaBoca(frame, frases)}
         mirar={Math.sin(frame / 25)}
       />
