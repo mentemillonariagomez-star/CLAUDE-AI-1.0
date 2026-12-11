@@ -12,7 +12,7 @@ for v in vs:
     lineas.append(f'import * as d{v["n"]:02d} from "./datos/{v["slug"]}";')
 lineas.append("\nexport const VIDEOS: VideoCubo[] = [")
 for v in vs:
-    lineas.append("  " + json.dumps({k: v[k] for k in ("n", "slug", "id", "titulo", "color", "emojis", "clave")}, ensure_ascii=False)[:-1]
+    lineas.append("  " + json.dumps({k: v[k] for k in ("n", "slug", "id", "titulo", "color", "emojis", "clave", "enfasis")}, ensure_ascii=False)[:-1]
                   + f', "duracion": d{v["n"]:02d}.DURACION, "escenas": d{v["n"]:02d}.ESCENAS}},')
 lineas.append("];\n")
 (proj / "src/Cubo/lista.ts").write_text("\n".join(lineas))

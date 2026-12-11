@@ -1,9 +1,15 @@
 # Cubo Curioso
 
-19 videos verticales (9:16, ~30–37 s) de datos curiosos con la mascota del canal: un cubo con cara.
+19 videos verticales (9:16, ~30–37 s) de datos curiosos con la mascota del canal: un cubo con cara, barba y lentes
+(`DISFRAZ` en `src/Cubo/CuboCurioso.tsx`; la barba es `public/cubo/barba.png`).
+
+Edición: el título cae palabra por palabra con sacudida de cámara; cada dato entra con una transición de cubo,
+una etiqueta con impacto y una tarjeta que gira en 3D; el dato increíble lleva subida, corte de música, destello y
+confeti; las palabras clave (`enfasis` en `videos.json`) saltan en rosa con un «ding»; el cierre muestra la mano que
+toca «Sígueme». Los momentos de cada efecto están en la plantilla y en `build.py` (mismas constantes).
 Cada video sigue el orden de los guiones: pregunta gancho, tres datos y cierre con comentario.
 
-- `videos.json`: los 19 videos (número, ID, título, color de fondo, iconos, palabra para comentar y el texto
+- `videos.json`: los 19 videos (número, ID, título, color de fondo, iconos, palabra para comentar, palabras clave y el texto
   que se narra, con los números escritos en letras para que la voz los lea bien).
 - Visual: `src/Cubo/CuboCurioso.tsx` (plantilla) y `src/Cubo/lista.ts` (generado).
 - Iconos: [Twemoji](https://github.com/jdecked/twemoji) (CC-BY 4.0) en `public/cubo/emoji/`.

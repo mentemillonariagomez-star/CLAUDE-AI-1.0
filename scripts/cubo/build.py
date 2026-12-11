@@ -78,13 +78,66 @@ while b < fin:
 duck = np.ones(N)
 for a, z in habla: duck[int(a * SR):int(z * SR)] = 0.45
 mus *= np.convolve(duck, np.ones(2200) / 2200, "same")
-for e in escenas[1:]:
-    suma(sfx, e["from"] / FPS - 0.02, pop(0.5))
-cta = escenas[-1]["from"] / FPS
-for i, n in enumerate([72, 76, 79, 84]):
-    suma(sfx, cta + i * 0.07, marimba(n, 0.6, 0.35))
-suma(sfx, 0.0, pop(0.45, 200, 700))
-mix = mus * 0.22 + sfx * 0.5; mix /= max(1, np.max(np.abs(mix)) / 0.9)
+
+# ---- Diseño de sonido (mismos momentos que src/Cubo/CuboCurioso.tsx) ----
+import re
+TITULO_INI, TITULO_PASO, GOLPE_ETIQUETA, TOQUE_SEGUIR = 3, 4, 8, 46
+video = next(v for v in json.load(open(os.path.join(os.path.dirname(__file__), "videos.json"))) if v["slug"] == slug)
+norm = lambda w: re.sub(r'[¿?¡!.,:;«»"]', "", w.lower())
+E = {e["id"]: e for e in escenas}
+seg = lambda id, f: (E[id]["from"] + f) / FPS
+def whoosh(t_fin, dur=0.4, vol=0.5):
+    n = int(dur * SR); x = np.arange(n) / n
+    y = np.convolve(rng.standard_normal(n), np.ones(6) / 6, "same")
+    # barrido: más brillante al final
+    y = y + np.diff(np.concatenate([[0], y])) * x * 2
+    suma(sfx, t_fin - dur, y * x ** 2 * np.exp(-((1 - x) * 0)) * (1 - np.clip((x - 0.92) / 0.08, 0, 1)) * vol)
+def boom(t0, vol=0.9):
+    x = np.arange(int(0.7 * SR)) / SR; fr = 38 + 110 * np.exp(-x * 18)
+    y = np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-x * 5)
+    r = rng.standard_normal(len(x)) * np.exp(-x * 40) * 0.5
+    suma(sfx, t0, (y + r) * vol)
+def golpecito(t0, vol=0.35):
+    suma(sfx, t0, bombo(vol * 1.2)); suma(sfx, t0, shaker(vol * 0.8))
+def ding(t0, vol=0.18):
+    x = np.arange(int(0.35 * SR)) / SR
+    suma(sfx, t0, (np.sin(2 * np.pi * 1568 * x) + 0.6 * np.sin(2 * np.pi * 2349 * x)) * np.exp(-x * 14) * vol)
+def subida(t_fin, dur=1.1, vol=0.45):
+    n = int(dur * SR); x = np.arange(n) / n; tt_ = np.arange(n) / SR
+    tono_ = np.sin(2 * np.pi * np.cumsum(300 + 900 * x ** 2) / SR) * 0.4
+    ruido_ = np.diff(np.concatenate([[0], rng.standard_normal(n)])) * 0.5
+    suma(sfx, t_fin - dur, (tono_ + ruido_) * x ** 2.5 * vol)
+
+boom(0.0, 0.5)  # destello de apertura
+# título que cae palabra por palabra
+for i in range(len(video["titulo"].split())):
+    golpecito(seg("Gancho", TITULO_INI + i * TITULO_PASO + 3), 0.3)
+finT = TITULO_INI + len(video["titulo"].split()) * TITULO_PASO
+suma(sfx, seg("Gancho", finT), pop(0.5, 250, 1200)); ding(seg("Gancho", finT), 0.15)
+# transiciones y etiquetas
+for id in ("Dato1", "Dato2", "Dato3", "Cta"):
+    whoosh(E[id]["from"] / FPS + 0.03, 0.45, 0.55)
+for id in ("Dato1", "Dato2", "Dato3"):
+    boom(seg(id, GOLPE_ETIQUETA), 1.2 if id == "Dato3" else 0.8)
+    for f in E[id]["frases"]:
+        for w, fr in zip(f["texto"].split(), f["palabras"]):
+            if norm(w) in video["enfasis"]: ding(seg(id, fr))
+# antes del dato increíble: sube la tensión y la música se corta un momento
+d3 = seg("Dato3", GOLPE_ETIQUETA)
+subida(d3, 1.2, 0.5)
+corte = np.ones(N); i0, i1 = int((d3 - 0.5) * SR), int(d3 * SR)
+corte[i0:i1] = np.linspace(1, 0.05, i1 - i0); corte[i1:i1 + int(0.4 * SR)] = np.linspace(0.05, 1, len(corte[i1:i1 + int(0.4 * SR)]))
+mus *= corte
+for k, n in enumerate([84, 88, 91, 96]):
+    suma(sfx, d3 + 0.05 + k * 0.05, marimba(n, 0.5, 0.25))
+# cierre: golpe, toque en «Sígueme», ding de seguido y confeti
+boom(seg("Cta", 2), 0.6)
+suma(sfx, seg("Cta", TOQUE_SEGUIR), pop(0.6, 900, 300))
+for k, n in enumerate([79, 84]):
+    suma(sfx, seg("Cta", TOQUE_SEGUIR + 2) + k * 0.09, marimba(n, 0.6, 0.4))
+for k in range(14):
+    suma(sfx, seg("Cta", TOQUE_SEGUIR + 2) + rng.random() * 0.5, shaker(0.08))
+mix = mus * 0.22 + sfx * 0.55; mix = 0.9 * np.tanh(mix / 0.9)  # limitador suave
 f = int(0.5 * SR); mix[-f:] *= np.linspace(1, 0, f)
 sf.write(proj + f"/public/cubo/{slug}/musica-y-efectos.wav", mix, SR)
 
