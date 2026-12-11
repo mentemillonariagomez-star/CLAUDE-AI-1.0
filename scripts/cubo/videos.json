@@ -1098,5 +1098,585 @@
    "Japón",
    "ciento"
   ]
+ },
+ {
+  "n": 40,
+  "slug": "flamencos",
+  "id": "Cubo40Flamencos",
+  "titulo": "¿Por qué los flamencos son rosados?",
+  "color": "#4DABF7",
+  "emojis": [
+   "🦩",
+   "🦐",
+   "⚪",
+   "🦵"
+  ],
+  "clave": "flamenco",
+  "escenas": [
+   "¿Por qué los flamencos son rosados? No nacen de ese color.",
+   "Los flamencos comen algas y camarones diminutos llenos de pigmentos. Esos pigmentos tiñen sus plumas de rosa.",
+   "Además, los pollitos de flamenco nacen grises o blancos, y se vuelven rosados poco a poco con la comida.",
+   "Y algo increíble: los flamencos pueden dormir parados en una sola pata durante horas sin caerse.",
+   "¿Sabías esto? Comenta flamenco y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "algas",
+   "pigmentos",
+   "grises",
+   "blancos",
+   "sola",
+   "pata"
+  ]
+ },
+ {
+  "n": 41,
+  "slug": "luna",
+  "id": "Cubo41Luna",
+  "titulo": "¿Por qué la Luna cambia de forma?",
+  "color": "#9775FA",
+  "emojis": [
+   "🌙",
+   "🌕",
+   "🌑",
+   "👣"
+  ],
+  "clave": "luna",
+  "escenas": [
+   "¿Por qué la Luna cambia de forma cada noche? En realidad, nunca cambia.",
+   "La Luna no tiene luz propia: refleja la luz del Sol. Según dónde esté, vemos iluminada una parte más grande o más pequeña.",
+   "Además, la Luna siempre nos muestra la misma cara. Desde la Tierra nunca vemos el otro lado.",
+   "Y algo increíble: las huellas de los astronautas siguen en la Luna, porque allá no hay viento que las borre.",
+   "¿Te gusta más la luna llena o la luna nueva? Comenta luna y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "refleja",
+   "Sol",
+   "misma",
+   "cara",
+   "huellas",
+   "viento"
+  ]
+ },
+ {
+  "n": 42,
+  "slug": "peces",
+  "id": "Cubo42Peces",
+  "titulo": "¿Cómo respiran los peces bajo el agua?",
+  "color": "#5C7CFA",
+  "emojis": [
+   "🐟",
+   "🌊",
+   "😴",
+   "🦈"
+  ],
+  "clave": "pez",
+  "escenas": [
+   "¿Cómo respiran los peces bajo el agua? No necesitan subir a tomar aire.",
+   "Los peces tienen branquias. El agua pasa por ellas y las branquias le sacan el oxígeno que lleva disuelto.",
+   "Además, los peces también descansan, pero con los ojos abiertos, porque no tienen párpados.",
+   "Y algo increíble: algunos tiburones tienen que nadar casi todo el tiempo para que el agua pase por sus branquias.",
+   "¿Tienes peces en casa? Comenta pez y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "branquias",
+   "oxígeno",
+   "descansan",
+   "párpados",
+   "tiburones",
+   "nadar"
+  ]
+ },
+ {
+  "n": 43,
+  "slug": "cebras",
+  "id": "Cubo43Cebras",
+  "titulo": "¿Por qué las cebras tienen rayas?",
+  "color": "#20C997",
+  "emojis": [
+   "🦓",
+   "🪰",
+   "🖐",
+   "🐴"
+  ],
+  "clave": "cebra",
+  "escenas": [
+   "¿Por qué las cebras tienen rayas? Los científicos encontraron una respuesta sorprendente.",
+   "Según varios estudios, las rayas confunden a las moscas que pican. Les cuesta aterrizar sobre una cebra.",
+   "Además, no hay dos cebras con las mismas rayas. Son como tus huellas dactilares.",
+   "Y algo increíble: debajo de su pelo, la piel de la cebra es negra.",
+   "¿Te gustan las cebras? Comenta cebra y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "confunden",
+   "moscas",
+   "mismas",
+   "huellas",
+   "piel",
+   "negra"
+  ]
+ },
+ {
+  "n": 44,
+  "slug": "miel",
+  "id": "Cubo44Miel",
+  "titulo": "¿Cómo hacen las abejas la miel?",
+  "color": "#FF922B",
+  "emojis": [
+   "🐝",
+   "🌸",
+   "🍯",
+   "🏺"
+  ],
+  "clave": "miel",
+  "escenas": [
+   "¿Cómo hacen las abejas la miel? Es un trabajo en equipo increíble.",
+   "Las abejas toman el néctar de las flores y lo guardan en el panal. Al batir sus alas, el agua se evapora y el néctar se vuelve miel.",
+   "Además, para hacer un solo kilo de miel, las abejas visitan millones de flores.",
+   "Y algo increíble: en tumbas de Egipto encontraron miel de miles de años, y seguía sin echarse a perder.",
+   "¿Te gusta la miel? Comenta miel y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "néctar",
+   "alas",
+   "kilo",
+   "millones",
+   "Egipto",
+   "perder"
+  ]
+ },
+ {
+  "n": 45,
+  "slug": "arcoiris",
+  "id": "Cubo45Arcoiris",
+  "titulo": "¿Cómo se forma un arcoíris?",
+  "color": "#F03E3E",
+  "emojis": [
+   "🌈",
+   "☀",
+   "💧",
+   "✈"
+  ],
+  "clave": "tu color",
+  "escenas": [
+   "¿Cómo se forma un arcoíris? Necesitas sol y lluvia al mismo tiempo.",
+   "La luz del sol entra en las gotas de lluvia, se dobla y se separa en todos sus colores.",
+   "Además, para ver un arcoíris tienes que tener el sol a tu espalda.",
+   "Y algo increíble: un arcoíris en realidad es un círculo completo. Desde un avión a veces se puede ver entero.",
+   "¿Cuál es tu color favorito del arcoíris? Escríbelo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "gotas",
+   "colores",
+   "espalda",
+   "círculo",
+   "avión",
+   "entero"
+  ]
+ },
+ {
+  "n": 46,
+  "slug": "buhos",
+  "id": "Cubo46Buhos",
+  "titulo": "¿Cómo giran la cabeza los búhos?",
+  "color": "#FAB005",
+  "emojis": [
+   "🦉",
+   "🔄",
+   "👀",
+   "🪶"
+  ],
+  "clave": "búho",
+  "escenas": [
+   "¿Cómo hacen los búhos para girar tanto la cabeza? Parece magia, pero es pura ciencia.",
+   "Un búho puede girar la cabeza unas tres cuartas partes de una vuelta, porque su cuello tiene el doble de vértebras que el tuyo.",
+   "Además, lo necesita: sus ojos no pueden moverse dentro de la cabeza.",
+   "Y algo increíble: los búhos vuelan casi en silencio, gracias a unas plumas especiales que apagan el ruido.",
+   "¿Eres más de día o de noche? Comenta búho si eres de noche y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "tres",
+   "cuartas",
+   "doble",
+   "vértebras",
+   "ojos",
+   "silencio"
+  ]
+ },
+ {
+  "n": 47,
+  "slug": "mar",
+  "id": "Cubo47MarSalado",
+  "titulo": "¿Por qué el mar es salado?",
+  "color": "#12B886",
+  "emojis": [
+   "🌊",
+   "🧂",
+   "⛰",
+   "🏊"
+  ],
+  "clave": "mar o río",
+  "escenas": [
+   "¿Por qué el mar es salado, si los ríos son de agua dulce?",
+   "La lluvia desgasta las rocas y arrastra sus minerales hasta los ríos. Los ríos llevan esa sal al mar.",
+   "Además, el agua del mar se evapora con el sol, pero la sal se queda. Así, durante millones de años, el mar se volvió salado.",
+   "Y algo increíble: el mar Muerto es tan salado que puedes flotar en él sin nadar.",
+   "¿Prefieres la playa o el río? Comenta mar o río y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "rocas",
+   "minerales",
+   "evapora",
+   "sal",
+   "Muerto",
+   "flotar"
+  ]
+ },
+ {
+  "n": 48,
+  "slug": "nubes",
+  "id": "Cubo48Nubes",
+  "titulo": "¿Cuánto pesa una nube?",
+  "color": "#CC5DE8",
+  "emojis": [
+   "☁",
+   "🐘",
+   "💧",
+   "🌫"
+  ],
+  "clave": "nube",
+  "escenas": [
+   "¿Cuánto pesa una nube? Parecen de algodón, pero agárrate.",
+   "Una nube normal, de esas blancas y esponjosas, puede pesar unas quinientas toneladas. Como unos cien elefantes.",
+   "Además, flota porque sus gotitas de agua son diminutas y están repartidas en un espacio enorme.",
+   "Y algo increíble: la niebla es una nube pegada al suelo. Si alguna vez caminaste en la niebla, caminaste dentro de una nube.",
+   "¿Has visto figuras en las nubes? Comenta nube y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "quinientas",
+   "toneladas",
+   "elefantes",
+   "diminutas",
+   "niebla",
+   "suelo"
+  ]
+ },
+ {
+  "n": 49,
+  "slug": "amor",
+  "id": "Cubo49Amor",
+  "titulo": "¿Por qué el corazón es el símbolo del amor?",
+  "color": "#F06595",
+  "emojis": [
+   "❤",
+   "💓",
+   "✊",
+   "💑"
+  ],
+  "clave": "amor",
+  "escenas": [
+   "¿Por qué el corazón es el símbolo del amor? Y no, tu corazón no tiene esa forma.",
+   "Hace siglos, la gente creía que los sentimientos nacían en el corazón, porque late más rápido cuando sientes algo fuerte.",
+   "Además, el corazón que dibujamos no se parece al de verdad. Tu corazón real tiene el tamaño de tu puño.",
+   "Y algo increíble: un estudio encontró que, cuando una pareja se sienta junta, sus corazones pueden latir casi al mismo ritmo.",
+   "¿A quién le mandarías este video? Comenta amor y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "sentimientos",
+   "rápido",
+   "puño",
+   "pareja",
+   "mismo",
+   "ritmo"
+  ]
+ },
+ {
+  "n": 50,
+  "slug": "camaleon",
+  "id": "Cubo50Camaleon",
+  "titulo": "¿Por qué cambian de color los camaleones?",
+  "color": "#748FFC",
+  "emojis": [
+   "🦎",
+   "🎨",
+   "🌡",
+   "👀"
+  ],
+  "clave": "tu color",
+  "escenas": [
+   "¿Los camaleones cambian de color para esconderse? No exactamente.",
+   "Los camaleones cambian de color sobre todo para comunicarse y para controlar su temperatura, no tanto para camuflarse.",
+   "Además, lo logran con cristales diminutos en su piel: al moverlos, la luz rebota distinto y cambia el color.",
+   "Y algo increíble: sus ojos se mueven por separado, así que pueden mirar hacia dos lados al mismo tiempo.",
+   "Si pudieras cambiar de color, ¿cuál escogerías? Comenta tu color y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "comunicarse",
+   "temperatura",
+   "cristales",
+   "luz",
+   "ojos",
+   "separado"
+  ]
+ },
+ {
+  "n": 51,
+  "slug": "delfines",
+  "id": "Cubo51Delfines",
+  "titulo": "¿Cómo duermen los delfines?",
+  "color": "#3BC9DB",
+  "emojis": [
+   "🐬",
+   "🧠",
+   "😴",
+   "🔊"
+  ],
+  "clave": "delfín",
+  "escenas": [
+   "¿Cómo duermen los delfines si viven en el agua? Usan un truco genial.",
+   "Los delfines duermen con la mitad del cerebro. Una mitad descansa mientras la otra sigue despierta para respirar y vigilar.",
+   "Además, mientras duermen, cierran un solo ojo: el del lado contrario a la mitad que descansa.",
+   "Y algo increíble: cada delfín tiene un silbido propio que funciona como su nombre.",
+   "¿Has visto delfines de verdad? Comenta delfín y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "mitad",
+   "cerebro",
+   "respirar",
+   "ojo",
+   "silbido",
+   "nombre"
+  ]
+ },
+ {
+  "n": 52,
+  "slug": "jirafas",
+  "id": "Cubo52Jirafas",
+  "titulo": "¿Por qué las jirafas tienen el cuello tan largo?",
+  "color": "#FD7E14",
+  "emojis": [
+   "🦒",
+   "🌳",
+   "🦴",
+   "👅"
+  ],
+  "clave": "jirafa",
+  "escenas": [
+   "¿Por qué las jirafas tienen el cuello tan largo? Y adivina cuántos huesos tiene.",
+   "Con su cuello largo alcanzan las hojas más altas de los árboles, donde otros animales no llegan.",
+   "Además, su cuello tiene siete huesos, los mismos que el tuyo. Solo que cada uno puede medir más de veinte centímetros.",
+   "Y algo increíble: la lengua de una jirafa mide casi medio metro y es de color oscuro.",
+   "¿Te gustan las jirafas? Comenta jirafa y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "hojas",
+   "altas",
+   "siete",
+   "huesos",
+   "lengua",
+   "medio"
+  ]
+ },
+ {
+  "n": 53,
+  "slug": "luciernagas",
+  "id": "Cubo53Luciernagas",
+  "titulo": "¿Por qué brillan las luciérnagas?",
+  "color": "#51CF66",
+  "emojis": [
+   "✨",
+   "🧪",
+   "💡",
+   "🌙"
+  ],
+  "clave": "luciérnaga",
+  "escenas": [
+   "¿Por qué brillan las luciérnagas? Tienen una linterna natural.",
+   "Dentro de su cuerpo ocurre una reacción química que produce luz. Se llama bioluminiscencia.",
+   "Además, su luz casi no produce calor. Es una de las luces más eficientes que existen.",
+   "Y algo increíble: en algunos lugares, miles de luciérnagas se encienden y se apagan al mismo tiempo.",
+   "¿Alguna vez has visto luciérnagas? Comenta luciérnaga y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "química",
+   "bioluminiscencia",
+   "calor",
+   "eficientes",
+   "miles",
+   "mismo"
+  ]
+ },
+ {
+  "n": 54,
+  "slug": "volcanes",
+  "id": "Cubo54Volcanes",
+  "titulo": "¿Por qué hacen erupción los volcanes?",
+  "color": "#FF8787",
+  "emojis": [
+   "🌋",
+   "🔥",
+   "🥤",
+   "🔴"
+  ],
+  "clave": "volcán",
+  "escenas": [
+   "¿Por qué hacen erupción los volcanes? Todo empieza muy por debajo de tus pies.",
+   "Bajo la tierra hay roca derretida llamada magma. Sus gases la empujan hacia arriba, como un refresco agitado.",
+   "Además, cuando el magma sale a la superficie cambia de nombre: se llama lava, y puede superar los mil grados.",
+   "Y algo increíble: el volcán más grande que conocemos no está en la Tierra, sino en Marte. Se llama monte Olimpo.",
+   "¿Hay algún volcán cerca de donde vives? Comenta volcán y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "magma",
+   "gases",
+   "lava",
+   "mil",
+   "Marte",
+   "Olimpo"
+  ]
+ },
+ {
+  "n": 55,
+  "slug": "hielo",
+  "id": "Cubo55Hielo",
+  "titulo": "¿Por qué el hielo flota?",
+  "color": "#E64980",
+  "emojis": [
+   "🧊",
+   "💧",
+   "🍾",
+   "🐟"
+  ],
+  "clave": "hielo",
+  "escenas": [
+   "¿Por qué el hielo flota? Con casi cualquier otra sustancia pasa al revés.",
+   "Al congelarse, el agua se acomoda en cristales con mucho espacio entre sí. Por eso el hielo es más liviano que el agua líquida.",
+   "Además, el agua se expande al congelarse. Por eso una botella llena puede romperse en el congelador.",
+   "Y algo increíble: como el hielo flota, los lagos se congelan por arriba y los peces sobreviven debajo en invierno.",
+   "¿Tomas tus bebidas con hielo? Comenta hielo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "cristales",
+   "espacio",
+   "liviano",
+   "expande",
+   "botella",
+   "peces"
+  ]
+ },
+ {
+  "n": 56,
+  "slug": "palomitas",
+  "id": "Cubo56Palomitas",
+  "titulo": "¿Por qué explotan las palomitas?",
+  "color": "#339AF0",
+  "emojis": [
+   "🍿",
+   "💧",
+   "🌽",
+   "🎬"
+  ],
+  "clave": "dulces o saladas",
+  "escenas": [
+   "¿Por qué explotan las palomitas de maíz? Dentro de cada grano hay un secreto.",
+   "Cada grano de maíz tiene un poquito de agua adentro. Al calentarse, el agua se convierte en vapor y la presión sube.",
+   "Además, cuando la cáscara ya no aguanta, revienta, y el almidón se infla como una espuma que se endurece al instante.",
+   "Y algo increíble: en Perú encontraron restos de palomitas de hace unos seis mil años.",
+   "¿Palomitas dulces o saladas? Comenta dulces o saladas y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "agua",
+   "vapor",
+   "presión",
+   "almidón",
+   "Perú",
+   "seis"
+  ]
+ },
+ {
+  "n": 57,
+  "slug": "canas",
+  "id": "Cubo57Canas",
+  "titulo": "¿Por qué salen las canas?",
+  "color": "#FCC419",
+  "emojis": [
+   "👴",
+   "🎨",
+   "🔦",
+   "🐭"
+  ],
+  "clave": "canas",
+  "escenas": [
+   "¿Por qué el pelo se pone blanco con los años? No es que se pinte.",
+   "Tu pelo tiene color gracias a la melanina. Con los años, las células que la producen se cansan y el pelo nuevo sale sin color.",
+   "Además, ese pelo sin color en realidad es transparente, pero con la luz lo vemos gris o blanco.",
+   "Y algo increíble: un estudio en ratones encontró que el estrés fuerte puede acelerar la aparición de canas.",
+   "¿Ya te salió alguna cana? Comenta canas y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "melanina",
+   "células",
+   "transparente",
+   "gris",
+   "ratones",
+   "estrés"
+  ]
+ },
+ {
+  "n": 58,
+  "slug": "guepardo",
+  "id": "Cubo58Guepardo",
+  "titulo": "¿Qué tan rápido corre un guepardo?",
+  "color": "#FF6B6B",
+  "emojis": [
+   "🐆",
+   "🚗",
+   "⏱",
+   "😴"
+  ],
+  "clave": "guepardo",
+  "escenas": [
+   "¿Qué tan rápido es un guepardo? Es el animal terrestre más veloz del planeta.",
+   "Un guepardo puede correr a unos cien kilómetros por hora, tan rápido como un carro en la autopista.",
+   "Además, pasa de estar quieto a casi cien kilómetros por hora en solo tres segundos.",
+   "Y algo increíble: solo aguanta esa velocidad unos segundos. Después se cansa tanto que necesita descansar.",
+   "¿Te sorprendió? Comenta guepardo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "cien",
+   "kilómetros",
+   "tres",
+   "segundos",
+   "cansa",
+   "descansar"
+  ]
+ },
+ {
+  "n": 59,
+  "slug": "koala",
+  "id": "Cubo59Koala",
+  "titulo": "¿Por qué los koalas duermen tanto?",
+  "color": "#4DABF7",
+  "emojis": [
+   "🐨",
+   "😴",
+   "🌿",
+   "💧"
+  ],
+  "clave": "koala",
+  "escenas": [
+   "¿Por qué los koalas duermen casi todo el día? No es por flojos.",
+   "Los koalas duermen hasta veinte horas al día, porque solo comen hojas de eucalipto, que les dan muy poca energía.",
+   "Además, esas hojas son tóxicas para casi todos los animales, pero el estómago del koala puede digerirlas.",
+   "Y algo increíble: los koalas casi no beben agua. Sacan casi toda la que necesitan de las hojas.",
+   "¿Tú también dormirías veinte horas? Comenta koala y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "veinte",
+   "horas",
+   "eucalipto",
+   "tóxicas",
+   "beben",
+   "hojas"
+  ]
  }
 ]
