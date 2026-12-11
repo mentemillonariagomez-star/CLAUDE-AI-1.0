@@ -1,0 +1,553 @@
+{
+ "habito": "ELEVACIONES DE PIERNAS",
+ "subtitulo": "20 AL DÍA · 100 DÍAS",
+ "grafica": "ELEVACIONES SEGUIDAS",
+ "cartel": "ELEVACIONES DE PIERNAS",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 6,
+  "meta": 20,
+  "sufijo": "/20"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "20 ELEVACIONES DE PIERNAS\n100 DÍAS",
+   "color": "blanco",
+   "pose": "piernasAbajo",
+   "pose2": "piernas",
+   "etiqueta": "ELEVACIONES SEGUIDAS",
+   "objeto": "esterilla",
+   "dur": 105,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 69,
+   "palabra": 9
+  },
+  {
+   "escena": "columna",
+   "titulo": "TE DUELE LA\nESPALDA BAJA.",
+   "color": "rojo",
+   "modo": "mal",
+   "etiqueta": "ESPALDA BAJA · TENSIÓN",
+   "dia": 1,
+   "dur": 70,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "piernasMedio",
+   "titulo": "TE TIEMBLAN\nLAS PIERNAS.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 1.5,
+   "dia": 1,
+   "t": [
+    3,
+    5
+   ],
+   "dur": 40,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "piernas",
+   "titulo": "LA 6: LAS DEJAS CAER.",
+   "color": "blanco",
+   "pose2": "piernasAbajo",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    5,
+    6
+   ],
+   "golpe": 39,
+   "dur": 59,
+   "palabra": 27,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "piernas",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    8
+   ],
+   "dur": 75,
+   "palabra": 34
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ABDOMEN BAJO\nDESPIERTA.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "ABDOMEN BAJO · ACTIVO",
+   "dia": 7,
+   "dur": 79,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "piernas",
+   "titulo": "20 SIN PARAR.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    18,
+    20
+   ],
+   "dur": 72,
+   "palabra": 48
+  },
+  {
+   "escena": "columna",
+   "titulo": "YA NO TE DUELE\nLA ESPALDA.",
+   "color": "blanco",
+   "modo": "blindada",
+   "etiqueta": "ESPALDA BAJA · FUERTE",
+   "dia": 45,
+   "dur": 48,
+   "palabra": 54
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "ABDOMEN MÁS PLANO.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    20,
+    20
+   ],
+   "revela": true,
+   "dur": 83,
+   "palabra": 61
+  },
+  {
+   "escena": "sala",
+   "pose": "piernas",
+   "titulo": "2.000 ELEVACIONES.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 67,
+   "palabra": 70
+  },
+  {
+   "escena": "fantasma",
+   "pose": "piernas",
+   "titulo": "EL MISMO SUELO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 48,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    6,
+    6
+   ],
+   "cta": true,
+   "dur": 80,
+   "palabra": 83
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "20",
+   "f": 2
+  },
+  {
+   "w": "elevaciones",
+   "f": 8
+  },
+  {
+   "w": "de",
+   "f": 25
+  },
+  {
+   "w": "piernas",
+   "f": 29
+  },
+  {
+   "w": "al",
+   "f": 41
+  },
+  {
+   "w": "día",
+   "f": 45
+  },
+  {
+   "w": "durante",
+   "f": 63
+  },
+  {
+   "w": "100",
+   "f": 76
+  },
+  {
+   "w": "días.",
+   "f": 86
+  },
+  {
+   "w": "El",
+   "f": 108
+  },
+  {
+   "w": "día",
+   "f": 112
+  },
+  {
+   "w": "60",
+   "f": 123
+  },
+  {
+   "w": "no",
+   "f": 142
+  },
+  {
+   "w": "te",
+   "f": 146
+  },
+  {
+   "w": "lo",
+   "f": 149
+  },
+  {
+   "w": "esperas.",
+   "f": 152
+  },
+  {
+   "w": "Día",
+   "f": 177
+  },
+  {
+   "w": "uno:",
+   "f": 185
+  },
+  {
+   "w": "te",
+   "f": 202
+  },
+  {
+   "w": "duele",
+   "f": 206
+  },
+  {
+   "w": "la",
+   "f": 213
+  },
+  {
+   "w": "espalda",
+   "f": 216
+  },
+  {
+   "w": "baja,",
+   "f": 227
+  },
+  {
+   "w": "te",
+   "f": 247
+  },
+  {
+   "w": "tiemblan",
+   "f": 250
+  },
+  {
+   "w": "las",
+   "f": 259
+  },
+  {
+   "w": "piernas",
+   "f": 264
+  },
+  {
+   "w": "y",
+   "f": 287
+  },
+  {
+   "w": "en",
+   "f": 289
+  },
+  {
+   "w": "la",
+   "f": 293
+  },
+  {
+   "w": "seis",
+   "f": 297
+  },
+  {
+   "w": "las",
+   "f": 311
+  },
+  {
+   "w": "dejas",
+   "f": 316
+  },
+  {
+   "w": "caer.",
+   "f": 326
+  },
+  {
+   "w": "Pero",
+   "f": 346
+  },
+  {
+   "w": "al",
+   "f": 351
+  },
+  {
+   "w": "día",
+   "f": 353
+  },
+  {
+   "w": "siguiente",
+   "f": 360
+  },
+  {
+   "w": "lo",
+   "f": 378
+  },
+  {
+   "w": "intentas",
+   "f": 381
+  },
+  {
+   "w": "otra",
+   "f": 396
+  },
+  {
+   "w": "vez.",
+   "f": 403
+  },
+  {
+   "w": "Día",
+   "f": 421
+  },
+  {
+   "w": "siete:",
+   "f": 429
+  },
+  {
+   "w": "tu",
+   "f": 448
+  },
+  {
+   "w": "abdomen",
+   "f": 452
+  },
+  {
+   "w": "bajo",
+   "f": 464
+  },
+  {
+   "w": "despierta.",
+   "f": 473
+  },
+  {
+   "w": "Día",
+   "f": 500
+  },
+  {
+   "w": "30:",
+   "f": 506
+  },
+  {
+   "w": "haces",
+   "f": 527
+  },
+  {
+   "w": "20",
+   "f": 539
+  },
+  {
+   "w": "sin",
+   "f": 548
+  },
+  {
+   "w": "parar.",
+   "f": 552
+  },
+  {
+   "w": "Ya",
+   "f": 572
+  },
+  {
+   "w": "no",
+   "f": 576
+  },
+  {
+   "w": "te",
+   "f": 579
+  },
+  {
+   "w": "duele",
+   "f": 583
+  },
+  {
+   "w": "la",
+   "f": 590
+  },
+  {
+   "w": "espalda.",
+   "f": 593
+  },
+  {
+   "w": "Y",
+   "f": 617
+  },
+  {
+   "w": "el",
+   "f": 620
+  },
+  {
+   "w": "día",
+   "f": 624
+  },
+  {
+   "w": "60:",
+   "f": 636
+  },
+  {
+   "w": "tu",
+   "f": 654
+  },
+  {
+   "w": "abdomen",
+   "f": 657
+  },
+  {
+   "w": "se",
+   "f": 669
+  },
+  {
+   "w": "ve",
+   "f": 673
+  },
+  {
+   "w": "más",
+   "f": 677
+  },
+  {
+   "w": "plano.",
+   "f": 683
+  },
+  {
+   "w": "Día",
+   "f": 703
+  },
+  {
+   "w": "100:",
+   "f": 709
+  },
+  {
+   "w": "2.000",
+   "f": 727
+  },
+  {
+   "w": "elevaciones.",
+   "f": 740
+  },
+  {
+   "w": "El",
+   "f": 770
+  },
+  {
+   "w": "mismo",
+   "f": 773
+  },
+  {
+   "w": "suelo,",
+   "f": 782
+  },
+  {
+   "w": "pero",
+   "f": 800
+  },
+  {
+   "w": "tú",
+   "f": 807
+  },
+  {
+   "w": "ya",
+   "f": 817
+  },
+  {
+   "w": "eres",
+   "f": 821
+  },
+  {
+   "w": "otro.",
+   "f": 829
+  },
+  {
+   "w": "Comenta",
+   "f": 848
+  },
+  {
+   "w": "\"yo\"",
+   "f": 858
+  },
+  {
+   "w": "si",
+   "f": 869
+  },
+  {
+   "w": "empiezas",
+   "f": 873
+  },
+  {
+   "w": "hoy.",
+   "f": 886
+  }
+ ]
+}

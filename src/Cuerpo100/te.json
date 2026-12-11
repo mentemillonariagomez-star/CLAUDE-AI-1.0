@@ -1,0 +1,195 @@
+{
+ "habito": "TÉ VERDE",
+ "subtitulo": "CADA DÍA · 100 DÍAS",
+ "grafica": "TAZAS DE TÉ",
+ "cartel": "TÉ VERDE",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "TAZAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "TÉ VERDE CADA DÍA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "TAZAS DE TÉ",
+   "objeto": "te-azucar",
+   "objetoB": "te",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "paladar",
+   "titulo": "TE SABE AMARGO.",
+   "color": "rojo",
+   "etiqueta": "PALADAR · AMARGO",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "EXTRAÑAS EL AZÚCAR.",
+   "color": "rojo",
+   "objeto": "te-azucar",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "A MEDIO VASO:\nLO TIRAS.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "te",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+te",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 30,
+   "palabra": 31
+  },
+  {
+   "escena": "paladar",
+   "titulo": "TE ACOSTUMBRAS\nAL SABOR.",
+   "color": "cian",
+   "etiqueta": "PALADAR · SE ADAPTA",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 39
+  },
+  {
+   "escena": "reloj",
+   "titulo": "TARDES SIN BAJÓN.",
+   "color": "blanco",
+   "hora": "4:00 PM",
+   "modo": "dia",
+   "etiqueta": "4:00 PM · CON ENERGÍA",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LE PONES\nAZÚCAR.",
+   "color": "blanco",
+   "objeto": "azucar-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "organo",
+   "titulo": "DIGESTIÓN\nMÁS LIGERA.",
+   "color": "oro",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "ESTÓMAGO · LIGERO",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "100 TAZAS DE TÉ.",
+   "color": "blanco",
+   "objeto": "silla+te",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 30,
+   "palabra": 68
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA TAZA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "te",
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 82
+  }
+ ]
+}

@@ -422,3 +422,41 @@ export const bailar = (frame: number): Pose => desplaza(mezclar(POSES.baile1, PO
 export const puentes = (frame: number): Pose => mezclar(POSES.puenteAbajo, POSES.puenteArriba, vaiven(frame, 0.15));
 export const curl = (frame: number): Pose => mezclar(POSES.curlAbajo, POSES.curlArriba, vaiven(frame, 0.16));
 export const rasguear = (frame: number): Pose => ({ ...POSES.guitarra, manoA: [628 + Math.sin(frame * 0.7) * 6, 1282 + Math.sin(frame * 0.7) * 26] });
+
+// ---- poses y ciclos de la serie de marzo ----
+POSES.escaladorA = { ...POSES.plancha, rodillaA: [640, 1400], pieA: [520, 1482] };
+POSES.escaladorB = { ...POSES.plancha, rodillaB: [628, 1408], pieB: [508, 1486] };
+POSES.caderaArriba = { ...POSES.plancha, cadera: [515, 1230], rodillaA: [360, 1372], rodillaB: [350, 1378] };
+POSES.lateral = { cabeza: [800, 1236], cuello: [736, 1280], cadera: [500, 1386], rodillaA: [350, 1442], pieA: [200, 1494], rodillaB: [345, 1448], pieB: [190, 1497], codoA: [736, 1494], manoA: [850, 1494], codoB: [726, 1170], manoB: [716, 1052] };
+POSES.lateralCae = { ...POSES.lateral, cabeza: [808, 1300], cuello: [740, 1336], cadera: [500, 1474], rodillaA: [350, 1484], rodillaB: [345, 1488], codoB: [700, 1300], manoB: [640, 1380] };
+POSES.talonArriba = (() => {
+  const r = {} as Pose;
+  (Object.keys(POSES.pie) as (keyof Pose)[]).forEach((k) => (r[k] = [POSES.pie[k][0], POSES.pie[k][1] - 44]));
+  return { ...r, pieA: [578, 1498], pieB: [536, 1498], codoA: [600, 1000], manoA: [588, 1110], codoB: [480, 1000], manoB: [492, 1110] } as Pose;
+})();
+POSES.talonAbajo = { ...POSES.pie, codoA: [600, 1044], manoA: [588, 1154], codoB: [480, 1044], manoB: [492, 1154] };
+POSES.rodillaAltaA = { cabeza: [552, 800], cuello: [546, 890], cadera: [540, 1150], rodillaA: [690, 1112], pieA: [646, 1300], rodillaB: [530, 1325], pieB: [524, 1500], codoA: [496, 1020], manoA: [462, 1110], codoB: [604, 1010], manoB: [646, 928] };
+POSES.rodillaAltaB = { ...POSES.rodillaAltaA, rodillaA: [552, 1325], pieA: [560, 1500], rodillaB: [680, 1118], pieB: [636, 1306], codoA: [612, 1010], manoA: [654, 926], codoB: [488, 1020], manoB: [456, 1112] };
+POSES.piernasAbajo = { cabeza: [860, 1440], cuello: [770, 1468], cadera: [520, 1480], rodillaA: [355, 1486], pieA: [195, 1492], rodillaB: [350, 1488], pieB: [188, 1494], codoA: [650, 1490], manoA: [560, 1494], codoB: [655, 1492], manoB: [565, 1496] };
+POSES.piernasArriba = { ...POSES.piernasAbajo, rodillaA: [470, 1318], pieA: [440, 1156], rodillaB: [462, 1324], pieB: [430, 1162] };
+POSES.piernasMedio = { ...POSES.piernasAbajo, rodillaA: [372, 1420], pieA: [224, 1370], rodillaB: [366, 1424], pieB: [216, 1376] };
+POSES.tiroAbajo = { ...POSES.pie, cadera: [540, 1180], rodillaA: [600, 1336], rodillaB: [570, 1340], cabeza: [548, 830], cuello: [546, 920], codoA: [640, 1030], manoA: [620, 920], codoB: [600, 1040], manoB: [596, 930] };
+POSES.tiroArriba = (() => {
+  const r = {} as Pose;
+  (Object.keys(POSES.pie) as (keyof Pose)[]).forEach((k) => (r[k] = [POSES.pie[k][0], POSES.pie[k][1] - 40]));
+  return { ...r, pieA: [566, 1470], pieB: [526, 1474], codoA: [626, 790], manoA: [690, 690], codoB: [600, 800], manoB: [664, 700] } as Pose;
+})();
+POSES.hilo = { ...POSES.pie, codoA: [650, 930], manoA: [588, 834], codoB: [440, 930], manoB: [506, 834] };
+POSES.cantar = { ...POSES.pie, cabeza: [546, 796], codoA: [646, 960], manoA: [604, 850], codoB: [420, 900], manoB: [330, 830] };
+POSES.sonreir = { ...POSES.pie, codoA: [640, 960], manoA: [700, 880] };
+POSES.dibujar = { ...POSES.sentadoCome, codoA: [626, 1200], manoA: [760, 1238] };
+
+export const escaladores = (frame: number): Pose => mezclar(POSES.escaladorA, POSES.escaladorB, vaiven(frame, 0.45));
+export const talones = (frame: number): Pose => mezclar(POSES.talonAbajo, POSES.talonArriba, vaiven(frame, 0.2));
+export const rodillas = (frame: number): Pose => desplaza(mezclar(POSES.rodillaAltaA, POSES.rodillaAltaB, vaiven(frame, 0.42)), -Math.abs(Math.sin(frame * 0.42)) * 16);
+export const sentadillaSalto = (frame: number): Pose => ciclo(frame, [POSES.pie, POSES.sentadilla, POSES.sentadilla, POSES.saltoArriba, POSES.pie], 56);
+export const piernas = (frame: number): Pose => mezclar(POSES.piernasAbajo, POSES.piernasArriba, vaiven(frame, 0.13));
+export const lanzar = (frame: number): Pose => mezclar(POSES.tiroAbajo, POSES.tiroArriba, vaiven(frame, 0.12));
+export const cantar = (frame: number): Pose => ({ ...POSES.cantar, codoB: [420, 900 + Math.sin(frame * 0.15) * 30], manoB: [330, 830 + Math.sin(frame * 0.15) * 60] });
+export const dibujar = (frame: number): Pose => ({ ...POSES.dibujar, manoA: [760 + Math.sin(frame * 0.5) * 24, 1238 + Math.cos(frame * 0.7) * 6] });
+export const hilo = (frame: number): Pose => ({ ...POSES.hilo, manoA: [588 + Math.sin(frame * 0.6) * 10, 834], manoB: [506 + Math.sin(frame * 0.6) * 10, 834] });

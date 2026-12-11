@@ -1,0 +1,198 @@
+{
+ "habito": "SENTADILLAS CON SALTO",
+ "subtitulo": "20 AL DÍA · 100 DÍAS",
+ "grafica": "SALTOS SEGUIDOS",
+ "cartel": "SENTADILLAS CON SALTO",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 8,
+  "meta": 20,
+  "sufijo": "/20"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "20 SENTADILLAS CON SALTO\n100 DÍAS",
+   "color": "blanco",
+   "pose": "caido",
+   "pose2": "sentadilla-salto",
+   "etiqueta": "SALTOS SEGUIDOS",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE ARDEN LAS PIERNAS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "CUÁDRICEPS · ÁCIDO",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "ATERRIZAS DURO.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    3,
+    6
+   ],
+   "dur": 30,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "LA 8: TE DETIENES.",
+   "color": "blanco",
+   "pose2": "caido",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    7,
+    8
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 30,
+   "palabra": 30
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ATERRIZAS SUAVE.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "RODILLAS · CONTROL",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "20 SIN PARAR.",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    18,
+    20
+   ],
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "YA NO TE DETIENES.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 30,
+   "palabra": 49
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "SALTAS MÁS ALTO\nQUE NUNCA.",
+   "color": "oro",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    20,
+    20
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 54
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "2.000 SALTOS.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadilla-salto",
+   "titulo": "LAS MISMAS PIERNAS.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 70
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    8,
+    8
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 75
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "habito": "DIBUJAR 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS DIBUJANDO",
+ "cartel": "DIBUJAR 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 3,
+  "meta": 10,
+  "sufijo": "/10 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DIBUJAR 10 MIN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "dibujar",
+   "etiqueta": "MINUTOS DIBUJANDO",
+   "objeto": "silla+arrugadas",
+   "objetoB": "silla+dibujo",
+   "mano": "lapiz",
+   "soloB": true,
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "¿QUÉ DIBUJO?",
+   "color": "rojo",
+   "objeto": "silla+dibujo-feo",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "TE SALE HORRIBLE.",
+   "color": "rojo",
+   "objeto": "silla+dibujo-feo",
+   "mano": "lapiz",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 30,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "MINUTO 3:\nLA ARRUGAS.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla+arrugadas",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    4
+   ],
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "LÍNEAS MÁS FIRMES.",
+   "color": "cian",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "tranquilo",
+   "dia": 7,
+   "t": [
+    6,
+    8
+   ],
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "TU PRIMER\nCUADERNO LLENO.",
+   "color": "blanco",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "YA NO ARRUGAS\nLAS HOJAS.",
+   "color": "blanco",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU MENTE SE CALMA\nCON EL LÁPIZ.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · FLUJO",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "1.000 MINUTOS\nDIBUJANDO.",
+   "color": "blanco",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 70
+  },
+  {
+   "escena": "fantasma",
+   "pose": "dibujar",
+   "titulo": "EL MISMO LÁPIZ.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla+dibujo",
+   "dur": 30,
+   "palabra": 76
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    3,
+    3
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 84
+  }
+ ]
+}

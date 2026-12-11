@@ -1,0 +1,579 @@
+{
+ "habito": "CANTAR 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS CANTANDO",
+ "cartel": "CANTAR 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 2,
+  "meta": 10,
+  "sufijo": "/10 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "CANTAR 10 MIN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "cantar",
+   "etiqueta": "MINUTOS CANTANDO",
+   "objetoB": "notas",
+   "mano": "microfono",
+   "soloB": true,
+   "cara": "rendido",
+   "caraB": "sonrisa",
+   "dur": 97,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 73,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE DA PENA QUE\nTE ESCUCHEN.",
+   "color": "rojo",
+   "objeto": "gente-seria",
+   "cara": "rendido",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 69,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "SE TE VA LA VOZ.",
+   "color": "rojo",
+   "mano": "microfono",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 31,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "MINUTO 2: TE CALLAS.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "mano": "microfono",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    2,
+    2
+   ],
+   "golpe": 32,
+   "dur": 55,
+   "palabra": 28,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "mano": "microfono",
+   "objeto": "notas",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    4
+   ],
+   "dur": 78,
+   "palabra": 34
+  },
+  {
+   "escena": "organo",
+   "titulo": "RESPIRAS MÁS\nPROFUNDO.",
+   "color": "cian",
+   "organo": "pulmones",
+   "modo": "bien",
+   "etiqueta": "PULMONES · CAPACIDAD",
+   "dia": 7,
+   "dur": 72,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "NOTAS QUE ANTES\nNO ALCANZABAS.",
+   "color": "blanco",
+   "mano": "microfono",
+   "objeto": "notas",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    8,
+    10
+   ],
+   "dur": 101,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "YA NO TE DA PENA.",
+   "color": "blanco",
+   "mano": "microfono",
+   "objeto": "notas+gente-sonrie",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 35,
+   "palabra": 56
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU ESTRÉS BAJA\nAL CANTAR.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · CERO ESTRÉS",
+   "dia": 60,
+   "revela": true,
+   "dur": 110,
+   "palabra": 62
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "1.000 MINUTOS\nCANTANDO.",
+   "color": "blanco",
+   "mano": "microfono",
+   "objeto": "notas",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 68,
+   "palabra": 72
+  },
+  {
+   "escena": "fantasma",
+   "pose": "cantar",
+   "titulo": "LA MISMA DUCHA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "ducha",
+   "dur": 31,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    2,
+    2
+   ],
+   "cta": true,
+   "dur": 83,
+   "palabra": 86
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Cantar",
+   "f": 2
+  },
+  {
+   "w": "10",
+   "f": 16
+  },
+  {
+   "w": "minutos",
+   "f": 23
+  },
+  {
+   "w": "al",
+   "f": 35
+  },
+  {
+   "w": "día",
+   "f": 38
+  },
+  {
+   "w": "durante",
+   "f": 57
+  },
+  {
+   "w": "100",
+   "f": 70
+  },
+  {
+   "w": "días.",
+   "f": 77
+  },
+  {
+   "w": "El",
+   "f": 100
+  },
+  {
+   "w": "día",
+   "f": 104
+  },
+  {
+   "w": "60",
+   "f": 120
+  },
+  {
+   "w": "no",
+   "f": 139
+  },
+  {
+   "w": "te",
+   "f": 142
+  },
+  {
+   "w": "lo",
+   "f": 145
+  },
+  {
+   "w": "esperas.",
+   "f": 147
+  },
+  {
+   "w": "Día",
+   "f": 173
+  },
+  {
+   "w": "1:",
+   "f": 181
+  },
+  {
+   "w": "te",
+   "f": 199
+  },
+  {
+   "w": "da",
+   "f": 202
+  },
+  {
+   "w": "pena",
+   "f": 206
+  },
+  {
+   "w": "que",
+   "f": 213
+  },
+  {
+   "w": "te",
+   "f": 216
+  },
+  {
+   "w": "escuchen,",
+   "f": 218
+  },
+  {
+   "w": "se",
+   "f": 242
+  },
+  {
+   "w": "te",
+   "f": 245
+  },
+  {
+   "w": "va",
+   "f": 249
+  },
+  {
+   "w": "la",
+   "f": 252
+  },
+  {
+   "w": "voz",
+   "f": 255
+  },
+  {
+   "w": "y",
+   "f": 273
+  },
+  {
+   "w": "al",
+   "f": 276
+  },
+  {
+   "w": "minuto",
+   "f": 280
+  },
+  {
+   "w": "2",
+   "f": 290
+  },
+  {
+   "w": "te",
+   "f": 301
+  },
+  {
+   "w": "callas.",
+   "f": 305
+  },
+  {
+   "w": "Pero",
+   "f": 328
+  },
+  {
+   "w": "al",
+   "f": 332
+  },
+  {
+   "w": "día",
+   "f": 335
+  },
+  {
+   "w": "siguiente",
+   "f": 342
+  },
+  {
+   "w": "lo",
+   "f": 365
+  },
+  {
+   "w": "intentas",
+   "f": 368
+  },
+  {
+   "w": "otra",
+   "f": 382
+  },
+  {
+   "w": "vez.",
+   "f": 388
+  },
+  {
+   "w": "Día",
+   "f": 406
+  },
+  {
+   "w": "7:",
+   "f": 413
+  },
+  {
+   "w": "respiras",
+   "f": 433
+  },
+  {
+   "w": "más",
+   "f": 447
+  },
+  {
+   "w": "profundo.",
+   "f": 453
+  },
+  {
+   "w": "Día",
+   "f": 478
+  },
+  {
+   "w": "30:",
+   "f": 485
+  },
+  {
+   "w": "llegas",
+   "f": 507
+  },
+  {
+   "w": "a",
+   "f": 517
+  },
+  {
+   "w": "notas",
+   "f": 519
+  },
+  {
+   "w": "que",
+   "f": 529
+  },
+  {
+   "w": "antes",
+   "f": 533
+  },
+  {
+   "w": "no",
+   "f": 544
+  },
+  {
+   "w": "alcanzabas.",
+   "f": 548
+  },
+  {
+   "w": "Ya",
+   "f": 579
+  },
+  {
+   "w": "no",
+   "f": 582
+  },
+  {
+   "w": "te",
+   "f": 585
+  },
+  {
+   "w": "da",
+   "f": 589
+  },
+  {
+   "w": "pena.",
+   "f": 592
+  },
+  {
+   "w": "Y",
+   "f": 611
+  },
+  {
+   "w": "el",
+   "f": 614
+  },
+  {
+   "w": "día",
+   "f": 618
+  },
+  {
+   "w": "60:",
+   "f": 631
+  },
+  {
+   "w": "tu",
+   "f": 650
+  },
+  {
+   "w": "estrés",
+   "f": 653
+  },
+  {
+   "w": "baja",
+   "f": 665
+  },
+  {
+   "w": "apenas",
+   "f": 674
+  },
+  {
+   "w": "empiezas",
+   "f": 686
+  },
+  {
+   "w": "a",
+   "f": 699
+  },
+  {
+   "w": "cantar.",
+   "f": 702
+  },
+  {
+   "w": "Día",
+   "f": 724
+  },
+  {
+   "w": "100:",
+   "f": 730
+  },
+  {
+   "w": "1.000",
+   "f": 748
+  },
+  {
+   "w": "minutos",
+   "f": 754
+  },
+  {
+   "w": "cantando.",
+   "f": 766
+  },
+  {
+   "w": "La",
+   "f": 792
+  },
+  {
+   "w": "misma",
+   "f": 796
+  },
+  {
+   "w": "ducha,",
+   "f": 804
+  },
+  {
+   "w": "pero",
+   "f": 823
+  },
+  {
+   "w": "tú",
+   "f": 830
+  },
+  {
+   "w": "ya",
+   "f": 835
+  },
+  {
+   "w": "eres",
+   "f": 839
+  },
+  {
+   "w": "otro.",
+   "f": 847
+  },
+  {
+   "w": "Comenta",
+   "f": 866
+  },
+  {
+   "w": "\"yo\"",
+   "f": 879
+  },
+  {
+   "w": "si",
+   "f": 892
+  },
+  {
+   "w": "empiezas",
+   "f": 895
+  },
+  {
+   "w": "hoy.",
+   "f": 907
+  }
+ ]
+}

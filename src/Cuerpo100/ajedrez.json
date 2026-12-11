@@ -1,0 +1,209 @@
+{
+ "habito": "AJEDREZ 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "JUGADAS POR PARTIDA",
+ "cartel": "AJEDREZ 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 40,
+  "etiqueta": "JUGADAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "AJEDREZ 10 MIN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "sentadoCome",
+   "etiqueta": "JUGADAS POR PARTIDA",
+   "objeto": "silla+ajedrez-cae",
+   "objetoB": "silla+ajedrez",
+   "caraB": "serio",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "¿CÓMO SE MUEVE\nEL CABALLO?",
+   "color": "rojo",
+   "objeto": "silla+ajedrez",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "PIERDES EN 5 JUGADAS.",
+   "color": "rojo",
+   "objeto": "silla+ajedrez",
+   "cara": "esfuerzo",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    3,
+    5
+   ],
+   "dur": 30,
+   "palabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "TIRAS EL REY.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla+ajedrez-cae",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 29,
+   "golpePalabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+ajedrez",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    5,
+    8
+   ],
+   "dur": 30,
+   "palabra": 33
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "VES 2 JUGADAS\nADELANTE.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ESTRATEGIA",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "TU PRIMERA VICTORIA.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "objeto": "silla+ajedrez",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    20,
+    25
+   ],
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "YA NO PIERDES\nEN 5 JUGADAS.",
+   "color": "blanco",
+   "objeto": "silla+ajedrez",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "CONCENTRACIÓN\nAL DOBLE.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ENFOQUE x2",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "1.000 MINUTOS\nPENSANDO.",
+   "color": "blanco",
+   "objeto": "silla+ajedrez",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    40,
+    40
+   ],
+   "dur": 30,
+   "palabra": 68
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoCome",
+   "titulo": "EL MISMO TABLERO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla+ajedrez",
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    40,
+    40
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 82
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+{
+ "habito": "LEVANTARTE CADA HORA",
+ "subtitulo": "100 DÍAS",
+ "grafica": "PAUSAS AL DÍA",
+ "cartel": "LEVANTARTE CADA HORA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 8,
+  "sufijo": "/8",
+  "etiqueta": "PAUSAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "LEVANTARTE CADA HORA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "PAUSAS AL DÍA",
+   "objeto": "silla+pantalla-roja",
+   "objetoB": "silla+pantalla",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "SE TE OLVIDA.",
+   "color": "rojo",
+   "objeto": "silla+pantalla",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "columna",
+   "titulo": "TE DUELE LA ESPALDA.",
+   "color": "rojo",
+   "modo": "mal",
+   "etiqueta": "ESPALDA · RÍGIDA",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "5 HORAS SENTADO.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla+pantalla-roja",
+   "cara": "rendido",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "pose2": "pie",
+   "objeto": "silla+pantalla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "columna",
+   "titulo": "LA ESPALDA DEJA\nDE QUEJARSE.",
+   "color": "cian",
+   "modo": "blindada",
+   "etiqueta": "COLUMNA · ALIVIO",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "SIN ALARMA.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PASAS\nHORAS SENTADO.",
+   "color": "blanco",
+   "objeto": "silla",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "musculo",
+   "titulo": "PIERNAS QUE YA\nNO SE HINCHAN.",
+   "color": "oro",
+   "modo": "repara",
+   "etiqueta": "CIRCULACIÓN · ACTIVA",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "800 PAUSAS.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA SILLA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla",
+   "dur": 30,
+   "palabra": 76
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 84
+  }
+ ]
+}

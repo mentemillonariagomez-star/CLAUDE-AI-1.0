@@ -1,0 +1,574 @@
+{
+ "habito": "DIBUJAR 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS DIBUJANDO",
+ "cartel": "DIBUJAR 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 3,
+  "meta": 10,
+  "sufijo": "/10 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DIBUJAR 10 MIN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "dibujar",
+   "etiqueta": "MINUTOS DIBUJANDO",
+   "objeto": "silla+arrugadas",
+   "objetoB": "silla+dibujo",
+   "mano": "lapiz",
+   "soloB": true,
+   "dur": 92,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 68,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "¿QUÉ DIBUJO?",
+   "color": "rojo",
+   "objeto": "silla+dibujo-feo",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 63,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "TE SALE HORRIBLE.",
+   "color": "rojo",
+   "objeto": "silla+dibujo-feo",
+   "mano": "lapiz",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 33,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "MINUTO 3:\nLA ARRUGAS.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla+arrugadas",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    2,
+    3
+   ],
+   "golpe": 33,
+   "dur": 69,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    4
+   ],
+   "dur": 70,
+   "palabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "LÍNEAS MÁS FIRMES.",
+   "color": "cian",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "tranquilo",
+   "dia": 7,
+   "t": [
+    6,
+    8
+   ],
+   "dur": 83,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "TU PRIMER\nCUADERNO LLENO.",
+   "color": "blanco",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 75,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "YA NO ARRUGAS\nLAS HOJAS.",
+   "color": "blanco",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 48,
+   "palabra": 53
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU MENTE SE CALMA\nCON EL LÁPIZ.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · FLUJO",
+   "dia": 60,
+   "revela": true,
+   "dur": 105,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "dibujar",
+   "titulo": "1.000 MINUTOS\nDIBUJANDO.",
+   "color": "blanco",
+   "objeto": "silla+dibujo",
+   "mano": "lapiz",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 72,
+   "palabra": 70
+  },
+  {
+   "escena": "fantasma",
+   "pose": "dibujar",
+   "titulo": "EL MISMO LÁPIZ.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla+dibujo",
+   "dur": 28,
+   "palabra": 76
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    3,
+    3
+   ],
+   "cta": true,
+   "dur": 84,
+   "palabra": 84
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Dibujar",
+   "f": 2
+  },
+  {
+   "w": "10",
+   "f": 17
+  },
+  {
+   "w": "minutos",
+   "f": 24
+  },
+  {
+   "w": "al",
+   "f": 36
+  },
+  {
+   "w": "día",
+   "f": 39
+  },
+  {
+   "w": "durante",
+   "f": 51
+  },
+  {
+   "w": "100",
+   "f": 64
+  },
+  {
+   "w": "días.",
+   "f": 73
+  },
+  {
+   "w": "El",
+   "f": 95
+  },
+  {
+   "w": "día",
+   "f": 99
+  },
+  {
+   "w": "60",
+   "f": 110
+  },
+  {
+   "w": "no",
+   "f": 128
+  },
+  {
+   "w": "te",
+   "f": 133
+  },
+  {
+   "w": "lo",
+   "f": 136
+  },
+  {
+   "w": "esperas.",
+   "f": 139
+  },
+  {
+   "w": "Día",
+   "f": 163
+  },
+  {
+   "w": "1:",
+   "f": 172
+  },
+  {
+   "w": "no",
+   "f": 189
+  },
+  {
+   "w": "sabes",
+   "f": 193
+  },
+  {
+   "w": "qué",
+   "f": 200
+  },
+  {
+   "w": "dibujar,",
+   "f": 203
+  },
+  {
+   "w": "te",
+   "f": 226
+  },
+  {
+   "w": "sale",
+   "f": 230
+  },
+  {
+   "w": "horrible",
+   "f": 236
+  },
+  {
+   "w": "y",
+   "f": 259
+  },
+  {
+   "w": "a",
+   "f": 261
+  },
+  {
+   "w": "los",
+   "f": 264
+  },
+  {
+   "w": "3",
+   "f": 268
+  },
+  {
+   "w": "minutos",
+   "f": 275
+  },
+  {
+   "w": "arrugas",
+   "f": 292
+  },
+  {
+   "w": "la",
+   "f": 305
+  },
+  {
+   "w": "hoja.",
+   "f": 309
+  },
+  {
+   "w": "Pero",
+   "f": 328
+  },
+  {
+   "w": "al",
+   "f": 332
+  },
+  {
+   "w": "día",
+   "f": 334
+  },
+  {
+   "w": "siguiente",
+   "f": 340
+  },
+  {
+   "w": "lo",
+   "f": 357
+  },
+  {
+   "w": "intentas",
+   "f": 359
+  },
+  {
+   "w": "otra",
+   "f": 373
+  },
+  {
+   "w": "vez.",
+   "f": 380
+  },
+  {
+   "w": "Día",
+   "f": 398
+  },
+  {
+   "w": "7:",
+   "f": 405
+  },
+  {
+   "w": "tus",
+   "f": 425
+  },
+  {
+   "w": "líneas",
+   "f": 430
+  },
+  {
+   "w": "salen",
+   "f": 443
+  },
+  {
+   "w": "más",
+   "f": 452
+  },
+  {
+   "w": "firmes.",
+   "f": 458
+  },
+  {
+   "w": "Día",
+   "f": 481
+  },
+  {
+   "w": "30:",
+   "f": 488
+  },
+  {
+   "w": "llenas",
+   "f": 509
+  },
+  {
+   "w": "tu",
+   "f": 519
+  },
+  {
+   "w": "primer",
+   "f": 522
+  },
+  {
+   "w": "cuaderno.",
+   "f": 531
+  },
+  {
+   "w": "Ya",
+   "f": 556
+  },
+  {
+   "w": "no",
+   "f": 560
+  },
+  {
+   "w": "arrugas",
+   "f": 563
+  },
+  {
+   "w": "las",
+   "f": 575
+  },
+  {
+   "w": "hojas.",
+   "f": 579
+  },
+  {
+   "w": "Y",
+   "f": 601
+  },
+  {
+   "w": "el",
+   "f": 604
+  },
+  {
+   "w": "día",
+   "f": 608
+  },
+  {
+   "w": "60,",
+   "f": 620
+  },
+  {
+   "w": "tu",
+   "f": 638
+  },
+  {
+   "w": "mente",
+   "f": 641
+  },
+  {
+   "w": "se",
+   "f": 649
+  },
+  {
+   "w": "calma",
+   "f": 653
+  },
+  {
+   "w": "apenas",
+   "f": 663
+  },
+  {
+   "w": "tomas",
+   "f": 675
+  },
+  {
+   "w": "el",
+   "f": 683
+  },
+  {
+   "w": "lápiz.",
+   "f": 687
+  },
+  {
+   "w": "Día",
+   "f": 709
+  },
+  {
+   "w": "100:",
+   "f": 716
+  },
+  {
+   "w": "1.000",
+   "f": 734
+  },
+  {
+   "w": "minutos",
+   "f": 741
+  },
+  {
+   "w": "dibujando.",
+   "f": 753
+  },
+  {
+   "w": "El",
+   "f": 781
+  },
+  {
+   "w": "mismo",
+   "f": 784
+  },
+  {
+   "w": "lápiz,",
+   "f": 793
+  },
+  {
+   "w": "pero",
+   "f": 809
+  },
+  {
+   "w": "tú",
+   "f": 816
+  },
+  {
+   "w": "ya",
+   "f": 821
+  },
+  {
+   "w": "eres",
+   "f": 826
+  },
+  {
+   "w": "otro.",
+   "f": 833
+  },
+  {
+   "w": "Comenta",
+   "f": 852
+  },
+  {
+   "w": "\"yo\"",
+   "f": 863
+  },
+  {
+   "w": "si",
+   "f": 879
+  },
+  {
+   "w": "empiezas",
+   "f": 881
+  },
+  {
+   "w": "hoy.",
+   "f": 894
+  }
+ ]
+}

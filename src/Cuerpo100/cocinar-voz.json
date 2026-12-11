@@ -1,0 +1,569 @@
+{
+ "habito": "COCINAR TU COMIDA",
+ "subtitulo": "100 DÍAS",
+ "grafica": "PLATOS QUE DOMINAS",
+ "cartel": "COCINAR TU COMIDA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 20,
+  "etiqueta": "PLATOS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "COCINAR TU COMIDA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "PLATOS QUE DOMINAS",
+   "objeto": "hamburguesa",
+   "objetoB": "estufa",
+   "dur": 78,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 73,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿QUÉ COCINO?",
+   "color": "rojo",
+   "objeto": "estufa",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 60,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "SE QUEMA EL ARROZ.",
+   "color": "rojo",
+   "objeto": "estufa-humo",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 31,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "PIDES COMIDA RÁPIDA.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "hamburguesa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 16,
+   "dur": 61,
+   "palabra": 25,
+   "golpePalabra": 27
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "estufa",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 76,
+   "palabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "3 PLATOS SIN RECETA.",
+   "color": "cian",
+   "objeto": "estufa",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 7,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 84,
+   "palabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "GASTAS LA MITAD.",
+   "color": "blanco",
+   "objeto": "alcancia",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 77,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PIDES\nA DOMICILIO.",
+   "color": "blanco",
+   "objeto": "hamburguesa-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 47,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LA ROPA TE\nQUEDA FLOJA.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    18,
+    18
+   ],
+   "revela": true,
+   "dur": 83,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "100 COMIDAS\nHECHAS POR TI.",
+   "color": "blanco",
+   "objeto": "silla+ensalada",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 76,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA COCINA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "estufa",
+   "dur": 34,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 88,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Cocinar",
+   "f": 2
+  },
+  {
+   "w": "tu",
+   "f": 15
+  },
+  {
+   "w": "propia",
+   "f": 19
+  },
+  {
+   "w": "comida",
+   "f": 28
+  },
+  {
+   "w": "durante",
+   "f": 39
+  },
+  {
+   "w": "100",
+   "f": 52
+  },
+  {
+   "w": "días.",
+   "f": 59
+  },
+  {
+   "w": "El",
+   "f": 81
+  },
+  {
+   "w": "día",
+   "f": 85
+  },
+  {
+   "w": "60",
+   "f": 101
+  },
+  {
+   "w": "no",
+   "f": 119
+  },
+  {
+   "w": "te",
+   "f": 124
+  },
+  {
+   "w": "lo",
+   "f": 127
+  },
+  {
+   "w": "esperas.",
+   "f": 129
+  },
+  {
+   "w": "Día",
+   "f": 154
+  },
+  {
+   "w": "1:",
+   "f": 163
+  },
+  {
+   "w": "no",
+   "f": 181
+  },
+  {
+   "w": "sabes",
+   "f": 185
+  },
+  {
+   "w": "qué",
+   "f": 193
+  },
+  {
+   "w": "hacer.",
+   "f": 195
+  },
+  {
+   "w": "Se",
+   "f": 214
+  },
+  {
+   "w": "te",
+   "f": 217
+  },
+  {
+   "w": "quema",
+   "f": 221
+  },
+  {
+   "w": "el",
+   "f": 227
+  },
+  {
+   "w": "arroz",
+   "f": 231
+  },
+  {
+   "w": "y",
+   "f": 245
+  },
+  {
+   "w": "terminas",
+   "f": 248
+  },
+  {
+   "w": "pidiendo",
+   "f": 261
+  },
+  {
+   "w": "comida",
+   "f": 273
+  },
+  {
+   "w": "rápida.",
+   "f": 284
+  },
+  {
+   "w": "Pero",
+   "f": 306
+  },
+  {
+   "w": "al",
+   "f": 311
+  },
+  {
+   "w": "día",
+   "f": 314
+  },
+  {
+   "w": "siguiente",
+   "f": 320
+  },
+  {
+   "w": "lo",
+   "f": 339
+  },
+  {
+   "w": "intentas",
+   "f": 341
+  },
+  {
+   "w": "otra",
+   "f": 357
+  },
+  {
+   "w": "vez.",
+   "f": 363
+  },
+  {
+   "w": "Día",
+   "f": 382
+  },
+  {
+   "w": "7:",
+   "f": 389
+  },
+  {
+   "w": "preparas",
+   "f": 409
+  },
+  {
+   "w": "tres",
+   "f": 422
+  },
+  {
+   "w": "platos",
+   "f": 429
+  },
+  {
+   "w": "sin",
+   "f": 439
+  },
+  {
+   "w": "receta.",
+   "f": 443
+  },
+  {
+   "w": "Día",
+   "f": 466
+  },
+  {
+   "w": "30:",
+   "f": 472
+  },
+  {
+   "w": "gastas",
+   "f": 494
+  },
+  {
+   "w": "la",
+   "f": 504
+  },
+  {
+   "w": "mitad",
+   "f": 508
+  },
+  {
+   "w": "en",
+   "f": 517
+  },
+  {
+   "w": "comida.",
+   "f": 521
+  },
+  {
+   "w": "Ya",
+   "f": 543
+  },
+  {
+   "w": "no",
+   "f": 547
+  },
+  {
+   "w": "pides",
+   "f": 551
+  },
+  {
+   "w": "a",
+   "f": 559
+  },
+  {
+   "w": "domicilio.",
+   "f": 561
+  },
+  {
+   "w": "Y",
+   "f": 587
+  },
+  {
+   "w": "el",
+   "f": 590
+  },
+  {
+   "w": "día",
+   "f": 593
+  },
+  {
+   "w": "60,",
+   "f": 604
+  },
+  {
+   "w": "tu",
+   "f": 623
+  },
+  {
+   "w": "ropa",
+   "f": 629
+  },
+  {
+   "w": "te",
+   "f": 635
+  },
+  {
+   "w": "queda",
+   "f": 639
+  },
+  {
+   "w": "más",
+   "f": 647
+  },
+  {
+   "w": "floja.",
+   "f": 653
+  },
+  {
+   "w": "Día",
+   "f": 673
+  },
+  {
+   "w": "100:",
+   "f": 681
+  },
+  {
+   "w": "100",
+   "f": 699
+  },
+  {
+   "w": "comidas",
+   "f": 706
+  },
+  {
+   "w": "hechas",
+   "f": 719
+  },
+  {
+   "w": "por",
+   "f": 729
+  },
+  {
+   "w": "ti.",
+   "f": 734
+  },
+  {
+   "w": "La",
+   "f": 749
+  },
+  {
+   "w": "misma",
+   "f": 753
+  },
+  {
+   "w": "cocina,",
+   "f": 761
+  },
+  {
+   "w": "pero",
+   "f": 783
+  },
+  {
+   "w": "tú",
+   "f": 790
+  },
+  {
+   "w": "ya",
+   "f": 796
+  },
+  {
+   "w": "eres",
+   "f": 800
+  },
+  {
+   "w": "otro.",
+   "f": 808
+  },
+  {
+   "w": "Comenta",
+   "f": 826
+  },
+  {
+   "w": "\"yo\"",
+   "f": 838
+  },
+  {
+   "w": "si",
+   "f": 855
+  },
+  {
+   "w": "empiezas",
+   "f": 858
+  },
+  {
+   "w": "hoy.",
+   "f": 871
+  }
+ ]
+}

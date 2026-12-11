@@ -1,0 +1,221 @@
+{
+ "habito": "HILO DENTAL",
+ "subtitulo": "CADA NOCHE · 100 DÍAS",
+ "grafica": "NOCHES CON HILO",
+ "cartel": "HILO DENTAL",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "NOCHES"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "HILO DENTAL\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "hilo",
+   "etiqueta": "NOCHES SEGUIDAS",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "soloB": true,
+   "cara": "rendido",
+   "caraB": "sonrisa",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "NO SABES CÓMO USARLO.",
+   "color": "rojo",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "cara": "serio",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE SANGRAN\nLAS ENCÍAS.",
+   "color": "rojo",
+   "objeto": "diente-sangra",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "A LA MITAD: LO DEJAS.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "espejo",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 30,
+   "palabra": 31
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LAS ENCÍAS DEJAN\nDE SANGRAR.",
+   "color": "cian",
+   "objeto": "diente",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    7,
+    7
+   ],
+   "dur": 30,
+   "palabra": 39
+  },
+  {
+   "escena": "reloj",
+   "titulo": "2 MINUTOS Y LISTO.",
+   "color": "blanco",
+   "hora": "10:00 PM",
+   "modo": "noche",
+   "etiqueta": "10:00 PM · HILO DENTAL",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "YA NO SE TE OLVIDA.",
+   "color": "blanco",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TU DENTISTA NOTA\nLA DIFERENCIA.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "objeto": "diente",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    60,
+    60
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "100 NOCHES\nCUIDANDO TU BOCA.",
+   "color": "blanco",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "hilo",
+   "titulo": "EL MISMO ESPEJO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "espejo",
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 82
+  }
+ ]
+}

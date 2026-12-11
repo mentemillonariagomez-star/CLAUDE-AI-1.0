@@ -1,0 +1,207 @@
+{
+ "habito": "3 GRACIAS CADA NOCHE",
+ "subtitulo": "100 DÍAS",
+ "grafica": "COSAS BUENAS AL DÍA",
+ "cartel": "3 GRACIAS CADA NOCHE",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 3,
+  "sufijo": "/3"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "3 GRACIAS CADA NOCHE\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "sentadoLee",
+   "etiqueta": "COSAS BUENAS AL DÍA",
+   "objeto": "sofa",
+   "objetoB": "sofa+corazones",
+   "caraB": "sonrisa",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "NO SE TE OCURRE NADA.",
+   "color": "rojo",
+   "objeto": "sofa+cuaderno-blanco",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "TE SIENTES RIDÍCULO.",
+   "color": "rojo",
+   "objeto": "sofa+cuaderno-blanco",
+   "cara": "rendido",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 30,
+   "palabra": 27
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "LÍNEA 2: LO CIERRAS.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "sofa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 30,
+   "golpePalabra": 35
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "sofa+cuaderno",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    3
+   ],
+   "dur": 30,
+   "palabra": 38
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "VES LO BUENO\nDE TU DÍA.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ATENCIÓN",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "TE DUERMES\nMÁS TRANQUILO.",
+   "color": "blanco",
+   "objeto": "cama+zzz",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 30,
+   "palabra": 56
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "YA NO TE CUESTA.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU MENTE BUSCA\nLO BUENO PRIMERO.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · OPTIMISMO",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 68
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "300 COSAS BUENAS.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno+corazones",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 30,
+   "palabra": 80
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoLee",
+   "titulo": "EL MISMO CUADERNO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "sofa+cuaderno",
+   "dur": 30,
+   "palabra": 86
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    3,
+    3
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 89
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 94
+  }
+ ]
+}

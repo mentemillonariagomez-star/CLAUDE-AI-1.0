@@ -1,0 +1,211 @@
+{
+ "habito": "UN PUÑADO DE NUECES",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "PUÑADOS DE NUECES",
+ "cartel": "UN PUÑADO DE NUECES",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "PUÑADOS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "UN PUÑADO DE NUECES\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "PUÑADOS DE NUECES",
+   "objeto": "papas",
+   "objetoB": "nueces",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "SE TE OLVIDA.",
+   "color": "rojo",
+   "objeto": "nueces",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE PARECEN ABURRIDAS.",
+   "color": "rojo",
+   "objeto": "nueces",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "EN LA TARDE: PAPAS.",
+   "color": "blanco",
+   "objeto": "silla+papas",
+   "cara": "rendido",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "nueces",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "LLEGAS A LA CENA\nSIN TANTA HAMBRE.",
+   "color": "cian",
+   "modo": "estable",
+   "etiqueta": "SACIEDAD · GRASAS BUENAS",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "NUECES EN VEZ\nDE PAPAS.",
+   "color": "blanco",
+   "objeto": "silla+nueces",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 30,
+   "palabra": 49
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PICAS\nA MEDIA TARDE.",
+   "color": "blanco",
+   "objeto": "papas+tache",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 30,
+   "palabra": 57
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TU PIEL SE VE\nMÁS SANA.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    60,
+    60
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 PUÑADOS.",
+   "color": "blanco",
+   "objeto": "nueces",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 30,
+   "palabra": 73
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO FRASCO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "nueces",
+   "dur": 30,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 82
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 87
+  }
+ ]
+}

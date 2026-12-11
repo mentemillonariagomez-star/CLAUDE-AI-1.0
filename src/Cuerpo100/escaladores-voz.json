@@ -1,0 +1,579 @@
+{
+ "habito": "ESCALADORES 2 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "TIEMPO SIN PARAR",
+ "cartel": "ESCALADORES 2 MIN",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 20,
+  "meta": 120,
+  "sufijo": "/2:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "2 MIN DE ESCALADORES\n100 DÍAS",
+   "color": "blanco",
+   "pose": "suelo",
+   "pose2": "escaladores",
+   "etiqueta": "TIEMPO SIN PARAR",
+   "objeto": "esterilla",
+   "dur": 100,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 73,
+   "palabra": 9
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE ARDEN LOS HOMBROS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "HOMBROS · AL LÍMITE",
+   "dia": 1,
+   "dur": 65,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "caderaArriba",
+   "titulo": "LA CADERA SE SUBE.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    10,
+    15
+   ],
+   "dur": 38,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "20 SEGUNDOS:\nAL SUELO.",
+   "color": "blanco",
+   "pose2": "suelo",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    18,
+    20
+   ],
+   "golpe": 43,
+   "dur": 76,
+   "palabra": 27,
+   "golpePalabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    30
+   ],
+   "dur": 82,
+   "palabra": 35
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ABDOMEN MÁS FIRME.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "ABDOMEN · CORE",
+   "dia": 7,
+   "dur": 83,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "2 MINUTOS COMPLETOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    100,
+    120
+   ],
+   "dur": 94,
+   "palabra": 51
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "YA NO CAES.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 43,
+   "palabra": 58
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "ESCALERAS SIN\nPERDER EL AIRE.",
+   "color": "oro",
+   "etiqueta": "PULMONES · MÁS AIRE",
+   "dia": 60,
+   "revela": true,
+   "dur": 108,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "200 MINUTOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 86,
+   "palabra": 75
+  },
+  {
+   "escena": "fantasma",
+   "pose": "escaladores",
+   "titulo": "EL MISMO SUELO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 32,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    120,
+    120
+   ],
+   "meta": true,
+   "dur": 44,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    20,
+    20
+   ],
+   "cta": true,
+   "dur": 95,
+   "palabra": 89
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Dos",
+   "f": 2
+  },
+  {
+   "w": "minutos",
+   "f": 8
+  },
+  {
+   "w": "de",
+   "f": 21
+  },
+  {
+   "w": "escaladores",
+   "f": 23
+  },
+  {
+   "w": "al",
+   "f": 43
+  },
+  {
+   "w": "día",
+   "f": 47
+  },
+  {
+   "w": "durante",
+   "f": 59
+  },
+  {
+   "w": "100",
+   "f": 74
+  },
+  {
+   "w": "días.",
+   "f": 80
+  },
+  {
+   "w": "El",
+   "f": 103
+  },
+  {
+   "w": "día",
+   "f": 107
+  },
+  {
+   "w": "60",
+   "f": 123
+  },
+  {
+   "w": "no",
+   "f": 141
+  },
+  {
+   "w": "te",
+   "f": 146
+  },
+  {
+   "w": "lo",
+   "f": 148
+  },
+  {
+   "w": "esperas.",
+   "f": 151
+  },
+  {
+   "w": "Día",
+   "f": 176
+  },
+  {
+   "w": "1:",
+   "f": 184
+  },
+  {
+   "w": "te",
+   "f": 201
+  },
+  {
+   "w": "arden",
+   "f": 205
+  },
+  {
+   "w": "los",
+   "f": 213
+  },
+  {
+   "w": "hombros,",
+   "f": 218
+  },
+  {
+   "w": "se",
+   "f": 241
+  },
+  {
+   "w": "te",
+   "f": 244
+  },
+  {
+   "w": "sube",
+   "f": 248
+  },
+  {
+   "w": "la",
+   "f": 255
+  },
+  {
+   "w": "cadera",
+   "f": 257
+  },
+  {
+   "w": "y",
+   "f": 279
+  },
+  {
+   "w": "a",
+   "f": 281
+  },
+  {
+   "w": "los",
+   "f": 284
+  },
+  {
+   "w": "20",
+   "f": 291
+  },
+  {
+   "w": "segundos",
+   "f": 297
+  },
+  {
+   "w": "caes",
+   "f": 322
+  },
+  {
+   "w": "al",
+   "f": 330
+  },
+  {
+   "w": "suelo.",
+   "f": 335
+  },
+  {
+   "w": "Pero",
+   "f": 355
+  },
+  {
+   "w": "al",
+   "f": 360
+  },
+  {
+   "w": "día",
+   "f": 363
+  },
+  {
+   "w": "siguiente",
+   "f": 370
+  },
+  {
+   "w": "lo",
+   "f": 393
+  },
+  {
+   "w": "intentas",
+   "f": 395
+  },
+  {
+   "w": "otra",
+   "f": 411
+  },
+  {
+   "w": "vez.",
+   "f": 418
+  },
+  {
+   "w": "Día",
+   "f": 437
+  },
+  {
+   "w": "7:",
+   "f": 445
+  },
+  {
+   "w": "tu",
+   "f": 465
+  },
+  {
+   "w": "abdomen",
+   "f": 469
+  },
+  {
+   "w": "se",
+   "f": 481
+  },
+  {
+   "w": "siente",
+   "f": 485
+  },
+  {
+   "w": "más",
+   "f": 494
+  },
+  {
+   "w": "firme.",
+   "f": 500
+  },
+  {
+   "w": "Día",
+   "f": 520
+  },
+  {
+   "w": "30:",
+   "f": 530
+  },
+  {
+   "w": "aguantas",
+   "f": 549
+  },
+  {
+   "w": "los",
+   "f": 565
+  },
+  {
+   "w": "2",
+   "f": 570
+  },
+  {
+   "w": "minutos",
+   "f": 576
+  },
+  {
+   "w": "completos.",
+   "f": 587
+  },
+  {
+   "w": "Ya",
+   "f": 614
+  },
+  {
+   "w": "no",
+   "f": 618
+  },
+  {
+   "w": "caes",
+   "f": 622
+  },
+  {
+   "w": "al",
+   "f": 630
+  },
+  {
+   "w": "suelo.",
+   "f": 634
+  },
+  {
+   "w": "Y",
+   "f": 654
+  },
+  {
+   "w": "el",
+   "f": 657
+  },
+  {
+   "w": "día",
+   "f": 661
+  },
+  {
+   "w": "60:",
+   "f": 671
+  },
+  {
+   "w": "subes",
+   "f": 692
+  },
+  {
+   "w": "escaleras",
+   "f": 701
+  },
+  {
+   "w": "sin",
+   "f": 720
+  },
+  {
+   "w": "que",
+   "f": 725
+  },
+  {
+   "w": "te",
+   "f": 728
+  },
+  {
+   "w": "falte",
+   "f": 733
+  },
+  {
+   "w": "el",
+   "f": 741
+  },
+  {
+   "w": "aire.",
+   "f": 745
+  },
+  {
+   "w": "Día",
+   "f": 765
+  },
+  {
+   "w": "100:",
+   "f": 773
+  },
+  {
+   "w": "200",
+   "f": 792
+  },
+  {
+   "w": "minutos",
+   "f": 807
+  },
+  {
+   "w": "de",
+   "f": 818
+  },
+  {
+   "w": "escaladores.",
+   "f": 821
+  },
+  {
+   "w": "El",
+   "f": 851
+  },
+  {
+   "w": "mismo",
+   "f": 855
+  },
+  {
+   "w": "suelo,",
+   "f": 863
+  },
+  {
+   "w": "pero",
+   "f": 883
+  },
+  {
+   "w": "tú",
+   "f": 889
+  },
+  {
+   "w": "ya",
+   "f": 897
+  },
+  {
+   "w": "eres",
+   "f": 900
+  },
+  {
+   "w": "otro.",
+   "f": 908
+  },
+  {
+   "w": "Comenta",
+   "f": 927
+  },
+  {
+   "w": "\"yo\"",
+   "f": 946
+  },
+  {
+   "w": "si",
+   "f": 963
+  },
+  {
+   "w": "empiezas",
+   "f": 966
+  },
+  {
+   "w": "hoy.",
+   "f": 979
+  }
+ ]
+}

@@ -1,0 +1,596 @@
+{
+ "habito": "DORMIR A LA MISMA HORA",
+ "subtitulo": "100 DÍAS",
+ "grafica": "HORAS DE SUEÑO",
+ "cartel": "DORMIR A LA MISMA HORA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 8,
+  "sufijo": " H",
+  "etiqueta": "SUEÑO"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DORMIR A LA MISMA HORA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "acostadoCel",
+   "pose2": "acostado",
+   "etiqueta": "HORAS DE SUEÑO",
+   "objeto": "cama-1",
+   "objetoB": "cama-zzz",
+   "cara": "serio",
+   "caraB": "tranquilo",
+   "dur": 95,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 63,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "NO TIENES SUEÑO.",
+   "color": "rojo",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 57,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "DAS VUELTAS.",
+   "color": "rojo",
+   "objeto": "cama",
+   "cara": "esfuerzo",
+   "tiembla": 1.4,
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 39,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "acostadoCel",
+   "titulo": "1 AM: DESPIERTO.",
+   "color": "blanco",
+   "objeto": "cama-1",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "golpe": 32,
+   "dur": 66,
+   "palabra": 27,
+   "golpePalabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cama",
+   "cara": "tranquilo",
+   "dia": 2,
+   "t": [
+    6,
+    6
+   ],
+   "dur": 83,
+   "palabra": 34
+  },
+  {
+   "escena": "reloj",
+   "titulo": "SUEÑO A LA\nMISMA HORA.",
+   "color": "cian",
+   "hora": "10:30 PM",
+   "modo": "noche",
+   "etiqueta": "10:30 PM · CADA NOCHE",
+   "dia": 7,
+   "dur": 75,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DESPIERTAS ANTES\nQUE LA ALARMA.",
+   "color": "blanco",
+   "objeto": "despertador-5",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    7,
+    7
+   ],
+   "dur": 86,
+   "palabra": 51
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "YA NO DAS VUELTAS.",
+   "color": "blanco",
+   "objeto": "cama+zzz",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 48,
+   "palabra": 58
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "ENERGÍA ESTABLE\nTODO EL DÍA.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "RELOJ INTERNO · AJUSTADO",
+   "dia": 60,
+   "revela": true,
+   "dur": 105,
+   "palabra": 66
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 NOCHES\nEN HORARIO.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 68,
+   "palabra": 77
+  },
+  {
+   "escena": "fantasma",
+   "pose": "acostado",
+   "titulo": "LA MISMA ALMOHADA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "cama",
+   "dur": 36,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "meta": true,
+   "dur": 54,
+   "palabra": 86
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "cta": true,
+   "dur": 90,
+   "palabra": 91
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Dormirte",
+   "f": 2
+  },
+  {
+   "w": "a",
+   "f": 15
+  },
+  {
+   "w": "la",
+   "f": 17
+  },
+  {
+   "w": "misma",
+   "f": 20
+  },
+  {
+   "w": "hora",
+   "f": 29
+  },
+  {
+   "w": "cada",
+   "f": 37
+  },
+  {
+   "w": "noche",
+   "f": 43
+  },
+  {
+   "w": "durante",
+   "f": 56
+  },
+  {
+   "w": "100",
+   "f": 69
+  },
+  {
+   "w": "días.",
+   "f": 76
+  },
+  {
+   "w": "El",
+   "f": 98
+  },
+  {
+   "w": "día",
+   "f": 101
+  },
+  {
+   "w": "60",
+   "f": 113
+  },
+  {
+   "w": "no",
+   "f": 127
+  },
+  {
+   "w": "te",
+   "f": 130
+  },
+  {
+   "w": "lo",
+   "f": 133
+  },
+  {
+   "w": "esperas.",
+   "f": 136
+  },
+  {
+   "w": "Día",
+   "f": 161
+  },
+  {
+   "w": "1:",
+   "f": 168
+  },
+  {
+   "w": "no",
+   "f": 185
+  },
+  {
+   "w": "tienes",
+   "f": 189
+  },
+  {
+   "w": "sueño,",
+   "f": 197
+  },
+  {
+   "w": "das",
+   "f": 218
+  },
+  {
+   "w": "vueltas",
+   "f": 224
+  },
+  {
+   "w": "en",
+   "f": 233
+  },
+  {
+   "w": "la",
+   "f": 236
+  },
+  {
+   "w": "cama",
+   "f": 239
+  },
+  {
+   "w": "y",
+   "f": 257
+  },
+  {
+   "w": "a",
+   "f": 260
+  },
+  {
+   "w": "la",
+   "f": 262
+  },
+  {
+   "w": "1",
+   "f": 267
+  },
+  {
+   "w": "AM",
+   "f": 271
+  },
+  {
+   "w": "sigues",
+   "f": 289
+  },
+  {
+   "w": "despierto.",
+   "f": 298
+  },
+  {
+   "w": "Pero",
+   "f": 323
+  },
+  {
+   "w": "al",
+   "f": 328
+  },
+  {
+   "w": "día",
+   "f": 332
+  },
+  {
+   "w": "siguiente",
+   "f": 338
+  },
+  {
+   "w": "lo",
+   "f": 361
+  },
+  {
+   "w": "intentas",
+   "f": 364
+  },
+  {
+   "w": "otra",
+   "f": 380
+  },
+  {
+   "w": "vez.",
+   "f": 387
+  },
+  {
+   "w": "Día",
+   "f": 406
+  },
+  {
+   "w": "7:",
+   "f": 413
+  },
+  {
+   "w": "te",
+   "f": 433
+  },
+  {
+   "w": "da",
+   "f": 436
+  },
+  {
+   "w": "sueño",
+   "f": 440
+  },
+  {
+   "w": "a",
+   "f": 448
+  },
+  {
+   "w": "la",
+   "f": 451
+  },
+  {
+   "w": "misma",
+   "f": 453
+  },
+  {
+   "w": "hora.",
+   "f": 462
+  },
+  {
+   "w": "Día",
+   "f": 481
+  },
+  {
+   "w": "30:",
+   "f": 487
+  },
+  {
+   "w": "despiertas",
+   "f": 509
+  },
+  {
+   "w": "antes",
+   "f": 529
+  },
+  {
+   "w": "que",
+   "f": 538
+  },
+  {
+   "w": "la",
+   "f": 541
+  },
+  {
+   "w": "alarma.",
+   "f": 544
+  },
+  {
+   "w": "Ya",
+   "f": 567
+  },
+  {
+   "w": "no",
+   "f": 570
+  },
+  {
+   "w": "das",
+   "f": 573
+  },
+  {
+   "w": "vueltas",
+   "f": 578
+  },
+  {
+   "w": "en",
+   "f": 587
+  },
+  {
+   "w": "la",
+   "f": 590
+  },
+  {
+   "w": "cama.",
+   "f": 593
+  },
+  {
+   "w": "Y",
+   "f": 613
+  },
+  {
+   "w": "el",
+   "f": 615
+  },
+  {
+   "w": "día",
+   "f": 620
+  },
+  {
+   "w": "60,",
+   "f": 633
+  },
+  {
+   "w": "tu",
+   "f": 651
+  },
+  {
+   "w": "energía",
+   "f": 654
+  },
+  {
+   "w": "es",
+   "f": 669
+  },
+  {
+   "w": "la",
+   "f": 673
+  },
+  {
+   "w": "misma",
+   "f": 676
+  },
+  {
+   "w": "todo",
+   "f": 689
+  },
+  {
+   "w": "el",
+   "f": 697
+  },
+  {
+   "w": "día.",
+   "f": 700
+  },
+  {
+   "w": "Día",
+   "f": 720
+  },
+  {
+   "w": "100:",
+   "f": 728
+  },
+  {
+   "w": "100",
+   "f": 746
+  },
+  {
+   "w": "noches",
+   "f": 752
+  },
+  {
+   "w": "en",
+   "f": 761
+  },
+  {
+   "w": "horario.",
+   "f": 764
+  },
+  {
+   "w": "La",
+   "f": 788
+  },
+  {
+   "w": "misma",
+   "f": 792
+  },
+  {
+   "w": "almohada,",
+   "f": 800
+  },
+  {
+   "w": "pero",
+   "f": 824
+  },
+  {
+   "w": "tú",
+   "f": 830
+  },
+  {
+   "w": "ya",
+   "f": 845
+  },
+  {
+   "w": "eres",
+   "f": 849
+  },
+  {
+   "w": "otro.",
+   "f": 857
+  },
+  {
+   "w": "Comentas",
+   "f": 878
+  },
+  {
+   "w": "\"yo\"",
+   "f": 890
+  },
+  {
+   "w": "si",
+   "f": 910
+  },
+  {
+   "w": "empiezas",
+   "f": 913
+  },
+  {
+   "w": "hoy.",
+   "f": 925
+  }
+ ]
+}

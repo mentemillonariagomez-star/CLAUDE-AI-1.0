@@ -1,0 +1,517 @@
+{
+ "habito": "SENTADILLAS CON SALTO",
+ "subtitulo": "20 AL DÍA · 100 DÍAS",
+ "grafica": "SALTOS SEGUIDOS",
+ "cartel": "SENTADILLAS CON SALTO",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 8,
+  "meta": 20,
+  "sufijo": "/20"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "20 SENTADILLAS CON SALTO\n100 DÍAS",
+   "color": "blanco",
+   "pose": "caido",
+   "pose2": "sentadilla-salto",
+   "etiqueta": "SALTOS SEGUIDOS",
+   "dur": 96,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 75,
+   "palabra": 9
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE ARDEN LAS PIERNAS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "CUÁDRICEPS · ÁCIDO",
+   "dia": 1,
+   "dur": 64,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "ATERRIZAS DURO.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    3,
+    6
+   ],
+   "dur": 35,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "LA 8: TE DETIENES.",
+   "color": "blanco",
+   "pose2": "caido",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    7,
+    8
+   ],
+   "golpe": 25,
+   "dur": 51,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    10
+   ],
+   "dur": 82,
+   "palabra": 30
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ATERRIZAS SUAVE.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "RODILLAS · CONTROL",
+   "dia": 7,
+   "dur": 71,
+   "palabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "20 SIN PARAR.",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    18,
+    20
+   ],
+   "dur": 69,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "YA NO TE DETIENES.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 38,
+   "palabra": 49
+  },
+  {
+   "escena": "sala",
+   "pose": "salta",
+   "titulo": "SALTAS MÁS ALTO\nQUE NUNCA.",
+   "color": "oro",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    20,
+    20
+   ],
+   "revela": true,
+   "dur": 82,
+   "palabra": 54
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadilla-salto",
+   "titulo": "2.000 SALTOS.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 60,
+   "palabra": 62
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadilla-salto",
+   "titulo": "LAS MISMAS PIERNAS.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 34,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 70
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    8,
+    8
+   ],
+   "cta": true,
+   "dur": 85,
+   "palabra": 75
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Veinte",
+   "f": 2
+  },
+  {
+   "w": "sentadillas",
+   "f": 10
+  },
+  {
+   "w": "con",
+   "f": 28
+  },
+  {
+   "w": "salto",
+   "f": 33
+  },
+  {
+   "w": "al",
+   "f": 40
+  },
+  {
+   "w": "día",
+   "f": 43
+  },
+  {
+   "w": "durante",
+   "f": 57
+  },
+  {
+   "w": "100",
+   "f": 70
+  },
+  {
+   "w": "días.",
+   "f": 77
+  },
+  {
+   "w": "El",
+   "f": 99
+  },
+  {
+   "w": "día",
+   "f": 103
+  },
+  {
+   "w": "60",
+   "f": 120
+  },
+  {
+   "w": "no",
+   "f": 139
+  },
+  {
+   "w": "te",
+   "f": 142
+  },
+  {
+   "w": "lo",
+   "f": 146
+  },
+  {
+   "w": "esperas.",
+   "f": 148
+  },
+  {
+   "w": "Día",
+   "f": 174
+  },
+  {
+   "w": "1:",
+   "f": 182
+  },
+  {
+   "w": "te",
+   "f": 199
+  },
+  {
+   "w": "arden",
+   "f": 202
+  },
+  {
+   "w": "las",
+   "f": 211
+  },
+  {
+   "w": "piernas,",
+   "f": 216
+  },
+  {
+   "w": "aterrizas",
+   "f": 238
+  },
+  {
+   "w": "duro",
+   "f": 255
+  },
+  {
+   "w": "y",
+   "f": 273
+  },
+  {
+   "w": "en",
+   "f": 275
+  },
+  {
+   "w": "la",
+   "f": 279
+  },
+  {
+   "w": "ocho",
+   "f": 283
+  },
+  {
+   "w": "te",
+   "f": 295
+  },
+  {
+   "w": "detienes.",
+   "f": 298
+  },
+  {
+   "w": "Pero",
+   "f": 324
+  },
+  {
+   "w": "al",
+   "f": 329
+  },
+  {
+   "w": "día",
+   "f": 334
+  },
+  {
+   "w": "siguiente",
+   "f": 340
+  },
+  {
+   "w": "lo",
+   "f": 364
+  },
+  {
+   "w": "intentas",
+   "f": 367
+  },
+  {
+   "w": "otra",
+   "f": 382
+  },
+  {
+   "w": "vez.",
+   "f": 388
+  },
+  {
+   "w": "Día",
+   "f": 406
+  },
+  {
+   "w": "7:",
+   "f": 413
+  },
+  {
+   "w": "aterrizas",
+   "f": 433
+  },
+  {
+   "w": "más",
+   "f": 450
+  },
+  {
+   "w": "suave.",
+   "f": 456
+  },
+  {
+   "w": "Día",
+   "f": 477
+  },
+  {
+   "w": "30:",
+   "f": 483
+  },
+  {
+   "w": "haces",
+   "f": 505
+  },
+  {
+   "w": "20",
+   "f": 517
+  },
+  {
+   "w": "sin",
+   "f": 524
+  },
+  {
+   "w": "parar.",
+   "f": 528
+  },
+  {
+   "w": "Ya",
+   "f": 546
+  },
+  {
+   "w": "no",
+   "f": 550
+  },
+  {
+   "w": "te",
+   "f": 553
+  },
+  {
+   "w": "detienes.",
+   "f": 557
+  },
+  {
+   "w": "Y",
+   "f": 581
+  },
+  {
+   "w": "el",
+   "f": 584
+  },
+  {
+   "w": "día",
+   "f": 587
+  },
+  {
+   "w": "60:",
+   "f": 598
+  },
+  {
+   "w": "saltas",
+   "f": 617
+  },
+  {
+   "w": "más",
+   "f": 629
+  },
+  {
+   "w": "alto",
+   "f": 635
+  },
+  {
+   "w": "que",
+   "f": 642
+  },
+  {
+   "w": "nunca.",
+   "f": 646
+  },
+  {
+   "w": "Día",
+   "f": 666
+  },
+  {
+   "w": "100:",
+   "f": 674
+  },
+  {
+   "w": "2.000",
+   "f": 692
+  },
+  {
+   "w": "saltos.",
+   "f": 703
+  },
+  {
+   "w": "Las",
+   "f": 726
+  },
+  {
+   "w": "mismas",
+   "f": 731
+  },
+  {
+   "w": "piernas,",
+   "f": 741
+  },
+  {
+   "w": "pero",
+   "f": 760
+  },
+  {
+   "w": "tú",
+   "f": 767
+  },
+  {
+   "w": "ya",
+   "f": 772
+  },
+  {
+   "w": "eres",
+   "f": 777
+  },
+  {
+   "w": "otro.",
+   "f": 784
+  },
+  {
+   "w": "Comenta",
+   "f": 803
+  },
+  {
+   "w": "\"yo\"",
+   "f": 815
+  },
+  {
+   "w": "si",
+   "f": 831
+  },
+  {
+   "w": "empiezas",
+   "f": 834
+  },
+  {
+   "w": "hoy.",
+   "f": 846
+  }
+ ]
+}

@@ -1,0 +1,546 @@
+{
+ "habito": "TÉ VERDE",
+ "subtitulo": "CADA DÍA · 100 DÍAS",
+ "grafica": "TAZAS DE TÉ",
+ "cartel": "TÉ VERDE",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "TAZAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "TÉ VERDE CADA DÍA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "TAZAS DE TÉ",
+   "objeto": "te-azucar",
+   "objetoB": "te",
+   "dur": 85,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 68,
+   "palabra": 10
+  },
+  {
+   "escena": "paladar",
+   "titulo": "TE SABE AMARGO.",
+   "color": "rojo",
+   "etiqueta": "PALADAR · AMARGO",
+   "dia": 1,
+   "dur": 56,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "EXTRAÑAS EL AZÚCAR.",
+   "color": "rojo",
+   "objeto": "te-azucar",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 39,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "A MEDIO VASO:\nLO TIRAS.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "te",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "golpe": 28,
+   "dur": 50,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+te",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 74,
+   "palabra": 31
+  },
+  {
+   "escena": "paladar",
+   "titulo": "TE ACOSTUMBRAS\nAL SABOR.",
+   "color": "cian",
+   "etiqueta": "PALADAR · SE ADAPTA",
+   "dia": 7,
+   "dur": 70,
+   "palabra": 39
+  },
+  {
+   "escena": "reloj",
+   "titulo": "TARDES SIN BAJÓN.",
+   "color": "blanco",
+   "hora": "4:00 PM",
+   "modo": "dia",
+   "etiqueta": "4:00 PM · CON ENERGÍA",
+   "dia": 30,
+   "dur": 89,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO LE PONES\nAZÚCAR.",
+   "color": "blanco",
+   "objeto": "azucar-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 43,
+   "palabra": 53
+  },
+  {
+   "escena": "organo",
+   "titulo": "DIGESTIÓN\nMÁS LIGERA.",
+   "color": "oro",
+   "organo": "estomago",
+   "modo": "bien",
+   "etiqueta": "ESTÓMAGO · LIGERO",
+   "dia": 60,
+   "revela": true,
+   "dur": 93,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "100 TAZAS DE TÉ.",
+   "color": "blanco",
+   "objeto": "silla+te",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 61,
+   "palabra": 68
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA TAZA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "te",
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 44,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 94,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Una",
+   "f": 2
+  },
+  {
+   "w": "taza",
+   "f": 7
+  },
+  {
+   "w": "de",
+   "f": 14
+  },
+  {
+   "w": "té",
+   "f": 18
+  },
+  {
+   "w": "verde",
+   "f": 22
+  },
+  {
+   "w": "al",
+   "f": 31
+  },
+  {
+   "w": "día",
+   "f": 34
+  },
+  {
+   "w": "durante",
+   "f": 46
+  },
+  {
+   "w": "100",
+   "f": 59
+  },
+  {
+   "w": "días.",
+   "f": 67
+  },
+  {
+   "w": "El",
+   "f": 88
+  },
+  {
+   "w": "día",
+   "f": 92
+  },
+  {
+   "w": "60",
+   "f": 104
+  },
+  {
+   "w": "no",
+   "f": 121
+  },
+  {
+   "w": "te",
+   "f": 125
+  },
+  {
+   "w": "lo",
+   "f": 128
+  },
+  {
+   "w": "esperas.",
+   "f": 131
+  },
+  {
+   "w": "Día",
+   "f": 156
+  },
+  {
+   "w": "1:",
+   "f": 164
+  },
+  {
+   "w": "te",
+   "f": 181
+  },
+  {
+   "w": "sabe",
+   "f": 185
+  },
+  {
+   "w": "amargo,",
+   "f": 191
+  },
+  {
+   "w": "extrañas",
+   "f": 212
+  },
+  {
+   "w": "el",
+   "f": 226
+  },
+  {
+   "w": "azúcar",
+   "f": 230
+  },
+  {
+   "w": "y",
+   "f": 251
+  },
+  {
+   "w": "a",
+   "f": 254
+  },
+  {
+   "w": "medio",
+   "f": 257
+  },
+  {
+   "w": "vaso",
+   "f": 265
+  },
+  {
+   "w": "lo",
+   "f": 275
+  },
+  {
+   "w": "tiras.",
+   "f": 279
+  },
+  {
+   "w": "Pero",
+   "f": 301
+  },
+  {
+   "w": "al",
+   "f": 307
+  },
+  {
+   "w": "día",
+   "f": 310
+  },
+  {
+   "w": "siguiente",
+   "f": 317
+  },
+  {
+   "w": "lo",
+   "f": 333
+  },
+  {
+   "w": "intentas",
+   "f": 337
+  },
+  {
+   "w": "otra",
+   "f": 350
+  },
+  {
+   "w": "vez.",
+   "f": 357
+  },
+  {
+   "w": "Día",
+   "f": 375
+  },
+  {
+   "w": "7:",
+   "f": 382
+  },
+  {
+   "w": "te",
+   "f": 401
+  },
+  {
+   "w": "acostumbras",
+   "f": 404
+  },
+  {
+   "w": "al",
+   "f": 421
+  },
+  {
+   "w": "sabor.",
+   "f": 425
+  },
+  {
+   "w": "Día",
+   "f": 445
+  },
+  {
+   "w": "30:",
+   "f": 452
+  },
+  {
+   "w": "tu",
+   "f": 473
+  },
+  {
+   "w": "tarde",
+   "f": 477
+  },
+  {
+   "w": "tiene",
+   "f": 486
+  },
+  {
+   "w": "energía",
+   "f": 494
+  },
+  {
+   "w": "sin",
+   "f": 509
+  },
+  {
+   "w": "bajón,",
+   "f": 513
+  },
+  {
+   "w": "ya",
+   "f": 534
+  },
+  {
+   "w": "no",
+   "f": 537
+  },
+  {
+   "w": "le",
+   "f": 540
+  },
+  {
+   "w": "pones",
+   "f": 543
+  },
+  {
+   "w": "azúcar.",
+   "f": 551
+  },
+  {
+   "w": "Y",
+   "f": 574
+  },
+  {
+   "w": "el",
+   "f": 577
+  },
+  {
+   "w": "día",
+   "f": 580
+  },
+  {
+   "w": "60:",
+   "f": 591
+  },
+  {
+   "w": "tu",
+   "f": 608
+  },
+  {
+   "w": "digestión",
+   "f": 611
+  },
+  {
+   "w": "se",
+   "f": 626
+  },
+  {
+   "w": "siente",
+   "f": 629
+  },
+  {
+   "w": "más",
+   "f": 641
+  },
+  {
+   "w": "ligera.",
+   "f": 647
+  },
+  {
+   "w": "Día",
+   "f": 670
+  },
+  {
+   "w": "100:",
+   "f": 677
+  },
+  {
+   "w": "100",
+   "f": 695
+  },
+  {
+   "w": "tazas",
+   "f": 702
+  },
+  {
+   "w": "de",
+   "f": 711
+  },
+  {
+   "w": "té.",
+   "f": 715
+  },
+  {
+   "w": "La",
+   "f": 731
+  },
+  {
+   "w": "misma",
+   "f": 735
+  },
+  {
+   "w": "taza,",
+   "f": 743
+  },
+  {
+   "w": "pero",
+   "f": 761
+  },
+  {
+   "w": "tú",
+   "f": 767
+  },
+  {
+   "w": "ya",
+   "f": 775
+  },
+  {
+   "w": "eres",
+   "f": 778
+  },
+  {
+   "w": "otro.",
+   "f": 785
+  },
+  {
+   "w": "Comenta",
+   "f": 805
+  },
+  {
+   "w": "\"yo\"",
+   "f": 823
+  },
+  {
+   "w": "si",
+   "f": 840
+  },
+  {
+   "w": "empiezas",
+   "f": 843
+  },
+  {
+   "w": "hoy.",
+   "f": 856
+  }
+ ]
+}

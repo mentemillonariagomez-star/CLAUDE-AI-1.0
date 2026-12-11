@@ -1,0 +1,216 @@
+{
+ "habito": "CANTAR 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "MINUTOS CANTANDO",
+ "cartel": "CANTAR 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 2,
+  "meta": 10,
+  "sufijo": "/10 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "CANTAR 10 MIN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "cantar",
+   "etiqueta": "MINUTOS CANTANDO",
+   "objetoB": "notas",
+   "mano": "microfono",
+   "soloB": true,
+   "cara": "rendido",
+   "caraB": "sonrisa",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE DA PENA QUE\nTE ESCUCHEN.",
+   "color": "rojo",
+   "objeto": "gente-seria",
+   "cara": "rendido",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "SE TE VA LA VOZ.",
+   "color": "rojo",
+   "mano": "microfono",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 23
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "MINUTO 2: TE CALLAS.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "mano": "microfono",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    2,
+    2
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 28,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "mano": "microfono",
+   "objeto": "notas",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    4
+   ],
+   "dur": 30,
+   "palabra": 34
+  },
+  {
+   "escena": "organo",
+   "titulo": "RESPIRAS MÁS\nPROFUNDO.",
+   "color": "cian",
+   "organo": "pulmones",
+   "modo": "bien",
+   "etiqueta": "PULMONES · CAPACIDAD",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "NOTAS QUE ANTES\nNO ALCANZABAS.",
+   "color": "blanco",
+   "mano": "microfono",
+   "objeto": "notas",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    8,
+    10
+   ],
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "YA NO TE DA PENA.",
+   "color": "blanco",
+   "mano": "microfono",
+   "objeto": "notas+gente-sonrie",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 56
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU ESTRÉS BAJA\nAL CANTAR.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · CERO ESTRÉS",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 62
+  },
+  {
+   "escena": "sala",
+   "pose": "cantar",
+   "titulo": "1.000 MINUTOS\nCANTANDO.",
+   "color": "blanco",
+   "mano": "microfono",
+   "objeto": "notas",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "fantasma",
+   "pose": "cantar",
+   "titulo": "LA MISMA DUCHA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "ducha",
+   "dur": 30,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    10,
+    10
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    2,
+    2
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 86
+  }
+ ]
+}

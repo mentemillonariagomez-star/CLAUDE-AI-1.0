@@ -1,0 +1,209 @@
+{
+ "habito": "PLANCHA LATERAL",
+ "subtitulo": "1 MIN · 100 DÍAS",
+ "grafica": "TIEMPO AGUANTANDO",
+ "cartel": "PLANCHA LATERAL",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 15,
+  "meta": 60,
+  "sufijo": "/1:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "PLANCHA LATERAL\n1 MIN · 100 DÍAS",
+   "color": "blanco",
+   "pose": "lateralCae",
+   "pose2": "lateral",
+   "etiqueta": "TIEMPO AGUANTANDO",
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "TE TIEMBLA TODO.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 1.6,
+   "dia": 1,
+   "t": [
+    0,
+    8
+   ],
+   "dur": 30,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "SE CAE LA CADERA.",
+   "color": "rojo",
+   "pose2": "lateralCae",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    8,
+    12
+   ],
+   "dur": 30,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "15 SEGUNDOS:\nAL SUELO.",
+   "color": "blanco",
+   "pose2": "suelo",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    14,
+    15
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 29,
+   "golpePalabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 30,
+   "palabra": 37
+  },
+  {
+   "escena": "musculo",
+   "titulo": "CINTURA MÁS FIRME.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "OBLICUOS · ACTIVOS",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "EL MINUTO COMPLETO.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "serio",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    50,
+    60
+   ],
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "YA NO SE CAE\nLA CADERA.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "columna",
+   "titulo": "ADIÓS DOLOR DE\nESPALDA BAJA.",
+   "color": "oro",
+   "modo": "blindada",
+   "etiqueta": "ESPALDA BAJA · FUERTE",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "100 MINUTOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 30,
+   "palabra": 76
+  },
+  {
+   "escena": "fantasma",
+   "pose": "lateral",
+   "titulo": "EL MISMO TAPETE.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 86
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    15,
+    15
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 91
+  }
+ ]
+}

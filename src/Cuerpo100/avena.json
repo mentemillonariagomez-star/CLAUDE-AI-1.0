@@ -1,0 +1,195 @@
+{
+ "habito": "AVENA EN EL DESAYUNO",
+ "subtitulo": "100 DÍAS",
+ "grafica": "DESAYUNOS DE AVENA",
+ "cartel": "AVENA EN EL DESAYUNO",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "DESAYUNOS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "AVENA EN EL\nDESAYUNO",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "DESAYUNOS DE AVENA",
+   "objeto": "galletas",
+   "objetoB": "avena",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "paladar",
+   "titulo": "TE SABE A NADA.",
+   "color": "rojo",
+   "etiqueta": "PALADAR · ABURRIDO",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "FLOJERA DE\nPREPARARLA.",
+   "color": "rojo",
+   "objeto": "silla+avena",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MEDIA MAÑANA:\nGALLETA.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "galletas",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+avena",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "SIN HAMBRE HASTA\nLA COMIDA.",
+   "color": "cian",
+   "modo": "estable",
+   "etiqueta": "FIBRA · SACIEDAD",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "reloj",
+   "titulo": "ENERGÍA ESTABLE\nTODA LA MAÑANA.",
+   "color": "blanco",
+   "hora": "11:00",
+   "modo": "dia",
+   "etiqueta": "11:00 AM · SIN BAJÓN",
+   "dia": 30,
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO COMES\nGALLETAS.",
+   "color": "blanco",
+   "objeto": "galletas+tache",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "corazon",
+   "titulo": "TU COLESTEROL BAJA.",
+   "color": "oro",
+   "modo": "fuerte",
+   "etiqueta": "COLESTEROL · A LA BAJA",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "100 DESAYUNOS.",
+   "color": "blanco",
+   "objeto": "silla+avena",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO TAZÓN.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "avena",
+   "dur": 30,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 86
+  }
+ ]
+}

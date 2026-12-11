@@ -1,0 +1,562 @@
+{
+ "habito": "AVENA EN EL DESAYUNO",
+ "subtitulo": "100 DÍAS",
+ "grafica": "DESAYUNOS DE AVENA",
+ "cartel": "AVENA EN EL DESAYUNO",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "DESAYUNOS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "AVENA EN EL\nDESAYUNO",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "DESAYUNOS DE AVENA",
+   "objeto": "galletas",
+   "objetoB": "avena",
+   "dur": 71,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 69,
+   "palabra": 7
+  },
+  {
+   "escena": "paladar",
+   "titulo": "TE SABE A NADA.",
+   "color": "rojo",
+   "etiqueta": "PALADAR · ABURRIDO",
+   "dia": 1,
+   "dur": 56,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "FLOJERA DE\nPREPARARLA.",
+   "color": "rojo",
+   "objeto": "silla+avena",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 45,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "MEDIA MAÑANA:\nGALLETA.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "galletas",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 34,
+   "dur": 73,
+   "palabra": 24,
+   "golpePalabra": 29
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+avena",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 82,
+   "palabra": 32
+  },
+  {
+   "escena": "glucosa",
+   "titulo": "SIN HAMBRE HASTA\nLA COMIDA.",
+   "color": "cian",
+   "modo": "estable",
+   "etiqueta": "FIBRA · SACIEDAD",
+   "dia": 7,
+   "dur": 86,
+   "palabra": 40
+  },
+  {
+   "escena": "reloj",
+   "titulo": "ENERGÍA ESTABLE\nTODA LA MAÑANA.",
+   "color": "blanco",
+   "hora": "11:00",
+   "modo": "dia",
+   "etiqueta": "11:00 AM · SIN BAJÓN",
+   "dia": 30,
+   "dur": 95,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO COMES\nGALLETAS.",
+   "color": "blanco",
+   "objeto": "galletas+tache",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 43,
+   "palabra": 59
+  },
+  {
+   "escena": "corazon",
+   "titulo": "TU COLESTEROL BAJA.",
+   "color": "oro",
+   "modo": "fuerte",
+   "etiqueta": "COLESTEROL · A LA BAJA",
+   "dia": 60,
+   "revela": true,
+   "dur": 97,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "100 DESAYUNOS.",
+   "color": "blanco",
+   "objeto": "silla+avena",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 71,
+   "palabra": 72
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "EL MISMO TAZÓN.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "avena",
+   "dur": 34,
+   "palabra": 78
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 44,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 90,
+   "palabra": 86
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Avena",
+   "f": 2
+  },
+  {
+   "w": "en",
+   "f": 11
+  },
+  {
+   "w": "el",
+   "f": 14
+  },
+  {
+   "w": "desayuno",
+   "f": 17
+  },
+  {
+   "w": "durante",
+   "f": 32
+  },
+  {
+   "w": "100",
+   "f": 46
+  },
+  {
+   "w": "días.",
+   "f": 52
+  },
+  {
+   "w": "El",
+   "f": 74
+  },
+  {
+   "w": "día",
+   "f": 78
+  },
+  {
+   "w": "60",
+   "f": 90
+  },
+  {
+   "w": "no",
+   "f": 107
+  },
+  {
+   "w": "te",
+   "f": 111
+  },
+  {
+   "w": "lo",
+   "f": 115
+  },
+  {
+   "w": "esperas.",
+   "f": 117
+  },
+  {
+   "w": "Día",
+   "f": 143
+  },
+  {
+   "w": "1:",
+   "f": 151
+  },
+  {
+   "w": "te",
+   "f": 167
+  },
+  {
+   "w": "sabe",
+   "f": 171
+  },
+  {
+   "w": "a",
+   "f": 178
+  },
+  {
+   "w": "nada,",
+   "f": 180
+  },
+  {
+   "w": "te",
+   "f": 199
+  },
+  {
+   "w": "da",
+   "f": 202
+  },
+  {
+   "w": "flojera",
+   "f": 206
+  },
+  {
+   "w": "prepararla",
+   "f": 217
+  },
+  {
+   "w": "y",
+   "f": 244
+  },
+  {
+   "w": "a",
+   "f": 247
+  },
+  {
+   "w": "media",
+   "f": 249
+  },
+  {
+   "w": "mañana",
+   "f": 257
+  },
+  {
+   "w": "te",
+   "f": 273
+  },
+  {
+   "w": "comes",
+   "f": 278
+  },
+  {
+   "w": "una",
+   "f": 288
+  },
+  {
+   "w": "galleta.",
+   "f": 293
+  },
+  {
+   "w": "Pero",
+   "f": 317
+  },
+  {
+   "w": "al",
+   "f": 322
+  },
+  {
+   "w": "día",
+   "f": 326
+  },
+  {
+   "w": "siguiente",
+   "f": 332
+  },
+  {
+   "w": "lo",
+   "f": 356
+  },
+  {
+   "w": "intentas",
+   "f": 358
+  },
+  {
+   "w": "otra",
+   "f": 373
+  },
+  {
+   "w": "vez.",
+   "f": 380
+  },
+  {
+   "w": "Día",
+   "f": 399
+  },
+  {
+   "w": "7:",
+   "f": 406
+  },
+  {
+   "w": "aguantas",
+   "f": 426
+  },
+  {
+   "w": "hasta",
+   "f": 440
+  },
+  {
+   "w": "la",
+   "f": 447
+  },
+  {
+   "w": "comida",
+   "f": 450
+  },
+  {
+   "w": "sin",
+   "f": 461
+  },
+  {
+   "w": "hambre.",
+   "f": 465
+  },
+  {
+   "w": "Día",
+   "f": 485
+  },
+  {
+   "w": "30:",
+   "f": 493
+  },
+  {
+   "w": "tu",
+   "f": 515
+  },
+  {
+   "w": "energía",
+   "f": 518
+  },
+  {
+   "w": "ya",
+   "f": 532
+  },
+  {
+   "w": "no",
+   "f": 535
+  },
+  {
+   "w": "se",
+   "f": 538
+  },
+  {
+   "w": "cae",
+   "f": 542
+  },
+  {
+   "w": "a",
+   "f": 548
+  },
+  {
+   "w": "media",
+   "f": 551
+  },
+  {
+   "w": "mañana,",
+   "f": 559
+  },
+  {
+   "w": "ya",
+   "f": 580
+  },
+  {
+   "w": "no",
+   "f": 583
+  },
+  {
+   "w": "comes",
+   "f": 587
+  },
+  {
+   "w": "galletas.",
+   "f": 595
+  },
+  {
+   "w": "Y",
+   "f": 620
+  },
+  {
+   "w": "el",
+   "f": 623
+  },
+  {
+   "w": "día",
+   "f": 626
+  },
+  {
+   "w": "60:",
+   "f": 640
+  },
+  {
+   "w": "tu",
+   "f": 658
+  },
+  {
+   "w": "colesterol",
+   "f": 661
+  },
+  {
+   "w": "empieza",
+   "f": 681
+  },
+  {
+   "w": "a",
+   "f": 696
+  },
+  {
+   "w": "bajar.",
+   "f": 699
+  },
+  {
+   "w": "Día",
+   "f": 720
+  },
+  {
+   "w": "100:",
+   "f": 728
+  },
+  {
+   "w": "100",
+   "f": 746
+  },
+  {
+   "w": "desayunos",
+   "f": 752
+  },
+  {
+   "w": "de",
+   "f": 767
+  },
+  {
+   "w": "avena.",
+   "f": 770
+  },
+  {
+   "w": "El",
+   "f": 791
+  },
+  {
+   "w": "mismo",
+   "f": 795
+  },
+  {
+   "w": "tazón,",
+   "f": 804
+  },
+  {
+   "w": "pero",
+   "f": 825
+  },
+  {
+   "w": "tú",
+   "f": 832
+  },
+  {
+   "w": "ya",
+   "f": 838
+  },
+  {
+   "w": "eres",
+   "f": 843
+  },
+  {
+   "w": "otro.",
+   "f": 851
+  },
+  {
+   "w": "Comenta",
+   "f": 869
+  },
+  {
+   "w": "\"yo\"",
+   "f": 885
+  },
+  {
+   "w": "si",
+   "f": 902
+  },
+  {
+   "w": "empiezas",
+   "f": 905
+  },
+  {
+   "w": "hoy.",
+   "f": 917
+  }
+ ]
+}

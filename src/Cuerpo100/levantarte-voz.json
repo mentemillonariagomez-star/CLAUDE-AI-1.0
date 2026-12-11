@@ -1,0 +1,560 @@
+{
+ "habito": "LEVANTARTE CADA HORA",
+ "subtitulo": "100 DÍAS",
+ "grafica": "PAUSAS AL DÍA",
+ "cartel": "LEVANTARTE CADA HORA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 8,
+  "sufijo": "/8",
+  "etiqueta": "PAUSAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "LEVANTARTE CADA HORA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "PAUSAS AL DÍA",
+   "objeto": "silla+pantalla-roja",
+   "objetoB": "silla+pantalla",
+   "dur": 83,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 62,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "SE TE OLVIDA.",
+   "color": "rojo",
+   "objeto": "silla+pantalla",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 53,
+   "palabra": 16
+  },
+  {
+   "escena": "columna",
+   "titulo": "TE DUELE LA ESPALDA.",
+   "color": "rojo",
+   "modo": "mal",
+   "etiqueta": "ESPALDA · RÍGIDA",
+   "dia": 1,
+   "dur": 36,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "encorvado",
+   "titulo": "5 HORAS SENTADO.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla+pantalla-roja",
+   "cara": "rendido",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 32,
+   "dur": 65,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "recto",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "pose2": "pie",
+   "objeto": "silla+pantalla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 79,
+   "palabra": 32
+  },
+  {
+   "escena": "columna",
+   "titulo": "LA ESPALDA DEJA\nDE QUEJARSE.",
+   "color": "cian",
+   "modo": "blindada",
+   "etiqueta": "COLUMNA · ALIVIO",
+   "dia": 7,
+   "dur": 79,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "SIN ALARMA.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 67,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PASAS\nHORAS SENTADO.",
+   "color": "blanco",
+   "objeto": "silla",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 50,
+   "palabra": 53
+  },
+  {
+   "escena": "musculo",
+   "titulo": "PIERNAS QUE YA\nNO SE HINCHAN.",
+   "color": "oro",
+   "modo": "repara",
+   "etiqueta": "CIRCULACIÓN · ACTIVA",
+   "dia": 60,
+   "revela": true,
+   "dur": 111,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "800 PAUSAS.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 64,
+   "palabra": 72
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA SILLA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla",
+   "dur": 32,
+   "palabra": 76
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "meta": true,
+   "dur": 42,
+   "palabra": 79
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 74,
+   "palabra": 84
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Levantarte",
+   "f": 2
+  },
+  {
+   "w": "de",
+   "f": 16
+  },
+  {
+   "w": "la",
+   "f": 19
+  },
+  {
+   "w": "silla",
+   "f": 22
+  },
+  {
+   "w": "cada",
+   "f": 32
+  },
+  {
+   "w": "hora",
+   "f": 39
+  },
+  {
+   "w": "durante",
+   "f": 45
+  },
+  {
+   "w": "100",
+   "f": 58
+  },
+  {
+   "w": "días.",
+   "f": 65
+  },
+  {
+   "w": "El",
+   "f": 86
+  },
+  {
+   "w": "día",
+   "f": 90
+  },
+  {
+   "w": "60",
+   "f": 101
+  },
+  {
+   "w": "no",
+   "f": 115
+  },
+  {
+   "w": "te",
+   "f": 118
+  },
+  {
+   "w": "lo",
+   "f": 121
+  },
+  {
+   "w": "esperas.",
+   "f": 124
+  },
+  {
+   "w": "Día",
+   "f": 148
+  },
+  {
+   "w": "uno:",
+   "f": 156
+  },
+  {
+   "w": "se",
+   "f": 173
+  },
+  {
+   "w": "te",
+   "f": 177
+  },
+  {
+   "w": "olvida,",
+   "f": 179
+  },
+  {
+   "w": "te",
+   "f": 201
+  },
+  {
+   "w": "duele",
+   "f": 205
+  },
+  {
+   "w": "la",
+   "f": 212
+  },
+  {
+   "w": "espalda",
+   "f": 214
+  },
+  {
+   "w": "y",
+   "f": 237
+  },
+  {
+   "w": "a",
+   "f": 239
+  },
+  {
+   "w": "las",
+   "f": 242
+  },
+  {
+   "w": "5",
+   "f": 247
+  },
+  {
+   "w": "horas",
+   "f": 255
+  },
+  {
+   "w": "sigues",
+   "f": 269
+  },
+  {
+   "w": "sentado.",
+   "f": 278
+  },
+  {
+   "w": "Pero",
+   "f": 302
+  },
+  {
+   "w": "al",
+   "f": 307
+  },
+  {
+   "w": "día",
+   "f": 315
+  },
+  {
+   "w": "siguiente",
+   "f": 321
+  },
+  {
+   "w": "lo",
+   "f": 338
+  },
+  {
+   "w": "intentas",
+   "f": 341
+  },
+  {
+   "w": "otra",
+   "f": 356
+  },
+  {
+   "w": "vez.",
+   "f": 363
+  },
+  {
+   "w": "Día",
+   "f": 381
+  },
+  {
+   "w": "siete:",
+   "f": 388
+  },
+  {
+   "w": "tu",
+   "f": 408
+  },
+  {
+   "w": "espalda",
+   "f": 411
+  },
+  {
+   "w": "deja",
+   "f": 424
+  },
+  {
+   "w": "de",
+   "f": 433
+  },
+  {
+   "w": "quejarse.",
+   "f": 436
+  },
+  {
+   "w": "Día",
+   "f": 460
+  },
+  {
+   "w": "30:",
+   "f": 467
+  },
+  {
+   "w": "lo",
+   "f": 489
+  },
+  {
+   "w": "haces",
+   "f": 493
+  },
+  {
+   "w": "sin",
+   "f": 500
+  },
+  {
+   "w": "alarma.",
+   "f": 505
+  },
+  {
+   "w": "Ya",
+   "f": 527
+  },
+  {
+   "w": "no",
+   "f": 531
+  },
+  {
+   "w": "pasas",
+   "f": 535
+  },
+  {
+   "w": "horas",
+   "f": 543
+  },
+  {
+   "w": "sentado.",
+   "f": 551
+  },
+  {
+   "w": "Y",
+   "f": 575
+  },
+  {
+   "w": "el",
+   "f": 577
+  },
+  {
+   "w": "día",
+   "f": 580
+  },
+  {
+   "w": "60,",
+   "f": 592
+  },
+  {
+   "w": "tus",
+   "f": 610
+  },
+  {
+   "w": "piernas",
+   "f": 616
+  },
+  {
+   "w": "ya",
+   "f": 631
+  },
+  {
+   "w": "no",
+   "f": 634
+  },
+  {
+   "w": "se",
+   "f": 638
+  },
+  {
+   "w": "hinchan",
+   "f": 641
+  },
+  {
+   "w": "al",
+   "f": 651
+  },
+  {
+   "w": "final",
+   "f": 656
+  },
+  {
+   "w": "del",
+   "f": 664
+  },
+  {
+   "w": "día.",
+   "f": 669
+  },
+  {
+   "w": "Día",
+   "f": 688
+  },
+  {
+   "w": "100:",
+   "f": 696
+  },
+  {
+   "w": "800",
+   "f": 715
+  },
+  {
+   "w": "pausas.",
+   "f": 729
+  },
+  {
+   "w": "La",
+   "f": 752
+  },
+  {
+   "w": "misma",
+   "f": 755
+  },
+  {
+   "w": "silla,",
+   "f": 765
+  },
+  {
+   "w": "pero",
+   "f": 784
+  },
+  {
+   "w": "tú",
+   "f": 790
+  },
+  {
+   "w": "ya",
+   "f": 795
+  },
+  {
+   "w": "eres",
+   "f": 800
+  },
+  {
+   "w": "otro.",
+   "f": 807
+  },
+  {
+   "w": "Comenta",
+   "f": 826
+  },
+  {
+   "w": "\"yo\"",
+   "f": 836
+  },
+  {
+   "w": "si",
+   "f": 844
+  },
+  {
+   "w": "empiezas",
+   "f": 846
+  },
+  {
+   "w": "hoy.",
+   "f": 857
+  }
+ ]
+}

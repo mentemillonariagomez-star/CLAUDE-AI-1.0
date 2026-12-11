@@ -1,0 +1,572 @@
+{
+ "habito": "HILO DENTAL",
+ "subtitulo": "CADA NOCHE · 100 DÍAS",
+ "grafica": "NOCHES CON HILO",
+ "cartel": "HILO DENTAL",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "NOCHES"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "HILO DENTAL\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "hilo",
+   "etiqueta": "NOCHES SEGUIDAS",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "soloB": true,
+   "cara": "rendido",
+   "caraB": "sonrisa",
+   "dur": 89,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 70,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "NO SABES CÓMO USARLO.",
+   "color": "rojo",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "cara": "serio",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 69,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE SANGRAN\nLAS ENCÍAS.",
+   "color": "rojo",
+   "objeto": "diente-sangra",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 39,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "A LA MITAD: LO DEJAS.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "espejo",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "golpe": 22,
+   "dur": 44,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    2,
+    2
+   ],
+   "dur": 81,
+   "palabra": 31
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LAS ENCÍAS DEJAN\nDE SANGRAR.",
+   "color": "cian",
+   "objeto": "diente",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    7,
+    7
+   ],
+   "dur": 77,
+   "palabra": 39
+  },
+  {
+   "escena": "reloj",
+   "titulo": "2 MINUTOS Y LISTO.",
+   "color": "blanco",
+   "hora": "10:00 PM",
+   "modo": "noche",
+   "etiqueta": "10:00 PM · HILO DENTAL",
+   "dia": 30,
+   "dur": 73,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "YA NO SE TE OLVIDA.",
+   "color": "blanco",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 39,
+   "palabra": 53
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TU DENTISTA NOTA\nLA DIFERENCIA.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "objeto": "diente",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    60,
+    60
+   ],
+   "revela": true,
+   "dur": 96,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "hilo",
+   "titulo": "100 NOCHES\nCUIDANDO TU BOCA.",
+   "color": "blanco",
+   "objeto": "espejo",
+   "mano": "hilo",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 79,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "hilo",
+   "titulo": "EL MISMO ESPEJO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "espejo",
+   "dur": 33,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 45,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 101,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Usar",
+   "f": 2
+  },
+  {
+   "w": "hilo",
+   "f": 11
+  },
+  {
+   "w": "dental",
+   "f": 17
+  },
+  {
+   "w": "cada",
+   "f": 29
+  },
+  {
+   "w": "noche",
+   "f": 37
+  },
+  {
+   "w": "durante",
+   "f": 46
+  },
+  {
+   "w": "100",
+   "f": 60
+  },
+  {
+   "w": "días.",
+   "f": 68
+  },
+  {
+   "w": "El",
+   "f": 92
+  },
+  {
+   "w": "día",
+   "f": 97
+  },
+  {
+   "w": "60",
+   "f": 109
+  },
+  {
+   "w": "no",
+   "f": 127
+  },
+  {
+   "w": "te",
+   "f": 131
+  },
+  {
+   "w": "lo",
+   "f": 135
+  },
+  {
+   "w": "esperas.",
+   "f": 137
+  },
+  {
+   "w": "Día",
+   "f": 162
+  },
+  {
+   "w": "1:",
+   "f": 171
+  },
+  {
+   "w": "no",
+   "f": 188
+  },
+  {
+   "w": "sabes",
+   "f": 193
+  },
+  {
+   "w": "cómo",
+   "f": 202
+  },
+  {
+   "w": "usarlo.",
+   "f": 208
+  },
+  {
+   "w": "Te",
+   "f": 231
+  },
+  {
+   "w": "sangran",
+   "f": 236
+  },
+  {
+   "w": "las",
+   "f": 245
+  },
+  {
+   "w": "encías",
+   "f": 250
+  },
+  {
+   "w": "y",
+   "f": 270
+  },
+  {
+   "w": "a",
+   "f": 272
+  },
+  {
+   "w": "la",
+   "f": 274
+  },
+  {
+   "w": "mitad",
+   "f": 277
+  },
+  {
+   "w": "lo",
+   "f": 288
+  },
+  {
+   "w": "dejas.",
+   "f": 292
+  },
+  {
+   "w": "Pero",
+   "f": 314
+  },
+  {
+   "w": "al",
+   "f": 319
+  },
+  {
+   "w": "día",
+   "f": 322
+  },
+  {
+   "w": "siguiente",
+   "f": 328
+  },
+  {
+   "w": "lo",
+   "f": 352
+  },
+  {
+   "w": "intentas",
+   "f": 355
+  },
+  {
+   "w": "otra",
+   "f": 370
+  },
+  {
+   "w": "vez.",
+   "f": 376
+  },
+  {
+   "w": "Día",
+   "f": 395
+  },
+  {
+   "w": "7:",
+   "f": 402
+  },
+  {
+   "w": "tus",
+   "f": 421
+  },
+  {
+   "w": "encías",
+   "f": 427
+  },
+  {
+   "w": "dejan",
+   "f": 439
+  },
+  {
+   "w": "de",
+   "f": 447
+  },
+  {
+   "w": "sangrar.",
+   "f": 450
+  },
+  {
+   "w": "Día",
+   "f": 472
+  },
+  {
+   "w": "30:",
+   "f": 482
+  },
+  {
+   "w": "lo",
+   "f": 501
+  },
+  {
+   "w": "haces",
+   "f": 504
+  },
+  {
+   "w": "en",
+   "f": 512
+  },
+  {
+   "w": "2",
+   "f": 517
+  },
+  {
+   "w": "minutos.",
+   "f": 522
+  },
+  {
+   "w": "Ya",
+   "f": 545
+  },
+  {
+   "w": "no",
+   "f": 549
+  },
+  {
+   "w": "se",
+   "f": 553
+  },
+  {
+   "w": "te",
+   "f": 556
+  },
+  {
+   "w": "olvida.",
+   "f": 559
+  },
+  {
+   "w": "Y",
+   "f": 581
+  },
+  {
+   "w": "el",
+   "f": 584
+  },
+  {
+   "w": "día",
+   "f": 589
+  },
+  {
+   "w": "60:",
+   "f": 601
+  },
+  {
+   "w": "tu",
+   "f": 620
+  },
+  {
+   "w": "dentista",
+   "f": 623
+  },
+  {
+   "w": "nota",
+   "f": 640
+  },
+  {
+   "w": "la",
+   "f": 648
+  },
+  {
+   "w": "diferencia.",
+   "f": 651
+  },
+  {
+   "w": "Día",
+   "f": 680
+  },
+  {
+   "w": "100:",
+   "f": 687
+  },
+  {
+   "w": "100",
+   "f": 705
+  },
+  {
+   "w": "noches",
+   "f": 712
+  },
+  {
+   "w": "cuidando",
+   "f": 722
+  },
+  {
+   "w": "tu",
+   "f": 734
+  },
+  {
+   "w": "boca.",
+   "f": 737
+  },
+  {
+   "w": "El",
+   "f": 759
+  },
+  {
+   "w": "mismo",
+   "f": 762
+  },
+  {
+   "w": "espejo,",
+   "f": 770
+  },
+  {
+   "w": "pero",
+   "f": 792
+  },
+  {
+   "w": "tú",
+   "f": 799
+  },
+  {
+   "w": "ya",
+   "f": 807
+  },
+  {
+   "w": "eres",
+   "f": 811
+  },
+  {
+   "w": "otro.",
+   "f": 819
+  },
+  {
+   "w": "Comenta",
+   "f": 837
+  },
+  {
+   "w": "\"yo\"",
+   "f": 861
+  },
+  {
+   "w": "si",
+   "f": 879
+  },
+  {
+   "w": "empiezas",
+   "f": 882
+  },
+  {
+   "w": "hoy.",
+   "f": 895
+  }
+ ]
+}

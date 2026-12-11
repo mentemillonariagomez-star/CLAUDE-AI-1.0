@@ -1,0 +1,560 @@
+{
+ "habito": "50 TIROS A LA CANASTA",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "ENCESTES DE 50",
+ "cartel": "50 TIROS A LA CANASTA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 40,
+  "sufijo": "/50",
+  "etiqueta": "ENCESTES"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "50 TIROS A LA CANASTA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "lanzar",
+   "etiqueta": "ENCESTES DE 50",
+   "objeto": "canasta+pelota-lejos",
+   "objetoB": "canasta-entra",
+   "cara": "rendido",
+   "caraB": "sonrisa",
+   "dur": 89,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 72,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "NO LE ATINAS NI UNA.",
+   "color": "rojo",
+   "objeto": "canasta-falla",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 69,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "REBOTA LEJOS.",
+   "color": "rojo",
+   "objeto": "canasta+pelota-lejos",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 41,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "TIRO 20: TE CANSAS.",
+   "color": "blanco",
+   "pose2": "caido",
+   "objeto": "canasta",
+   "mano": "pelota",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "golpe": 27,
+   "dur": 51,
+   "palabra": 28,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "canasta-falla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 73,
+   "palabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "5 DE 50.",
+   "color": "cian",
+   "objeto": "canasta-entra",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 88,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "LA MITAD ADENTRO.",
+   "color": "blanco",
+   "objeto": "canasta-entra",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    25,
+    25
+   ],
+   "dur": 70,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "YA NO PERSIGUES\nLA PELOTA.",
+   "color": "blanco",
+   "objeto": "canasta-entra",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 50,
+   "palabra": 53
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "LANZAS SIN PENSAR\nY ENTRA.",
+   "color": "oro",
+   "objeto": "canasta-entra",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    40,
+    40
+   ],
+   "revela": true,
+   "dur": 91,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "5.000 TIROS.",
+   "color": "blanco",
+   "objeto": "canasta-entra",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    40,
+    40
+   ],
+   "dur": 57,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "lanzar",
+   "titulo": "LA MISMA CANASTA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "canasta",
+   "dur": 34,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    40,
+    40
+   ],
+   "meta": true,
+   "dur": 44,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 87,
+   "palabra": 80
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Cincuenta",
+   "f": 2
+  },
+  {
+   "w": "tiros",
+   "f": 16
+  },
+  {
+   "w": "a",
+   "f": 25
+  },
+  {
+   "w": "la",
+   "f": 27
+  },
+  {
+   "w": "canasta",
+   "f": 30
+  },
+  {
+   "w": "al",
+   "f": 41
+  },
+  {
+   "w": "día",
+   "f": 45
+  },
+  {
+   "w": "durante",
+   "f": 52
+  },
+  {
+   "w": "100",
+   "f": 65
+  },
+  {
+   "w": "días.",
+   "f": 71
+  },
+  {
+   "w": "El",
+   "f": 92
+  },
+  {
+   "w": "día",
+   "f": 96
+  },
+  {
+   "w": "60",
+   "f": 109
+  },
+  {
+   "w": "no",
+   "f": 128
+  },
+  {
+   "w": "te",
+   "f": 133
+  },
+  {
+   "w": "lo",
+   "f": 136
+  },
+  {
+   "w": "esperas.",
+   "f": 139
+  },
+  {
+   "w": "Día",
+   "f": 164
+  },
+  {
+   "w": "1:",
+   "f": 172
+  },
+  {
+   "w": "no",
+   "f": 190
+  },
+  {
+   "w": "le",
+   "f": 194
+  },
+  {
+   "w": "atinas",
+   "f": 197
+  },
+  {
+   "w": "ni",
+   "f": 211
+  },
+  {
+   "w": "una.",
+   "f": 215
+  },
+  {
+   "w": "La",
+   "f": 233
+  },
+  {
+   "w": "pelota",
+   "f": 237
+  },
+  {
+   "w": "rebota",
+   "f": 247
+  },
+  {
+   "w": "lejos",
+   "f": 257
+  },
+  {
+   "w": "y",
+   "f": 274
+  },
+  {
+   "w": "al",
+   "f": 277
+  },
+  {
+   "w": "tiro",
+   "f": 281
+  },
+  {
+   "w": "20",
+   "f": 291
+  },
+  {
+   "w": "te",
+   "f": 298
+  },
+  {
+   "w": "cansas.",
+   "f": 301
+  },
+  {
+   "w": "Pero",
+   "f": 325
+  },
+  {
+   "w": "al",
+   "f": 330
+  },
+  {
+   "w": "día",
+   "f": 334
+  },
+  {
+   "w": "siguiente",
+   "f": 340
+  },
+  {
+   "w": "lo",
+   "f": 356
+  },
+  {
+   "w": "intentas",
+   "f": 359
+  },
+  {
+   "w": "otra",
+   "f": 374
+  },
+  {
+   "w": "vez.",
+   "f": 380
+  },
+  {
+   "w": "Día",
+   "f": 398
+  },
+  {
+   "w": "7:",
+   "f": 415
+  },
+  {
+   "w": "encestas",
+   "f": 427
+  },
+  {
+   "w": "5",
+   "f": 446
+  },
+  {
+   "w": "de",
+   "f": 454
+  },
+  {
+   "w": "50.",
+   "f": 467
+  },
+  {
+   "w": "Día",
+   "f": 486
+  },
+  {
+   "w": "30:",
+   "f": 493
+  },
+  {
+   "w": "encestas",
+   "f": 516
+  },
+  {
+   "w": "la",
+   "f": 532
+  },
+  {
+   "w": "mitad.",
+   "f": 536
+  },
+  {
+   "w": "Ya",
+   "f": 556
+  },
+  {
+   "w": "no",
+   "f": 560
+  },
+  {
+   "w": "persigues",
+   "f": 563
+  },
+  {
+   "w": "la",
+   "f": 577
+  },
+  {
+   "w": "pelota.",
+   "f": 580
+  },
+  {
+   "w": "¿Y",
+   "f": 603
+  },
+  {
+   "w": "el",
+   "f": 606
+  },
+  {
+   "w": "día",
+   "f": 610
+  },
+  {
+   "w": "60?",
+   "f": 621
+  },
+  {
+   "w": "Lanzas",
+   "f": 640
+  },
+  {
+   "w": "sin",
+   "f": 652
+  },
+  {
+   "w": "pensar",
+   "f": 657
+  },
+  {
+   "w": "y",
+   "f": 673
+  },
+  {
+   "w": "entra.",
+   "f": 676
+  },
+  {
+   "w": "Día",
+   "f": 697
+  },
+  {
+   "w": "100:",
+   "f": 705
+  },
+  {
+   "w": "5.000",
+   "f": 724
+  },
+  {
+   "w": "tiros.",
+   "f": 732
+  },
+  {
+   "w": "La",
+   "f": 754
+  },
+  {
+   "w": "misma",
+   "f": 757
+  },
+  {
+   "w": "canasta,",
+   "f": 765
+  },
+  {
+   "w": "pero",
+   "f": 788
+  },
+  {
+   "w": "tú",
+   "f": 795
+  },
+  {
+   "w": "ya",
+   "f": 801
+  },
+  {
+   "w": "eres",
+   "f": 805
+  },
+  {
+   "w": "otro.",
+   "f": 813
+  },
+  {
+   "w": "Comenta",
+   "f": 832
+  },
+  {
+   "w": "\"yo\"",
+   "f": 848
+  },
+  {
+   "w": "si",
+   "f": 861
+  },
+  {
+   "w": "empiezas",
+   "f": 863
+  },
+  {
+   "w": "hoy.",
+   "f": 876
+  }
+ ]
+}

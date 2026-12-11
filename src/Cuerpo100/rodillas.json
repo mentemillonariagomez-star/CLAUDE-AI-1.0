@@ -1,0 +1,203 @@
+{
+ "habito": "RODILLAS AL PECHO",
+ "subtitulo": "2 MIN · 100 DÍAS",
+ "grafica": "TIEMPO SIN PARAR",
+ "cartel": "RODILLAS AL PECHO",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 60,
+  "meta": 120,
+  "sufijo": "/2:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "RODILLAS AL PECHO\n2 MIN · 100 DÍAS",
+   "color": "blanco",
+   "pose": "caido",
+   "pose2": "rodillas",
+   "etiqueta": "TIEMPO SIN PARAR",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 11
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "TE FALTA EL AIRE.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 30,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "SE TE BAJAN\nLAS RODILLAS.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    30,
+    50
+   ],
+   "dur": 30,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "MINUTO 1:\nTE DETIENES.",
+   "color": "blanco",
+   "pose2": "caido",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    55,
+    60
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 29,
+   "golpePalabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    30
+   ],
+   "dur": 30,
+   "palabra": 35
+  },
+  {
+   "escena": "corazon",
+   "titulo": "EL CORAZÓN SE\nCALMA RÁPIDO.",
+   "color": "cian",
+   "modo": "fuerte",
+   "etiqueta": "CORAZÓN · RECUPERACIÓN",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "2 MINUTOS SIN PARAR.",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    110,
+    120
+   ],
+   "dur": 30,
+   "palabra": 51
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "YA NO TE DETIENES.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "ALCANZAS EL\nAUTOBÚS.",
+   "color": "oro",
+   "objeto": "autobus",
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    120,
+    120
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "200 MINUTOS\nDE CARDIO.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "fantasma",
+   "pose": "rodillas",
+   "titulo": "EL MISMO PASILLO.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 80
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    120,
+    120
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    60,
+    60
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 88
+  }
+ ]
+}

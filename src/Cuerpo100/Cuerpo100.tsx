@@ -2,7 +2,7 @@
 // Las tomas salen de un JSON (p. ej. plancha.json): cambiar el hábito = cambiar el JSON.
 import { AbsoluteFill, interpolate, random, Sequence, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Audio } from "@remotion/media";
-import { abdominales, bailar, boxeo, burpees, caminar, curl, dominadas, puentes, rasguear, tijeras, yoga, Cara, correr, estirar, flexiones, pedalear, saltar, sentadillas, zancadas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
+import { escaladores, talones, rodillas, sentadillaSalto, piernas, lanzar, cantar, dibujar, hilo, abdominales, bailar, boxeo, burpees, caminar, curl, dominadas, puentes, rasguear, tijeras, yoga, Cara, correr, estirar, flexiones, pedalear, saltar, sentadillas, zancadas, Figura, FiltrosFigura, mezclar, Pose, POSES } from "./Figura";
 import { ANTON, Columna, EtiquetaY, Crono, Cuenta, H, Hoja, logrado, Metrica, Musculo, Sala, W } from "./Escenas";
 import { Cerebro, Corazon, Escaleras, Glucosa, Objeto, Paladar } from "./Escenas2";
 import { Objeto3, Organo, Reloj } from "./Escenas3";
@@ -97,6 +97,7 @@ const CICLOS: Record<string, (f: number) => Pose> = {
   camina: (f) => caminar(f), sentadillas: (f) => sentadillas(f), flexiones: (f) => flexiones(f), salta: (f) => saltar(f),
   estira: (f) => estirar(f, "tocar"), "estira-poco": (f) => estirar(f, "agacharse"), corre: (f) => correr(f), abdominales: (f) => abdominales(f),
   burpees: (f) => burpees(f), zancadas: (f) => zancadas(f), bici: (f) => pedalear(f), dominadas, yoga, tijeras, boxeo, bailar, puentes, curl, rasguear,
+  escaladores, talones, rodillas, "sentadilla-salto": sentadillaSalto, piernas, lanzar, cantar, dibujar, hilo,
 };
 const poseNombre = (n: string, f: number): Pose => (CICLOS[n] ? CICLOS[n](f) : POSES[n]);
 
@@ -196,7 +197,7 @@ const TomaVista: React.FC<{ toma: Toma; guion: Guion }> = ({ toma, guion }) => {
   }
 
   const sala = toma.escena === "sala" || toma.escena === "fantasma";
-  const plancha = ["plancha", "flexiones", "acostado", "acostadoCel", "abdominales", "abdoAbajo", "puentes", "puenteAbajo", "puenteArriba"].includes(toma.pose ?? "") || (toma.escena === "fantasma" && !toma.pose);
+  const plancha = ["plancha", "flexiones", "acostado", "acostadoCel", "abdominales", "abdoAbajo", "puentes", "puenteAbajo", "puenteArriba", "escaladores", "escaladorA", "caderaArriba", "lateral", "lateralCae", "piernas", "piernasAbajo", "piernasArriba", "piernasMedio"].includes(toma.pose ?? "") || (toma.escena === "fantasma" && !toma.pose);
   const alto = sala && ["colgado", "dominadas"].includes(toma.pose ?? "");
   const base = sala ? (alto ? 1.05 : plancha ? 1.2 : 1.3) : 1;
   const foco = sala ? (alto ? "50% 85%" : plancha ? "51% 66%" : "50% 64%") : "50% 55%";

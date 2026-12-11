@@ -1,0 +1,606 @@
+{
+ "habito": "3 GRACIAS CADA NOCHE",
+ "subtitulo": "100 DÍAS",
+ "grafica": "COSAS BUENAS AL DÍA",
+ "cartel": "3 GRACIAS CADA NOCHE",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 3,
+  "sufijo": "/3"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "3 GRACIAS CADA NOCHE\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "sentadoLee",
+   "etiqueta": "COSAS BUENAS AL DÍA",
+   "objeto": "sofa",
+   "objetoB": "sofa+corazones",
+   "caraB": "sonrisa",
+   "dur": 120,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 68,
+   "palabra": 13
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "NO SE TE OCURRE NADA.",
+   "color": "rojo",
+   "objeto": "sofa+cuaderno-blanco",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 64,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "TE SIENTES RIDÍCULO.",
+   "color": "rojo",
+   "objeto": "sofa+cuaderno-blanco",
+   "cara": "rendido",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "dur": 42,
+   "palabra": 27
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "LÍNEA 2: LO CIERRAS.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "sofa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "golpe": 29,
+   "dur": 68,
+   "palabra": 30,
+   "golpePalabra": 35
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "sofa+cuaderno",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    3
+   ],
+   "dur": 76,
+   "palabra": 38
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "VES LO BUENO\nDE TU DÍA.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ATENCIÓN",
+   "dia": 7,
+   "dur": 103,
+   "palabra": 46
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "TE DUERMES\nMÁS TRANQUILO.",
+   "color": "blanco",
+   "objeto": "cama+zzz",
+   "cara": "tranquilo",
+   "dia": 30,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 73,
+   "palabra": 56
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "YA NO TE CUESTA.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno",
+   "cara": "sonrisa",
+   "dia": 45,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 46,
+   "palabra": 62
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "TU MENTE BUSCA\nLO BUENO PRIMERO.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · OPTIMISMO",
+   "dia": 60,
+   "revela": true,
+   "dur": 107,
+   "palabra": 68
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "300 COSAS BUENAS.",
+   "color": "blanco",
+   "objeto": "sofa+cuaderno+corazones",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 89,
+   "palabra": 80
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoLee",
+   "titulo": "EL MISMO CUADERNO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "sofa+cuaderno",
+   "dur": 35,
+   "palabra": 86
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    3,
+    3
+   ],
+   "meta": true,
+   "dur": 41,
+   "palabra": 89
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 90,
+   "palabra": 94
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Escribir",
+   "f": 2
+  },
+  {
+   "w": "tres",
+   "f": 17
+  },
+  {
+   "w": "cosas",
+   "f": 24
+  },
+  {
+   "w": "por",
+   "f": 34
+  },
+  {
+   "w": "las",
+   "f": 39
+  },
+  {
+   "w": "que",
+   "f": 44
+  },
+  {
+   "w": "das",
+   "f": 47
+  },
+  {
+   "w": "gracias",
+   "f": 52
+  },
+  {
+   "w": "cada",
+   "f": 65
+  },
+  {
+   "w": "noche",
+   "f": 72
+  },
+  {
+   "w": "durante",
+   "f": 82
+  },
+  {
+   "w": "100",
+   "f": 95
+  },
+  {
+   "w": "días.",
+   "f": 102
+  },
+  {
+   "w": "El",
+   "f": 123
+  },
+  {
+   "w": "día",
+   "f": 127
+  },
+  {
+   "w": "60",
+   "f": 139
+  },
+  {
+   "w": "no",
+   "f": 158
+  },
+  {
+   "w": "te",
+   "f": 161
+  },
+  {
+   "w": "lo",
+   "f": 165
+  },
+  {
+   "w": "esperas.",
+   "f": 167
+  },
+  {
+   "w": "Día",
+   "f": 191
+  },
+  {
+   "w": "uno:",
+   "f": 199
+  },
+  {
+   "w": "no",
+   "f": 217
+  },
+  {
+   "w": "se",
+   "f": 220
+  },
+  {
+   "w": "te",
+   "f": 223
+  },
+  {
+   "w": "ocurre",
+   "f": 226
+  },
+  {
+   "w": "nada,",
+   "f": 237
+  },
+  {
+   "w": "te",
+   "f": 255
+  },
+  {
+   "w": "sientes",
+   "f": 260
+  },
+  {
+   "w": "ridículo",
+   "f": 272
+  },
+  {
+   "w": "y",
+   "f": 297
+  },
+  {
+   "w": "a",
+   "f": 299
+  },
+  {
+   "w": "la",
+   "f": 302
+  },
+  {
+   "w": "segunda",
+   "f": 305
+  },
+  {
+   "w": "línea",
+   "f": 316
+  },
+  {
+   "w": "cierras",
+   "f": 326
+  },
+  {
+   "w": "el",
+   "f": 338
+  },
+  {
+   "w": "cuaderno.",
+   "f": 341
+  },
+  {
+   "w": "Pero",
+   "f": 365
+  },
+  {
+   "w": "al",
+   "f": 370
+  },
+  {
+   "w": "día",
+   "f": 373
+  },
+  {
+   "w": "siguiente",
+   "f": 379
+  },
+  {
+   "w": "lo",
+   "f": 398
+  },
+  {
+   "w": "intentas",
+   "f": 401
+  },
+  {
+   "w": "otra",
+   "f": 416
+  },
+  {
+   "w": "vez.",
+   "f": 423
+  },
+  {
+   "w": "Día",
+   "f": 441
+  },
+  {
+   "w": "siete:",
+   "f": 448
+  },
+  {
+   "w": "empiezas",
+   "f": 469
+  },
+  {
+   "w": "a",
+   "f": 482
+  },
+  {
+   "w": "notar",
+   "f": 484
+  },
+  {
+   "w": "cosas",
+   "f": 494
+  },
+  {
+   "w": "buenas",
+   "f": 503
+  },
+  {
+   "w": "durante",
+   "f": 512
+  },
+  {
+   "w": "el",
+   "f": 521
+  },
+  {
+   "w": "día.",
+   "f": 525
+  },
+  {
+   "w": "Día",
+   "f": 544
+  },
+  {
+   "w": "30:",
+   "f": 550
+  },
+  {
+   "w": "te",
+   "f": 572
+  },
+  {
+   "w": "duermes",
+   "f": 575
+  },
+  {
+   "w": "más",
+   "f": 587
+  },
+  {
+   "w": "tranquilo,",
+   "f": 592
+  },
+  {
+   "w": "ya",
+   "f": 617
+  },
+  {
+   "w": "no",
+   "f": 621
+  },
+  {
+   "w": "te",
+   "f": 623
+  },
+  {
+   "w": "cuesta",
+   "f": 628
+  },
+  {
+   "w": "escribir.",
+   "f": 635
+  },
+  {
+   "w": "Y",
+   "f": 659
+  },
+  {
+   "w": "el",
+   "f": 663
+  },
+  {
+   "w": "día",
+   "f": 667
+  },
+  {
+   "w": "60,",
+   "f": 680
+  },
+  {
+   "w": "tu",
+   "f": 698
+  },
+  {
+   "w": "mente",
+   "f": 702
+  },
+  {
+   "w": "busca",
+   "f": 710
+  },
+  {
+   "w": "lo",
+   "f": 719
+  },
+  {
+   "w": "bueno",
+   "f": 723
+  },
+  {
+   "w": "antes",
+   "f": 735
+  },
+  {
+   "w": "que",
+   "f": 745
+  },
+  {
+   "w": "lo",
+   "f": 747
+  },
+  {
+   "w": "malo.",
+   "f": 751
+  },
+  {
+   "w": "Día",
+   "f": 770
+  },
+  {
+   "w": "100:",
+   "f": 777
+  },
+  {
+   "w": "300",
+   "f": 795
+  },
+  {
+   "w": "cosas",
+   "f": 814
+  },
+  {
+   "w": "buenas",
+   "f": 824
+  },
+  {
+   "w": "escritas.",
+   "f": 832
+  },
+  {
+   "w": "El",
+   "f": 859
+  },
+  {
+   "w": "mismo",
+   "f": 862
+  },
+  {
+   "w": "cuaderno,",
+   "f": 871
+  },
+  {
+   "w": "pero",
+   "f": 894
+  },
+  {
+   "w": "tú",
+   "f": 901
+  },
+  {
+   "w": "ya",
+   "f": 906
+  },
+  {
+   "w": "eres",
+   "f": 910
+  },
+  {
+   "w": "otro.",
+   "f": 917
+  },
+  {
+   "w": "Comenta",
+   "f": 935
+  },
+  {
+   "w": "\"yo\"",
+   "f": 952
+  },
+  {
+   "w": "si",
+   "f": 969
+  },
+  {
+   "w": "empiezas",
+   "f": 972
+  },
+  {
+   "w": "hoy.",
+   "f": 984
+  }
+ ]
+}

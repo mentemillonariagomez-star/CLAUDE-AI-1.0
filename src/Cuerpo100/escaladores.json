@@ -1,0 +1,200 @@
+{
+ "habito": "ESCALADORES 2 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "TIEMPO SIN PARAR",
+ "cartel": "ESCALADORES 2 MIN",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 20,
+  "meta": 120,
+  "sufijo": "/2:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "2 MIN DE ESCALADORES\n100 DÍAS",
+   "color": "blanco",
+   "pose": "suelo",
+   "pose2": "escaladores",
+   "etiqueta": "TIEMPO SIN PARAR",
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 9
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TE ARDEN LOS HOMBROS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "HOMBROS · AL LÍMITE",
+   "dia": 1,
+   "dur": 30,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "caderaArriba",
+   "titulo": "LA CADERA SE SUBE.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    10,
+    15
+   ],
+   "dur": 30,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "20 SEGUNDOS:\nAL SUELO.",
+   "color": "blanco",
+   "pose2": "suelo",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    18,
+    20
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 27,
+   "golpePalabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    30
+   ],
+   "dur": 30,
+   "palabra": 35
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ABDOMEN MÁS FIRME.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "ABDOMEN · CORE",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "2 MINUTOS COMPLETOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    100,
+    120
+   ],
+   "dur": 30,
+   "palabra": 51
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "YA NO CAES.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "ESCALERAS SIN\nPERDER EL AIRE.",
+   "color": "oro",
+   "etiqueta": "PULMONES · MÁS AIRE",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "escaladores",
+   "titulo": "200 MINUTOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 30,
+   "palabra": 75
+  },
+  {
+   "escena": "fantasma",
+   "pose": "escaladores",
+   "titulo": "EL MISMO SUELO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 30,
+   "palabra": 81
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    120,
+    120
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 84
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    20,
+    20
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 89
+  }
+ ]
+}

@@ -1,0 +1,209 @@
+{
+ "habito": "DORMIR A LA MISMA HORA",
+ "subtitulo": "100 DÍAS",
+ "grafica": "HORAS DE SUEÑO",
+ "cartel": "DORMIR A LA MISMA HORA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 8,
+  "sufijo": " H",
+  "etiqueta": "SUEÑO"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "DORMIR A LA MISMA HORA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "acostadoCel",
+   "pose2": "acostado",
+   "etiqueta": "HORAS DE SUEÑO",
+   "objeto": "cama-1",
+   "objetoB": "cama-zzz",
+   "cara": "serio",
+   "caraB": "tranquilo",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "NO TIENES SUEÑO.",
+   "color": "rojo",
+   "objeto": "cama",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "DAS VUELTAS.",
+   "color": "rojo",
+   "objeto": "cama",
+   "cara": "esfuerzo",
+   "tiembla": 1.4,
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 22
+  },
+  {
+   "escena": "sala",
+   "pose": "acostadoCel",
+   "titulo": "1 AM: DESPIERTO.",
+   "color": "blanco",
+   "objeto": "cama-1",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 27,
+   "golpePalabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "cama",
+   "cara": "tranquilo",
+   "dia": 2,
+   "t": [
+    6,
+    6
+   ],
+   "dur": 30,
+   "palabra": 34
+  },
+  {
+   "escena": "reloj",
+   "titulo": "SUEÑO A LA\nMISMA HORA.",
+   "color": "cian",
+   "hora": "10:30 PM",
+   "modo": "noche",
+   "etiqueta": "10:30 PM · CADA NOCHE",
+   "dia": 7,
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "DESPIERTAS ANTES\nQUE LA ALARMA.",
+   "color": "blanco",
+   "objeto": "despertador-5",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    7,
+    7
+   ],
+   "dur": 30,
+   "palabra": 51
+  },
+  {
+   "escena": "sala",
+   "pose": "acostado",
+   "titulo": "YA NO DAS VUELTAS.",
+   "color": "blanco",
+   "objeto": "cama+zzz",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "ENERGÍA ESTABLE\nTODO EL DÍA.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "RELOJ INTERNO · AJUSTADO",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 66
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "100 NOCHES\nEN HORARIO.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "fantasma",
+   "pose": "acostado",
+   "titulo": "LA MISMA ALMOHADA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "cama",
+   "dur": 30,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    8,
+    8
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 86
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 91
+  }
+ ]
+}

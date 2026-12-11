@@ -1,0 +1,556 @@
+{
+ "habito": "AJEDREZ 10 MIN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "JUGADAS POR PARTIDA",
+ "cartel": "AJEDREZ 10 MIN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 5,
+  "meta": 40,
+  "etiqueta": "JUGADAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "AJEDREZ 10 MIN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "sentadoCome",
+   "etiqueta": "JUGADAS POR PARTIDA",
+   "objeto": "silla+ajedrez-cae",
+   "objetoB": "silla+ajedrez",
+   "caraB": "serio",
+   "dur": 103,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 71,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "¿CÓMO SE MUEVE\nEL CABALLO?",
+   "color": "rojo",
+   "objeto": "silla+ajedrez",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 87,
+   "palabra": 16
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "PIERDES EN 5 JUGADAS.",
+   "color": "rojo",
+   "objeto": "silla+ajedrez",
+   "cara": "esfuerzo",
+   "tiembla": 0.6,
+   "dia": 1,
+   "t": [
+    3,
+    5
+   ],
+   "dur": 50,
+   "palabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "TIRAS EL REY.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla+ajedrez-cae",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "golpe": 18,
+   "dur": 36,
+   "palabra": 29,
+   "golpePalabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+ajedrez",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    5,
+    8
+   ],
+   "dur": 82,
+   "palabra": 33
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "VES 2 JUGADAS\nADELANTE.",
+   "color": "cian",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ESTRATEGIA",
+   "dia": 7,
+   "dur": 77,
+   "palabra": 41
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "TU PRIMERA VICTORIA.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "objeto": "silla+ajedrez",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    20,
+    25
+   ],
+   "dur": 76,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "YA NO PIERDES\nEN 5 JUGADAS.",
+   "color": "blanco",
+   "objeto": "silla+ajedrez",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 56,
+   "palabra": 53
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "CONCENTRACIÓN\nAL DOBLE.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ENFOQUE x2",
+   "dia": 60,
+   "revela": true,
+   "dur": 93,
+   "palabra": 60
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "1.000 MINUTOS\nPENSANDO.",
+   "color": "blanco",
+   "objeto": "silla+ajedrez",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    40,
+    40
+   ],
+   "dur": 69,
+   "palabra": 68
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoCome",
+   "titulo": "EL MISMO TABLERO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla+ajedrez",
+   "dur": 34,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    40,
+    40
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    5,
+    5
+   ],
+   "cta": true,
+   "dur": 91,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Jugar",
+   "f": 2
+  },
+  {
+   "w": "ajedrez",
+   "f": 11
+  },
+  {
+   "w": "10",
+   "f": 31
+  },
+  {
+   "w": "minutos",
+   "f": 38
+  },
+  {
+   "w": "al",
+   "f": 50
+  },
+  {
+   "w": "día",
+   "f": 55
+  },
+  {
+   "w": "durante",
+   "f": 64
+  },
+  {
+   "w": "100",
+   "f": 77
+  },
+  {
+   "w": "días.",
+   "f": 85
+  },
+  {
+   "w": "El",
+   "f": 106
+  },
+  {
+   "w": "día",
+   "f": 111
+  },
+  {
+   "w": "60",
+   "f": 122
+  },
+  {
+   "w": "no",
+   "f": 142
+  },
+  {
+   "w": "te",
+   "f": 147
+  },
+  {
+   "w": "lo",
+   "f": 149
+  },
+  {
+   "w": "esperas.",
+   "f": 152
+  },
+  {
+   "w": "Día",
+   "f": 177
+  },
+  {
+   "w": "1:",
+   "f": 185
+  },
+  {
+   "w": "no",
+   "f": 202
+  },
+  {
+   "w": "recuerdas",
+   "f": 206
+  },
+  {
+   "w": "cómo",
+   "f": 220
+  },
+  {
+   "w": "se",
+   "f": 227
+  },
+  {
+   "w": "mueve",
+   "f": 231
+  },
+  {
+   "w": "el",
+   "f": 238
+  },
+  {
+   "w": "caballo,",
+   "f": 242
+  },
+  {
+   "w": "pierdes",
+   "f": 264
+  },
+  {
+   "w": "en",
+   "f": 275
+  },
+  {
+   "w": "cinco",
+   "f": 280
+  },
+  {
+   "w": "jugadas",
+   "f": 290
+  },
+  {
+   "w": "y",
+   "f": 314
+  },
+  {
+   "w": "tiras",
+   "f": 319
+  },
+  {
+   "w": "el",
+   "f": 328
+  },
+  {
+   "w": "rey.",
+   "f": 332
+  },
+  {
+   "w": "Pero",
+   "f": 350
+  },
+  {
+   "w": "al",
+   "f": 356
+  },
+  {
+   "w": "día",
+   "f": 359
+  },
+  {
+   "w": "siguiente",
+   "f": 366
+  },
+  {
+   "w": "lo",
+   "f": 386
+  },
+  {
+   "w": "intentas",
+   "f": 389
+  },
+  {
+   "w": "otra",
+   "f": 405
+  },
+  {
+   "w": "vez.",
+   "f": 412
+  },
+  {
+   "w": "Día",
+   "f": 432
+  },
+  {
+   "w": "7:",
+   "f": 440
+  },
+  {
+   "w": "ves",
+   "f": 460
+  },
+  {
+   "w": "dos",
+   "f": 466
+  },
+  {
+   "w": "jugadas",
+   "f": 472
+  },
+  {
+   "w": "adelante.",
+   "f": 484
+  },
+  {
+   "w": "Día",
+   "f": 509
+  },
+  {
+   "w": "30:",
+   "f": 517
+  },
+  {
+   "w": "ganas",
+   "f": 538
+  },
+  {
+   "w": "tu",
+   "f": 547
+  },
+  {
+   "w": "primera",
+   "f": 551
+  },
+  {
+   "w": "partida.",
+   "f": 561
+  },
+  {
+   "w": "Ya",
+   "f": 585
+  },
+  {
+   "w": "no",
+   "f": 588
+  },
+  {
+   "w": "pierdes",
+   "f": 592
+  },
+  {
+   "w": "en",
+   "f": 602
+  },
+  {
+   "w": "cinco",
+   "f": 605
+  },
+  {
+   "w": "jugadas.",
+   "f": 614
+  },
+  {
+   "w": "Y",
+   "f": 638
+  },
+  {
+   "w": "el",
+   "f": 641
+  },
+  {
+   "w": "día",
+   "f": 645
+  },
+  {
+   "w": "60,",
+   "f": 657
+  },
+  {
+   "w": "tu",
+   "f": 675
+  },
+  {
+   "w": "concentración",
+   "f": 679
+  },
+  {
+   "w": "dura",
+   "f": 701
+  },
+  {
+   "w": "el",
+   "f": 709
+  },
+  {
+   "w": "doble.",
+   "f": 713
+  },
+  {
+   "w": "Día",
+   "f": 734
+  },
+  {
+   "w": "100:",
+   "f": 741
+  },
+  {
+   "w": "1.000",
+   "f": 760
+  },
+  {
+   "w": "minutos",
+   "f": 767
+  },
+  {
+   "w": "pensando.",
+   "f": 778
+  },
+  {
+   "w": "El",
+   "f": 803
+  },
+  {
+   "w": "mismo",
+   "f": 807
+  },
+  {
+   "w": "tablero,",
+   "f": 815
+  },
+  {
+   "w": "pero",
+   "f": 837
+  },
+  {
+   "w": "tú",
+   "f": 844
+  },
+  {
+   "w": "ya",
+   "f": 850
+  },
+  {
+   "w": "eres",
+   "f": 854
+  },
+  {
+   "w": "otro.",
+   "f": 861
+  },
+  {
+   "w": "Comenta",
+   "f": 880
+  },
+  {
+   "w": "\"yo\"",
+   "f": 895
+  },
+  {
+   "w": "si",
+   "f": 913
+  },
+  {
+   "w": "empiezas",
+   "f": 916
+  },
+  {
+   "w": "hoy.",
+   "f": 928
+  }
+ ]
+}

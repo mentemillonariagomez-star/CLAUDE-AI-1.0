@@ -1,0 +1,221 @@
+{
+ "habito": "50 TIROS A LA CANASTA",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "ENCESTES DE 50",
+ "cartel": "50 TIROS A LA CANASTA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 40,
+  "sufijo": "/50",
+  "etiqueta": "ENCESTES"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "50 TIROS A LA CANASTA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "lanzar",
+   "etiqueta": "ENCESTES DE 50",
+   "objeto": "canasta+pelota-lejos",
+   "objetoB": "canasta-entra",
+   "cara": "rendido",
+   "caraB": "sonrisa",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "NO LE ATINAS NI UNA.",
+   "color": "rojo",
+   "objeto": "canasta-falla",
+   "cara": "esfuerzo",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "REBOTA LEJOS.",
+   "color": "rojo",
+   "objeto": "canasta+pelota-lejos",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "TIRO 20: TE CANSAS.",
+   "color": "blanco",
+   "pose2": "caido",
+   "objeto": "canasta",
+   "mano": "pelota",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    1
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 28,
+   "golpePalabra": 33
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "canasta-falla",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    2
+   ],
+   "dur": 30,
+   "palabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "5 DE 50.",
+   "color": "cian",
+   "objeto": "canasta-entra",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    5,
+    5
+   ],
+   "dur": 30,
+   "palabra": 42
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "LA MITAD ADENTRO.",
+   "color": "blanco",
+   "objeto": "canasta-entra",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    25,
+    25
+   ],
+   "dur": 30,
+   "palabra": 48
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "YA NO PERSIGUES\nLA PELOTA.",
+   "color": "blanco",
+   "objeto": "canasta-entra",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 30,
+   "palabra": 53
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "LANZAS SIN PENSAR\nY ENTRA.",
+   "color": "oro",
+   "objeto": "canasta-entra",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    40,
+    40
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "lanzar",
+   "titulo": "5.000 TIROS.",
+   "color": "blanco",
+   "objeto": "canasta-entra",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    40,
+    40
+   ],
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "lanzar",
+   "titulo": "LA MISMA CANASTA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "canasta",
+   "dur": 30,
+   "palabra": 72
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    40,
+    40
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 75
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 80
+  }
+ ]
+}

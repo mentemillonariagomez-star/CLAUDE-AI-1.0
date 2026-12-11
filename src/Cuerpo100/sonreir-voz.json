@@ -1,0 +1,560 @@
+{
+ "habito": "SONREÍRLE A ALGUIEN",
+ "subtitulo": "CADA DÍA · 100 DÍAS",
+ "grafica": "SONRISAS REGALADAS",
+ "cartel": "SONREÍRLE A ALGUIEN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "SONRISAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "SONREÍRLE A ALGUIEN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "sonreir",
+   "etiqueta": "SONRISAS REGALADAS",
+   "objeto": "gente-seria",
+   "objetoB": "gente-sonrie",
+   "cara": "serio",
+   "caraB": "sonrisa",
+   "dur": 88,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 70,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE SIENTES RARO.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 0.7,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 60,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "NADIE TE DEVUELVE\nLA SONRISA.",
+   "color": "rojo",
+   "objeto": "gente-seria",
+   "cara": "sonrisa",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 44,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "PERSONA 3:\nTE RINDES.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "gente-seria",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    3,
+    3
+   ],
+   "golpe": 33,
+   "dur": 57,
+   "palabra": 25,
+   "golpePalabra": 31
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "sonrisa",
+   "dia": 2,
+   "t": [
+    3,
+    4
+   ],
+   "dur": 80,
+   "palabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE SALUDAN PRIMERO.",
+   "color": "cian",
+   "objeto": "gente-sonrie",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    7,
+    7
+   ],
+   "dur": 76,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "SONRÍES SIN PENSARLO.",
+   "color": "blanco",
+   "objeto": "corazones",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 77,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO TE SIENTES RARO.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 41,
+   "palabra": 52
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "BUEN HUMOR AUNQUE\nEL DÍA VAYA MAL.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · SEROTONINA",
+   "dia": 60,
+   "revela": true,
+   "dur": 111,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "100 SONRISAS\nREGALADAS.",
+   "color": "blanco",
+   "objeto": "gente-sonrie+corazones",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 74,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sonreir",
+   "titulo": "LA MISMA CALLE.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 43,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 87,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Sonreírle",
+   "f": 2
+  },
+  {
+   "w": "a",
+   "f": 19
+  },
+  {
+   "w": "alguien",
+   "f": 21
+  },
+  {
+   "w": "cada",
+   "f": 32
+  },
+  {
+   "w": "día",
+   "f": 39
+  },
+  {
+   "w": "durante",
+   "f": 46
+  },
+  {
+   "w": "100",
+   "f": 59
+  },
+  {
+   "w": "días.",
+   "f": 67
+  },
+  {
+   "w": "El",
+   "f": 91
+  },
+  {
+   "w": "día",
+   "f": 95
+  },
+  {
+   "w": "60",
+   "f": 107
+  },
+  {
+   "w": "no",
+   "f": 126
+  },
+  {
+   "w": "te",
+   "f": 130
+  },
+  {
+   "w": "lo",
+   "f": 133
+  },
+  {
+   "w": "esperas.",
+   "f": 136
+  },
+  {
+   "w": "Día",
+   "f": 161
+  },
+  {
+   "w": "1:",
+   "f": 169
+  },
+  {
+   "w": "te",
+   "f": 187
+  },
+  {
+   "w": "sientes",
+   "f": 191
+  },
+  {
+   "w": "raro,",
+   "f": 202
+  },
+  {
+   "w": "nadie",
+   "f": 221
+  },
+  {
+   "w": "te",
+   "f": 229
+  },
+  {
+   "w": "devuelve",
+   "f": 232
+  },
+  {
+   "w": "la",
+   "f": 242
+  },
+  {
+   "w": "sonrisa",
+   "f": 245
+  },
+  {
+   "w": "y",
+   "f": 265
+  },
+  {
+   "w": "a",
+   "f": 267
+  },
+  {
+   "w": "la",
+   "f": 269
+  },
+  {
+   "w": "tercera",
+   "f": 272
+  },
+  {
+   "w": "persona",
+   "f": 282
+  },
+  {
+   "w": "te",
+   "f": 294
+  },
+  {
+   "w": "rindes.",
+   "f": 298
+  },
+  {
+   "w": "Pero",
+   "f": 322
+  },
+  {
+   "w": "al",
+   "f": 327
+  },
+  {
+   "w": "día",
+   "f": 330
+  },
+  {
+   "w": "siguiente",
+   "f": 336
+  },
+  {
+   "w": "lo",
+   "f": 359
+  },
+  {
+   "w": "intentas",
+   "f": 362
+  },
+  {
+   "w": "otra",
+   "f": 376
+  },
+  {
+   "w": "vez.",
+   "f": 383
+  },
+  {
+   "w": "Día",
+   "f": 402
+  },
+  {
+   "w": "7:",
+   "f": 410
+  },
+  {
+   "w": "la",
+   "f": 430
+  },
+  {
+   "w": "gente",
+   "f": 434
+  },
+  {
+   "w": "te",
+   "f": 442
+  },
+  {
+   "w": "saluda",
+   "f": 445
+  },
+  {
+   "w": "primero.",
+   "f": 455
+  },
+  {
+   "w": "Día",
+   "f": 478
+  },
+  {
+   "w": "30:",
+   "f": 484
+  },
+  {
+   "w": "sonríes",
+   "f": 506
+  },
+  {
+   "w": "sin",
+   "f": 524
+  },
+  {
+   "w": "pensarlo.",
+   "f": 530
+  },
+  {
+   "w": "Ya",
+   "f": 555
+  },
+  {
+   "w": "no",
+   "f": 559
+  },
+  {
+   "w": "te",
+   "f": 561
+  },
+  {
+   "w": "sientes",
+   "f": 565
+  },
+  {
+   "w": "raro.",
+   "f": 574
+  },
+  {
+   "w": "Y",
+   "f": 594
+  },
+  {
+   "w": "el",
+   "f": 596
+  },
+  {
+   "w": "día",
+   "f": 600
+  },
+  {
+   "w": "60:",
+   "f": 612
+  },
+  {
+   "w": "tu",
+   "f": 632
+  },
+  {
+   "w": "humor",
+   "f": 635
+  },
+  {
+   "w": "mejora",
+   "f": 645
+  },
+  {
+   "w": "aunque",
+   "f": 661
+  },
+  {
+   "w": "el",
+   "f": 670
+  },
+  {
+   "w": "día",
+   "f": 674
+  },
+  {
+   "w": "vaya",
+   "f": 681
+  },
+  {
+   "w": "mal.",
+   "f": 688
+  },
+  {
+   "w": "Día",
+   "f": 707
+  },
+  {
+   "w": "100:",
+   "f": 714
+  },
+  {
+   "w": "100",
+   "f": 731
+  },
+  {
+   "w": "sonrisas",
+   "f": 738
+  },
+  {
+   "w": "regaladas.",
+   "f": 753
+  },
+  {
+   "w": "La",
+   "f": 781
+  },
+  {
+   "w": "misma",
+   "f": 784
+  },
+  {
+   "w": "calle,",
+   "f": 793
+  },
+  {
+   "w": "pero",
+   "f": 811
+  },
+  {
+   "w": "tú",
+   "f": 818
+  },
+  {
+   "w": "ya",
+   "f": 823
+  },
+  {
+   "w": "eres",
+   "f": 827
+  },
+  {
+   "w": "otro.",
+   "f": 835
+  },
+  {
+   "w": "Comenta",
+   "f": 854
+  },
+  {
+   "w": "\"yo\"",
+   "f": 867
+  },
+  {
+   "w": "si",
+   "f": 884
+  },
+  {
+   "w": "empiezas",
+   "f": 886
+  },
+  {
+   "w": "hoy.",
+   "f": 898
+  }
+ ]
+}

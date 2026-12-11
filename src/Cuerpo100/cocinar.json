@@ -1,0 +1,218 @@
+{
+ "habito": "COCINAR TU COMIDA",
+ "subtitulo": "100 DÍAS",
+ "grafica": "PLATOS QUE DOMINAS",
+ "cartel": "COCINAR TU COMIDA",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 20,
+  "etiqueta": "PLATOS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "COCINAR TU COMIDA\n100 DÍAS",
+   "color": "blanco",
+   "pose": "encorvado",
+   "pose2": "fuerza",
+   "etiqueta": "PLATOS QUE DOMINAS",
+   "objeto": "hamburguesa",
+   "objetoB": "estufa",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 7
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿QUÉ COCINO?",
+   "color": "rojo",
+   "objeto": "estufa",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 14
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "SE QUEMA EL ARROZ.",
+   "color": "rojo",
+   "objeto": "estufa-humo",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "PIDES COMIDA RÁPIDA.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "hamburguesa",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 25,
+   "golpePalabra": 27
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "estufa",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "3 PLATOS SIN RECETA.",
+   "color": "cian",
+   "objeto": "estufa",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 7,
+   "t": [
+    3,
+    3
+   ],
+   "dur": 30,
+   "palabra": 38
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "GASTAS LA MITAD.",
+   "color": "blanco",
+   "objeto": "alcancia",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    10,
+    10
+   ],
+   "dur": 30,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO PIDES\nA DOMICILIO.",
+   "color": "blanco",
+   "objeto": "hamburguesa-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    15,
+    15
+   ],
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "LA ROPA TE\nQUEDA FLOJA.",
+   "color": "oro",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "rayos": true,
+   "dia": 60,
+   "t": [
+    18,
+    18
+   ],
+   "revela": true,
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoCome",
+   "titulo": "100 COMIDAS\nHECHAS POR TI.",
+   "color": "blanco",
+   "objeto": "silla+ensalada",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "dur": 30,
+   "palabra": 67
+  },
+  {
+   "escena": "fantasma",
+   "pose": "pie",
+   "titulo": "LA MISMA COCINA.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "estufa",
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    20,
+    20
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 82
+  }
+ ]
+}

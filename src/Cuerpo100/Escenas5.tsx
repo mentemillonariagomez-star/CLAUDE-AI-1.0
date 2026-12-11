@@ -3,6 +3,7 @@
 import { interpolate } from "remotion";
 import { ANTON, Etiqueta } from "./Escenas";
 import { Figura, Pose, POSES } from "./Figura";
+import { Accesorio6, Objeto6 } from "./Escenas6";
 
 const Mesa = () => (
   <g>
@@ -213,7 +214,7 @@ export const Objeto5: React.FC<{ tipo?: string; frame: number }> = ({ tipo, fram
     case "amigos":
       return <Amigos frame={frame} />;
     default:
-      return null;
+      return <Objeto6 tipo={tipo} frame={frame} />;
   }
 };
 
@@ -257,7 +258,7 @@ export const Accesorio: React.FC<{ tipo?: string; pose: Pose; frame: number }> =
         </g>
       );
     default:
-      return null;
+      return <Accesorio6 tipo={tipo} pose={pose} frame={frame} />;
   }
 };
 

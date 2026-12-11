@@ -1,0 +1,209 @@
+{
+ "habito": "SONREÍRLE A ALGUIEN",
+ "subtitulo": "CADA DÍA · 100 DÍAS",
+ "grafica": "SONRISAS REGALADAS",
+ "cartel": "SONREÍRLE A ALGUIEN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 0,
+  "meta": 100,
+  "etiqueta": "SONRISAS"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "SONREÍRLE A ALGUIEN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pie",
+   "pose2": "sonreir",
+   "etiqueta": "SONRISAS REGALADAS",
+   "objeto": "gente-seria",
+   "objetoB": "gente-sonrie",
+   "cara": "serio",
+   "caraB": "sonrisa",
+   "dur": 30,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 30,
+   "palabra": 8
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE SIENTES RARO.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 0.7,
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "dur": 30,
+   "palabra": 15
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "NADIE TE DEVUELVE\nLA SONRISA.",
+   "color": "rojo",
+   "objeto": "gente-seria",
+   "cara": "sonrisa",
+   "dia": 1,
+   "t": [
+    1,
+    1
+   ],
+   "dur": 30,
+   "palabra": 20
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "PERSONA 3:\nTE RINDES.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "objeto": "gente-seria",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    3,
+    3
+   ],
+   "golpe": 9,
+   "dur": 30,
+   "palabra": 25,
+   "golpePalabra": 31
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "sonrisa",
+   "dia": 2,
+   "t": [
+    3,
+    4
+   ],
+   "dur": 30,
+   "palabra": 32
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "TE SALUDAN PRIMERO.",
+   "color": "cian",
+   "objeto": "gente-sonrie",
+   "cara": "sonrisa",
+   "dia": 7,
+   "t": [
+    7,
+    7
+   ],
+   "dur": 30,
+   "palabra": 40
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "SONRÍES SIN PENSARLO.",
+   "color": "blanco",
+   "objeto": "corazones",
+   "cara": "sonrisa",
+   "dia": 30,
+   "t": [
+    30,
+    30
+   ],
+   "dur": 30,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO TE SIENTES RARO.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    45,
+    45
+   ],
+   "dur": 30,
+   "palabra": 52
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "BUEN HUMOR AUNQUE\nEL DÍA VAYA MAL.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · SEROTONINA",
+   "dia": 60,
+   "revela": true,
+   "dur": 30,
+   "palabra": 58
+  },
+  {
+   "escena": "sala",
+   "pose": "sonreir",
+   "titulo": "100 SONRISAS\nREGALADAS.",
+   "color": "blanco",
+   "objeto": "gente-sonrie+corazones",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "dur": 30,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sonreir",
+   "titulo": "LA MISMA CALLE.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 30,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    100,
+    100
+   ],
+   "meta": true,
+   "dur": 30,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    0,
+    0
+   ],
+   "cta": true,
+   "dur": 30,
+   "palabra": 82
+  }
+ ]
+}

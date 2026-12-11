@@ -1,0 +1,578 @@
+{
+ "habito": "RODILLAS AL PECHO",
+ "subtitulo": "2 MIN · 100 DÍAS",
+ "grafica": "TIEMPO SIN PARAR",
+ "cartel": "RODILLAS AL PECHO",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 60,
+  "meta": 120,
+  "sufijo": "/2:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "RODILLAS AL PECHO\n2 MIN · 100 DÍAS",
+   "color": "blanco",
+   "pose": "caido",
+   "pose2": "rodillas",
+   "etiqueta": "TIEMPO SIN PARAR",
+   "dur": 110,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 70,
+   "palabra": 11
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "TE FALTA EL AIRE.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1,
+   "dia": 1,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 59,
+   "palabra": 18
+  },
+  {
+   "escena": "sala",
+   "pose": "camina",
+   "titulo": "SE TE BAJAN\nLAS RODILLAS.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 1,
+   "t": [
+    30,
+    50
+   ],
+   "dur": 46,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "MINUTO 1:\nTE DETIENES.",
+   "color": "blanco",
+   "pose2": "caido",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    55,
+    60
+   ],
+   "golpe": 38,
+   "dur": 64,
+   "palabra": 29,
+   "golpePalabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    30
+   ],
+   "dur": 80,
+   "palabra": 35
+  },
+  {
+   "escena": "corazon",
+   "titulo": "EL CORAZÓN SE\nCALMA RÁPIDO.",
+   "color": "cian",
+   "modo": "fuerte",
+   "etiqueta": "CORAZÓN · RECUPERACIÓN",
+   "dia": 7,
+   "dur": 82,
+   "palabra": 43
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "2 MINUTOS SIN PARAR.",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    110,
+    120
+   ],
+   "dur": 83,
+   "palabra": 51
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "YA NO TE DETIENES.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 37,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "corre",
+   "titulo": "ALCANZAS EL\nAUTOBÚS.",
+   "color": "oro",
+   "objeto": "autobus",
+   "cara": "sonrisa",
+   "dia": 60,
+   "t": [
+    120,
+    120
+   ],
+   "revela": true,
+   "dur": 104,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "rodillas",
+   "titulo": "200 MINUTOS\nDE CARDIO.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    120,
+    120
+   ],
+   "dur": 77,
+   "palabra": 74
+  },
+  {
+   "escena": "fantasma",
+   "pose": "rodillas",
+   "titulo": "EL MISMO PASILLO.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 35,
+   "palabra": 80
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    120,
+    120
+   ],
+   "meta": true,
+   "dur": 53,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    60,
+    60
+   ],
+   "cta": true,
+   "dur": 82,
+   "palabra": 88
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Dos",
+   "f": 2
+  },
+  {
+   "w": "minutos",
+   "f": 9
+  },
+  {
+   "w": "de",
+   "f": 20
+  },
+  {
+   "w": "rodillas",
+   "f": 23
+  },
+  {
+   "w": "al",
+   "f": 37
+  },
+  {
+   "w": "pecho",
+   "f": 41
+  },
+  {
+   "w": "al",
+   "f": 57
+  },
+  {
+   "w": "día",
+   "f": 62
+  },
+  {
+   "w": "durante",
+   "f": 69
+  },
+  {
+   "w": "100",
+   "f": 82
+  },
+  {
+   "w": "días.",
+   "f": 90
+  },
+  {
+   "w": "El",
+   "f": 113
+  },
+  {
+   "w": "día",
+   "f": 117
+  },
+  {
+   "w": "60",
+   "f": 129
+  },
+  {
+   "w": "no",
+   "f": 147
+  },
+  {
+   "w": "te",
+   "f": 152
+  },
+  {
+   "w": "lo",
+   "f": 155
+  },
+  {
+   "w": "esperas.",
+   "f": 158
+  },
+  {
+   "w": "Día",
+   "f": 183
+  },
+  {
+   "w": "1:",
+   "f": 191
+  },
+  {
+   "w": "te",
+   "f": 209
+  },
+  {
+   "w": "falta",
+   "f": 213
+  },
+  {
+   "w": "el",
+   "f": 220
+  },
+  {
+   "w": "aire,",
+   "f": 224
+  },
+  {
+   "w": "se",
+   "f": 242
+  },
+  {
+   "w": "te",
+   "f": 245
+  },
+  {
+   "w": "bajan",
+   "f": 249
+  },
+  {
+   "w": "las",
+   "f": 257
+  },
+  {
+   "w": "rodillas",
+   "f": 261
+  },
+  {
+   "w": "y",
+   "f": 288
+  },
+  {
+   "w": "al",
+   "f": 290
+  },
+  {
+   "w": "minuto",
+   "f": 294
+  },
+  {
+   "w": "1",
+   "f": 315
+  },
+  {
+   "w": "te",
+   "f": 323
+  },
+  {
+   "w": "detienes.",
+   "f": 326
+  },
+  {
+   "w": "Pero",
+   "f": 352
+  },
+  {
+   "w": "al",
+   "f": 357
+  },
+  {
+   "w": "día",
+   "f": 360
+  },
+  {
+   "w": "siguiente",
+   "f": 365
+  },
+  {
+   "w": "lo",
+   "f": 389
+  },
+  {
+   "w": "intentas",
+   "f": 392
+  },
+  {
+   "w": "otra",
+   "f": 407
+  },
+  {
+   "w": "vez.",
+   "f": 414
+  },
+  {
+   "w": "Día",
+   "f": 432
+  },
+  {
+   "w": "7:",
+   "f": 440
+  },
+  {
+   "w": "tu",
+   "f": 460
+  },
+  {
+   "w": "corazón",
+   "f": 463
+  },
+  {
+   "w": "se",
+   "f": 475
+  },
+  {
+   "w": "calma",
+   "f": 479
+  },
+  {
+   "w": "más",
+   "f": 487
+  },
+  {
+   "w": "rápido.",
+   "f": 492
+  },
+  {
+   "w": "Día",
+   "f": 514
+  },
+  {
+   "w": "30:",
+   "f": 522
+  },
+  {
+   "w": "haces",
+   "f": 544
+  },
+  {
+   "w": "los",
+   "f": 553
+  },
+  {
+   "w": "2",
+   "f": 557
+  },
+  {
+   "w": "minutos",
+   "f": 562
+  },
+  {
+   "w": "sin",
+   "f": 573
+  },
+  {
+   "w": "parar.",
+   "f": 578
+  },
+  {
+   "w": "Ya",
+   "f": 597
+  },
+  {
+   "w": "no",
+   "f": 601
+  },
+  {
+   "w": "te",
+   "f": 604
+  },
+  {
+   "w": "detienes.",
+   "f": 607
+  },
+  {
+   "w": "Y",
+   "f": 631
+  },
+  {
+   "w": "el",
+   "f": 634
+  },
+  {
+   "w": "día",
+   "f": 637
+  },
+  {
+   "w": "60:",
+   "f": 649
+  },
+  {
+   "w": "corres",
+   "f": 666
+  },
+  {
+   "w": "para",
+   "f": 676
+  },
+  {
+   "w": "alcanzar",
+   "f": 681
+  },
+  {
+   "w": "el",
+   "f": 693
+  },
+  {
+   "w": "autobús",
+   "f": 696
+  },
+  {
+   "w": "sin",
+   "f": 708
+  },
+  {
+   "w": "cansarte.",
+   "f": 713
+  },
+  {
+   "w": "Día",
+   "f": 738
+  },
+  {
+   "w": "100:",
+   "f": 745
+  },
+  {
+   "w": "200",
+   "f": 764
+  },
+  {
+   "w": "minutos",
+   "f": 779
+  },
+  {
+   "w": "de",
+   "f": 790
+  },
+  {
+   "w": "cardio.",
+   "f": 793
+  },
+  {
+   "w": "El",
+   "f": 815
+  },
+  {
+   "w": "mismo",
+   "f": 819
+  },
+  {
+   "w": "pasillo,",
+   "f": 828
+  },
+  {
+   "w": "pero",
+   "f": 850
+  },
+  {
+   "w": "tú",
+   "f": 857
+  },
+  {
+   "w": "ya",
+   "f": 872
+  },
+  {
+   "w": "eres",
+   "f": 876
+  },
+  {
+   "w": "otro.",
+   "f": 883
+  },
+  {
+   "w": "Comenta",
+   "f": 903
+  },
+  {
+   "w": "\"yo\"",
+   "f": 915
+  },
+  {
+   "w": "si",
+   "f": 928
+  },
+  {
+   "w": "empiezas",
+   "f": 931
+  },
+  {
+   "w": "hoy.",
+   "f": 943
+  }
+ ]
+}

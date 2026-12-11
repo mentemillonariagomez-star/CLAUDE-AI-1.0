@@ -1,0 +1,541 @@
+{
+ "habito": "50 ELEVACIONES DE TALÓN",
+ "subtitulo": "AL DÍA · 100 DÍAS",
+ "grafica": "ELEVACIONES SEGUIDAS",
+ "cartel": "50 ELEVACIONES DE TALÓN",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 30,
+  "meta": 50,
+  "sufijo": "/50"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "50 ELEVACIONES DE TALÓN\n100 DÍAS",
+   "color": "blanco",
+   "pose": "pared",
+   "pose2": "talones",
+   "etiqueta": "ELEVACIONES SEGUIDAS",
+   "objeto": "pared",
+   "dur": 101,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 63,
+   "palabra": 9
+  },
+  {
+   "escena": "sala",
+   "pose": "talones",
+   "titulo": "PIERDES EL EQUILIBRIO.",
+   "color": "rojo",
+   "cara": "esfuerzo",
+   "tiembla": 1.6,
+   "dia": 1,
+   "t": [
+    0,
+    8
+   ],
+   "dur": 64,
+   "palabra": 16
+  },
+  {
+   "escena": "musculo",
+   "titulo": "ARDEN LAS PANTORRILLAS.",
+   "color": "rojo",
+   "modo": "limite",
+   "etiqueta": "PANTORRILLAS · ÁCIDO",
+   "dia": 1,
+   "dur": 46,
+   "palabra": 21
+  },
+  {
+   "escena": "sala",
+   "pose": "talones",
+   "titulo": "LA 30: TE DETIENES.",
+   "color": "blanco",
+   "pose2": "encorvado",
+   "cara": "rendido",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    28,
+    30
+   ],
+   "golpe": 26,
+   "dur": 51,
+   "palabra": 25,
+   "golpePalabra": 30
+  },
+  {
+   "escena": "sala",
+   "pose": "talones",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "cara": "esfuerzo",
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 84,
+   "palabra": 31
+  },
+  {
+   "escena": "musculo",
+   "titulo": "TOBILLOS FIRMES.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "TOBILLOS · ESTABILIDAD",
+   "dia": 7,
+   "dur": 90,
+   "palabra": 39
+  },
+  {
+   "escena": "sala",
+   "pose": "talones",
+   "titulo": "50 SIN PARAR.",
+   "color": "blanco",
+   "cara": "esfuerzo",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    45,
+    50
+   ],
+   "dur": 78,
+   "palabra": 47
+  },
+  {
+   "escena": "sala",
+   "pose": "talones",
+   "titulo": "YA NO PIERDES\nEL EQUILIBRIO.",
+   "color": "blanco",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    50,
+    50
+   ],
+   "dur": 50,
+   "palabra": 53
+  },
+  {
+   "escena": "escaleras",
+   "titulo": "ESCALERAS\nDE 2 EN 2.",
+   "color": "oro",
+   "etiqueta": "PIERNAS · IMPULSO",
+   "dia": 60,
+   "revela": true,
+   "dur": 93,
+   "palabra": 59
+  },
+  {
+   "escena": "sala",
+   "pose": "talones",
+   "titulo": "5.000 ELEVACIONES.",
+   "color": "blanco",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    50,
+    50
+   ],
+   "dur": 61,
+   "palabra": 69
+  },
+  {
+   "escena": "fantasma",
+   "pose": "talones",
+   "titulo": "LOS MISMOS TENIS.",
+   "color": "oro",
+   "dia": 100,
+   "dur": 35,
+   "palabra": 74
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    50,
+    50
+   ],
+   "meta": true,
+   "dur": 50,
+   "palabra": 77
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    30,
+    30
+   ],
+   "cta": true,
+   "dur": 101,
+   "palabra": 82
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Cincuenta",
+   "f": 2
+  },
+  {
+   "w": "elevaciones",
+   "f": 15
+  },
+  {
+   "w": "de",
+   "f": 32
+  },
+  {
+   "w": "talones",
+   "f": 35
+  },
+  {
+   "w": "al",
+   "f": 47
+  },
+  {
+   "w": "día",
+   "f": 50
+  },
+  {
+   "w": "durante",
+   "f": 61
+  },
+  {
+   "w": "100",
+   "f": 75
+  },
+  {
+   "w": "días.",
+   "f": 82
+  },
+  {
+   "w": "El",
+   "f": 104
+  },
+  {
+   "w": "día",
+   "f": 107
+  },
+  {
+   "w": "60",
+   "f": 123
+  },
+  {
+   "w": "no",
+   "f": 132
+  },
+  {
+   "w": "te",
+   "f": 136
+  },
+  {
+   "w": "lo",
+   "f": 139
+  },
+  {
+   "w": "esperas.",
+   "f": 142
+  },
+  {
+   "w": "Día",
+   "f": 167
+  },
+  {
+   "w": "uno:",
+   "f": 175
+  },
+  {
+   "w": "pierdes",
+   "f": 192
+  },
+  {
+   "w": "el",
+   "f": 202
+  },
+  {
+   "w": "equilibrio,",
+   "f": 205
+  },
+  {
+   "w": "te",
+   "f": 231
+  },
+  {
+   "w": "arden",
+   "f": 235
+  },
+  {
+   "w": "las",
+   "f": 243
+  },
+  {
+   "w": "pantorrillas",
+   "f": 248
+  },
+  {
+   "w": "y",
+   "f": 277
+  },
+  {
+   "w": "en",
+   "f": 280
+  },
+  {
+   "w": "la",
+   "f": 283
+  },
+  {
+   "w": "30",
+   "f": 286
+  },
+  {
+   "w": "te",
+   "f": 299
+  },
+  {
+   "w": "detienes.",
+   "f": 303
+  },
+  {
+   "w": "Pero",
+   "f": 328
+  },
+  {
+   "w": "al",
+   "f": 334
+  },
+  {
+   "w": "día",
+   "f": 337
+  },
+  {
+   "w": "siguiente",
+   "f": 344
+  },
+  {
+   "w": "lo",
+   "f": 367
+  },
+  {
+   "w": "intentas",
+   "f": 370
+  },
+  {
+   "w": "otra",
+   "f": 386
+  },
+  {
+   "w": "vez.",
+   "f": 393
+  },
+  {
+   "w": "Día",
+   "f": 412
+  },
+  {
+   "w": "siete:",
+   "f": 419
+  },
+  {
+   "w": "tus",
+   "f": 440
+  },
+  {
+   "w": "tobillos",
+   "f": 445
+  },
+  {
+   "w": "se",
+   "f": 458
+  },
+  {
+   "w": "sienten",
+   "f": 461
+  },
+  {
+   "w": "más",
+   "f": 473
+  },
+  {
+   "w": "firmes.",
+   "f": 479
+  },
+  {
+   "w": "Día",
+   "f": 502
+  },
+  {
+   "w": "30:",
+   "f": 513
+  },
+  {
+   "w": "haces",
+   "f": 531
+  },
+  {
+   "w": "50",
+   "f": 549
+  },
+  {
+   "w": "sin",
+   "f": 556
+  },
+  {
+   "w": "parar.",
+   "f": 561
+  },
+  {
+   "w": "Ya",
+   "f": 580
+  },
+  {
+   "w": "no",
+   "f": 584
+  },
+  {
+   "w": "pierdes",
+   "f": 588
+  },
+  {
+   "w": "el",
+   "f": 598
+  },
+  {
+   "w": "equilibrio.",
+   "f": 601
+  },
+  {
+   "w": "Y",
+   "f": 627
+  },
+  {
+   "w": "el",
+   "f": 630
+  },
+  {
+   "w": "día",
+   "f": 634
+  },
+  {
+   "w": "60:",
+   "f": 646
+  },
+  {
+   "w": "subes",
+   "f": 664
+  },
+  {
+   "w": "las",
+   "f": 673
+  },
+  {
+   "w": "escaleras",
+   "f": 677
+  },
+  {
+   "w": "de",
+   "f": 692
+  },
+  {
+   "w": "dos",
+   "f": 695
+  },
+  {
+   "w": "en",
+   "f": 700
+  },
+  {
+   "w": "dos.",
+   "f": 704
+  },
+  {
+   "w": "Día",
+   "f": 723
+  },
+  {
+   "w": "100:",
+   "f": 730
+  },
+  {
+   "w": "5.000",
+   "f": 747
+  },
+  {
+   "w": "elevaciones.",
+   "f": 754
+  },
+  {
+   "w": "Los",
+   "f": 784
+  },
+  {
+   "w": "mismos",
+   "f": 790
+  },
+  {
+   "w": "tenis,",
+   "f": 799
+  },
+  {
+   "w": "pero",
+   "f": 819
+  },
+  {
+   "w": "tú",
+   "f": 826
+  },
+  {
+   "w": "ya",
+   "f": 836
+  },
+  {
+   "w": "eres",
+   "f": 841
+  },
+  {
+   "w": "otro.",
+   "f": 849
+  },
+  {
+   "w": "Comenta",
+   "f": 869
+  },
+  {
+   "w": "\"yo\"",
+   "f": 892
+  },
+  {
+   "w": "si",
+   "f": 910
+  },
+  {
+   "w": "empiezas",
+   "f": 914
+  },
+  {
+   "w": "hoy.",
+   "f": 927
+  }
+ ]
+}

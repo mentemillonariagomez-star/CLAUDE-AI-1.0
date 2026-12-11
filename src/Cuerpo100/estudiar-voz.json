@@ -1,0 +1,576 @@
+{
+ "habito": "ESTUDIAR SIN CELULAR",
+ "subtitulo": "25 MIN · 100 DÍAS",
+ "grafica": "MINUTOS ENFOCADO",
+ "cartel": "ESTUDIAR SIN CELULAR",
+ "cuenta": {
+  "fmt": "num",
+  "ini": 10,
+  "meta": 25,
+  "sufijo": "/25 MIN"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "ESTUDIAR 25 MIN\nSIN CELULAR",
+   "color": "blanco",
+   "pose": "sentadoTriste",
+   "pose2": "sentadoLee",
+   "etiqueta": "MINUTOS ENFOCADO",
+   "objeto": "silla+libro-cel",
+   "objetoB": "silla+libro",
+   "dur": 112,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 76,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "MIRAS EL CELULAR\nCADA 2 MINUTOS.",
+   "color": "rojo",
+   "objeto": "silla+libro-cel",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    2,
+    4
+   ],
+   "dur": 86,
+   "palabra": 17
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "NO ENTIENDES NADA.",
+   "color": "rojo",
+   "modo": "antojo",
+   "etiqueta": "CEREBRO · DISPERSO",
+   "dia": 1,
+   "dur": 25,
+   "palabra": 25
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "MINUTO 10: LO DEJAS.",
+   "color": "blanco",
+   "pose2": "sentadoTriste",
+   "objeto": "silla+libro",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    8,
+    10
+   ],
+   "golpe": 35,
+   "dur": 58,
+   "palabra": 28,
+   "golpePalabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "silla+libro",
+   "cara": "serio",
+   "dia": 2,
+   "t": [
+    0,
+    12
+   ],
+   "dur": 88,
+   "palabra": 35
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "25 MINUTOS COMPLETOS.",
+   "color": "cian",
+   "objeto": "silla+libro",
+   "cara": "serio",
+   "rayos": true,
+   "dia": 7,
+   "t": [
+    20,
+    25
+   ],
+   "dur": 88,
+   "palabra": 43
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "RECUERDAS LO DE\nLA SEMANA PASADA.",
+   "color": "blanco",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · MEMORIA",
+   "dia": 30,
+   "dur": 96,
+   "palabra": 49
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "YA NO MIRAS\nEL CELULAR.",
+   "color": "blanco",
+   "objeto": "celular-no",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    25,
+    25
+   ],
+   "dur": 42,
+   "palabra": 58
+  },
+  {
+   "escena": "cerebro",
+   "titulo": "APRENDES EN LA\nMITAD DEL TIEMPO.",
+   "color": "oro",
+   "modo": "calma",
+   "etiqueta": "CEREBRO · ENFOQUE",
+   "dia": 60,
+   "revela": true,
+   "dur": 97,
+   "palabra": 64
+  },
+  {
+   "escena": "sala",
+   "pose": "sentadoLee",
+   "titulo": "40 HORAS ENFOCADO.",
+   "color": "blanco",
+   "objeto": "silla+libro",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    25,
+    25
+   ],
+   "dur": 83,
+   "palabra": 73
+  },
+  {
+   "escena": "fantasma",
+   "pose": "sentadoLee",
+   "titulo": "EL MISMO ESCRITORIO.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "silla+libro",
+   "dur": 37,
+   "palabra": 80
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    25,
+    25
+   ],
+   "meta": true,
+   "dur": 41,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    10,
+    10
+   ],
+   "cta": true,
+   "dur": 84,
+   "palabra": 88
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Estudiar",
+   "f": 2
+  },
+  {
+   "w": "25",
+   "f": 18
+  },
+  {
+   "w": "minutos",
+   "f": 32
+  },
+  {
+   "w": "sin",
+   "f": 44
+  },
+  {
+   "w": "celular",
+   "f": 50
+  },
+  {
+   "w": "cada",
+   "f": 62
+  },
+  {
+   "w": "día",
+   "f": 69
+  },
+  {
+   "w": "durante",
+   "f": 76
+  },
+  {
+   "w": "100",
+   "f": 88
+  },
+  {
+   "w": "días.",
+   "f": 95
+  },
+  {
+   "w": "El",
+   "f": 115
+  },
+  {
+   "w": "día",
+   "f": 119
+  },
+  {
+   "w": "60",
+   "f": 136
+  },
+  {
+   "w": "no",
+   "f": 155
+  },
+  {
+   "w": "te",
+   "f": 159
+  },
+  {
+   "w": "lo",
+   "f": 163
+  },
+  {
+   "w": "esperas.",
+   "f": 165
+  },
+  {
+   "w": "Día",
+   "f": 191
+  },
+  {
+   "w": "1:",
+   "f": 199
+  },
+  {
+   "w": "miras",
+   "f": 215
+  },
+  {
+   "w": "el",
+   "f": 224
+  },
+  {
+   "w": "celular",
+   "f": 227
+  },
+  {
+   "w": "cada",
+   "f": 240
+  },
+  {
+   "w": "2",
+   "f": 247
+  },
+  {
+   "w": "minutos,",
+   "f": 253
+  },
+  {
+   "w": "no",
+   "f": 277
+  },
+  {
+   "w": "entiendes",
+   "f": 279
+  },
+  {
+   "w": "nada",
+   "f": 292
+  },
+  {
+   "w": "y",
+   "f": 302
+  },
+  {
+   "w": "a",
+   "f": 304
+  },
+  {
+   "w": "los",
+   "f": 306
+  },
+  {
+   "w": "10",
+   "f": 310
+  },
+  {
+   "w": "minutos",
+   "f": 316
+  },
+  {
+   "w": "lo",
+   "f": 333
+  },
+  {
+   "w": "dejas.",
+   "f": 337
+  },
+  {
+   "w": "Pero",
+   "f": 360
+  },
+  {
+   "w": "al",
+   "f": 365
+  },
+  {
+   "w": "día",
+   "f": 369
+  },
+  {
+   "w": "siguiente",
+   "f": 376
+  },
+  {
+   "w": "lo",
+   "f": 399
+  },
+  {
+   "w": "intentas",
+   "f": 403
+  },
+  {
+   "w": "otra",
+   "f": 421
+  },
+  {
+   "w": "vez.",
+   "f": 428
+  },
+  {
+   "w": "Día",
+   "f": 448
+  },
+  {
+   "w": "7:",
+   "f": 456
+  },
+  {
+   "w": "aguantas",
+   "f": 476
+  },
+  {
+   "w": "los",
+   "f": 490
+  },
+  {
+   "w": "25",
+   "f": 497
+  },
+  {
+   "w": "minutos.",
+   "f": 512
+  },
+  {
+   "w": "Día",
+   "f": 536
+  },
+  {
+   "w": "30:",
+   "f": 543
+  },
+  {
+   "w": "recuerdas",
+   "f": 565
+  },
+  {
+   "w": "lo",
+   "f": 577
+  },
+  {
+   "w": "que",
+   "f": 580
+  },
+  {
+   "w": "estudiaste",
+   "f": 583
+  },
+  {
+   "w": "la",
+   "f": 597
+  },
+  {
+   "w": "semana",
+   "f": 601
+  },
+  {
+   "w": "pasada,",
+   "f": 610
+  },
+  {
+   "w": "ya",
+   "f": 632
+  },
+  {
+   "w": "no",
+   "f": 634
+  },
+  {
+   "w": "miras",
+   "f": 638
+  },
+  {
+   "w": "el",
+   "f": 645
+  },
+  {
+   "w": "celular.",
+   "f": 649
+  },
+  {
+   "w": "Y",
+   "f": 671
+  },
+  {
+   "w": "el",
+   "f": 674
+  },
+  {
+   "w": "día",
+   "f": 678
+  },
+  {
+   "w": "60:",
+   "f": 695
+  },
+  {
+   "w": "aprendes",
+   "f": 713
+  },
+  {
+   "w": "en",
+   "f": 725
+  },
+  {
+   "w": "la",
+   "f": 730
+  },
+  {
+   "w": "mitad",
+   "f": 733
+  },
+  {
+   "w": "del",
+   "f": 744
+  },
+  {
+   "w": "tiempo.",
+   "f": 749
+  },
+  {
+   "w": "Día",
+   "f": 771
+  },
+  {
+   "w": "100:",
+   "f": 778
+  },
+  {
+   "w": "40",
+   "f": 797
+  },
+  {
+   "w": "horas",
+   "f": 808
+  },
+  {
+   "w": "de",
+   "f": 815
+  },
+  {
+   "w": "estudio",
+   "f": 818
+  },
+  {
+   "w": "enfocado.",
+   "f": 829
+  },
+  {
+   "w": "El",
+   "f": 854
+  },
+  {
+   "w": "mismo",
+   "f": 857
+  },
+  {
+   "w": "escritorio,",
+   "f": 865
+  },
+  {
+   "w": "pero",
+   "f": 891
+  },
+  {
+   "w": "tú",
+   "f": 897
+  },
+  {
+   "w": "ya",
+   "f": 903
+  },
+  {
+   "w": "eres",
+   "f": 907
+  },
+  {
+   "w": "otro.",
+   "f": 914
+  },
+  {
+   "w": "Comenta",
+   "f": 932
+  },
+  {
+   "w": "\"yo\"",
+   "f": 943
+  },
+  {
+   "w": "si",
+   "f": 956
+  },
+  {
+   "w": "empiezas",
+   "f": 959
+  },
+  {
+   "w": "hoy.",
+   "f": 973
+  }
+ ]
+}

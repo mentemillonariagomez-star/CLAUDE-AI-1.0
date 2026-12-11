@@ -1,0 +1,596 @@
+{
+ "habito": "PLANCHA LATERAL",
+ "subtitulo": "1 MIN · 100 DÍAS",
+ "grafica": "TIEMPO AGUANTANDO",
+ "cartel": "PLANCHA LATERAL",
+ "cuenta": {
+  "fmt": "seg",
+  "ini": 15,
+  "meta": 60,
+  "sufijo": "/1:00"
+ },
+ "pro": true,
+ "tomas": [
+  {
+   "escena": "versus",
+   "titulo": "PLANCHA LATERAL\n1 MIN · 100 DÍAS",
+   "color": "blanco",
+   "pose": "lateralCae",
+   "pose2": "lateral",
+   "etiqueta": "TIEMPO AGUANTANDO",
+   "objeto": "esterilla",
+   "dur": 95,
+   "palabra": 0
+  },
+  {
+   "escena": "candado",
+   "titulo": "",
+   "color": "blanco",
+   "dur": 74,
+   "palabra": 10
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "TE TIEMBLA TODO.",
+   "color": "rojo",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 1.6,
+   "dia": 1,
+   "t": [
+    0,
+    8
+   ],
+   "dur": 71,
+   "palabra": 17
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "SE CAE LA CADERA.",
+   "color": "rojo",
+   "pose2": "lateralCae",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 1.2,
+   "dia": 1,
+   "t": [
+    8,
+    12
+   ],
+   "dur": 38,
+   "palabra": 24
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "15 SEGUNDOS:\nAL SUELO.",
+   "color": "blanco",
+   "pose2": "suelo",
+   "objeto": "esterilla",
+   "cara": "rendido",
+   "dia": 1,
+   "t": [
+    14,
+    15
+   ],
+   "golpe": 34,
+   "dur": 68,
+   "palabra": 29,
+   "golpePalabra": 34
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "OTRA VEZ.",
+   "color": "cian",
+   "objeto": "esterilla",
+   "cara": "esfuerzo",
+   "tiembla": 0.8,
+   "dia": 2,
+   "t": [
+    0,
+    20
+   ],
+   "dur": 80,
+   "palabra": 37
+  },
+  {
+   "escena": "musculo",
+   "titulo": "CINTURA MÁS FIRME.",
+   "color": "cian",
+   "modo": "repara",
+   "etiqueta": "OBLICUOS · ACTIVOS",
+   "dia": 7,
+   "dur": 82,
+   "palabra": 45
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "EL MINUTO COMPLETO.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "serio",
+   "rayos": true,
+   "dia": 30,
+   "t": [
+    50,
+    60
+   ],
+   "dur": 81,
+   "palabra": 53
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "YA NO SE CAE\nLA CADERA.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "tranquilo",
+   "dia": 45,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 45,
+   "palabra": 59
+  },
+  {
+   "escena": "columna",
+   "titulo": "ADIÓS DOLOR DE\nESPALDA BAJA.",
+   "color": "oro",
+   "modo": "blindada",
+   "etiqueta": "ESPALDA BAJA · FUERTE",
+   "dia": 60,
+   "revela": true,
+   "dur": 88,
+   "palabra": 67
+  },
+  {
+   "escena": "sala",
+   "pose": "lateral",
+   "titulo": "100 MINUTOS.",
+   "color": "blanco",
+   "objeto": "esterilla",
+   "cara": "sonrisa",
+   "meta": true,
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "dur": 80,
+   "palabra": 76
+  },
+  {
+   "escena": "fantasma",
+   "pose": "lateral",
+   "titulo": "EL MISMO TAPETE.",
+   "color": "oro",
+   "dia": 100,
+   "objeto": "esterilla",
+   "dur": 34,
+   "palabra": 83
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "OTRO TÚ.",
+   "color": "blanco",
+   "pose2": "fuerza",
+   "cara": "sonrisa",
+   "dia": 100,
+   "t": [
+    60,
+    60
+   ],
+   "meta": true,
+   "dur": 42,
+   "palabra": 86
+  },
+  {
+   "escena": "sala",
+   "pose": "pie",
+   "titulo": "¿EMPIEZAS HOY?",
+   "color": "oro",
+   "cara": "serio",
+   "dia": 1,
+   "t": [
+    15,
+    15
+   ],
+   "cta": true,
+   "dur": 82,
+   "palabra": 91
+  }
+ ],
+ "voz": true,
+ "palabras": [
+  {
+   "w": "Un",
+   "f": 2
+  },
+  {
+   "w": "minuto",
+   "f": 5
+  },
+  {
+   "w": "de",
+   "f": 16
+  },
+  {
+   "w": "plancha",
+   "f": 20
+  },
+  {
+   "w": "lateral",
+   "f": 29
+  },
+  {
+   "w": "al",
+   "f": 42
+  },
+  {
+   "w": "día",
+   "f": 47
+  },
+  {
+   "w": "durante",
+   "f": 54
+  },
+  {
+   "w": "100",
+   "f": 68
+  },
+  {
+   "w": "días.",
+   "f": 76
+  },
+  {
+   "w": "El",
+   "f": 98
+  },
+  {
+   "w": "día",
+   "f": 102
+  },
+  {
+   "w": "60",
+   "f": 119
+  },
+  {
+   "w": "no",
+   "f": 137
+  },
+  {
+   "w": "te",
+   "f": 141
+  },
+  {
+   "w": "lo",
+   "f": 144
+  },
+  {
+   "w": "esperas.",
+   "f": 147
+  },
+  {
+   "w": "Día",
+   "f": 172
+  },
+  {
+   "w": "1:",
+   "f": 181
+  },
+  {
+   "w": "te",
+   "f": 197
+  },
+  {
+   "w": "tiembla",
+   "f": 202
+  },
+  {
+   "w": "todo",
+   "f": 213
+  },
+  {
+   "w": "el",
+   "f": 219
+  },
+  {
+   "w": "cuerpo,",
+   "f": 222
+  },
+  {
+   "w": "se",
+   "f": 243
+  },
+  {
+   "w": "te",
+   "f": 247
+  },
+  {
+   "w": "cae",
+   "f": 251
+  },
+  {
+   "w": "la",
+   "f": 257
+  },
+  {
+   "w": "cadera",
+   "f": 260
+  },
+  {
+   "w": "y",
+   "f": 281
+  },
+  {
+   "w": "a",
+   "f": 284
+  },
+  {
+   "w": "los",
+   "f": 286
+  },
+  {
+   "w": "15",
+   "f": 291
+  },
+  {
+   "w": "segundos",
+   "f": 299
+  },
+  {
+   "w": "tocas",
+   "f": 315
+  },
+  {
+   "w": "el",
+   "f": 325
+  },
+  {
+   "w": "suelo.",
+   "f": 328
+  },
+  {
+   "w": "Pero",
+   "f": 349
+  },
+  {
+   "w": "al",
+   "f": 354
+  },
+  {
+   "w": "día",
+   "f": 358
+  },
+  {
+   "w": "siguiente",
+   "f": 364
+  },
+  {
+   "w": "lo",
+   "f": 387
+  },
+  {
+   "w": "intentas",
+   "f": 391
+  },
+  {
+   "w": "otra",
+   "f": 404
+  },
+  {
+   "w": "vez.",
+   "f": 411
+  },
+  {
+   "w": "Día",
+   "f": 429
+  },
+  {
+   "w": "7:",
+   "f": 437
+  },
+  {
+   "w": "tu",
+   "f": 457
+  },
+  {
+   "w": "cintura",
+   "f": 460
+  },
+  {
+   "w": "se",
+   "f": 472
+  },
+  {
+   "w": "siente",
+   "f": 476
+  },
+  {
+   "w": "más",
+   "f": 485
+  },
+  {
+   "w": "firme.",
+   "f": 490
+  },
+  {
+   "w": "Día",
+   "f": 511
+  },
+  {
+   "w": "30:",
+   "f": 517
+  },
+  {
+   "w": "aguantas",
+   "f": 538
+  },
+  {
+   "w": "el",
+   "f": 554
+  },
+  {
+   "w": "minuto",
+   "f": 557
+  },
+  {
+   "w": "completo.",
+   "f": 568
+  },
+  {
+   "w": "Ya",
+   "f": 592
+  },
+  {
+   "w": "no",
+   "f": 596
+  },
+  {
+   "w": "se",
+   "f": 599
+  },
+  {
+   "w": "te",
+   "f": 602
+  },
+  {
+   "w": "cae",
+   "f": 605
+  },
+  {
+   "w": "la",
+   "f": 610
+  },
+  {
+   "w": "cadera",
+   "f": 614
+  },
+  {
+   "w": "y",
+   "f": 634
+  },
+  {
+   "w": "el",
+   "f": 637
+  },
+  {
+   "w": "día",
+   "f": 640
+  },
+  {
+   "w": "60,",
+   "f": 652
+  },
+  {
+   "w": "tu",
+   "f": 670
+  },
+  {
+   "w": "espalda",
+   "f": 672
+  },
+  {
+   "w": "baja",
+   "f": 683
+  },
+  {
+   "w": "deja",
+   "f": 692
+  },
+  {
+   "w": "de",
+   "f": 701
+  },
+  {
+   "w": "doler.",
+   "f": 704
+  },
+  {
+   "w": "Día",
+   "f": 725
+  },
+  {
+   "w": "100:",
+   "f": 733
+  },
+  {
+   "w": "100",
+   "f": 751
+  },
+  {
+   "w": "minutos",
+   "f": 757
+  },
+  {
+   "w": "de",
+   "f": 767
+  },
+  {
+   "w": "plancha",
+   "f": 771
+  },
+  {
+   "w": "lateral.",
+   "f": 781
+  },
+  {
+   "w": "El",
+   "f": 805
+  },
+  {
+   "w": "mismo",
+   "f": 809
+  },
+  {
+   "w": "tapete,",
+   "f": 817
+  },
+  {
+   "w": "pero",
+   "f": 839
+  },
+  {
+   "w": "tú",
+   "f": 845
+  },
+  {
+   "w": "ya",
+   "f": 851
+  },
+  {
+   "w": "eres",
+   "f": 855
+  },
+  {
+   "w": "otro.",
+   "f": 862
+  },
+  {
+   "w": "Comenta",
+   "f": 881
+  },
+  {
+   "w": "\"yo\"",
+   "f": 893
+  },
+  {
+   "w": "si",
+   "f": 905
+  },
+  {
+   "w": "empiezas",
+   "f": 908
+  },
+  {
+   "w": "hoy.",
+   "f": 921
+  }
+ ]
+}
