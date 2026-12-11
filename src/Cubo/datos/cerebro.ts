@@ -1,11 +1,11 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1105;
+export const DURACION = 1062;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 215,
+    "dur": 216,
     "frases": [
       {
         "texto": "¿Es verdad que solo usamos el diez por ciento del cerebro? Es uno de los mitos más famosos,",
@@ -14,27 +14,27 @@ export const ESCENAS = {
           16,
           28,
           36,
-          45,
+          44,
           56,
           62,
           71,
-          79,
+          78,
           90,
           98,
-          113,
-          119,
+          112,
+          118,
           126,
           132,
           139,
-          150,
+          149,
           157
         ]
       },
       {
         "texto": "y es falso.",
         "palabras": [
-          176,
-          181,
+          175,
+          180,
           188
         ]
       }
@@ -42,48 +42,48 @@ export const ESCENAS = {
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 215,
-    "dur": 235,
+    "from": 216,
+    "dur": 214,
     "frases": [
       {
         "texto": "Usamos prácticamente todo el cerebro.",
         "palabras": [
           5,
-          18,
-          43,
-          53,
-          60
+          17,
+          41,
+          50,
+          57
         ]
       },
       {
         "texto": "Aunque no todas las partes trabajan al mismo tiempo,",
         "palabras": [
-          86,
+          81,
+          92,
           97,
-          103,
-          114,
-          121,
-          133,
-          147,
-          153,
-          163
+          106,
+          112,
+          122,
+          135,
+          140,
+          149
         ]
       },
       {
         "texto": "todas tienen una función.",
         "palabras": [
-          180,
-          191,
-          203,
-          211
+          164,
+          173,
+          184,
+          191
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 450,
-    "dur": 205,
+    "from": 430,
+    "dur": 187,
     "frases": [
       {
         "texto": "Además,",
@@ -94,101 +94,101 @@ export const ESCENAS = {
       {
         "texto": "tu cerebro pesa poco,",
         "palabras": [
+          24,
           30,
-          36,
-          51,
-          61
+          42,
+          51
         ]
       },
       {
         "texto": "pero gasta cerca del veinte por ciento de toda la energía de tu cuerpo.",
         "palabras": [
-          77,
-          85,
-          95,
-          104,
-          111,
-          122,
-          129,
-          140,
-          146,
-          154,
-          160,
-          172,
-          178,
-          183
+          64,
+          72,
+          81,
+          91,
+          97,
+          108,
+          115,
+          125,
+          130,
+          138,
+          144,
+          156,
+          161,
+          166
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 655,
-    "dur": 227,
+    "from": 617,
+    "dur": 217,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          21
         ]
       },
       {
         "texto": "el cerebro no siente dolor.",
         "palabras": [
-          48,
-          54,
-          69,
-          76,
-          89
+          50,
+          56,
+          71,
+          77,
+          90
         ]
       },
       {
         "texto": "Por eso hay operaciones en las que el paciente está despierto.",
         "palabras": [
-          111,
+          112,
           118,
-          125,
-          132,
-          150,
-          155,
-          162,
+          124,
+          131,
+          147,
+          152,
+          158,
+          164,
           169,
-          175,
-          188,
-          197
+          181,
+          189
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 882,
-    "dur": 223,
+    "from": 834,
+    "dur": 228,
     "frases": [
       {
         "texto": "¿Tú creías en el mito del diez por ciento? Comenta sí o no y sígueme para más datos curiosos.",
         "palabras": [
           4,
           12,
-          23,
-          29,
-          35,
-          44,
-          51,
-          60,
-          67,
-          80,
-          93,
-          99,
-          104,
-          110,
-          114,
-          127,
-          136,
-          143,
-          153
+          24,
+          30,
+          36,
+          45,
+          53,
+          62,
+          69,
+          83,
+          96,
+          102,
+          107,
+          113,
+          117,
+          131,
+          140,
+          147,
+          158
         ]
       }
     ]

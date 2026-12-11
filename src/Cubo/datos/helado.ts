@@ -1,81 +1,81 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1006;
+export const DURACION = 945;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 180,
+    "dur": 183,
     "frases": [
       {
         "texto": "¿Por qué te duele la cabeza cuando comes helado muy rápido? Se llama congelación cerebral.",
         "palabras": [
           9,
           18,
-          25,
-          31,
+          26,
+          32,
           42,
           48,
-          59,
-          71,
-          82,
-          93,
-          101,
-          114,
-          120,
-          131,
-          150
+          60,
+          73,
+          83,
+          95,
+          103,
+          116,
+          122,
+          133,
+          153
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 180,
-    "dur": 261,
+    "from": 183,
+    "dur": 233,
     "frases": [
       {
         "texto": "El frío toca el paladar y los vasos sanguíneos de esa zona cambian de tamaño muy rápido.",
         "palabras": [
           5,
-          11,
-          20,
-          29,
-          35,
-          48,
-          53,
-          61,
-          71,
-          89,
-          95,
-          103,
-          112,
-          126,
-          132,
-          144,
-          151
+          10,
+          18,
+          27,
+          32,
+          44,
+          49,
+          55,
+          65,
+          82,
+          87,
+          94,
+          102,
+          115,
+          120,
+          131,
+          138
         ]
       },
       {
         "texto": "Tu cerebro lo siente como dolor en la frente.",
         "palabras": [
-          174,
-          180,
-          192,
-          198,
-          209,
-          218,
-          228,
-          233,
-          239
+          159,
+          164,
+          175,
+          179,
+          189,
+          196,
+          204,
+          208,
+          213
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 441,
-    "dur": 141,
+    "from": 416,
+    "dur": 125,
     "frases": [
       {
         "texto": "Además,",
@@ -86,87 +86,87 @@ export const ESCENAS = {
       {
         "texto": "el dolor dura poco,",
         "palabras": [
+          23,
           30,
-          37,
-          49,
-          59
+          41,
+          51
         ]
       },
       {
         "texto": "casi siempre menos de un minuto.",
         "palabras": [
+          67,
           74,
-          83,
-          97,
-          107,
-          113,
-          119
+          85,
+          94,
+          99,
+          104
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 582,
-    "dur": 205,
+    "from": 541,
+    "dur": 197,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "si pegas la lengua al paladar para calentarlo,",
         "palabras": [
-          48,
-          54,
-          64,
-          71,
+          53,
+          58,
+          67,
+          73,
           83,
           89,
-          103,
-          112
+          101,
+          109
         ]
       },
       {
         "texto": "el dolor se pasa más rápido.",
         "palabras": [
-          135,
-          142,
+          130,
+          136,
+          147,
           153,
-          159,
-          169,
-          177
+          162,
+          170
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 787,
-    "dur": 219,
+    "from": 738,
+    "dur": 207,
     "frases": [
       {
         "texto": "¿Cuál es tu helado favorito? Escríbelo en los comentarios y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          15,
-          21,
-          27,
-          39,
-          55,
-          71,
-          77,
-          85,
-          104,
-          108,
-          122,
-          131,
-          138,
-          149
+          14,
+          20,
+          25,
+          36,
+          51,
+          66,
+          72,
+          79,
+          97,
+          101,
+          113,
+          121,
+          128,
+          138
         ]
       }
     ]

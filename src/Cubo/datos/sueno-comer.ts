@@ -1,72 +1,72 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 914;
+export const DURACION = 872;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 141,
+    "dur": 134,
     "frases": [
       {
         "texto": "¿Por qué te da tanto sueño después de almorzar? No eres el único.",
         "palabras": [
           9,
-          18,
+          17,
           25,
-          31,
-          37,
-          48,
-          58,
-          72,
-          78,
-          94,
-          100,
-          109,
-          115
+          30,
+          36,
+          46,
+          56,
+          68,
+          74,
+          90,
+          95,
+          104,
+          109
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 141,
-    "dur": 184,
+    "from": 134,
+    "dur": 165,
     "frases": [
       {
         "texto": "Tu cuerpo tiene un reloj interno,",
         "palabras": [
           5,
           10,
-          22,
-          33,
-          39,
-          49
+          20,
+          29,
+          34,
+          43
         ]
       },
       {
         "texto": "y a primera hora de la tarde tu energía baja de forma natural.",
         "palabras": [
-          68,
-          72,
-          76,
-          89,
-          97,
-          103,
-          109,
-          118,
-          124,
-          137,
-          145,
-          151,
-          161
+          59,
+          63,
+          67,
+          78,
+          86,
+          91,
+          96,
+          105,
+          110,
+          121,
+          129,
+          134,
+          143
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 325,
-    "dur": 225,
+    "from": 299,
+    "dur": 207,
     "frases": [
       {
         "texto": "Además,",
@@ -77,94 +77,94 @@ export const ESCENAS = {
       {
         "texto": "una comida muy grande,",
         "palabras": [
-          30,
-          38,
-          51,
-          59
+          24,
+          32,
+          44,
+          52
         ]
       },
       {
         "texto": "sobre todo con muchas harinas,",
         "palabras": [
-          77,
+          70,
+          79,
           87,
-          96,
-          104,
-          116
+          93,
+          103
         ]
       },
       {
         "texto": "puede hacer que ese bajón se sienta más fuerte.",
         "palabras": [
-          134,
-          144,
-          154,
+          120,
+          129,
+          139,
+          146,
+          153,
           162,
-          169,
+          168,
           179,
-          185,
-          196,
-          203
+          186
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 550,
-    "dur": 179,
+    "from": 506,
+    "dur": 176,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "en varios países,",
         "palabras": [
-          48,
-          54,
-          68
+          52,
+          59,
+          71
         ]
       },
       {
         "texto": "la siesta es una costumbre justo a esa hora.",
         "palabras": [
-          87,
-          93,
-          104,
-          110,
-          117,
+          89,
+          94,
+          105,
+          111,
+          118,
           133,
-          144,
-          148,
-          155
+          142,
+          146,
+          153
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 729,
-    "dur": 185,
+    "from": 682,
+    "dur": 190,
     "frases": [
       {
         "texto": "¿Eres team siesta? Comenta siesta y sígueme para más datos curiosos.",
         "palabras": [
           4,
           16,
-          25,
-          39,
-          54,
-          66,
-          71,
-          85,
-          95,
-          103,
-          114
+          26,
+          41,
+          56,
+          69,
+          74,
+          89,
+          99,
+          107,
+          118
         ]
       }
     ]

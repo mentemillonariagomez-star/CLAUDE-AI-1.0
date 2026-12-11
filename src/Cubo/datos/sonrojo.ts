@@ -1,85 +1,85 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1023;
+export const DURACION = 989;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 129,
+    "dur": 132,
     "frases": [
       {
         "texto": "¿Por qué te pones rojo cuando te da pena? Tu cuerpo te delata.",
         "palabras": [
           9,
-          17,
-          24,
-          30,
-          40,
-          48,
-          59,
-          65,
-          70,
-          80,
-          86,
-          97,
-          103
+          18,
+          25,
+          31,
+          41,
+          49,
+          61,
+          66,
+          72,
+          82,
+          88,
+          99,
+          105
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 129,
-    "dur": 260,
+    "from": 132,
+    "dur": 256,
     "frases": [
       {
         "texto": "Cuando sientes vergüenza,",
         "palabras": [
           5,
-          18,
-          33
+          15,
+          28
         ]
       },
       {
         "texto": "tu cuerpo suelta adrenalina.",
         "palabras": [
-          57,
-          63,
-          75,
-          88
+          48,
+          54,
+          66,
+          78
         ]
       },
       {
         "texto": "Los vasos sanguíneos de tu cara se abren,",
         "palabras": [
-          117,
-          124,
-          134,
-          151,
+          106,
+          113,
+          123,
+          139,
+          144,
+          149,
           157,
-          162,
-          171,
-          176
+          163
         ]
       },
       {
         "texto": "llega más sangre y te pones rojo.",
         "palabras": [
-          191,
-          202,
-          209,
-          221,
-          225,
-          231,
-          241
+          177,
+          189,
+          198,
+          211,
+          217,
+          223,
+          235
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 389,
-    "dur": 192,
+    "from": 388,
+    "dur": 186,
     "frases": [
       {
         "texto": "Además,",
@@ -90,87 +90,87 @@ export const ESCENAS = {
       {
         "texto": "no lo puedes controlar:",
         "palabras": [
-          30,
-          36,
-          42,
-          53
+          25,
+          31,
+          37,
+          48
         ]
       },
       {
         "texto": "mientras más intentas no sonrojarte,",
         "palabras": [
-          78,
-          95,
-          104,
-          121,
-          127
+          73,
+          90,
+          98,
+          114,
+          121
         ]
       },
       {
         "texto": "más te pasa.",
         "palabras": [
-          153,
-          162,
-          170
+          146,
+          156,
+          163
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 581,
-    "dur": 228,
+    "from": 574,
+    "dur": 212,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
-          10,
-          20
+          9,
+          18
         ]
       },
       {
         "texto": "el científico Charles Darwin decía que sonrojarse es la expresión más humana de todas.",
         "palabras": [
-          48,
-          54,
-          74,
-          89,
-          102,
-          114,
-          122,
-          142,
-          148,
-          155,
-          173,
-          181,
-          194,
-          201
+          44,
+          50,
+          68,
+          82,
+          94,
+          105,
+          113,
+          131,
+          137,
+          143,
+          160,
+          168,
+          180,
+          186
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 809,
-    "dur": 214,
+    "from": 786,
+    "dur": 203,
     "frases": [
       {
         "texto": "¿Cuál fue tu momento más vergonzoso? Cuéntamelo y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          16,
-          24,
-          30,
-          45,
-          53,
-          74,
-          94,
-          99,
-          113,
-          123,
-          131,
-          142
+          15,
+          23,
+          29,
+          42,
+          50,
+          69,
+          88,
+          92,
+          106,
+          115,
+          122,
+          133
         ]
       }
     ]

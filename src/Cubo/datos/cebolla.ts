@@ -1,11 +1,11 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 918;
+export const DURACION = 873;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 130,
+    "dur": 132,
     "frases": [
       {
         "texto": "¿Por qué lloras cuando cortas cebolla? La cebolla se defiende.",
@@ -15,61 +15,61 @@ export const ESCENAS = {
           25,
           37,
           49,
-          60,
-          75,
-          81,
-          94,
-          100
+          61,
+          76,
+          82,
+          96,
+          102
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 130,
-    "dur": 210,
+    "from": 132,
+    "dur": 201,
     "frases": [
       {
         "texto": "Al cortarla,",
         "palabras": [
           5,
-          12
+          11
         ]
       },
       {
         "texto": "la cebolla suelta un gas que llega a tus ojos y los irrita.",
         "palabras": [
-          35,
-          41,
-          53,
-          64,
-          69,
-          76,
-          83,
-          92,
-          96,
-          103,
-          111,
-          115,
-          122
+          32,
+          37,
+          49,
+          60,
+          65,
+          72,
+          78,
+          88,
+          91,
+          98,
+          106,
+          110,
+          117
         ]
       },
       {
         "texto": "Tus ojos lloran para limpiarse.",
         "palabras": [
-          143,
-          151,
-          160,
-          173,
-          182
+          137,
+          145,
+          154,
+          165,
+          174
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 340,
-    "dur": 185,
+    "from": 333,
+    "dur": 164,
     "frases": [
       {
         "texto": "Además,",
@@ -80,85 +80,85 @@ export const ESCENAS = {
       {
         "texto": "si la metes un rato al refrigerador antes de cortarla,",
         "palabras": [
-          30,
-          36,
-          43,
+          27,
+          33,
+          38,
+          48,
           54,
-          60,
-          70,
-          76,
-          99,
-          110,
-          116
+          62,
+          68,
+          87,
+          97,
+          102
         ]
       },
       {
         "texto": "suelta menos gas.",
         "palabras": [
-          138,
-          152,
-          165
+          121,
+          134,
+          146
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 525,
-    "dur": 193,
+    "from": 497,
+    "dur": 186,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "un cuchillo bien afilado también ayuda,",
         "palabras": [
-          48,
-          54,
-          70,
-          80,
-          94,
-          109
+          53,
+          60,
+          75,
+          85,
+          99,
+          113
         ]
       },
       {
         "texto": "porque rompe menos la cebolla.",
         "palabras": [
-          125,
-          137,
+          130,
+          139,
           148,
-          159,
-          165
+          156,
+          161
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 718,
-    "dur": 200,
+    "from": 683,
+    "dur": 190,
     "frases": [
       {
         "texto": "¿Tienes otro truco? Déjalo en los comentarios y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          18,
-          27,
-          39,
-          51,
-          57,
-          65,
-          84,
-          89,
-          102,
+          17,
+          26,
+          37,
+          48,
+          54,
+          61,
+          79,
+          83,
+          96,
+          104,
           111,
-          119,
-          129
+          121
         ]
       }
     ]

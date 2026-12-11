@@ -1,11 +1,11 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1079;
+export const DURACION = 1052;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 160,
+    "dur": 151,
     "frases": [
       {
         "texto": "¿Por qué no puedes hacerte cosquillas a ti mismo? Inténtalo,",
@@ -13,71 +13,71 @@ export const ESCENAS = {
           9,
           18,
           25,
-          31,
-          43,
-          57,
-          75,
-          79,
-          85,
-          97
+          30,
+          42,
+          54,
+          71,
+          76,
+          81,
+          93
         ]
       },
       {
         "texto": "no funciona.",
         "palabras": [
-          119,
-          126
+          113,
+          120
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 160,
-    "dur": 231,
+    "from": 151,
+    "dur": 220,
     "frases": [
       {
         "texto": "Tu cerebro predice tus propios movimientos.",
         "palabras": [
           5,
-          11,
-          25,
-          39,
-          47,
-          61
+          10,
+          23,
+          36,
+          43,
+          55
         ]
       },
       {
         "texto": "Como ya sabe lo que vas a sentir,",
         "palabras": [
+          84,
           92,
-          101,
-          107,
-          116,
+          96,
+          104,
+          109,
+          115,
           121,
-          129,
-          136,
-          140
+          125
         ]
       },
       {
         "texto": "no se sorprende y no hay cosquillas.",
         "palabras": [
-          157,
-          163,
-          169,
-          185,
-          190,
-          196,
-          203
+          139,
+          146,
+          152,
+          170,
+          175,
+          182,
+          190
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 391,
-    "dur": 208,
+    "from": 371,
+    "dur": 202,
     "frases": [
       {
         "texto": "Además,",
@@ -88,97 +88,97 @@ export const ESCENAS = {
       {
         "texto": "las cosquillas funcionan justo por la sorpresa:",
         "palabras": [
-          30,
-          37,
-          54,
-          70,
-          80,
-          88,
-          93
+          25,
+          32,
+          51,
+          67,
+          78,
+          86,
+          92
         ]
       },
       {
         "texto": "por eso dan más cuando no sabes de dónde vienen.",
         "palabras": [
-          117,
-          124,
-          131,
-          138,
-          145,
-          156,
-          161,
-          171,
-          177,
-          186
+          116,
+          122,
+          129,
+          135,
+          142,
+          152,
+          157,
+          167,
+          172,
+          181
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 599,
-    "dur": 266,
+    "from": 573,
+    "dur": 270,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "reírte cuando te hacen cosquillas no siempre significa que lo estés disfrutando.",
         "palabras": [
-          48,
-          60,
-          72,
-          79,
-          89,
-          108,
-          114,
+          53,
+          65,
+          76,
+          82,
+          92,
+          110,
+          115,
           128,
-          145,
-          153,
-          159,
-          170
+          144,
+          151,
+          157,
+          167
         ]
       },
       {
         "texto": "A veces es solo un reflejo.",
         "palabras": [
-          200,
-          205,
-          216,
-          222,
+          196,
+          201,
+          214,
+          221,
           231,
-          237
+          239
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 865,
-    "dur": 214,
+    "from": 843,
+    "dur": 209,
     "frases": [
       {
         "texto": "¿Dónde tienes más cosquillas? Dímelo en los comentarios y sígueme para más datos curiosos.",
         "palabras": [
           4,
           16,
-          28,
-          36,
-          55,
-          67,
-          73,
-          80,
-          99,
-          104,
-          117,
-          126,
-          133,
-          144
+          27,
+          35,
+          53,
+          65,
+          71,
+          78,
+          96,
+          101,
+          114,
+          122,
+          129,
+          140
         ]
       }
     ]

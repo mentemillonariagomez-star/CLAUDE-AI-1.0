@@ -1,75 +1,75 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1003;
+export const DURACION = 997;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 150,
+    "dur": 158,
     "frases": [
       {
         "texto": "¿Te enseñaron que la lengua tiene zonas para cada sabor? Pues es un mito.",
         "palabras": [
           9,
-          16,
-          32,
-          39,
-          45,
-          57,
-          67,
-          77,
-          86,
-          94,
-          106,
-          115,
-          120,
-          126
+          17,
+          34,
+          41,
+          48,
+          60,
+          71,
+          81,
+          91,
+          100,
+          112,
+          121,
+          128,
+          134
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 150,
-    "dur": 160,
+    "from": 158,
+    "dur": 177,
     "frases": [
       {
         "texto": "Puedes sentir lo dulce,",
         "palabras": [
           5,
-          16,
-          28,
-          34
+          17,
+          30,
+          36
         ]
       },
       {
         "texto": "lo salado,",
         "palabras": [
-          50,
-          57
+          53,
+          60
         ]
       },
       {
         "texto": "lo ácido y lo amargo en casi toda la lengua.",
         "palabras": [
-          76,
           81,
-          91,
-          95,
-          100,
-          111,
-          117,
-          125,
-          133,
-          138
+          87,
+          98,
+          103,
+          110,
+          122,
+          129,
+          138,
+          148,
+          154
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 310,
-    "dur": 313,
+    "from": 335,
+    "dur": 278,
     "frases": [
       {
         "texto": "Además,",
@@ -80,92 +80,92 @@ export const ESCENAS = {
       {
         "texto": "tus papilas gustativas se renuevan más o menos cada una o dos semanas.",
         "palabras": [
-          30,
-          38,
-          52,
-          70,
-          76,
+          24,
+          32,
+          45,
+          63,
+          69,
+          84,
           92,
-          100,
-          104,
+          96,
+          106,
           115,
-          124,
-          132,
-          137,
-          145
+          123,
+          127,
+          135
         ]
       },
       {
         "texto": "Por eso,",
         "palabras": [
-          169,
-          178
+          159,
+          166
         ]
       },
       {
         "texto": "si te quemas la lengua,",
         "palabras": [
-          193,
-          198,
-          203,
-          214,
-          220
+          178,
+          183,
+          188,
+          197,
+          202
         ]
       },
       {
         "texto": "vuelves a sentir los sabores pronto.",
         "palabras": [
-          236,
-          250,
-          255,
-          267,
-          275,
-          290
+          217,
+          228,
+          231,
+          241,
+          247,
+          258
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 623,
-    "dur": 158,
+    "from": 613,
+    "dur": 164,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
-          10,
-          20
+          11,
+          23
         ]
       },
       {
         "texto": "la huella de tu lengua es única,",
         "palabras": [
-          48,
-          53,
-          64,
-          69,
-          75,
+          54,
+          61,
+          73,
+          79,
           86,
-          91
+          98,
+          104
         ]
       },
       {
         "texto": "como la de tus dedos.",
         "palabras": [
-          106,
-          114,
           120,
-          125,
-          133
+          127,
+          132,
+          136,
+          142
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 781,
-    "dur": 222,
+    "from": 777,
+    "dur": 220,
     "frases": [
       {
         "texto": "¿Te enseñaron el mapa de la lengua en la escuela? Comenta sí y sígueme para más datos curiosos.",
@@ -174,20 +174,20 @@ export const ESCENAS = {
           12,
           27,
           33,
-          42,
+          41,
           47,
           53,
-          65,
+          64,
           70,
-          76,
-          90,
-          103,
-          109,
-          113,
-          126,
-          135,
-          142,
-          152
+          75,
+          89,
+          102,
+          108,
+          112,
+          125,
+          133,
+          140,
+          150
         ]
       }
     ]

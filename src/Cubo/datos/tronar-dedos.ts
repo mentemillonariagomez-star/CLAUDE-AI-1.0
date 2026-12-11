@@ -1,92 +1,92 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1101;
+export const DURACION = 1067;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 158,
+    "dur": 169,
     "frases": [
       {
         "texto": "¿Qué es ese ruido cuando te truenas los dedos? Spoiler:",
         "palabras": [
           9,
-          17,
-          23,
-          30,
-          39,
-          50,
-          56,
-          68,
-          75,
-          86
+          18,
+          24,
+          32,
+          43,
+          55,
+          62,
+          76,
+          83,
+          96
         ]
       },
       {
         "texto": "no son tus huesos.",
         "palabras": [
-          107,
-          114,
-          122,
-          130
+          119,
+          125,
+          133,
+          141
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 158,
-    "dur": 261,
+    "from": 169,
+    "dur": 248,
     "frases": [
       {
         "texto": "Entre tus articulaciones hay un líquido.",
         "palabras": [
           5,
-          15,
-          23,
-          48,
-          56,
-          62
+          14,
+          21,
+          44,
+          51,
+          56
         ]
       },
       {
         "texto": "Al estirarlas,",
         "palabras": [
-          87,
-          94
+          79,
+          85
         ]
       },
       {
         "texto": "se forma una burbuja de gas,",
         "palabras": [
-          120,
-          127,
-          138,
-          146,
-          161,
-          167
+          109,
+          114,
+          124,
+          131,
+          143,
+          148
         ]
       },
       {
         "texto": "y ese crack es el sonido de esa burbuja.",
         "palabras": [
-          181,
-          185,
-          192,
-          202,
-          208,
-          214,
-          225,
-          231,
-          238
+          160,
+          165,
+          173,
+          184,
+          190,
+          196,
+          209,
+          215,
+          223
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 419,
-    "dur": 203,
+    "from": 417,
+    "dur": 179,
     "frases": [
       {
         "texto": "Además,",
@@ -97,79 +97,79 @@ export const ESCENAS = {
       {
         "texto": "por eso no puedes tronar el mismo dedo enseguida:",
         "palabras": [
+          23,
           30,
           37,
-          45,
-          51,
-          62,
-          74,
-          80,
-          91,
-          99
+          42,
+          53,
+          64,
+          69,
+          78,
+          87
         ]
       },
       {
         "texto": "tienes que esperar unos veinte minutos.",
         "palabras": [
-          125,
-          137,
-          144,
-          158,
-          167,
-          179
+          110,
+          121,
+          127,
+          139,
+          147,
+          157
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 622,
-    "dur": 260,
+    "from": 596,
+    "dur": 251,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "un médico se tronó los dedos de una sola mano durante sesenta años,",
         "palabras": [
-          48,
-          54,
-          67,
-          73,
-          84,
-          92,
+          53,
+          58,
+          70,
+          76,
+          86,
+          93,
           103,
-          110,
-          118,
-          127,
-          137,
-          151,
-          165
+          109,
+          117,
+          125,
+          134,
+          147,
+          160
         ]
       },
       {
         "texto": "y ninguna de sus manos tuvo artritis.",
         "palabras": [
-          180,
-          185,
-          198,
+          174,
+          178,
+          191,
+          197,
           204,
-          211,
-          221,
-          230
+          214,
+          222
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 882,
-    "dur": 219,
+    "from": 847,
+    "dur": 220,
     "frases": [
       {
         "texto": "¿Tú te truenas los dedos? Dime sí o no en los comentarios y sígueme para más datos curiosos.",
@@ -179,19 +179,19 @@ export const ESCENAS = {
           18,
           31,
           38,
-          49,
+          50,
           58,
           64,
-          68,
+          69,
           74,
           80,
-          87,
-          106,
-          110,
-          123,
-          132,
-          139,
-          149
+          88,
+          107,
+          111,
+          124,
+          133,
+          140,
+          150
         ]
       }
     ]
