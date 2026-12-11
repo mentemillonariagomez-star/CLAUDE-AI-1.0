@@ -1,82 +1,82 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 991;
+export const DURACION = 970;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 149,
+    "dur": 140,
     "frases": [
       {
         "texto": "¿Por qué las estrellas parpadean en el cielo? No es que se estén apagando.",
         "palabras": [
           9,
-          18,
-          25,
-          32,
-          47,
-          63,
-          69,
-          74,
-          86,
+          17,
+          23,
+          30,
+          45,
+          59,
+          64,
+          70,
+          80,
+          85,
           91,
           97,
-          104,
-          110,
-          120
+          102,
+          112
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 149,
-    "dur": 231,
+    "from": 140,
+    "dur": 212,
     "frases": [
       {
         "texto": "La luz de las estrellas atraviesa el aire de la Tierra,",
         "palabras": [
           5,
-          10,
-          17,
-          23,
-          30,
-          45,
-          61,
-          67,
-          75,
-          81,
-          86
+          9,
+          15,
+          20,
+          26,
+          40,
+          53,
+          58,
+          65,
+          70,
+          75
         ]
       },
       {
         "texto": "que siempre se está moviendo.",
         "palabras": [
-          103,
-          110,
-          123,
-          128,
-          137
+          89,
+          96,
+          107,
+          113,
+          121
         ]
       },
       {
         "texto": "Eso la desvía y la hace titilar.",
         "palabras": [
-          162,
+          144,
+          151,
+          157,
           169,
-          175,
-          187,
-          192,
-          198,
-          207
+          173,
+          179,
+          188
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 380,
-    "dur": 191,
+    "from": 352,
+    "dur": 185,
     "frases": [
       {
         "texto": "Además,",
@@ -87,16 +87,16 @@ export const ESCENAS = {
       {
         "texto": "la luz que ves esta noche salió de la estrella hace años.",
         "palabras": [
-          30,
-          35,
-          42,
-          49,
-          56,
-          65,
-          75,
+          27,
+          33,
+          40,
+          47,
+          55,
+          63,
+          73,
           84,
-          90,
-          96,
+          89,
+          95,
           110,
           118
         ]
@@ -105,77 +105,77 @@ export const ESCENAS = {
         "texto": "Estás viendo el pasado.",
         "palabras": [
           137,
-          148,
-          161,
-          167
+          147,
+          158,
+          164
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 571,
-    "dur": 205,
+    "from": 537,
+    "dur": 228,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
-          10,
-          20
+          12,
+          26
         ]
       },
       {
         "texto": "el Sol también es una estrella,",
         "palabras": [
-          48,
-          53,
-          60,
-          73,
-          78,
-          85
+          61,
+          68,
+          76,
+          90,
+          96,
+          104
         ]
       },
       {
         "texto": "y dentro de él cabrían más de un millón de Tierras.",
         "palabras": [
-          104,
-          108,
-          119,
           125,
           130,
-          143,
-          150,
-          155,
-          161,
+          141,
+          147,
+          152,
+          165,
           172,
-          178
+          178,
+          184,
+          195,
+          201
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 776,
-    "dur": 215,
+    "from": 765,
+    "dur": 205,
     "frases": [
       {
         "texto": "¿Cuál es tu estrella o planeta favorito? Escríbelo y sígueme para más datos curiosos.",
         "palabras": [
           4,
           15,
-          22,
-          28,
-          44,
-          48,
-          62,
-          80,
-          97,
-          101,
-          116,
-          125,
-          133,
-          144
+          21,
+          26,
+          41,
+          45,
+          59,
+          75,
+          91,
+          95,
+          108,
+          117,
+          124,
+          134
         ]
       }
     ]

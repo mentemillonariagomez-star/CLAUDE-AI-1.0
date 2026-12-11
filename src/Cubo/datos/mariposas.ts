@@ -1,75 +1,75 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1008;
+export const DURACION = 952;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 195,
+    "dur": 190,
     "frases": [
       {
         "texto": "¿Por qué sientes mariposas en el estómago cuando estás nervioso? No,",
         "palabras": [
           9,
           18,
-          25,
-          38,
-          55,
-          60,
-          66,
-          81,
-          93,
-          103,
-          119
+          26,
+          40,
+          57,
+          63,
+          69,
+          85,
+          97,
+          108,
+          125
         ]
       },
       {
         "texto": "no hay mariposas de verdad.",
         "palabras": [
-          130,
           136,
-          144,
+          141,
+          147,
           161,
-          167
+          166
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 195,
-    "dur": 175,
+    "from": 190,
+    "dur": 154,
     "frases": [
       {
         "texto": "Cuando te pones nervioso,",
         "palabras": [
           5,
-          17,
-          24,
-          35
+          15,
+          20,
+          28
         ]
       },
       {
         "texto": "tu cuerpo suelta adrenalina y se prepara para actuar rápido.",
         "palabras": [
-          56,
-          62,
-          75,
-          87,
-          106,
-          110,
-          116,
-          130,
-          139,
-          152
+          46,
+          52,
+          63,
+          74,
+          91,
+          95,
+          100,
+          113,
+          121,
+          132
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 370,
-    "dur": 218,
+    "from": 344,
+    "dur": 201,
     "frases": [
       {
         "texto": "Además,",
@@ -80,93 +80,93 @@ export const ESCENAS = {
       {
         "texto": "la sangre se va del estómago hacia los músculos.",
         "palabras": [
-          30,
-          36,
-          48,
-          53,
-          59,
-          67,
-          82,
-          92,
-          99
+          24,
+          29,
+          39,
+          44,
+          49,
+          55,
+          68,
+          77,
+          83
         ]
       },
       {
         "texto": "Tu digestión se frena y sientes ese cosquilleo.",
         "palabras": [
-          125,
-          131,
-          147,
-          153,
-          164,
-          169,
-          182,
-          190
+          106,
+          113,
+          129,
+          135,
+          146,
+          151,
+          165,
+          172
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 588,
-    "dur": 233,
+    "from": 545,
+    "dur": 229,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
-          10,
-          20
+          9,
+          19
         ]
       },
       {
         "texto": "tu intestino tiene unos quinientos millones de neuronas.",
         "palabras": [
-          48,
+          47,
           53,
-          69,
-          80,
-          88,
-          106,
-          120,
-          126
+          70,
+          81,
+          90,
+          108,
+          124,
+          130
         ]
       },
       {
         "texto": "Por eso lo llaman el segundo cerebro.",
         "palabras": [
-          151,
-          159,
-          166,
-          172,
+          156,
+          163,
+          169,
+          174,
           185,
-          191,
-          204
+          190,
+          202
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 821,
-    "dur": 187,
+    "from": 774,
+    "dur": 178,
     "frases": [
       {
         "texto": "¿Qué te pone nervioso a ti? Cuéntame y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          14,
-          20,
-          29,
-          44,
-          48,
-          56,
-          71,
-          76,
-          89,
-          98,
-          106,
-          116
+          13,
+          19,
+          27,
+          41,
+          45,
+          52,
+          66,
+          70,
+          83,
+          91,
+          99,
+          108
         ]
       }
     ]

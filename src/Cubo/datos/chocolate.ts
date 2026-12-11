@@ -1,11 +1,11 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1006;
+export const DURACION = 944;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 161,
+    "dur": 156,
     "frases": [
       {
         "texto": "¿Por qué los perros no pueden comer chocolate? Esto puede salvar a tu mascota.",
@@ -13,66 +13,66 @@ export const ESCENAS = {
           9,
           18,
           25,
-          33,
-          45,
-          51,
-          63,
-          73,
-          91,
-          100,
-          110,
+          32,
+          43,
+          49,
+          61,
+          71,
+          88,
+          96,
+          107,
+          118,
           122,
-          126,
-          132
+          128
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 161,
-    "dur": 240,
+    "from": 156,
+    "dur": 228,
     "frases": [
       {
         "texto": "El chocolate tiene teobromina.",
         "palabras": [
           5,
           11,
-          29,
-          41
+          28,
+          39
         ]
       },
       {
         "texto": "Nosotros la eliminamos rápido,",
         "palabras": [
-          71,
+          69,
+          83,
           88,
-          94,
-          114
+          105
         ]
       },
       {
         "texto": "pero el cuerpo de un perro tarda muchísimo y se intoxica.",
         "palabras": [
-          133,
-          142,
+          121,
+          130,
+          136,
           147,
-          159,
-          164,
-          170,
-          180,
-          190,
-          205,
-          210,
-          215
+          153,
+          158,
+          168,
+          178,
+          194,
+          198,
+          203
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 401,
-    "dur": 222,
+    "from": 384,
+    "dur": 199,
     "frases": [
       {
         "texto": "Además,",
@@ -83,35 +83,35 @@ export const ESCENAS = {
       {
         "texto": "el chocolate oscuro es el más peligroso,",
         "palabras": [
-          30,
-          36,
-          54,
-          67,
-          73,
-          79,
-          87
+          24,
+          29,
+          45,
+          56,
+          62,
+          68,
+          75
         ]
       },
       {
         "texto": "porque tiene mucha más teobromina que el chocolate con leche.",
         "palabras": [
-          110,
-          122,
-          132,
-          142,
-          149,
-          166,
+          96,
+          106,
+          115,
+          124,
+          131,
+          147,
+          153,
+          159,
           173,
-          178,
-          194,
-          201
+          180
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 623,
+    "from": 583,
     "dur": 159,
     "frases": [
       {
@@ -119,48 +119,48 @@ export const ESCENAS = {
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "los aztecas usaban las semillas de cacao como dinero.",
         "palabras": [
-          48,
-          55,
-          69,
-          82,
-          90,
-          105,
-          111,
-          122,
-          131
+          53,
+          61,
+          74,
+          86,
+          93,
+          108,
+          113,
+          124,
+          133
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 782,
-    "dur": 224,
+    "from": 742,
+    "dur": 202,
     "frases": [
       {
         "texto": "¿Cómo se llama tu mascota? Escríbelo en los comentarios y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          15,
-          22,
-          33,
-          39,
-          54,
-          71,
-          78,
-          85,
-          106,
-          110,
-          124,
-          134,
-          142,
-          152
+          14,
+          19,
+          29,
+          34,
+          48,
+          63,
+          68,
+          75,
+          92,
+          96,
+          108,
+          117,
+          123,
+          133
         ]
       }
     ]

@@ -1,38 +1,38 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1030;
+export const DURACION = 1034;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 168,
+    "dur": 180,
     "frases": [
       {
         "texto": "¿Por qué comemos doce uvas en Año Nuevo? Esta tradición tiene más de cien años.",
         "palabras": [
           9,
-          18,
-          26,
-          40,
-          49,
-          58,
-          64,
-          72,
-          84,
-          93,
-          110,
-          121,
-          128,
-          134,
-          144
+          19,
+          27,
+          42,
+          52,
+          62,
+          69,
+          77,
+          90,
+          100,
+          119,
+          130,
+          138,
+          145,
+          155
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 168,
-    "dur": 199,
+    "from": 180,
+    "dur": 201,
     "frases": [
       {
         "texto": "Se come una uva con cada campanada de la medianoche,",
@@ -42,35 +42,35 @@ export const ESCENAS = {
           19,
           26,
           33,
-          41,
-          49,
-          65,
-          71,
-          77
+          40,
+          48,
+          64,
+          69,
+          75
         ]
       },
       {
         "texto": "y cada una representa un deseo para cada mes del año.",
         "palabras": [
-          99,
-          104,
-          112,
-          119,
-          136,
+          97,
+          101,
+          110,
+          117,
+          135,
           141,
           151,
-          159,
-          168,
-          174,
-          181
+          160,
+          169,
+          176,
+          183
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 367,
-    "dur": 221,
+    "from": 381,
+    "dur": 204,
     "frases": [
       {
         "texto": "Además,",
@@ -81,31 +81,31 @@ export const ESCENAS = {
       {
         "texto": "la costumbre se hizo famosa en España a principios del siglo veinte y de ahí viajó a Latinoamérica.",
         "palabras": [
+          24,
           30,
-          36,
-          53,
-          59,
-          68,
-          81,
-          87,
-          99,
-          104,
-          123,
-          130,
-          141,
-          153,
-          158,
-          164,
-          172,
-          183,
-          188
+          46,
+          52,
+          60,
+          72,
+          78,
+          89,
+          94,
+          111,
+          118,
+          128,
+          140,
+          144,
+          150,
+          157,
+          168,
+          172
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 588,
+    "from": 585,
     "dur": 204,
     "frases": [
       {
@@ -113,30 +113,30 @@ export const ESCENAS = {
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "en Japón,",
         "palabras": [
-          48,
-          55
+          53,
+          61
         ]
       },
       {
         "texto": "los templos tocan la campana ciento ocho veces para despedir el año.",
         "palabras": [
-          74,
-          82,
-          94,
-          105,
-          110,
-          123,
-          135,
-          143,
-          153,
-          162,
-          176,
+          80,
+          87,
+          99,
+          109,
+          114,
+          127,
+          137,
+          146,
+          155,
+          163,
+          177,
           182
         ]
       }
@@ -144,33 +144,33 @@ export const ESCENAS = {
   },
   "Cta": {
     "id": "Cta",
-    "from": 792,
-    "dur": 238,
+    "from": 789,
+    "dur": 245,
     "frases": [
       {
         "texto": "¿Tú comes las doce uvas? Comenta uvas y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          12,
-          23,
-          31,
-          41,
-          52,
-          66,
-          75,
-          80,
-          94,
-          103,
+          13,
+          25,
+          33,
+          43,
+          55,
+          71,
+          81,
+          86,
+          101,
           111,
-          122
+          120,
+          132
         ]
       },
       {
         "texto": "¡Feliz Año Nuevo!",
         "palabras": [
-          149,
-          162,
-          171
+          159,
+          171,
+          179
         ]
       }
     ]

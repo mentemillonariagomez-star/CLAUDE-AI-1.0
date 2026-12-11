@@ -1,11 +1,11 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 949;
+export const DURACION = 933;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 143,
+    "dur": 142,
     "frases": [
       {
         "texto": "¿Cuántos corazones tiene un pulpo? La respuesta te va a sorprender.",
@@ -13,58 +13,58 @@ export const ESCENAS = {
           9,
           24,
           41,
-          52,
-          58,
-          70,
-          76,
-          93,
-          99,
-          105,
-          110
+          51,
+          57,
+          69,
+          75,
+          92,
+          98,
+          104,
+          109
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 143,
+    "from": 142,
     "dur": 196,
     "frases": [
       {
         "texto": "Un pulpo tiene tres corazones:",
         "palabras": [
           5,
-          11,
-          23,
-          35,
-          45
+          12,
+          25,
+          38,
+          49
         ]
       },
       {
         "texto": "dos mueven la sangre por las branquias y uno por el resto del cuerpo.",
         "palabras": [
-          72,
           79,
-          90,
+          85,
           95,
-          106,
-          113,
-          120,
-          135,
-          139,
-          146,
-          153,
-          158,
-          168,
-          175
+          101,
+          111,
+          117,
+          124,
+          138,
+          142,
+          148,
+          155,
+          160,
+          169,
+          176
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 339,
-    "dur": 166,
+    "from": 338,
+    "dur": 173,
     "frases": [
       {
         "texto": "Además,",
@@ -75,89 +75,89 @@ export const ESCENAS = {
       {
         "texto": "su sangre es azul,",
         "palabras": [
-          30,
-          36,
-          48,
-          54
+          26,
+          33,
+          46,
+          53
         ]
       },
       {
         "texto": "porque usa cobre en lugar de hierro para llevar el oxígeno.",
         "palabras": [
           68,
-          78,
-          84,
-          93,
-          98,
-          107,
-          112,
-          122,
-          129,
-          139,
-          144
+          79,
+          86,
+          95,
+          100,
+          110,
+          115,
+          126,
+          134,
+          145,
+          150
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 505,
-    "dur": 223,
+    "from": 511,
+    "dur": 212,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          21
         ]
       },
       {
         "texto": "cada uno de sus ocho brazos tiene tantas neuronas que puede moverse casi por su cuenta.",
         "palabras": [
-          48,
-          57,
-          65,
-          71,
+          50,
+          59,
+          66,
+          72,
           79,
-          88,
-          101,
-          112,
-          124,
-          140,
-          147,
-          158,
-          172,
-          182,
-          190,
-          196
+          87,
+          99,
+          109,
+          120,
+          134,
+          141,
+          151,
+          164,
+          173,
+          180,
+          186
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 728,
-    "dur": 221,
+    "from": 723,
+    "dur": 210,
     "frases": [
       {
         "texto": "¿Cuál es tu animal favorito? Escríbelo en los comentarios y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          15,
-          21,
-          27,
-          39,
-          56,
-          72,
-          78,
-          86,
-          105,
-          110,
+          14,
+          20,
+          25,
+          37,
+          52,
+          67,
+          73,
+          80,
+          98,
+          102,
+          115,
           123,
-          132,
-          140,
-          150
+          130,
+          140
         ]
       }
     ]

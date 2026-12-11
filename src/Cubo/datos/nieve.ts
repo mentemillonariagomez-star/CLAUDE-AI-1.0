@@ -1,71 +1,71 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1066;
+export const DURACION = 1007;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 167,
+    "dur": 160,
     "frases": [
       {
         "texto": "¿Todos los copos de nieve son distintos? Mira esto antes de la próxima nevada.",
         "palabras": [
           9,
           21,
-          29,
-          40,
-          46,
-          57,
-          65,
-          83,
-          93,
-          102,
-          113,
-          119,
-          125,
-          139
+          28,
+          39,
+          45,
+          55,
+          62,
+          80,
+          89,
+          98,
+          108,
+          114,
+          120,
+          133
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 167,
-    "dur": 204,
+    "from": 160,
+    "dur": 177,
     "frases": [
       {
         "texto": "Casi todos los copos tienen seis puntas,",
         "palabras": [
           5,
-          14,
-          25,
-          32,
-          43,
-          56,
-          65
+          13,
+          24,
+          31,
+          41,
+          53,
+          62
         ]
       },
       {
         "texto": "porque así se acomodan las moléculas de agua al congelarse.",
         "palabras": [
-          83,
+          78,
+          89,
           95,
-          103,
-          110,
-          126,
-          134,
-          152,
-          158,
-          168,
-          174
+          100,
+          113,
+          119,
+          133,
+          138,
+          146,
+          151
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 371,
-    "dur": 257,
+    "from": 337,
+    "dur": 251,
     "frases": [
       {
         "texto": "Además,",
@@ -76,46 +76,46 @@ export const ESCENAS = {
       {
         "texto": "la nieve no es blanca:",
         "palabras": [
-          30,
-          36,
-          46,
-          52,
-          58
+          25,
+          31,
+          41,
+          47,
+          53
         ]
       },
       {
         "texto": "el hielo es transparente,",
         "palabras": [
-          79,
-          85,
-          95,
-          101
+          74,
+          80,
+          89,
+          94
         ]
       },
       {
         "texto": "pero los copos rebotan la luz en todas direcciones y la vemos blanca.",
         "palabras": [
+          118,
           127,
-          136,
-          143,
-          153,
-          166,
-          172,
-          179,
-          185,
-          195,
-          214,
-          219,
-          225,
-          235
+          134,
+          145,
+          158,
+          164,
+          171,
+          177,
+          188,
+          207,
+          212,
+          218,
+          228
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 628,
-    "dur": 226,
+    "from": 588,
+    "dur": 208,
     "frases": [
       {
         "texto": "Y algo increíble:",
@@ -128,31 +128,31 @@ export const ESCENAS = {
       {
         "texto": "en Estados Unidos dicen haber visto un copo de nieve de treinta y ocho centímetros de ancho.",
         "palabras": [
-          48,
-          54,
-          67,
-          79,
-          90,
-          100,
-          110,
-          116,
-          125,
+          47,
+          53,
+          65,
+          75,
+          85,
+          94,
+          103,
+          109,
+          117,
+          122,
           131,
-          142,
-          148,
+          137,
+          149,
+          153,
           161,
-          166,
-          175,
-          194,
-          200
+          178,
+          184
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 854,
-    "dur": 212,
+    "from": 796,
+    "dur": 211,
     "frases": [
       {
         "texto": "¿Alguna vez has visto la nieve? Comenta nieve si sí y sígueme para más datos curiosos.",
@@ -164,15 +164,15 @@ export const ESCENAS = {
           43,
           49,
           61,
-          75,
+          74,
           85,
-          91,
-          97,
-          102,
-          115,
-          124,
+          90,
+          96,
+          101,
+          114,
+          123,
           131,
-          142
+          141
         ]
       }
     ]

@@ -1,11 +1,11 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1018;
+export const DURACION = 972;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 196,
+    "dur": 194,
     "frases": [
       {
         "texto": "¿Por qué ponemos un árbol de Navidad dentro de la casa? La historia tiene más de cuatrocientos años.",
@@ -16,63 +16,63 @@ export const ESCENAS = {
           38,
           44,
           54,
-          60,
-          73,
-          85,
-          91,
-          97,
-          107,
-          113,
-          127,
-          138,
-          145,
-          151,
-          173
+          59,
+          72,
+          84,
+          90,
+          95,
+          105,
+          111,
+          125,
+          136,
+          143,
+          148,
+          170
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 196,
-    "dur": 197,
+    "from": 194,
+    "dur": 186,
     "frases": [
       {
         "texto": "La costumbre empezó en Alemania,",
         "palabras": [
           5,
-          11,
-          27,
-          40,
-          46
+          10,
+          25,
+          36,
+          42
         ]
       },
       {
         "texto": "donde la gente adornaba pinos con manzanas,",
         "palabras": [
-          66,
-          77,
-          83,
-          94,
+          60,
+          70,
+          76,
+          86,
+          100,
           109,
-          119,
-          127
+          116
         ]
       },
       {
         "texto": "galletas y nueces.",
         "palabras": [
-          147,
-          166,
-          171
+          135,
+          154,
+          160
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 393,
-    "dur": 216,
+    "from": 380,
+    "dur": 203,
     "frases": [
       {
         "texto": "Además,",
@@ -83,72 +83,72 @@ export const ESCENAS = {
       {
         "texto": "antes de las luces eléctricas,",
         "palabras": [
-          30,
-          40,
-          47,
-          54,
-          65
+          28,
+          37,
+          42,
+          49,
+          58
         ]
       },
       {
         "texto": "los árboles se iluminaban con velas de verdad.",
         "palabras": [
-          88,
-          95,
-          108,
-          114,
-          131,
-          139,
-          149,
-          154
+          78,
+          85,
+          97,
+          102,
+          118,
+          125,
+          134,
+          139
         ]
       },
       {
         "texto": "¡Muy peligroso!",
         "palabras": [
-          176,
-          187
+          160,
+          172
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 609,
-    "dur": 218,
+    "from": 583,
+    "dur": 198,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "el primer árbol con luces eléctricas se encendió en mil ochocientos ochenta y dos.",
         "palabras": [
-          48,
-          54,
-          67,
+          52,
+          58,
+          68,
           78,
-          87,
-          98,
-          117,
-          124,
-          140,
-          146,
-          155,
-          176,
-          190,
-          195
+          85,
+          94,
+          111,
+          116,
+          130,
+          135,
+          142,
+          160,
+          172,
+          176
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 827,
+    "from": 781,
     "dur": 191,
     "frases": [
       {
@@ -160,12 +160,12 @@ export const ESCENAS = {
           33,
           46,
           60,
-          71,
+          72,
           76,
-          90,
+          91,
           100,
           108,
-          119
+          120
         ]
       }
     ]

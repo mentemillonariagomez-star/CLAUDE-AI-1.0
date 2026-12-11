@@ -1,11 +1,11 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1030;
+export const DURACION = 990;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 161,
+    "dur": 156,
     "frases": [
       {
         "texto": "¿Por qué la risa es contagiosa? Seguro alguna vez te reíste sin saber de qué.",
@@ -14,66 +14,66 @@ export const ESCENAS = {
           18,
           25,
           31,
-          40,
-          46,
-          66,
-          78,
-          90,
-          97,
-          103,
-          115,
-          122,
-          133,
-          139
+          39,
+          45,
+          64,
+          75,
+          87,
+          94,
+          100,
+          111,
+          118,
+          129,
+          134
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 161,
-    "dur": 241,
+    "from": 156,
+    "dur": 220,
     "frases": [
       {
         "texto": "Es mucho más probable que te rías cuando estás con otras personas que cuando estás solo.",
         "palabras": [
           5,
           10,
-          20,
-          27,
-          41,
+          18,
+          25,
+          37,
+          44,
           49,
-          54,
-          63,
-          74,
-          84,
+          56,
+          67,
+          76,
+          82,
           91,
-          101,
-          115,
-          122,
-          134,
-          144
+          103,
+          110,
+          120,
+          129
         ]
       },
       {
         "texto": "Tu cerebro copia la risa de los demás.",
         "palabras": [
-          163,
-          169,
-          182,
-          192,
-          198,
-          207,
-          213,
-          221
+          147,
+          152,
+          164,
+          174,
+          179,
+          188,
+          193,
+          200
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 402,
-    "dur": 196,
+    "from": 376,
+    "dur": 182,
     "frases": [
       {
         "texto": "Además,",
@@ -84,77 +84,77 @@ export const ESCENAS = {
       {
         "texto": "reír libera endorfinas,",
         "palabras": [
-          30,
-          40,
-          54
+          27,
+          38,
+          52
         ]
       },
       {
         "texto": "unas sustancias que te hacen sentir bien y bajan el estrés.",
         "palabras": [
-          80,
-          89,
-          108,
+          79,
+          87,
+          103,
+          109,
           115,
-          121,
-          132,
-          144,
-          153,
-          157,
-          168,
-          174
+          124,
+          135,
+          143,
+          146,
+          156,
+          161
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 598,
-    "dur": 243,
+    "from": 558,
+    "dur": 241,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
-          10,
-          20
+          9,
+          19
         ]
       },
       {
         "texto": "las ratas también se ríen cuando les hacen cosquillas,",
         "palabras": [
-          48,
-          55,
-          65,
-          77,
-          83,
+          45,
+          52,
+          63,
+          76,
+          82,
           91,
-          103,
+          102,
           110,
-          119
+          120
         ]
       },
       {
         "texto": "pero con un sonido tan agudo que no podemos oírlo.",
         "palabras": [
-          141,
-          150,
-          157,
+          142,
+          151,
+          158,
           163,
-          175,
-          182,
-          192,
-          199,
-          205,
-          218
+          174,
+          181,
+          191,
+          198,
+          204,
+          216
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 841,
-    "dur": 189,
+    "from": 799,
+    "dur": 191,
     "frases": [
       {
         "texto": "¿Quién te hace reír más? Comenta jaja y sígueme para más datos curiosos.",
@@ -163,15 +163,15 @@ export const ESCENAS = {
           17,
           23,
           32,
-          41,
-          50,
-          64,
-          73,
-          78,
-          91,
-          100,
-          108,
-          119
+          42,
+          51,
+          65,
+          74,
+          79,
+          92,
+          102,
+          109,
+          120
         ]
       }
     ]

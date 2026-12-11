@@ -1,11 +1,11 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1105;
+export const DURACION = 1065;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 177,
+    "dur": 176,
     "frases": [
       {
         "texto": "¿Por qué el cielo es azul? Si la luz del sol es blanca,",
@@ -13,79 +13,79 @@ export const ESCENAS = {
           9,
           18,
           25,
-          30,
-          40,
-          46,
-          56,
-          62,
-          68,
-          75,
-          82,
-          89,
-          95
+          31,
+          41,
+          47,
+          58,
+          64,
+          69,
+          77,
+          84,
+          92,
+          98
         ]
       },
       {
         "texto": "algo raro pasa allá arriba.",
         "palabras": [
-          111,
-          121,
-          130,
+          114,
+          123,
+          132,
           140,
-          150
+          149
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 177,
-    "dur": 238,
+    "from": 176,
+    "dur": 216,
     "frases": [
       {
         "texto": "La luz del sol trae todos los colores mezclados.",
         "palabras": [
           5,
-          11,
-          19,
-          26,
-          34,
-          44,
-          55,
-          62,
-          76
+          10,
+          17,
+          25,
+          32,
+          40,
+          51,
+          58,
+          71
         ]
       },
       {
         "texto": "Al chocar con el aire,",
         "palabras": [
-          104,
-          110,
-          121,
-          128,
-          134
+          97,
+          102,
+          111,
+          116,
+          121
         ]
       },
       {
         "texto": "la luz azul rebota mucho más que las demás.",
         "palabras": [
-          148,
+          133,
+          138,
+          145,
           154,
-          162,
-          171,
-          183,
-          194,
-          202,
-          209,
-          217
+          165,
+          175,
+          182,
+          189,
+          196
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 415,
-    "dur": 241,
+    "from": 392,
+    "dur": 229,
     "frases": [
       {
         "texto": "Además,",
@@ -96,101 +96,101 @@ export const ESCENAS = {
       {
         "texto": "al atardecer la luz viaja más aire hasta tus ojos.",
         "palabras": [
-          30,
-          36,
-          53,
-          59,
-          66,
+          25,
+          31,
+          47,
+          52,
+          60,
+          70,
           77,
-          85,
-          94,
-          104,
-          112
+          86,
+          96,
+          103
         ]
       },
       {
         "texto": "El azul se pierde en el camino y ves naranjas y rojos.",
         "palabras": [
-          132,
-          138,
-          147,
-          153,
-          165,
-          171,
-          177,
-          189,
-          193,
-          200,
-          215,
-          220
+          122,
+          128,
+          137,
+          143,
+          154,
+          160,
+          166,
+          178,
+          182,
+          190,
+          204,
+          209
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 656,
-    "dur": 221,
+    "from": 621,
+    "dur": 223,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          21
         ]
       },
       {
         "texto": "en Marte pasa al revés.",
         "palabras": [
-          48,
-          54,
-          66,
-          76,
-          82
+          50,
+          58,
+          70,
+          81,
+          88
         ]
       },
       {
         "texto": "El cielo es rojizo de día y los atardeceres son azules.",
         "palabras": [
-          104,
-          110,
-          121,
-          127,
-          140,
-          146,
-          154,
+          112,
+          118,
+          128,
+          134,
+          145,
+          151,
           158,
-          166,
-          186,
-          194
+          163,
+          170,
+          189,
+          196
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 877,
-    "dur": 228,
+    "from": 844,
+    "dur": 221,
     "frases": [
       {
         "texto": "¿Te gustan más los amaneceres o los atardeceres? Cuéntame y sígueme para más datos curiosos.",
         "palabras": [
           4,
           12,
-          25,
-          33,
-          41,
-          59,
-          64,
-          72,
-          94,
+          24,
+          32,
+          39,
+          57,
+          62,
+          69,
+          90,
+          105,
           110,
-          114,
-          128,
-          138,
-          146,
-          157
+          124,
+          133,
+          140,
+          151
         ]
       }
     ]

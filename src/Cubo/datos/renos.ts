@@ -1,89 +1,89 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1098;
+export const DURACION = 1065;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 129,
+    "dur": 145,
     "frases": [
       {
         "texto": "¿Los renos de Santa eran hembras? La ciencia tiene una pista.",
         "palabras": [
           9,
-          18,
-          28,
-          34,
-          44,
-          53,
-          68,
-          73,
-          87,
-          97,
-          104
+          19,
+          31,
+          38,
+          49,
+          59,
+          76,
+          83,
+          98,
+          110,
+          118
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 129,
-    "dur": 329,
+    "from": 145,
+    "dur": 299,
     "frases": [
       {
         "texto": "Los renos machos pierden sus cuernos a principios del invierno,",
         "palabras": [
           5,
-          12,
-          22,
-          34,
-          47,
-          54,
-          67,
-          72,
-          89,
-          97
+          11,
+          20,
+          31,
+          43,
+          49,
+          61,
+          65,
+          81,
+          88
         ]
       },
       {
         "texto": "pero las hembras los conservan hasta la primavera.",
         "palabras": [
-          116,
-          125,
-          132,
-          145,
-          152,
-          168,
-          178,
-          184
+          106,
+          113,
+          119,
+          129,
+          135,
+          148,
+          156,
+          161
         ]
       },
       {
         "texto": "En Navidad,",
         "palabras": [
-          211,
-          218
+          184,
+          191
         ]
       },
       {
         "texto": "los renos con cuernos casi siempre son hembras.",
         "palabras": [
-          239,
-          246,
+          211,
+          218,
+          228,
+          235,
+          247,
           256,
-          264,
-          277,
-          285,
-          298,
-          305
+          269,
+          276
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 458,
-    "dur": 214,
+    "from": 444,
+    "dur": 201,
     "frases": [
       {
         "texto": "Además,",
@@ -94,12 +94,12 @@ export const ESCENAS = {
       {
         "texto": "los ojos de los renos cambian de color:",
         "palabras": [
-          30,
-          37,
-          45,
-          50,
-          57,
-          67,
+          27,
+          34,
+          43,
+          49,
+          56,
+          66,
           79,
           85
         ]
@@ -107,66 +107,66 @@ export const ESCENAS = {
       {
         "texto": "son dorados en verano y se vuelven azules en invierno.",
         "palabras": [
-          103,
+          104,
           111,
-          125,
-          131,
+          123,
+          129,
+          140,
           144,
-          148,
-          155,
-          169,
-          181,
-          187
+          149,
+          161,
+          172,
+          178
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 672,
-    "dur": 234,
+    "from": 645,
+    "dur": 228,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
-          10,
-          20
+          9,
+          19
         ]
       },
       {
         "texto": "los renos pueden ver luz ultravioleta,",
         "palabras": [
-          48,
-          55,
-          66,
-          78,
-          86,
-          94
+          46,
+          54,
+          64,
+          77,
+          85,
+          92
         ]
       },
       {
         "texto": "y eso los ayuda a encontrar comida y lobos en la nieve.",
         "palabras": [
-          120,
-          125,
-          132,
-          139,
-          150,
-          154,
-          170,
+          119,
+          123,
+          130,
+          137,
+          147,
+          151,
+          167,
+          178,
           182,
-          187,
+          192,
           197,
-          203,
-          209
+          203
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 906,
+    "from": 873,
     "dur": 192,
     "frases": [
       {

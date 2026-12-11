@@ -1,75 +1,75 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 961;
+export const DURACION = 996;
 
 export const ESCENAS = {
   "Gancho": {
     "id": "Gancho",
     "from": 0,
-    "dur": 159,
+    "dur": 175,
     "frases": [
       {
         "texto": "¿Por qué bostezamos? Y cuidado,",
         "palabras": [
           9,
-          18,
-          25,
-          44,
-          48
+          20,
+          29,
+          54,
+          59
         ]
       },
       {
         "texto": "porque solo con leer esto ya te dieron ganas.",
         "palabras": [
-          67,
-          78,
-          87,
-          94,
-          103,
-          111,
-          117,
-          123,
-          134
+          82,
+          93,
+          102,
+          109,
+          118,
+          127,
+          133,
+          138,
+          150
         ]
       }
     ]
   },
   "Dato1": {
     "id": "Dato1",
-    "from": 159,
-    "dur": 185,
+    "from": 175,
+    "dur": 174,
     "frases": [
       {
         "texto": "Una teoría dice que bostezar ayuda a enfriar tu cerebro,",
         "palabras": [
           5,
           12,
-          24,
+          25,
           34,
-          41,
+          42,
           57,
-          67,
-          72,
-          86,
-          92
+          68,
+          73,
+          87,
+          93
         ]
       },
       {
         "texto": "como si fuera un ventilador natural.",
         "palabras": [
-          111,
-          120,
-          126,
-          137,
-          143,
-          161
+          112,
+          119,
+          124,
+          133,
+          138,
+          152
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 344,
-    "dur": 214,
+    "from": 349,
+    "dur": 236,
     "frases": [
       {
         "texto": "Además,",
@@ -80,8 +80,8 @@ export const ESCENAS = {
       {
         "texto": "el bostezo es contagioso:",
         "palabras": [
-          30,
-          37,
+          27,
+          35,
           52,
           59
         ]
@@ -89,85 +89,85 @@ export const ESCENAS = {
       {
         "texto": "ver,",
         "palabras": [
-          88
+          92
         ]
       },
       {
         "texto": "oír o hasta pensar en un bostezo puede hacerte bostezar.",
         "palabras": [
-          106,
-          113,
-          117,
-          128,
-          140,
-          146,
+          112,
+          121,
+          126,
+          138,
           152,
+          159,
           165,
-          175,
-          189
+          181,
+          193,
+          208
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 558,
-    "dur": 189,
+    "from": 585,
+    "dur": 192,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          22
         ]
       },
       {
         "texto": "los bebés ya bostezan dentro de la panza de su mamá,",
         "palabras": [
-          48,
-          55,
-          65,
-          71,
-          85,
-          97,
-          102,
-          108,
+          53,
+          61,
+          72,
+          78,
+          93,
+          105,
+          111,
           118,
-          124,
-          130
+          128,
+          134,
+          141
         ]
       },
       {
         "texto": "antes de nacer.",
         "palabras": [
-          143,
           155,
-          162
+          164,
+          169
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 747,
-    "dur": 214,
+    "from": 777,
+    "dur": 219,
     "frases": [
       {
         "texto": "¿Bostezaste viendo este video? Comenta bostezaste y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          25,
-          38,
-          48,
-          61,
-          75,
-          94,
-          99,
-          114,
-          123,
-          131,
-          142
+          26,
+          39,
+          49,
+          63,
+          77,
+          97,
+          102,
+          117,
+          127,
+          136,
+          147
         ]
       }
     ]

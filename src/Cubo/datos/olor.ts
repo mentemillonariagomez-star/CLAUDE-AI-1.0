@@ -1,5 +1,5 @@
 // Generado por scripts/cubo/build.py: fotogramas a 30 fps, relativos a cada escena.
-export const DURACION = 1029;
+export const DURACION = 976;
 
 export const ESCENAS = {
   "Gancho": {
@@ -36,125 +36,125 @@ export const ESCENAS = {
   "Dato1": {
     "id": "Dato1",
     "from": 194,
-    "dur": 208,
+    "dur": 186,
     "frases": [
       {
         "texto": "El olfato está conectado directamente con las partes del cerebro que guardan las emociones y los recuerdos.",
         "palabras": [
           5,
-          11,
-          23,
-          33,
-          50,
+          10,
+          21,
+          29,
+          45,
+          64,
           71,
-          79,
-          87,
-          100,
-          107,
-          121,
-          129,
-          143,
-          151,
-          168,
-          173,
-          180
+          78,
+          89,
+          96,
+          108,
+          115,
+          127,
+          134,
+          149,
+          154,
+          161
         ]
       }
     ]
   },
   "Dato2": {
     "id": "Dato2",
-    "from": 402,
-    "dur": 181,
+    "from": 380,
+    "dur": 166,
     "frases": [
       {
         "texto": "Por eso el olor de una comida o de un perfume puede hacerte sentir como si volvieras al pasado.",
         "palabras": [
           5,
-          12,
-          19,
-          25,
-          34,
-          39,
-          47,
-          58,
+          11,
+          18,
+          23,
+          31,
+          36,
+          43,
+          53,
+          57,
           63,
-          69,
-          74,
-          87,
-          98,
-          111,
-          122,
-          131,
-          137,
-          153,
-          159
+          68,
+          80,
+          89,
+          101,
+          112,
+          120,
+          125,
+          139,
+          145
         ]
       }
     ]
   },
   "Dato3": {
     "id": "Dato3",
-    "from": 583,
-    "dur": 238,
+    "from": 546,
+    "dur": 237,
     "frases": [
       {
         "texto": "Y algo increíble:",
         "palabras": [
           4,
           10,
-          20
+          21
         ]
       },
       {
         "texto": "un perro tiene unos trescientos millones de receptores de olor.",
         "palabras": [
-          48,
-          54,
-          64,
-          74,
-          83,
-          102,
-          117,
-          123,
-          140,
-          146
+          52,
+          57,
+          67,
+          77,
+          86,
+          105,
+          119,
+          125,
+          142,
+          148
         ]
       },
       {
         "texto": "Tú tienes solo unos seis millones.",
         "palabras": [
-          166,
-          171,
+          167,
+          172,
           183,
-          191,
+          192,
           200,
-          209
+          208
         ]
       }
     ]
   },
   "Cta": {
     "id": "Cta",
-    "from": 821,
-    "dur": 208,
+    "from": 783,
+    "dur": 193,
     "frases": [
       {
         "texto": "¿Qué olor te recuerda tu infancia? Escríbelo y sígueme para más datos curiosos.",
         "palabras": [
           4,
-          14,
-          24,
-          30,
-          46,
-          53,
-          70,
-          88,
-          93,
-          107,
-          117,
-          125,
-          136
+          13,
+          22,
+          28,
+          42,
+          48,
+          64,
+          80,
+          84,
+          97,
+          106,
+          113,
+          123
         ]
       }
     ]

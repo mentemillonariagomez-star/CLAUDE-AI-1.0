@@ -14,6 +14,12 @@ Cada video sigue el orden de los guiones: pregunta gancho, tres datos y cierre c
 - Visual: `src/Cubo/CuboCurioso.tsx` (plantilla) y `src/Cubo/lista.ts` (generado).
 - Iconos: [Twemoji](https://github.com/jdecked/twemoji) (CC-BY 4.0) en `public/cubo/emoji/`.
 
+## Voz de ElevenLabs (videos 20–39)
+
+Los videos 20 a 39 usan la voz «Dan – Upbeat, Dynamic and Friendly» de ElevenLabs (modelo `eleven_v4`): un MP3
+por video con todo el guion, cortado por frases con `cortar_elevenlabs.py` usando los tiempos por palabra que da
+ElevenLabs. Después se ejecutan `build.py` y `lista.py` como abajo.
+
 ## Rehacer la narración y los tiempos
 
 Voz del canal: Kokoro, mezcla `em_alex` + `am_michael` a velocidad 1.1 (ver `scripts/viral/README.md`
