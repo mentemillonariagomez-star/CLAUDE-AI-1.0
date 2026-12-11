@@ -134,7 +134,7 @@ H["ajedrez"] = P("Ajedrez100Dias", "AJEDREZ 10 MIN", "AL DÍA · 100 DÍAS", "JU
 H["levantarte"] = P("Levantarte100Dias", "LEVANTARTE CADA HORA", "100 DÍAS", "PAUSAS AL DÍA", dict(fmt="num", ini=0, meta=8, sufijo="/8", etiqueta="PAUSAS"),
     gancho("LEVANTARTE CADA HORA\n100 DÍAS", "encorvado", "fuerza", "PAUSAS AL DÍA", objeto="silla+pantalla-roja", objetoB="silla+pantalla") + [
     ("dia 1", S("encorvado", "SE TE OLVIDA.", "rojo", objeto="silla+pantalla", cara="serio", dia=1, t=[0, 0])),
-    ("te duele", E("columna", "TE DUELE LA ESPALDA.", "rojo", modo="mal", etiqueta="ESPALDA · RÍGIDA", dia=1)),
+    ("te duele", E("musculo", "TE DUELE LA ESPALDA.", "rojo", modo="limite", etiqueta="ESPALDA · RÍGIDA", dia=1)),
     ("y a las", S("encorvado", "5 HORAS SENTADO.", pose2="sentadoTriste", objeto="silla+pantalla-roja", cara="rendido", tiembla=1, dia=1, t=[0, 0], golpe=9, golpeEn="sigues")),
     ("pero al", S("recto", "OTRA VEZ.", "cian", pose2="pie", objeto="silla+pantalla", cara="serio", dia=2, t=[1, 1])),
     ("dia 7", E("columna", "LA ESPALDA DEJA\nDE QUEJARSE.", "cian", modo="blindada", etiqueta="COLUMNA · ALIVIO", dia=7)),
@@ -263,7 +263,7 @@ H["dibujar"] = P("Dibujar100Dias", "DIBUJAR 10 MIN", "AL DÍA · 100 DÍAS", "MI
 
 H["piernas"] = P("Piernas100Dias", "ELEVACIONES DE PIERNAS", "20 AL DÍA · 100 DÍAS", "ELEVACIONES SEGUIDAS", dict(fmt="num", ini=6, meta=20, sufijo="/20"),
     gancho("20 ELEVACIONES DE PIERNAS\n100 DÍAS", "piernasAbajo", "piernas", "ELEVACIONES SEGUIDAS", objeto="esterilla") + [
-    ("dia 1", E("columna", "TE DUELE LA\nESPALDA BAJA.", "rojo", modo="mal", etiqueta="ESPALDA BAJA · TENSIÓN", dia=1)),
+    ("dia 1", E("musculo", "TE DUELE LA\nESPALDA BAJA.", "rojo", modo="limite", etiqueta="ESPALDA BAJA · TENSIÓN", dia=1)),
     ("te tiemblan", S("piernasMedio", "TE TIEMBLAN\nLAS PIERNAS.", "rojo", objeto="esterilla", cara="esfuerzo", tiembla=1.5, dia=1, t=[3, 5])),
     ("y en la", S("piernas", "LA 6: LAS DEJAS CAER.", pose2="piernasAbajo", objeto="esterilla", cara="rendido", dia=1, t=[5, 6], golpe=9, golpeEn="caer")),
     ("pero al", S("piernas", "OTRA VEZ.", "cian", objeto="esterilla", cara="esfuerzo", dia=2, t=[0, 8])),

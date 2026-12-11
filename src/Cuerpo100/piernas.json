@@ -30,10 +30,10 @@
    "palabra": 9
   },
   {
-   "escena": "columna",
+   "escena": "musculo",
    "titulo": "TE DUELE LA\nESPALDA BAJA.",
    "color": "rojo",
-   "modo": "mal",
+   "modo": "limite",
    "etiqueta": "ESPALDA BAJA · TENSIÓN",
    "dia": 1,
    "dur": 30,

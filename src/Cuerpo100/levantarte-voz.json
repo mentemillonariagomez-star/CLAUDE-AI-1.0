@@ -47,10 +47,10 @@
    "palabra": 16
   },
   {
-   "escena": "columna",
+   "escena": "musculo",
    "titulo": "TE DUELE LA ESPALDA.",
    "color": "rojo",
-   "modo": "mal",
+   "modo": "limite",
    "etiqueta": "ESPALDA · RÍGIDA",
    "dia": 1,
    "dur": 36,

@@ -52,10 +52,10 @@ const Ajedrez: React.FC<{ frame: number; cae?: boolean }> = ({ frame, cae }) => 
     <g>
       <rect x="730" y="1238" width="250" height="22" fill="#ead2a8" stroke="#5a3a1a" strokeWidth="5" />
       {Array.from({ length: 8 }).map((_, i) => (i % 2 ? <rect key={i} x={730 + i * 31.25} y="1238" width="31.25" height="22" fill="#8a5a2a" /> : null))}
-      {pieza(746, 40, "#f4f1ea")}
-      {pieza(786, 60, "#f4f1ea", true)}
-      {pieza(880, 46, "#2b2e34")}
-      {pieza(930, 64, "#2b2e34")}
+      {pieza(746, 60, "#f4f1ea")}
+      {pieza(790, 92, "#f4f1ea", true)}
+      {pieza(876, 70, "#2b2e34")}
+      {pieza(926, 96, "#2b2e34")}
     </g>
   );
 };
@@ -103,7 +103,7 @@ const Dibujo: React.FC<{ frame: number; feo?: boolean }> = ({ frame, feo }) => {
   return (
     <g>
       <rect x="740" y="1228" width="220" height="32" fill="#fff" stroke="#c8ccd2" strokeWidth="3" transform="skewX(-30) translate(720 0)" />
-      <g transform="translate(860 1000)">
+      <g transform="translate(830 1000)">
         <rect x="-110" y="-130" width="220" height="260" fill="#fffdf6" stroke="#5a4636" strokeWidth="8" />
         {feo ? (
           <path d="M-70 -60 l 40 60 l -30 30 l 80 -40 l -20 70 l 60 -90" stroke="#2b2e34" strokeWidth="6" fill="none" strokeDasharray="400" strokeDashoffset={400 * (1 - k)} />
@@ -115,8 +115,8 @@ const Dibujo: React.FC<{ frame: number; feo?: boolean }> = ({ frame, feo }) => {
           </g>
         )}
       </g>
-      <rect x="944" y="1150" width="10" height="110" fill="#5a4636" />
-      <rect x="766" y="1150" width="10" height="110" fill="#5a4636" />
+      <rect x="914" y="1150" width="10" height="110" fill="#5a4636" />
+      <rect x="736" y="1150" width="10" height="110" fill="#5a4636" />
     </g>
   );
 };
@@ -141,7 +141,7 @@ const Espejo: React.FC<{ frame: number }> = ({ frame }) => (
   </g>
 );
 const Diente: React.FC<{ frame: number; sangra?: boolean }> = ({ frame, sangra }) => (
-  <g transform={`translate(850 860) scale(${1 + Math.sin(frame / 6) * 0.02})`}>
+  <g transform={`translate(800 900) scale(${0.8 + Math.sin(frame / 6) * 0.02})`}>
     <path d="M-120 -40 Q-130 -110 -60 -110 Q0 -90 60 -110 Q130 -110 120 -40 Q110 20 90 120 Q80 160 60 140 Q40 60 0 60 Q-40 60 -60 140 Q-80 160 -90 120 Q-110 20 -120 -40 Z" fill="#fffdf6" stroke="#b8c4d2" strokeWidth="8" />
     <path d="M-140 -10 Q0 40 140 -10 L140 30 Q0 70 -140 30 Z" fill={sangra ? "#e0475b" : "#ff9eb0"} />
     {sangra
@@ -153,9 +153,9 @@ const Diente: React.FC<{ frame: number; sangra?: boolean }> = ({ frame, sangra }
 );
 const Aro = () => (
   <g>
-    <rect x="930" y="640" width="22" height="860" fill="#55585e" />
-    <rect x="800" y="520" width="180" height="140" fill="#f4f1ea" stroke="#3a3d44" strokeWidth="8" />
-    <rect x="850" y="580" width="70" height="56" fill="none" stroke="#ff5a1f" strokeWidth="6" />
+    <rect x="880" y="720" width="22" height="780" fill="#55585e" />
+    <rect x="740" y="600" width="180" height="140" fill="#f4f1ea" stroke="#3a3d44" strokeWidth="8" />
+    <rect x="790" y="660" width="70" height="56" fill="none" stroke="#ff5a1f" strokeWidth="6" />
   </g>
 );
 const Pelota: React.FC<{ x: number; y: number; r?: number; rot?: number }> = ({ x, y, r = 34, rot = 0 }) => (
@@ -166,18 +166,18 @@ const Pelota: React.FC<{ x: number; y: number; r?: number; rot?: number }> = ({ 
 );
 const Canasta: React.FC<{ frame: number; modo: "entra" | "falla" | "quieta" }> = ({ frame, modo }) => {
   const t = (frame % 40) / 40;
-  const bx = 690 + (840 - 690) * Math.min(1, t * 1.3);
-  const by = modo === "entra" ? 690 - Math.sin(Math.min(1, t * 1.3) * Math.PI) * 260 + (t > 0.77 ? (t - 0.77) * 1400 : 0) : 690 - Math.sin(Math.min(1, t * 1.3) * Math.PI) * 260;
+  const bx = 690 + (780 - 690) * Math.min(1, t * 1.3);
+  const by = modo === "entra" ? 690 + 90 * Math.min(1, t * 1.3) - Math.sin(Math.min(1, t * 1.3) * Math.PI) * 260 + (t > 0.77 ? (t - 0.77) * 1400 : 0) : 690 + 90 * Math.min(1, t * 1.3) - Math.sin(Math.min(1, t * 1.3) * Math.PI) * 260;
   const rebota = modo === "falla" && t > 0.77;
-  const rx = rebota ? 840 - (t - 0.77) * 1600 : bx;
-  const ry = rebota ? 640 - Math.sin((t - 0.77) * 9) * 160 : by;
+  const rx = rebota ? 780 - (t - 0.77) * 1600 : bx;
+  const ry = rebota ? 720 - Math.sin((t - 0.77) * 9) * 160 : by;
   return (
     <g>
       <Aro />
       {modo !== "quieta" ? <Pelota x={rx} y={ry} rot={frame * 12} /> : null}
-      <ellipse cx="840" cy="700" rx="66" ry="14" fill="none" stroke="#ff5a1f" strokeWidth="9" />
-      <path d="M778 704 L800 780 L880 780 L902 704 M800 780 L830 706 M880 780 L850 706" stroke="#f4f1ea" strokeWidth="4" fill="none" />
-      {modo === "entra" && t > 0.77 && t < 0.95 ? <circle cx="840" cy="700" r={60 + (t - 0.77) * 300} fill="none" stroke="#ffd25a" strokeWidth="6" opacity={1 - (t - 0.77) * 5} /> : null}
+      <ellipse cx="780" cy="780" rx="66" ry="14" fill="none" stroke="#ff5a1f" strokeWidth="9" />
+      <path d="M718 784 L740 860 L820 860 L842 784 M740 860 L770 786 M820 860 L790 786" stroke="#f4f1ea" strokeWidth="4" fill="none" />
+      {modo === "entra" && t > 0.77 && t < 0.95 ? <circle cx="780" cy="780" r={60 + (t - 0.77) * 300} fill="none" stroke="#ffd25a" strokeWidth="6" opacity={1 - (t - 0.77) * 5} /> : null}
     </g>
   );
 };
@@ -197,9 +197,9 @@ const Gente: React.FC<{ frame: number; cara: Cara }> = ({ frame, cara }) => (
   </g>
 );
 const Autobus: React.FC<{ frame: number }> = ({ frame }) => {
-  const x = 720 + Math.sin(frame / 10) * 4;
+  const x = 640 + Math.sin(frame / 10) * 4;
   return (
-    <g transform={`translate(${x} 0)`}>
+    <g transform={`translate(${x} 260) scale(0.8)`}>
       <rect x="0" y="1090" width="420" height="340" rx="30" fill="#ffc93c" stroke="#7a5a0a" strokeWidth="8" />
       {[30, 130, 230].map((d) => <rect key={d} x={d} y="1130" width="80" height="110" rx="10" fill="#8fd8ff" stroke="#7a5a0a" strokeWidth="5" />)}
       <rect x="330" y="1130" width="70" height="250" rx="8" fill="#7a5a0a" opacity="0.35" />

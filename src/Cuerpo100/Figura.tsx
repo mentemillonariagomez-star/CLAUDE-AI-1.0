@@ -431,8 +431,8 @@ POSES.lateral = { cabeza: [800, 1236], cuello: [736, 1280], cadera: [500, 1386],
 POSES.lateralCae = { ...POSES.lateral, cabeza: [808, 1300], cuello: [740, 1336], cadera: [500, 1474], rodillaA: [350, 1484], rodillaB: [345, 1488], codoB: [700, 1300], manoB: [640, 1380] };
 POSES.talonArriba = (() => {
   const r = {} as Pose;
-  (Object.keys(POSES.pie) as (keyof Pose)[]).forEach((k) => (r[k] = [POSES.pie[k][0], POSES.pie[k][1] - 44]));
-  return { ...r, pieA: [578, 1498], pieB: [536, 1498], codoA: [600, 1000], manoA: [588, 1110], codoB: [480, 1000], manoB: [492, 1110] } as Pose;
+  (Object.keys(POSES.pie) as (keyof Pose)[]).forEach((k) => (r[k] = [POSES.pie[k][0], POSES.pie[k][1] - 64]));
+  return { ...r, pieA: [590, 1498], pieB: [548, 1498], codoA: [600, 980], manoA: [588, 1090], codoB: [480, 980], manoB: [492, 1090] } as Pose;
 })();
 POSES.talonAbajo = { ...POSES.pie, codoA: [600, 1044], manoA: [588, 1154], codoB: [480, 1044], manoB: [492, 1154] };
 POSES.rodillaAltaA = { cabeza: [552, 800], cuello: [546, 890], cadera: [540, 1150], rodillaA: [690, 1112], pieA: [646, 1300], rodillaB: [530, 1325], pieB: [524, 1500], codoA: [496, 1020], manoA: [462, 1110], codoB: [604, 1010], manoB: [646, 928] };
