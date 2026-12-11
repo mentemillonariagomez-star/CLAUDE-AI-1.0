@@ -1,21 +1,1102 @@
 [
- {"n": 1, "slug": "hipo", "id": "Cubo01Hipo", "titulo": "¿Por qué nos da hipo?", "color": "#FF6B6B", "emojis": ["😮", "🫁", "🥤", "⏳"], "clave": "tu truco", "escenas": ["¿Por qué nos da hipo? Y no, no es porque alguien esté hablando de ti.", "El hipo es un espasmo de tu diafragma, el músculo que usas para respirar. Se contrae de golpe y tus cuerdas vocales se cierran: de ahí sale ese hic.", "Además, comer muy rápido o tomar bebidas con gas puede provocarlo, porque estiran tu estómago.", "Y algo increíble: un hombre llamado Charles Osborne tuvo hipo durante sesenta y ocho años seguidos.", "¿Cuál es tu truco para quitar el hipo? Escríbelo en los comentarios y sígueme para más datos curiosos."], "enfasis": ["diafragma", "golpe", "gas", "sesenta", "ocho", "años"]},
- {"n": 2, "slug": "dedos-agua", "id": "Cubo02DedosAgua", "titulo": "¿Por qué se arrugan los dedos en el agua?", "color": "#4DABF7", "emojis": ["🛁", "🧠", "🤲", "☝️"], "clave": "no", "escenas": ["¿Por qué se te arrugan los dedos cuando pasas mucho tiempo en el agua? No es que tu piel se esté encogiendo.", "Es tu sistema nervioso: le ordena a los vasos sanguíneos de tus dedos que se cierren, y la piel se arruga.", "Además, un estudio encontró que esas arrugas te ayudan a agarrar mejor las cosas mojadas, como las llantas de un carro.", "Y algo increíble: si los nervios de un dedo están dañados, ese dedo no se arruga.", "¿Sabías esto? Comenta no si te sorprendió y sígueme para más datos curiosos."], "enfasis": ["nervioso", "agarrar", "dañados"]},
- {"n": 3, "slug": "tronar-dedos", "id": "Cubo03TronarDedos", "titulo": "¿Qué suena cuando te truenas los dedos?", "color": "#9775FA", "emojis": ["✊", "🫧", "⏱️", "👨‍⚕️"], "clave": "sí o no", "escenas": ["¿Qué es ese ruido cuando te truenas los dedos? Spoiler: no son tus huesos.", "Entre tus articulaciones hay un líquido. Al estirarlas, se forma una burbuja de gas, y ese crack es el sonido de esa burbuja.", "Además, por eso no puedes tronar el mismo dedo enseguida: tienes que esperar unos veinte minutos.", "Y algo increíble: un médico se tronó los dedos de una sola mano durante sesenta años, y ninguna de sus manos tuvo artritis.", "¿Tú te truenas los dedos? Dime sí o no en los comentarios y sígueme para más datos curiosos."], "enfasis": ["burbuja", "gas", "veinte", "minutos", "sesenta", "artritis"]},
- {"n": 4, "slug": "suenos", "id": "Cubo04Suenos", "titulo": "¿Por qué olvidamos los sueños?", "color": "#5C7CFA", "emojis": ["😴", "🌙", "💨", "🛌"], "clave": "tu sueño", "escenas": ["¿Por qué casi nunca recuerdas lo que soñaste? Aunque creas que no soñaste nada, sí lo hiciste.", "Cada noche soñamos varias veces, entre cuatro y seis, en la fase del sueño llamada rem.", "Además, olvidamos la mayoría de los sueños a los pocos minutos de despertar, por eso se esfuman tan rápido.", "Y algo increíble: mientras soñamos, nuestro cuerpo queda casi paralizado, para no hacer en la vida real lo que hacemos en el sueño.", "¿Qué soñaste anoche? Cuéntamelo en los comentarios y sígueme para más datos curiosos."], "enfasis": ["cuatro", "seis", "minutos", "paralizado"]},
- {"n": 5, "slug": "estornudos", "id": "Cubo05Estornudos", "titulo": "¿Por qué estornudamos?", "color": "#20C997", "emojis": ["🤧", "🌼", "💦", "☀️"], "clave": "sí", "escenas": ["¿Por qué estornudamos? Tu nariz tiene su propio sistema de limpieza.", "El estornudo es un reflejo que expulsa polvo, polen y otras cosas que irritan tu nariz.", "Además, las gotitas de un estornudo pueden llegar mucho más lejos de lo que crees: hasta varios metros.", "Y algo increíble: a muchas personas les da por estornudar cuando miran una luz fuerte, como el sol. Se llama reflejo fótico.", "¿A ti te pasa con el sol? Comenta sí y sígueme para más datos curiosos."], "enfasis": ["reflejo", "metros", "fótico", "sol"]},
- {"n": 6, "slug": "piel-gallina", "id": "Cubo06PielGallina", "titulo": "¿Por qué se nos pone la piel de gallina?", "color": "#FF922B", "emojis": ["🐔", "💪", "🐈", "🎵"], "clave": "tu canción", "escenas": ["¿Por qué se te pone la piel de gallina? Es una herencia de nuestros antepasados.", "Unos músculos diminutos, pegados a cada pelito, se contraen y lo levantan. Por eso la piel se llena de bolitas.", "Además, a los animales con mucho pelo esto les sirve para guardar calor o verse más grandes cuando tienen miedo.", "Y algo increíble: también te puede pasar con una canción que te emociona mucho.", "¿Qué canción te pone la piel de gallina? Escríbela en los comentarios y sígueme para más datos curiosos."], "enfasis": ["antepasados", "músculos", "miedo", "canción"]},
- {"n": 7, "slug": "corazon", "id": "Cubo07Corazon", "titulo": "¿Cuánto late tu corazón?", "color": "#F03E3E", "emojis": ["❤️", "💯", "⚡", "✊"], "clave": "sí", "escenas": ["¿Cuántas veces crees que late tu corazón en un solo día? Prepárate.", "Late unas cien mil veces al día, sin que tengas que pensar en ello ni una sola vez.", "Además, tu corazón tiene su propio sistema eléctrico. Por eso puede seguir latiendo un rato incluso fuera del cuerpo, como en un trasplante.", "Y algo increíble: tu corazón es más o menos del tamaño de tu puño cerrado.", "¿Ya mediste el tamaño de tu puño? Comenta sí y sígueme para más datos curiosos."], "enfasis": ["cien", "mil", "eléctrico", "puño"]},
- {"n": 8, "slug": "tripas", "id": "Cubo08Tripas", "titulo": "¿Por qué nos suenan las tripas?", "color": "#FAB005", "emojis": ["🍔", "🫧", "🧹", "🔊"], "clave": "cuéntame", "escenas": ["¿Por qué te suenan las tripas? Y no siempre es porque tengas hambre.", "Ese ruido viene del gas y los líquidos que se mueven por tu intestino mientras digieres.", "Además, cuando tu estómago está vacío, hace limpieza: unas ondas de movimiento pasan más o menos cada hora y media, y se oyen más fuerte.", "Y algo increíble: esos ruidos tienen nombre propio, se llaman borborigmos.", "¿A ti te han sonado las tripas en clase o en el trabajo? Cuéntame y sígueme para más datos curiosos."], "enfasis": ["gas", "intestino", "limpieza", "borborigmos"]},
- {"n": 9, "slug": "huellas", "id": "Cubo09Huellas", "titulo": "¿Por qué tenemos huellas dactilares?", "color": "#12B886", "emojis": ["👆", "👯", "👶", "🐨"], "clave": "koala", "escenas": ["¿Por qué tienes huellas en los dedos? Son tu firma personal.", "No hay dos huellas iguales. Ni siquiera los gemelos idénticos tienen las mismas.", "Además, tus huellas se formaron antes de que nacieras, alrededor del cuarto mes de embarazo, y no cambian en toda tu vida.", "Y algo increíble: los koalas tienen huellas tan parecidas a las nuestras que hasta podrían confundirse.", "¿Lo sabías? Comenta koala si te sorprendió y sígueme para más datos curiosos."], "enfasis": ["iguales", "gemelos", "cuarto", "mes", "koalas"]},
- {"n": 10, "slug": "cebolla", "id": "Cubo10Cebolla", "titulo": "¿Por qué lloramos al cortar cebolla?", "color": "#CC5DE8", "emojis": ["🧅", "😢", "🧊", "🔪"], "clave": "tu truco", "escenas": ["¿Por qué lloras cuando cortas cebolla? La cebolla se defiende.", "Al cortarla, la cebolla suelta un gas que llega a tus ojos y los irrita. Tus ojos lloran para limpiarse.", "Además, si la metes un rato al refrigerador antes de cortarla, suelta menos gas.", "Y algo increíble: un cuchillo bien afilado también ayuda, porque rompe menos la cebolla.", "¿Tienes otro truco? Déjalo en los comentarios y sígueme para más datos curiosos."], "enfasis": ["gas", "ojos", "refrigerador", "afilado"]},
- {"n": 11, "slug": "cerebro", "id": "Cubo11Cerebro", "titulo": "¿Usamos solo el 10 % del cerebro?", "color": "#F06595", "emojis": ["🧠", "💡", "🔋", "🩺"], "clave": "sí o no", "escenas": ["¿Es verdad que solo usamos el diez por ciento del cerebro? Es uno de los mitos más famosos, y es falso.", "Usamos prácticamente todo el cerebro. Aunque no todas las partes trabajan al mismo tiempo, todas tienen una función.", "Además, tu cerebro pesa poco, pero gasta cerca del veinte por ciento de toda la energía de tu cuerpo.", "Y algo increíble: el cerebro no siente dolor. Por eso hay operaciones en las que el paciente está despierto.", "¿Tú creías en el mito del diez por ciento? Comenta sí o no y sígueme para más datos curiosos."], "enfasis": ["falso", "todo", "veinte", "ciento", "dolor", "despierto"]},
- {"n": 12, "slug": "sueno-comer", "id": "Cubo12SuenoComer", "titulo": "¿Por qué nos da sueño después de comer?", "color": "#748FFC", "emojis": ["🥱", "⏰", "🍝", "💤"], "clave": "siesta", "escenas": ["¿Por qué te da tanto sueño después de almorzar? No eres el único.", "Tu cuerpo tiene un reloj interno, y a primera hora de la tarde tu energía baja de forma natural.", "Además, una comida muy grande, sobre todo con muchas harinas, puede hacer que ese bajón se sienta más fuerte.", "Y algo increíble: en varios países, la siesta es una costumbre justo a esa hora.", "¿Eres team siesta? Comenta siesta y sígueme para más datos curiosos."], "enfasis": ["reloj", "harinas", "siesta"]},
- {"n": 13, "slug": "helado", "id": "Cubo13Helado", "titulo": "¿Por qué duele la cabeza al comer helado?", "color": "#3BC9DB", "emojis": ["🍦", "🥶", "⏱️", "👅"], "clave": "tu helado", "escenas": ["¿Por qué te duele la cabeza cuando comes helado muy rápido? Se llama congelación cerebral.", "El frío toca el paladar y los vasos sanguíneos de esa zona cambian de tamaño muy rápido. Tu cerebro lo siente como dolor en la frente.", "Además, el dolor dura poco, casi siempre menos de un minuto.", "Y algo increíble: si pegas la lengua al paladar para calentarlo, el dolor se pasa más rápido.", "¿Cuál es tu helado favorito? Escríbelo en los comentarios y sígueme para más datos curiosos."], "enfasis": ["congelación", "cerebral", "frío", "minuto", "lengua"]},
- {"n": 14, "slug": "huesos", "id": "Cubo14Huesos", "titulo": "¿Cuántos huesos tienes?", "color": "#FD7E14", "emojis": ["🦴", "👶", "👂", "🔄"], "clave": "cuál", "escenas": ["¿Cuántos huesos tienes en el cuerpo? Depende de tu edad.", "Los bebés nacen con unos trescientos huesos, pero muchos se unen al crecer. Un adulto tiene doscientos seis.", "Además, el hueso más pequeño del cuerpo está dentro de tu oído y mide unos pocos milímetros.", "Y algo increíble: tus huesos están vivos y se renuevan. Más o menos cada diez años tienes un esqueleto casi nuevo.", "¿Te has quebrado algún hueso? Cuéntame cuál y sígueme para más datos curiosos."], "enfasis": ["trescientos", "doscientos", "seis", "oído", "diez", "nuevo"]},
- {"n": 15, "slug": "pie-dormido", "id": "Cubo15PieDormido", "titulo": "¿Por qué se duerme el pie?", "color": "#51CF66", "emojis": ["🦶", "🪑", "🐜", "🚶"], "clave": "sí", "escenas": ["¿Por qué se te duerme el pie? No es que se haya ido a dormir de verdad.", "Cuando te sientas en una mala posición, aprietas los nervios y la sangre circula peor. El nervio deja de mandar señales al cerebro.", "Además, ese hormigueo que sientes después es el nervio despertando y volviendo a funcionar.", "Y algo increíble: para que se pase más rápido, solo tienes que cambiar de posición y mover el pie.", "¿A ti se te duerme el pie seguido? Comenta sí y sígueme para más datos curiosos."], "enfasis": ["nervios", "hormigueo", "mover"]},
- {"n": 16, "slug": "sonrojo", "id": "Cubo16Sonrojo", "titulo": "¿Por qué nos sonrojamos?", "color": "#FF8787", "emojis": ["😳", "🩸", "🙈", "🧔"], "clave": "cuéntamelo", "escenas": ["¿Por qué te pones rojo cuando te da pena? Tu cuerpo te delata.", "Cuando sientes vergüenza, tu cuerpo suelta adrenalina. Los vasos sanguíneos de tu cara se abren, llega más sangre y te pones rojo.", "Además, no lo puedes controlar: mientras más intentas no sonrojarte, más te pasa.", "Y algo increíble: el científico Charles Darwin decía que sonrojarse es la expresión más humana de todas.", "¿Cuál fue tu momento más vergonzoso? Cuéntamelo y sígueme para más datos curiosos."], "enfasis": ["adrenalina", "sangre", "controlar", "darwin", "humana"]},
- {"n": 17, "slug": "lengua", "id": "Cubo17Lengua", "titulo": "¿Tu lengua tiene zonas de sabores?", "color": "#E64980", "emojis": ["👅", "🍬", "🔥", "🔍"], "clave": "sí", "escenas": ["¿Te enseñaron que la lengua tiene zonas para cada sabor? Pues es un mito.", "Puedes sentir lo dulce, lo salado, lo ácido y lo amargo en casi toda la lengua.", "Además, tus papilas gustativas se renuevan más o menos cada una o dos semanas. Por eso, si te quemas la lengua, vuelves a sentir los sabores pronto.", "Y algo increíble: la huella de tu lengua es única, como la de tus dedos.", "¿Te enseñaron el mapa de la lengua en la escuela? Comenta sí y sígueme para más datos curiosos."], "enfasis": ["mito", "toda", "semanas", "única"]},
- {"n": 18, "slug": "parpadeo", "id": "Cubo18Parpadeo", "titulo": "¿Cuántas veces parpadeas?", "color": "#339AF0", "emojis": ["👁️", "💧", "🙃", "🔵"], "clave": "tu color", "escenas": ["¿Cuántas veces crees que parpadeas en un minuto? Seguro más de las que piensas.", "Parpadeamos entre quince y veinte veces por minuto. Así mantenemos los ojos limpios y húmedos.", "Además, tus ojos captan las imágenes al revés, y tu cerebro las voltea para que veas todo derecho.", "Y algo increíble: según un estudio, todas las personas de ojos azules tienen un antepasado en común que vivió hace miles de años.", "¿De qué color son tus ojos? Escríbelo en los comentarios y sígueme para más datos curiosos."], "enfasis": ["quince", "veinte", "revés", "azules", "antepasado"]},
- {"n": 19, "slug": "cosquillas", "id": "Cubo19Cosquillas", "titulo": "¿Por qué no puedes hacerte cosquillas?", "color": "#FCC419", "emojis": ["🤭", "🧠", "🎁", "😂"], "clave": "dónde", "escenas": ["¿Por qué no puedes hacerte cosquillas a ti mismo? Inténtalo, no funciona.", "Tu cerebro predice tus propios movimientos. Como ya sabe lo que vas a sentir, no se sorprende y no hay cosquillas.", "Además, las cosquillas funcionan justo por la sorpresa: por eso dan más cuando no sabes de dónde vienen.", "Y algo increíble: reírte cuando te hacen cosquillas no siempre significa que lo estés disfrutando. A veces es solo un reflejo.", "¿Dónde tienes más cosquillas? Dímelo en los comentarios y sígueme para más datos curiosos."], "enfasis": ["predice", "sorpresa", "reflejo"]}
+ {
+  "n": 1,
+  "slug": "hipo",
+  "id": "Cubo01Hipo",
+  "titulo": "¿Por qué nos da hipo?",
+  "color": "#FF6B6B",
+  "emojis": [
+   "😮",
+   "🫁",
+   "🥤",
+   "⏳"
+  ],
+  "clave": "tu truco",
+  "escenas": [
+   "¿Por qué nos da hipo? Y no, no es porque alguien esté hablando de ti.",
+   "El hipo es un espasmo de tu diafragma, el músculo que usas para respirar. Se contrae de golpe y tus cuerdas vocales se cierran: de ahí sale ese hic.",
+   "Además, comer muy rápido o tomar bebidas con gas puede provocarlo, porque estiran tu estómago.",
+   "Y algo increíble: un hombre llamado Charles Osborne tuvo hipo durante sesenta y ocho años seguidos.",
+   "¿Cuál es tu truco para quitar el hipo? Escríbelo en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "diafragma",
+   "golpe",
+   "gas",
+   "sesenta",
+   "ocho",
+   "años"
+  ]
+ },
+ {
+  "n": 2,
+  "slug": "dedos-agua",
+  "id": "Cubo02DedosAgua",
+  "titulo": "¿Por qué se arrugan los dedos en el agua?",
+  "color": "#4DABF7",
+  "emojis": [
+   "🛁",
+   "🧠",
+   "🤲",
+   "☝️"
+  ],
+  "clave": "no",
+  "escenas": [
+   "¿Por qué se te arrugan los dedos cuando pasas mucho tiempo en el agua? No es que tu piel se esté encogiendo.",
+   "Es tu sistema nervioso: le ordena a los vasos sanguíneos de tus dedos que se cierren, y la piel se arruga.",
+   "Además, un estudio encontró que esas arrugas te ayudan a agarrar mejor las cosas mojadas, como las llantas de un carro.",
+   "Y algo increíble: si los nervios de un dedo están dañados, ese dedo no se arruga.",
+   "¿Sabías esto? Comenta no si te sorprendió y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "nervioso",
+   "agarrar",
+   "dañados"
+  ]
+ },
+ {
+  "n": 3,
+  "slug": "tronar-dedos",
+  "id": "Cubo03TronarDedos",
+  "titulo": "¿Qué suena cuando te truenas los dedos?",
+  "color": "#9775FA",
+  "emojis": [
+   "✊",
+   "🫧",
+   "⏱️",
+   "👨‍⚕️"
+  ],
+  "clave": "sí o no",
+  "escenas": [
+   "¿Qué es ese ruido cuando te truenas los dedos? Spoiler: no son tus huesos.",
+   "Entre tus articulaciones hay un líquido. Al estirarlas, se forma una burbuja de gas, y ese crack es el sonido de esa burbuja.",
+   "Además, por eso no puedes tronar el mismo dedo enseguida: tienes que esperar unos veinte minutos.",
+   "Y algo increíble: un médico se tronó los dedos de una sola mano durante sesenta años, y ninguna de sus manos tuvo artritis.",
+   "¿Tú te truenas los dedos? Dime sí o no en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "burbuja",
+   "gas",
+   "veinte",
+   "minutos",
+   "sesenta",
+   "artritis"
+  ]
+ },
+ {
+  "n": 4,
+  "slug": "suenos",
+  "id": "Cubo04Suenos",
+  "titulo": "¿Por qué olvidamos los sueños?",
+  "color": "#5C7CFA",
+  "emojis": [
+   "😴",
+   "🌙",
+   "💨",
+   "🛌"
+  ],
+  "clave": "tu sueño",
+  "escenas": [
+   "¿Por qué casi nunca recuerdas lo que soñaste? Aunque creas que no soñaste nada, sí lo hiciste.",
+   "Cada noche soñamos varias veces, entre cuatro y seis, en la fase del sueño llamada rem.",
+   "Además, olvidamos la mayoría de los sueños a los pocos minutos de despertar, por eso se esfuman tan rápido.",
+   "Y algo increíble: mientras soñamos, nuestro cuerpo queda casi paralizado, para no hacer en la vida real lo que hacemos en el sueño.",
+   "¿Qué soñaste anoche? Cuéntamelo en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "cuatro",
+   "seis",
+   "minutos",
+   "paralizado"
+  ]
+ },
+ {
+  "n": 5,
+  "slug": "estornudos",
+  "id": "Cubo05Estornudos",
+  "titulo": "¿Por qué estornudamos?",
+  "color": "#20C997",
+  "emojis": [
+   "🤧",
+   "🌼",
+   "💦",
+   "☀️"
+  ],
+  "clave": "sí",
+  "escenas": [
+   "¿Por qué estornudamos? Tu nariz tiene su propio sistema de limpieza.",
+   "El estornudo es un reflejo que expulsa polvo, polen y otras cosas que irritan tu nariz.",
+   "Además, las gotitas de un estornudo pueden llegar mucho más lejos de lo que crees: hasta varios metros.",
+   "Y algo increíble: a muchas personas les da por estornudar cuando miran una luz fuerte, como el sol. Se llama reflejo fótico.",
+   "¿A ti te pasa con el sol? Comenta sí y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "reflejo",
+   "metros",
+   "fótico",
+   "sol"
+  ]
+ },
+ {
+  "n": 6,
+  "slug": "piel-gallina",
+  "id": "Cubo06PielGallina",
+  "titulo": "¿Por qué se nos pone la piel de gallina?",
+  "color": "#FF922B",
+  "emojis": [
+   "🐔",
+   "💪",
+   "🐈",
+   "🎵"
+  ],
+  "clave": "tu canción",
+  "escenas": [
+   "¿Por qué se te pone la piel de gallina? Es una herencia de nuestros antepasados.",
+   "Unos músculos diminutos, pegados a cada pelito, se contraen y lo levantan. Por eso la piel se llena de bolitas.",
+   "Además, a los animales con mucho pelo esto les sirve para guardar calor o verse más grandes cuando tienen miedo.",
+   "Y algo increíble: también te puede pasar con una canción que te emociona mucho.",
+   "¿Qué canción te pone la piel de gallina? Escríbela en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "antepasados",
+   "músculos",
+   "miedo",
+   "canción"
+  ]
+ },
+ {
+  "n": 7,
+  "slug": "corazon",
+  "id": "Cubo07Corazon",
+  "titulo": "¿Cuánto late tu corazón?",
+  "color": "#F03E3E",
+  "emojis": [
+   "❤️",
+   "💯",
+   "⚡",
+   "✊"
+  ],
+  "clave": "sí",
+  "escenas": [
+   "¿Cuántas veces crees que late tu corazón en un solo día? Prepárate.",
+   "Late unas cien mil veces al día, sin que tengas que pensar en ello ni una sola vez.",
+   "Además, tu corazón tiene su propio sistema eléctrico. Por eso puede seguir latiendo un rato incluso fuera del cuerpo, como en un trasplante.",
+   "Y algo increíble: tu corazón es más o menos del tamaño de tu puño cerrado.",
+   "¿Ya mediste el tamaño de tu puño? Comenta sí y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "cien",
+   "mil",
+   "eléctrico",
+   "puño"
+  ]
+ },
+ {
+  "n": 8,
+  "slug": "tripas",
+  "id": "Cubo08Tripas",
+  "titulo": "¿Por qué nos suenan las tripas?",
+  "color": "#FAB005",
+  "emojis": [
+   "🍔",
+   "🫧",
+   "🧹",
+   "🔊"
+  ],
+  "clave": "cuéntame",
+  "escenas": [
+   "¿Por qué te suenan las tripas? Y no siempre es porque tengas hambre.",
+   "Ese ruido viene del gas y los líquidos que se mueven por tu intestino mientras digieres.",
+   "Además, cuando tu estómago está vacío, hace limpieza: unas ondas de movimiento pasan más o menos cada hora y media, y se oyen más fuerte.",
+   "Y algo increíble: esos ruidos tienen nombre propio, se llaman borborigmos.",
+   "¿A ti te han sonado las tripas en clase o en el trabajo? Cuéntame y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "gas",
+   "intestino",
+   "limpieza",
+   "borborigmos"
+  ]
+ },
+ {
+  "n": 9,
+  "slug": "huellas",
+  "id": "Cubo09Huellas",
+  "titulo": "¿Por qué tenemos huellas dactilares?",
+  "color": "#12B886",
+  "emojis": [
+   "👆",
+   "👯",
+   "👶",
+   "🐨"
+  ],
+  "clave": "koala",
+  "escenas": [
+   "¿Por qué tienes huellas en los dedos? Son tu firma personal.",
+   "No hay dos huellas iguales. Ni siquiera los gemelos idénticos tienen las mismas.",
+   "Además, tus huellas se formaron antes de que nacieras, alrededor del cuarto mes de embarazo, y no cambian en toda tu vida.",
+   "Y algo increíble: los koalas tienen huellas tan parecidas a las nuestras que hasta podrían confundirse.",
+   "¿Lo sabías? Comenta koala si te sorprendió y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "iguales",
+   "gemelos",
+   "cuarto",
+   "mes",
+   "koalas"
+  ]
+ },
+ {
+  "n": 10,
+  "slug": "cebolla",
+  "id": "Cubo10Cebolla",
+  "titulo": "¿Por qué lloramos al cortar cebolla?",
+  "color": "#CC5DE8",
+  "emojis": [
+   "🧅",
+   "😢",
+   "🧊",
+   "🔪"
+  ],
+  "clave": "tu truco",
+  "escenas": [
+   "¿Por qué lloras cuando cortas cebolla? La cebolla se defiende.",
+   "Al cortarla, la cebolla suelta un gas que llega a tus ojos y los irrita. Tus ojos lloran para limpiarse.",
+   "Además, si la metes un rato al refrigerador antes de cortarla, suelta menos gas.",
+   "Y algo increíble: un cuchillo bien afilado también ayuda, porque rompe menos la cebolla.",
+   "¿Tienes otro truco? Déjalo en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "gas",
+   "ojos",
+   "refrigerador",
+   "afilado"
+  ]
+ },
+ {
+  "n": 11,
+  "slug": "cerebro",
+  "id": "Cubo11Cerebro",
+  "titulo": "¿Usamos solo el 10 % del cerebro?",
+  "color": "#F06595",
+  "emojis": [
+   "🧠",
+   "💡",
+   "🔋",
+   "🩺"
+  ],
+  "clave": "sí o no",
+  "escenas": [
+   "¿Es verdad que solo usamos el diez por ciento del cerebro? Es uno de los mitos más famosos, y es falso.",
+   "Usamos prácticamente todo el cerebro. Aunque no todas las partes trabajan al mismo tiempo, todas tienen una función.",
+   "Además, tu cerebro pesa poco, pero gasta cerca del veinte por ciento de toda la energía de tu cuerpo.",
+   "Y algo increíble: el cerebro no siente dolor. Por eso hay operaciones en las que el paciente está despierto.",
+   "¿Tú creías en el mito del diez por ciento? Comenta sí o no y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "falso",
+   "todo",
+   "veinte",
+   "ciento",
+   "dolor",
+   "despierto"
+  ]
+ },
+ {
+  "n": 12,
+  "slug": "sueno-comer",
+  "id": "Cubo12SuenoComer",
+  "titulo": "¿Por qué nos da sueño después de comer?",
+  "color": "#748FFC",
+  "emojis": [
+   "🥱",
+   "⏰",
+   "🍝",
+   "💤"
+  ],
+  "clave": "siesta",
+  "escenas": [
+   "¿Por qué te da tanto sueño después de almorzar? No eres el único.",
+   "Tu cuerpo tiene un reloj interno, y a primera hora de la tarde tu energía baja de forma natural.",
+   "Además, una comida muy grande, sobre todo con muchas harinas, puede hacer que ese bajón se sienta más fuerte.",
+   "Y algo increíble: en varios países, la siesta es una costumbre justo a esa hora.",
+   "¿Eres team siesta? Comenta siesta y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "reloj",
+   "harinas",
+   "siesta"
+  ]
+ },
+ {
+  "n": 13,
+  "slug": "helado",
+  "id": "Cubo13Helado",
+  "titulo": "¿Por qué duele la cabeza al comer helado?",
+  "color": "#3BC9DB",
+  "emojis": [
+   "🍦",
+   "🥶",
+   "⏱️",
+   "👅"
+  ],
+  "clave": "tu helado",
+  "escenas": [
+   "¿Por qué te duele la cabeza cuando comes helado muy rápido? Se llama congelación cerebral.",
+   "El frío toca el paladar y los vasos sanguíneos de esa zona cambian de tamaño muy rápido. Tu cerebro lo siente como dolor en la frente.",
+   "Además, el dolor dura poco, casi siempre menos de un minuto.",
+   "Y algo increíble: si pegas la lengua al paladar para calentarlo, el dolor se pasa más rápido.",
+   "¿Cuál es tu helado favorito? Escríbelo en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "congelación",
+   "cerebral",
+   "frío",
+   "minuto",
+   "lengua"
+  ]
+ },
+ {
+  "n": 14,
+  "slug": "huesos",
+  "id": "Cubo14Huesos",
+  "titulo": "¿Cuántos huesos tienes?",
+  "color": "#FD7E14",
+  "emojis": [
+   "🦴",
+   "👶",
+   "👂",
+   "🔄"
+  ],
+  "clave": "cuál",
+  "escenas": [
+   "¿Cuántos huesos tienes en el cuerpo? Depende de tu edad.",
+   "Los bebés nacen con unos trescientos huesos, pero muchos se unen al crecer. Un adulto tiene doscientos seis.",
+   "Además, el hueso más pequeño del cuerpo está dentro de tu oído y mide unos pocos milímetros.",
+   "Y algo increíble: tus huesos están vivos y se renuevan. Más o menos cada diez años tienes un esqueleto casi nuevo.",
+   "¿Te has quebrado algún hueso? Cuéntame cuál y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "trescientos",
+   "doscientos",
+   "seis",
+   "oído",
+   "diez",
+   "nuevo"
+  ]
+ },
+ {
+  "n": 15,
+  "slug": "pie-dormido",
+  "id": "Cubo15PieDormido",
+  "titulo": "¿Por qué se duerme el pie?",
+  "color": "#51CF66",
+  "emojis": [
+   "🦶",
+   "🪑",
+   "🐜",
+   "🚶"
+  ],
+  "clave": "sí",
+  "escenas": [
+   "¿Por qué se te duerme el pie? No es que se haya ido a dormir de verdad.",
+   "Cuando te sientas en una mala posición, aprietas los nervios y la sangre circula peor. El nervio deja de mandar señales al cerebro.",
+   "Además, ese hormigueo que sientes después es el nervio despertando y volviendo a funcionar.",
+   "Y algo increíble: para que se pase más rápido, solo tienes que cambiar de posición y mover el pie.",
+   "¿A ti se te duerme el pie seguido? Comenta sí y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "nervios",
+   "hormigueo",
+   "mover"
+  ]
+ },
+ {
+  "n": 16,
+  "slug": "sonrojo",
+  "id": "Cubo16Sonrojo",
+  "titulo": "¿Por qué nos sonrojamos?",
+  "color": "#FF8787",
+  "emojis": [
+   "😳",
+   "🩸",
+   "🙈",
+   "🧔"
+  ],
+  "clave": "cuéntamelo",
+  "escenas": [
+   "¿Por qué te pones rojo cuando te da pena? Tu cuerpo te delata.",
+   "Cuando sientes vergüenza, tu cuerpo suelta adrenalina. Los vasos sanguíneos de tu cara se abren, llega más sangre y te pones rojo.",
+   "Además, no lo puedes controlar: mientras más intentas no sonrojarte, más te pasa.",
+   "Y algo increíble: el científico Charles Darwin decía que sonrojarse es la expresión más humana de todas.",
+   "¿Cuál fue tu momento más vergonzoso? Cuéntamelo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "adrenalina",
+   "sangre",
+   "controlar",
+   "darwin",
+   "humana"
+  ]
+ },
+ {
+  "n": 17,
+  "slug": "lengua",
+  "id": "Cubo17Lengua",
+  "titulo": "¿Tu lengua tiene zonas de sabores?",
+  "color": "#E64980",
+  "emojis": [
+   "👅",
+   "🍬",
+   "🔥",
+   "🔍"
+  ],
+  "clave": "sí",
+  "escenas": [
+   "¿Te enseñaron que la lengua tiene zonas para cada sabor? Pues es un mito.",
+   "Puedes sentir lo dulce, lo salado, lo ácido y lo amargo en casi toda la lengua.",
+   "Además, tus papilas gustativas se renuevan más o menos cada una o dos semanas. Por eso, si te quemas la lengua, vuelves a sentir los sabores pronto.",
+   "Y algo increíble: la huella de tu lengua es única, como la de tus dedos.",
+   "¿Te enseñaron el mapa de la lengua en la escuela? Comenta sí y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "mito",
+   "toda",
+   "semanas",
+   "única"
+  ]
+ },
+ {
+  "n": 18,
+  "slug": "parpadeo",
+  "id": "Cubo18Parpadeo",
+  "titulo": "¿Cuántas veces parpadeas?",
+  "color": "#339AF0",
+  "emojis": [
+   "👁️",
+   "💧",
+   "🙃",
+   "🔵"
+  ],
+  "clave": "tu color",
+  "escenas": [
+   "¿Cuántas veces crees que parpadeas en un minuto? Seguro más de las que piensas.",
+   "Parpadeamos entre quince y veinte veces por minuto. Así mantenemos los ojos limpios y húmedos.",
+   "Además, tus ojos captan las imágenes al revés, y tu cerebro las voltea para que veas todo derecho.",
+   "Y algo increíble: según un estudio, todas las personas de ojos azules tienen un antepasado en común que vivió hace miles de años.",
+   "¿De qué color son tus ojos? Escríbelo en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "quince",
+   "veinte",
+   "revés",
+   "azules",
+   "antepasado"
+  ]
+ },
+ {
+  "n": 19,
+  "slug": "cosquillas",
+  "id": "Cubo19Cosquillas",
+  "titulo": "¿Por qué no puedes hacerte cosquillas?",
+  "color": "#FCC419",
+  "emojis": [
+   "🤭",
+   "🧠",
+   "🎁",
+   "😂"
+  ],
+  "clave": "dónde",
+  "escenas": [
+   "¿Por qué no puedes hacerte cosquillas a ti mismo? Inténtalo, no funciona.",
+   "Tu cerebro predice tus propios movimientos. Como ya sabe lo que vas a sentir, no se sorprende y no hay cosquillas.",
+   "Además, las cosquillas funcionan justo por la sorpresa: por eso dan más cuando no sabes de dónde vienen.",
+   "Y algo increíble: reírte cuando te hacen cosquillas no siempre significa que lo estés disfrutando. A veces es solo un reflejo.",
+   "¿Dónde tienes más cosquillas? Dímelo en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "predice",
+   "sorpresa",
+   "reflejo"
+  ]
+ },
+ {
+  "n": 20,
+  "slug": "bostezo",
+  "id": "Cubo20Bostezo",
+  "titulo": "¿Por qué bostezamos?",
+  "color": "#FF6B6B",
+  "emojis": [
+   "🥱",
+   "🧠",
+   "👶",
+   "🐶"
+  ],
+  "clave": "bostezaste",
+  "escenas": [
+   "¿Por qué bostezamos? Y cuidado, porque solo con leer esto ya te dieron ganas.",
+   "Una teoría dice que bostezar ayuda a enfriar tu cerebro, como si fuera un ventilador natural.",
+   "Además, el bostezo es contagioso: ver, oír o hasta pensar en un bostezo puede hacerte bostezar.",
+   "Y algo increíble: los bebés ya bostezan dentro de la panza de su mamá, antes de nacer.",
+   "¿Bostezaste viendo este video? Comenta bostezaste y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "enfriar",
+   "cerebro",
+   "contagioso",
+   "bebés",
+   "nacer"
+  ]
+ },
+ {
+  "n": 21,
+  "slug": "pulpo",
+  "id": "Cubo21Pulpo",
+  "titulo": "¿Cuántos corazones tiene un pulpo?",
+  "color": "#4DABF7",
+  "emojis": [
+   "🐙",
+   "❤",
+   "🔵",
+   "🧠"
+  ],
+  "clave": "pulpo",
+  "escenas": [
+   "¿Cuántos corazones tiene un pulpo? La respuesta te va a sorprender.",
+   "Un pulpo tiene tres corazones: dos mueven la sangre por las branquias y uno por el resto del cuerpo.",
+   "Además, su sangre es azul, porque usa cobre en lugar de hierro para llevar el oxígeno.",
+   "Y algo increíble: cada uno de sus ocho brazos tiene tantas neuronas que puede moverse casi por su cuenta.",
+   "¿Cuál es tu animal favorito? Escríbelo en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "tres",
+   "corazones",
+   "azul",
+   "cobre",
+   "ocho",
+   "brazos"
+  ]
+ },
+ {
+  "n": 22,
+  "slug": "cielo",
+  "id": "Cubo22CieloAzul",
+  "titulo": "¿Por qué el cielo es azul?",
+  "color": "#9775FA",
+  "emojis": [
+   "🌤",
+   "🌈",
+   "🌅",
+   "🔴"
+  ],
+  "clave": "azul",
+  "escenas": [
+   "¿Por qué el cielo es azul? Si la luz del sol es blanca, algo raro pasa allá arriba.",
+   "La luz del sol trae todos los colores mezclados. Al chocar con el aire, la luz azul rebota mucho más que las demás.",
+   "Además, al atardecer la luz viaja más aire hasta tus ojos. El azul se pierde en el camino y ves naranjas y rojos.",
+   "Y algo increíble: en Marte pasa al revés. El cielo es rojizo de día y los atardeceres son azules.",
+   "¿Te gustan más los amaneceres o los atardeceres? Cuéntame y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "colores",
+   "rebota",
+   "atardecer",
+   "rojos",
+   "Marte",
+   "azules"
+  ]
+ },
+ {
+  "n": 23,
+  "slug": "unas",
+  "id": "Cubo23Unas",
+  "titulo": "¿Qué tan rápido crecen tus uñas?",
+  "color": "#5C7CFA",
+  "emojis": [
+   "💅",
+   "📏",
+   "🦶",
+   "🦏"
+  ],
+  "clave": "sí o no",
+  "escenas": [
+   "¿Qué tan rápido crecen tus uñas? Mucho más lento de lo que crees.",
+   "Las uñas de tus manos crecen unos tres milímetros al mes. Una uña completa tarda casi medio año en renovarse.",
+   "Además, las uñas de las manos crecen más o menos el doble de rápido que las de los pies.",
+   "Y algo increíble: tus uñas están hechas de queratina, el mismo material del cuerno de un rinoceronte.",
+   "¿Tú te muerdes las uñas? Dime sí o no en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "tres",
+   "milímetros",
+   "doble",
+   "pies",
+   "queratina",
+   "rinoceronte"
+  ]
+ },
+ {
+  "n": 24,
+  "slug": "nieve",
+  "id": "Cubo24Nieve",
+  "titulo": "¿Todos los copos de nieve son distintos?",
+  "color": "#20C997",
+  "emojis": [
+   "❄",
+   "6️⃣",
+   "⚪",
+   "📏"
+  ],
+  "clave": "nieve",
+  "escenas": [
+   "¿Todos los copos de nieve son distintos? Mira esto antes de la próxima nevada.",
+   "Casi todos los copos tienen seis puntas, porque así se acomodan las moléculas de agua al congelarse.",
+   "Además, la nieve no es blanca: el hielo es transparente, pero los copos rebotan la luz en todas direcciones y la vemos blanca.",
+   "Y algo increíble: en Estados Unidos dicen haber visto un copo de nieve de treinta y ocho centímetros de ancho.",
+   "¿Alguna vez has visto la nieve? Comenta nieve si sí y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "seis",
+   "puntas",
+   "transparente",
+   "blanca",
+   "treinta",
+   "ocho"
+  ]
+ },
+ {
+  "n": 25,
+  "slug": "hormigas",
+  "id": "Cubo25Hormigas",
+  "titulo": "¿Qué tan fuertes son las hormigas?",
+  "color": "#FF922B",
+  "emojis": [
+   "🐜",
+   "💪",
+   "🫁",
+   "🌍"
+  ],
+  "clave": "hormiga",
+  "escenas": [
+   "¿Qué tan fuerte es una hormiga? Más que cualquier levantador de pesas.",
+   "Algunas hormigas pueden cargar hasta cincuenta veces su propio peso. Sería como si tú levantaras un auto.",
+   "Además, las hormigas no tienen pulmones: respiran por pequeños agujeros a los lados de su cuerpo.",
+   "Y algo increíble: los científicos calculan que hay unos veinte mil billones de hormigas en la Tierra.",
+   "¿Te sorprendió? Comenta hormiga y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "cincuenta",
+   "peso",
+   "pulmones",
+   "agujeros",
+   "veinte",
+   "billones"
+  ]
+ },
+ {
+  "n": 26,
+  "slug": "risa",
+  "id": "Cubo26Risa",
+  "titulo": "¿Por qué la risa es contagiosa?",
+  "color": "#F03E3E",
+  "emojis": [
+   "😂",
+   "👥",
+   "😊",
+   "🐀"
+  ],
+  "clave": "jaja",
+  "escenas": [
+   "¿Por qué la risa es contagiosa? Seguro alguna vez te reíste sin saber de qué.",
+   "Es mucho más probable que te rías cuando estás con otras personas que cuando estás solo. Tu cerebro copia la risa de los demás.",
+   "Además, reír libera endorfinas, unas sustancias que te hacen sentir bien y bajan el estrés.",
+   "Y algo increíble: las ratas también se ríen cuando les hacen cosquillas, pero con un sonido tan agudo que no podemos oírlo.",
+   "¿Quién te hace reír más? Comenta jaja y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "otras",
+   "personas",
+   "endorfinas",
+   "estrés",
+   "ratas",
+   "agudo"
+  ]
+ },
+ {
+  "n": 27,
+  "slug": "frio",
+  "id": "Cubo27Frio",
+  "titulo": "¿Por qué tiritamos de frío?",
+  "color": "#FAB005",
+  "emojis": [
+   "🥶",
+   "💪",
+   "🧤",
+   "🧢"
+  ],
+  "clave": "frío o calor",
+  "escenas": [
+   "¿Por qué tiritamos cuando hace frío? Tu cuerpo tiene un plan secreto.",
+   "Al tiritar, tus músculos se contraen muy rápido, muchas veces por segundo, y ese movimiento produce calor.",
+   "Además, con el frío tu cuerpo manda la sangre hacia el centro para proteger tus órganos. Por eso las manos y los pies se enfrían primero.",
+   "Y algo increíble: es un mito que pierdas casi todo el calor por la cabeza. Solo pierdes alrededor del diez por ciento.",
+   "¿Eres más de frío o de calor? Comenta frío o calor y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "músculos",
+   "calor",
+   "centro",
+   "manos",
+   "mito",
+   "diez"
+  ]
+ },
+ {
+  "n": 28,
+  "slug": "gatos",
+  "id": "Cubo28Gatos",
+  "titulo": "¿Por qué ronronean los gatos?",
+  "color": "#12B886",
+  "emojis": [
+   "🐱",
+   "😌",
+   "🦴",
+   "😴"
+  ],
+  "clave": "michi",
+  "escenas": [
+   "¿Por qué ronronean los gatos? No siempre es porque estén felices.",
+   "Los gatos ronronean cuando están tranquilos, pero también cuando están nerviosos o adoloridos, para calmarse.",
+   "Además, algunos científicos creen que la vibración del ronroneo podría ayudar a sanar sus huesos.",
+   "Y algo increíble: un gato puede pasar unas dos terceras partes de su vida durmiendo.",
+   "¿Tienes gato? Comenta michi y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "nerviosos",
+   "calmarse",
+   "vibración",
+   "huesos",
+   "dos",
+   "terceras"
+  ]
+ },
+ {
+  "n": 29,
+  "slug": "estrellas",
+  "id": "Cubo29Estrellas",
+  "titulo": "¿Por qué titilan las estrellas?",
+  "color": "#CC5DE8",
+  "emojis": [
+   "⭐",
+   "💨",
+   "⏳",
+   "☀"
+  ],
+  "clave": "estrella",
+  "escenas": [
+   "¿Por qué las estrellas parpadean en el cielo? No es que se estén apagando.",
+   "La luz de las estrellas atraviesa el aire de la Tierra, que siempre se está moviendo. Eso la desvía y la hace titilar.",
+   "Además, la luz que ves esta noche salió de la estrella hace años. Estás viendo el pasado.",
+   "Y algo increíble: el Sol también es una estrella, y dentro de él cabrían más de un millón de Tierras.",
+   "¿Cuál es tu estrella o planeta favorito? Escríbelo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "aire",
+   "titilar",
+   "pasado",
+   "Sol",
+   "millón",
+   "Tierras"
+  ]
+ },
+ {
+  "n": 30,
+  "slug": "agua",
+  "id": "Cubo30Agua",
+  "titulo": "¿Cuánta agua hay en tu cuerpo?",
+  "color": "#F06595",
+  "emojis": [
+   "💧",
+   "👶",
+   "🧠",
+   "🏜"
+  ],
+  "clave": "agua",
+  "escenas": [
+   "¿Cuánta agua hay en tu cuerpo? Más de la que imaginas.",
+   "Más o menos el sesenta por ciento de tu cuerpo es agua. Eres más agua que cualquier otra cosa.",
+   "Además, los bebés tienen todavía más: alrededor del setenta y cinco por ciento.",
+   "Y algo increíble: una persona puede aguantar semanas sin comer, pero solo unos tres días sin tomar agua.",
+   "¿Cuántos vasos de agua tomas al día? Cuéntame y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "sesenta",
+   "agua",
+   "bebés",
+   "setenta",
+   "semanas",
+   "tres"
+  ]
+ },
+ {
+  "n": 31,
+  "slug": "renos",
+  "id": "Cubo31Renos",
+  "titulo": "¿Los renos de Santa eran hembras?",
+  "color": "#748FFC",
+  "emojis": [
+   "🦌",
+   "🎅",
+   "👁",
+   "🔦"
+  ],
+  "clave": "reno",
+  "escenas": [
+   "¿Los renos de Santa eran hembras? La ciencia tiene una pista.",
+   "Los renos machos pierden sus cuernos a principios del invierno, pero las hembras los conservan hasta la primavera. En Navidad, los renos con cuernos casi siempre son hembras.",
+   "Además, los ojos de los renos cambian de color: son dorados en verano y se vuelven azules en invierno.",
+   "Y algo increíble: los renos pueden ver luz ultravioleta, y eso los ayuda a encontrar comida y lobos en la nieve.",
+   "¿Cuál es tu reno favorito? Comenta reno y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "machos",
+   "hembras",
+   "dorados",
+   "azules",
+   "ultravioleta",
+   "lobos"
+  ]
+ },
+ {
+  "n": 32,
+  "slug": "arbol",
+  "id": "Cubo32ArbolNavidad",
+  "titulo": "¿Por qué ponemos árbol de Navidad?",
+  "color": "#3BC9DB",
+  "emojis": [
+   "🎄",
+   "🍎",
+   "🕯",
+   "💡"
+  ],
+  "clave": "árbol",
+  "escenas": [
+   "¿Por qué ponemos un árbol de Navidad dentro de la casa? La historia tiene más de cuatrocientos años.",
+   "La costumbre empezó en Alemania, donde la gente adornaba pinos con manzanas, galletas y nueces.",
+   "Además, antes de las luces eléctricas, los árboles se iluminaban con velas de verdad. ¡Muy peligroso!",
+   "Y algo increíble: el primer árbol con luces eléctricas se encendió en mil ochocientos ochenta y dos.",
+   "¿Ya armaste tu árbol? Comenta árbol y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "Alemania",
+   "manzanas",
+   "velas",
+   "peligroso",
+   "eléctricas",
+   "ochenta"
+  ]
+ },
+ {
+  "n": 33,
+  "slug": "chocolate",
+  "id": "Cubo33Chocolate",
+  "titulo": "¿Por qué los perros no pueden comer chocolate?",
+  "color": "#FD7E14",
+  "emojis": [
+   "🍫",
+   "🐶",
+   "⚠",
+   "🪙"
+  ],
+  "clave": "tu mascota",
+  "escenas": [
+   "¿Por qué los perros no pueden comer chocolate? Esto puede salvar a tu mascota.",
+   "El chocolate tiene teobromina. Nosotros la eliminamos rápido, pero el cuerpo de un perro tarda muchísimo y se intoxica.",
+   "Además, el chocolate oscuro es el más peligroso, porque tiene mucha más teobromina que el chocolate con leche.",
+   "Y algo increíble: los aztecas usaban las semillas de cacao como dinero.",
+   "¿Cómo se llama tu mascota? Escríbelo en los comentarios y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "teobromina",
+   "perro",
+   "oscuro",
+   "peligroso",
+   "aztecas",
+   "dinero"
+  ]
+ },
+ {
+  "n": 34,
+  "slug": "olor",
+  "id": "Cubo34Olor",
+  "titulo": "¿Por qué un olor te trae recuerdos?",
+  "color": "#51CF66",
+  "emojis": [
+   "👃",
+   "🧠",
+   "🍪",
+   "🐕"
+  ],
+  "clave": "tu olor",
+  "escenas": [
+   "¿Por qué un olor te puede llevar directo a un recuerdo? Pasa más rápido que con cualquier otro sentido.",
+   "El olfato está conectado directamente con las partes del cerebro que guardan las emociones y los recuerdos.",
+   "Por eso el olor de una comida o de un perfume puede hacerte sentir como si volvieras al pasado.",
+   "Y algo increíble: un perro tiene unos trescientos millones de receptores de olor. Tú tienes solo unos seis millones.",
+   "¿Qué olor te recuerda tu infancia? Escríbelo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "olfato",
+   "emociones",
+   "recuerdos",
+   "pasado",
+   "trescientos",
+   "seis"
+  ]
+ },
+ {
+  "n": 35,
+  "slug": "rayos",
+  "id": "Cubo35Rayos",
+  "titulo": "¿Qué tan caliente es un rayo?",
+  "color": "#FF8787",
+  "emojis": [
+   "⚡",
+   "☀",
+   "🔊",
+   "🏙"
+  ],
+  "clave": "rayo",
+  "escenas": [
+   "¿Qué tan caliente es un rayo? Prepárate, porque es una locura.",
+   "Un rayo puede llegar a unos treinta mil grados. Eso es unas cinco veces más caliente que la superficie del Sol.",
+   "Además, el trueno es el sonido del aire que se expande de golpe por ese calor.",
+   "Y algo increíble: un rayo sí puede caer dos veces en el mismo lugar. Al Empire State de Nueva York le caen unos veinte al año.",
+   "¿Te dan miedo las tormentas? Comenta rayo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "treinta",
+   "mil",
+   "cinco",
+   "trueno",
+   "dos",
+   "veces"
+  ]
+ },
+ {
+  "n": 36,
+  "slug": "mariposas",
+  "id": "Cubo36Mariposas",
+  "titulo": "¿Por qué sientes mariposas en el estómago?",
+  "color": "#E64980",
+  "emojis": [
+   "🦋",
+   "😰",
+   "🏃",
+   "🧠"
+  ],
+  "clave": "nervios",
+  "escenas": [
+   "¿Por qué sientes mariposas en el estómago cuando estás nervioso? No, no hay mariposas de verdad.",
+   "Cuando te pones nervioso, tu cuerpo suelta adrenalina y se prepara para actuar rápido.",
+   "Además, la sangre se va del estómago hacia los músculos. Tu digestión se frena y sientes ese cosquilleo.",
+   "Y algo increíble: tu intestino tiene unos quinientos millones de neuronas. Por eso lo llaman el segundo cerebro.",
+   "¿Qué te pone nervioso a ti? Cuéntame y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "adrenalina",
+   "músculos",
+   "cosquilleo",
+   "quinientos",
+   "segundo",
+   "cerebro"
+  ]
+ },
+ {
+  "n": 37,
+  "slug": "altura",
+  "id": "Cubo37Altura",
+  "titulo": "¿Eres más alto en la mañana?",
+  "color": "#339AF0",
+  "emojis": [
+   "📏",
+   "🌅",
+   "🦴",
+   "🚀"
+  ],
+  "clave": "cuánto mides",
+  "escenas": [
+   "¿Sabías que eres más alto en la mañana? Y no es un truco.",
+   "Al despertar puedes medir hasta un centímetro más que en la noche.",
+   "Durante el día la gravedad aprieta los discos de tu columna. Mientras duermes acostado, se recuperan.",
+   "Y algo increíble: los astronautas pueden crecer hasta cinco centímetros en el espacio, porque ahí no hay gravedad que los apriete.",
+   "¿Cuánto mides tú? Escríbelo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "centímetro",
+   "gravedad",
+   "columna",
+   "astronautas",
+   "cinco",
+   "espacio"
+  ]
+ },
+ {
+  "n": 38,
+  "slug": "bebe",
+  "id": "Cubo38RecuerdosBebe",
+  "titulo": "¿Por qué no recuerdas cuando eras bebé?",
+  "color": "#FCC419",
+  "emojis": [
+   "👶",
+   "🧠",
+   "📸",
+   "🤯"
+  ],
+  "clave": "tu recuerdo",
+  "escenas": [
+   "¿Por qué no recuerdas nada de cuando eras bebé? Tu cerebro tiene una buena razón.",
+   "Casi nadie recuerda lo que vivió antes de los tres años. Los científicos lo llaman amnesia infantil.",
+   "Cuando eras bebé, tu cerebro todavía estaba construyendo las conexiones que guardan los recuerdos a largo plazo.",
+   "Y algo increíble: algunos de tus primeros recuerdos podrían ser inventados, armados con fotos e historias que te contaron.",
+   "¿Cuál es tu primer recuerdo? Escríbelo y sígueme para más datos curiosos."
+  ],
+  "enfasis": [
+   "tres",
+   "años",
+   "amnesia",
+   "conexiones",
+   "inventados",
+   "fotos"
+  ]
+ },
+ {
+  "n": 39,
+  "slug": "uvas",
+  "id": "Cubo39Uvas",
+  "titulo": "¿Por qué comemos doce uvas en Año Nuevo?",
+  "color": "#FF6B6B",
+  "emojis": [
+   "🍇",
+   "🔔",
+   "🇪🇸",
+   "🇯🇵"
+  ],
+  "clave": "uvas",
+  "escenas": [
+   "¿Por qué comemos doce uvas en Año Nuevo? Esta tradición tiene más de cien años.",
+   "Se come una uva con cada campanada de la medianoche, y cada una representa un deseo para cada mes del año.",
+   "Además, la costumbre se hizo famosa en España a principios del siglo veinte y de ahí viajó a Latinoamérica.",
+   "Y algo increíble: en Japón, los templos tocan la campana ciento ocho veces para despedir el año.",
+   "¿Tú comes las doce uvas? Comenta uvas y sígueme para más datos curiosos. ¡Feliz Año Nuevo!"
+  ],
+  "enfasis": [
+   "campanada",
+   "deseo",
+   "España",
+   "Latinoamérica",
+   "Japón",
+   "ciento"
+  ]
+ }
 ]

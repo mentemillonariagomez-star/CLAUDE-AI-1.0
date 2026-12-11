@@ -19,6 +19,26 @@ import * as d16 from "./datos/sonrojo";
 import * as d17 from "./datos/lengua";
 import * as d18 from "./datos/parpadeo";
 import * as d19 from "./datos/cosquillas";
+import * as d20 from "./datos/bostezo";
+import * as d21 from "./datos/pulpo";
+import * as d22 from "./datos/cielo";
+import * as d23 from "./datos/unas";
+import * as d24 from "./datos/nieve";
+import * as d25 from "./datos/hormigas";
+import * as d26 from "./datos/risa";
+import * as d27 from "./datos/frio";
+import * as d28 from "./datos/gatos";
+import * as d29 from "./datos/estrellas";
+import * as d30 from "./datos/agua";
+import * as d31 from "./datos/renos";
+import * as d32 from "./datos/arbol";
+import * as d33 from "./datos/chocolate";
+import * as d34 from "./datos/olor";
+import * as d35 from "./datos/rayos";
+import * as d36 from "./datos/mariposas";
+import * as d37 from "./datos/altura";
+import * as d38 from "./datos/bebe";
+import * as d39 from "./datos/uvas";
 
 export const VIDEOS: VideoCubo[] = [
   {"n": 1, "slug": "hipo", "id": "Cubo01Hipo", "titulo": "¿Por qué nos da hipo?", "color": "#FF6B6B", "emojis": ["😮", "🫁", "🥤", "⏳"], "clave": "tu truco", "enfasis": ["diafragma", "golpe", "gas", "sesenta", "ocho", "años"], "duracion": d01.DURACION, "escenas": d01.ESCENAS},
@@ -40,4 +60,24 @@ export const VIDEOS: VideoCubo[] = [
   {"n": 17, "slug": "lengua", "id": "Cubo17Lengua", "titulo": "¿Tu lengua tiene zonas de sabores?", "color": "#E64980", "emojis": ["👅", "🍬", "🔥", "🔍"], "clave": "sí", "enfasis": ["mito", "toda", "semanas", "única"], "duracion": d17.DURACION, "escenas": d17.ESCENAS},
   {"n": 18, "slug": "parpadeo", "id": "Cubo18Parpadeo", "titulo": "¿Cuántas veces parpadeas?", "color": "#339AF0", "emojis": ["👁️", "💧", "🙃", "🔵"], "clave": "tu color", "enfasis": ["quince", "veinte", "revés", "azules", "antepasado"], "duracion": d18.DURACION, "escenas": d18.ESCENAS},
   {"n": 19, "slug": "cosquillas", "id": "Cubo19Cosquillas", "titulo": "¿Por qué no puedes hacerte cosquillas?", "color": "#FCC419", "emojis": ["🤭", "🧠", "🎁", "😂"], "clave": "dónde", "enfasis": ["predice", "sorpresa", "reflejo"], "duracion": d19.DURACION, "escenas": d19.ESCENAS},
+  {"n": 20, "slug": "bostezo", "id": "Cubo20Bostezo", "titulo": "¿Por qué bostezamos?", "color": "#FF6B6B", "emojis": ["🥱", "🧠", "👶", "🐶"], "clave": "bostezaste", "enfasis": ["enfriar", "cerebro", "contagioso", "bebés", "nacer"], "duracion": d20.DURACION, "escenas": d20.ESCENAS},
+  {"n": 21, "slug": "pulpo", "id": "Cubo21Pulpo", "titulo": "¿Cuántos corazones tiene un pulpo?", "color": "#4DABF7", "emojis": ["🐙", "❤", "🔵", "🧠"], "clave": "pulpo", "enfasis": ["tres", "corazones", "azul", "cobre", "ocho", "brazos"], "duracion": d21.DURACION, "escenas": d21.ESCENAS},
+  {"n": 22, "slug": "cielo", "id": "Cubo22CieloAzul", "titulo": "¿Por qué el cielo es azul?", "color": "#9775FA", "emojis": ["🌤", "🌈", "🌅", "🔴"], "clave": "azul", "enfasis": ["colores", "rebota", "atardecer", "rojos", "Marte", "azules"], "duracion": d22.DURACION, "escenas": d22.ESCENAS},
+  {"n": 23, "slug": "unas", "id": "Cubo23Unas", "titulo": "¿Qué tan rápido crecen tus uñas?", "color": "#5C7CFA", "emojis": ["💅", "📏", "🦶", "🦏"], "clave": "sí o no", "enfasis": ["tres", "milímetros", "doble", "pies", "queratina", "rinoceronte"], "duracion": d23.DURACION, "escenas": d23.ESCENAS},
+  {"n": 24, "slug": "nieve", "id": "Cubo24Nieve", "titulo": "¿Todos los copos de nieve son distintos?", "color": "#20C997", "emojis": ["❄", "6️⃣", "⚪", "📏"], "clave": "nieve", "enfasis": ["seis", "puntas", "transparente", "blanca", "treinta", "ocho"], "duracion": d24.DURACION, "escenas": d24.ESCENAS},
+  {"n": 25, "slug": "hormigas", "id": "Cubo25Hormigas", "titulo": "¿Qué tan fuertes son las hormigas?", "color": "#FF922B", "emojis": ["🐜", "💪", "🫁", "🌍"], "clave": "hormiga", "enfasis": ["cincuenta", "peso", "pulmones", "agujeros", "veinte", "billones"], "duracion": d25.DURACION, "escenas": d25.ESCENAS},
+  {"n": 26, "slug": "risa", "id": "Cubo26Risa", "titulo": "¿Por qué la risa es contagiosa?", "color": "#F03E3E", "emojis": ["😂", "👥", "😊", "🐀"], "clave": "jaja", "enfasis": ["otras", "personas", "endorfinas", "estrés", "ratas", "agudo"], "duracion": d26.DURACION, "escenas": d26.ESCENAS},
+  {"n": 27, "slug": "frio", "id": "Cubo27Frio", "titulo": "¿Por qué tiritamos de frío?", "color": "#FAB005", "emojis": ["🥶", "💪", "🧤", "🧢"], "clave": "frío o calor", "enfasis": ["músculos", "calor", "centro", "manos", "mito", "diez"], "duracion": d27.DURACION, "escenas": d27.ESCENAS},
+  {"n": 28, "slug": "gatos", "id": "Cubo28Gatos", "titulo": "¿Por qué ronronean los gatos?", "color": "#12B886", "emojis": ["🐱", "😌", "🦴", "😴"], "clave": "michi", "enfasis": ["nerviosos", "calmarse", "vibración", "huesos", "dos", "terceras"], "duracion": d28.DURACION, "escenas": d28.ESCENAS},
+  {"n": 29, "slug": "estrellas", "id": "Cubo29Estrellas", "titulo": "¿Por qué titilan las estrellas?", "color": "#CC5DE8", "emojis": ["⭐", "💨", "⏳", "☀"], "clave": "estrella", "enfasis": ["aire", "titilar", "pasado", "Sol", "millón", "Tierras"], "duracion": d29.DURACION, "escenas": d29.ESCENAS},
+  {"n": 30, "slug": "agua", "id": "Cubo30Agua", "titulo": "¿Cuánta agua hay en tu cuerpo?", "color": "#F06595", "emojis": ["💧", "👶", "🧠", "🏜"], "clave": "agua", "enfasis": ["sesenta", "agua", "bebés", "setenta", "semanas", "tres"], "duracion": d30.DURACION, "escenas": d30.ESCENAS},
+  {"n": 31, "slug": "renos", "id": "Cubo31Renos", "titulo": "¿Los renos de Santa eran hembras?", "color": "#748FFC", "emojis": ["🦌", "🎅", "👁", "🔦"], "clave": "reno", "enfasis": ["machos", "hembras", "dorados", "azules", "ultravioleta", "lobos"], "duracion": d31.DURACION, "escenas": d31.ESCENAS},
+  {"n": 32, "slug": "arbol", "id": "Cubo32ArbolNavidad", "titulo": "¿Por qué ponemos árbol de Navidad?", "color": "#3BC9DB", "emojis": ["🎄", "🍎", "🕯", "💡"], "clave": "árbol", "enfasis": ["Alemania", "manzanas", "velas", "peligroso", "eléctricas", "ochenta"], "duracion": d32.DURACION, "escenas": d32.ESCENAS},
+  {"n": 33, "slug": "chocolate", "id": "Cubo33Chocolate", "titulo": "¿Por qué los perros no pueden comer chocolate?", "color": "#FD7E14", "emojis": ["🍫", "🐶", "⚠", "🪙"], "clave": "tu mascota", "enfasis": ["teobromina", "perro", "oscuro", "peligroso", "aztecas", "dinero"], "duracion": d33.DURACION, "escenas": d33.ESCENAS},
+  {"n": 34, "slug": "olor", "id": "Cubo34Olor", "titulo": "¿Por qué un olor te trae recuerdos?", "color": "#51CF66", "emojis": ["👃", "🧠", "🍪", "🐕"], "clave": "tu olor", "enfasis": ["olfato", "emociones", "recuerdos", "pasado", "trescientos", "seis"], "duracion": d34.DURACION, "escenas": d34.ESCENAS},
+  {"n": 35, "slug": "rayos", "id": "Cubo35Rayos", "titulo": "¿Qué tan caliente es un rayo?", "color": "#FF8787", "emojis": ["⚡", "☀", "🔊", "🏙"], "clave": "rayo", "enfasis": ["treinta", "mil", "cinco", "trueno", "dos", "veces"], "duracion": d35.DURACION, "escenas": d35.ESCENAS},
+  {"n": 36, "slug": "mariposas", "id": "Cubo36Mariposas", "titulo": "¿Por qué sientes mariposas en el estómago?", "color": "#E64980", "emojis": ["🦋", "😰", "🏃", "🧠"], "clave": "nervios", "enfasis": ["adrenalina", "músculos", "cosquilleo", "quinientos", "segundo", "cerebro"], "duracion": d36.DURACION, "escenas": d36.ESCENAS},
+  {"n": 37, "slug": "altura", "id": "Cubo37Altura", "titulo": "¿Eres más alto en la mañana?", "color": "#339AF0", "emojis": ["📏", "🌅", "🦴", "🚀"], "clave": "cuánto mides", "enfasis": ["centímetro", "gravedad", "columna", "astronautas", "cinco", "espacio"], "duracion": d37.DURACION, "escenas": d37.ESCENAS},
+  {"n": 38, "slug": "bebe", "id": "Cubo38RecuerdosBebe", "titulo": "¿Por qué no recuerdas cuando eras bebé?", "color": "#FCC419", "emojis": ["👶", "🧠", "📸", "🤯"], "clave": "tu recuerdo", "enfasis": ["tres", "años", "amnesia", "conexiones", "inventados", "fotos"], "duracion": d38.DURACION, "escenas": d38.ESCENAS},
+  {"n": 39, "slug": "uvas", "id": "Cubo39Uvas", "titulo": "¿Por qué comemos doce uvas en Año Nuevo?", "color": "#FF6B6B", "emojis": ["🍇", "🔔", "🇪🇸", "🇯🇵"], "clave": "uvas", "enfasis": ["campanada", "deseo", "España", "Latinoamérica", "Japón", "ciento"], "duracion": d39.DURACION, "escenas": d39.ESCENAS},
 ];

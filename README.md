@@ -14,7 +14,7 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 
 | ID | Formato | Código | Guion y audio |
 | --- | --- | --- | --- |
-| **Cubo Curioso** (19 datos curiosos) | | | |
+| **Cubo Curioso** (39 datos curiosos) | | | |
 | `Cubo01Hipo` | 9:16 · 36 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/hipo](public/cubo/hipo) |
 | `Cubo02DedosAgua` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/dedos-agua](public/cubo/dedos-agua) |
 | `Cubo03TronarDedos` | 9:16 · 37 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/tronar-dedos](public/cubo/tronar-dedos) |
@@ -34,6 +34,26 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 | `Cubo17Lengua` | 9:16 · 33 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/lengua](public/cubo/lengua) |
 | `Cubo18Parpadeo` | 9:16 · 35 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/parpadeo](public/cubo/parpadeo) |
 | `Cubo19Cosquillas` | 9:16 · 36 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/cosquillas](public/cubo/cosquillas) |
+| `Cubo20Bostezo` | 9:16 · 32 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/bostezo](public/cubo/bostezo) |
+| `Cubo21Pulpo` | 9:16 · 32 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/pulpo](public/cubo/pulpo) |
+| `Cubo22CieloAzul` | 9:16 · 37 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/cielo](public/cubo/cielo) |
+| `Cubo23Unas` | 9:16 · 32 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/unas](public/cubo/unas) |
+| `Cubo24Nieve` | 9:16 · 36 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/nieve](public/cubo/nieve) |
+| `Cubo25Hormigas` | 9:16 · 32 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/hormigas](public/cubo/hormigas) |
+| `Cubo26Risa` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/risa](public/cubo/risa) |
+| `Cubo27Frio` | 9:16 · 37 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/frio](public/cubo/frio) |
+| `Cubo28Gatos` | 9:16 · 30 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/gatos](public/cubo/gatos) |
+| `Cubo29Estrellas` | 9:16 · 33 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/estrellas](public/cubo/estrellas) |
+| `Cubo30Agua` | 9:16 · 30 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/agua](public/cubo/agua) |
+| `Cubo31Renos` | 9:16 · 37 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/renos](public/cubo/renos) |
+| `Cubo32ArbolNavidad` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/arbol](public/cubo/arbol) |
+| `Cubo33Chocolate` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/chocolate](public/cubo/chocolate) |
+| `Cubo34Olor` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/olor](public/cubo/olor) |
+| `Cubo35Rayos` | 9:16 · 33 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/rayos](public/cubo/rayos) |
+| `Cubo36Mariposas` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/mariposas](public/cubo/mariposas) |
+| `Cubo37Altura` | 9:16 · 30 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/altura](public/cubo/altura) |
+| `Cubo38RecuerdosBebe` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/bebe](public/cubo/bebe) |
+| `Cubo39Uvas` | 9:16 · 34 s | [src/Cubo/CuboCurioso.tsx](src/Cubo/CuboCurioso.tsx) | [scripts/cubo](scripts/cubo) · [public/cubo/uvas](public/cubo/uvas) |
 | **Trucos de tiendas** | | | |
 | `TrucoPrecio999` | 9:16 · 33 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/precio999](scripts/serie/precio999) · [public/serie/precio999](public/serie/precio999) |
 | `TrucoSenuelo` | 9:16 · 35 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/senuelo](scripts/serie/senuelo) · [public/serie/senuelo](public/serie/senuelo) |

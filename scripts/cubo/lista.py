@@ -1,4 +1,4 @@
-"""Genera src/Cubo/lista.ts (los 19 videos con sus datos y tiempos) a partir de videos.json.
+"""Genera src/Cubo/lista.ts (los videos con sus datos y tiempos) a partir de videos.json.
 
 Uso: python lista.py <proyecto>
 """
