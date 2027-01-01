@@ -13,6 +13,7 @@ import {
 import { Perfil } from "./Perfil/Perfil";
 import { ViralDeNadaATodo } from "./Viral/Viral";
 import { MiPrimerVideo } from "./MiPrimerVideo/MiPrimerVideo";
+import { ComposicionesMotivacion } from "./Motivacion/Composiciones";
 import { Logo } from "./HelloWorld/Logo";
 import { Title } from "./HelloWorld/Title";
 
@@ -62,6 +63,7 @@ export const RemotionRoot: React.FC = () => {
           }}
         />
       </Folder>
+      <ComposicionesMotivacion />
       <Folder name="Trucos-tiendas">
         <Composition
           id="TrucoPrecio999"
