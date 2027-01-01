@@ -14,6 +14,8 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 
 | ID | Formato | Código | Guion y audio |
 | --- | --- | --- | --- |
+| **La Mesa de los Cinco (marca)** | | | |
+| `MesaLogo` · `MesaBanner` | 800×800 · 2560×1440 | [src/Mesa/Marca.tsx](src/Mesa/Marca.tsx) | PNG en [marca](marca) |
 | **Motivación** | | | |
 | `MotivacionDisciplina` | 9:16 · 47 s | [src/Motivacion](src/Motivacion) | [scripts/motivacion](scripts/motivacion) · [public/motivacion](public/motivacion) |
 | **Trucos de tiendas** | | | |
