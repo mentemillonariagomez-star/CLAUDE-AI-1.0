@@ -1411,7 +1411,7 @@ const Escena = ({ n }: { readonly n: number }) => {
 };
 
 const PAGINAS = paginar(4);
-const Rotulos = () => {
+export const Rotulos = () => {
   const f = useCurrentFrame();
   const k = PAGINAS.findIndex(
     (p, i) =>

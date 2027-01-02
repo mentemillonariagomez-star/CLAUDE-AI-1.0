@@ -2,6 +2,7 @@ import { Composition, Folder, Still } from "remotion";
 import { DURACION } from "./datos/disciplina";
 import { BannerMesa, LogoMesa } from "../Mesa/Marca";
 import { FeCine } from "../Fe/Cine";
+import { FeCine3D } from "../Fe3D/Cine3D";
 import { DURACION as DURACION_FE } from "../Fe/datos";
 import { FeLuz } from "../Fe/Luz";
 import { FeTipo } from "../Fe/Tipo";
@@ -24,6 +25,15 @@ export const ComposicionesMotivacion = () => (
       fps={30}
       width={1080}
       height={1920}
+    />
+    <Composition
+      id="FeCine3D"
+      component={FeCine3D}
+      durationInFrames={DURACION_FE}
+      fps={30}
+      width={1080}
+      height={1920}
+      defaultProps={{ calidad: 0.75, rotulos: true }}
     />
     <Composition
       id="FeTipo"
