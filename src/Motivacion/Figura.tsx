@@ -130,16 +130,8 @@ const Hueso = ({
   );
 };
 
-// Silueta articulada de unos 440 px de alto. El pie más bajo toca y = 0.
-export const Figura = ({
-  pose: q,
-  color = "#050403",
-  elevacion = 0,
-}: {
-  readonly pose: Pose;
-  readonly color?: string;
-  readonly elevacion?: number;
-}) => {
+// Geometría de la figura: segmentos [a, b, radioA, radioB] y cabeza.
+export const geometria = (q: Pose) => {
   const c0: P = { x: 0, y: 0 };
   const rA = abajo(c0, 98, q.musloA);
   const rB = abajo(c0, 98, q.musloB);
@@ -147,7 +139,6 @@ export const Figura = ({
   const tB = abajo(rB, 98, q.piernaB);
   const pA = abajo(tA, 32, q.piernaA + 82);
   const pB = abajo(tB, 32, q.piernaB + (q.pieB ?? 82));
-  const suelo = Math.max(tA.y, tB.y, pA.y, pB.y, rA.y, rB.y) + 12;
   const pecho = abajo(c0, -112, -q.torso);
   const hombro = abajo(c0, -128, -q.torso);
   const cuello = abajo(c0, -150, -q.torso);
@@ -156,27 +147,68 @@ export const Figura = ({
   const cB = abajo(hombro, 74, q.brazoB);
   const mA = abajo(cA, 72, q.antebrazoA);
   const mB = abajo(cB, 72, q.antebrazoB);
+  const segmentos: [P, P, number, number][] = [
+    [hombro, cB, 19, 14],
+    [cB, mB, 14, 10],
+    [c0, rB, 28, 18],
+    [rB, tB, 19, 10],
+    [tB, pB, 11, 8],
+    [c0, pecho, 30, 38],
+    [pecho, cuello, 34, 15],
+    [c0, rA, 29, 19],
+    [rA, tA, 20, 11],
+    [tA, pA, 12, 8],
+    [hombro, cA, 20, 15],
+    [cA, mA, 15, 11],
+  ];
+  const suelo = Math.max(tA.y, tB.y, pA.y, pB.y, rA.y, rB.y) + 12;
+  return { segmentos, cabeza, pecho, suelo };
+};
+
+// Silueta articulada de unos 440 px de alto. El pie más bajo toca y = 0.
+export const Figura = ({
+  pose,
+  color = "#050403",
+  elevacion = 0,
+  corazon = 0,
+}: {
+  readonly pose: Pose;
+  readonly color?: string;
+  readonly elevacion?: number;
+  // Intensidad (0 a 1) de una luz en el pecho.
+  readonly corazon?: number;
+}) => {
+  const { segmentos, cabeza, pecho, suelo } = geometria(pose);
   return (
     <g transform={`translate(0 ${-suelo - elevacion})`} fill={color}>
-      <Hueso a={hombro} b={cB} ra={19} rb={14} />
-      <Hueso a={cB} b={mB} ra={14} rb={10} />
-      <Hueso a={c0} b={rB} ra={28} rb={18} />
-      <Hueso a={rB} b={tB} ra={19} rb={10} />
-      <Hueso a={tB} b={pB} ra={11} rb={8} />
-      <Hueso a={c0} b={pecho} ra={30} rb={38} />
-      <Hueso a={pecho} b={cuello} ra={34} rb={15} />
+      {segmentos.map(([a, b, ra, rb], i) => (
+        <Hueso key={i} a={a} b={b} ra={ra} rb={rb} />
+      ))}
       <ellipse
         cx={cabeza.x}
         cy={cabeza.y}
         rx={25}
         ry={30}
-        transform={`rotate(${q.cabeza} ${cabeza.x} ${cabeza.y})`}
+        transform={`rotate(${pose.cabeza} ${cabeza.x} ${cabeza.y})`}
       />
-      <Hueso a={c0} b={rA} ra={29} rb={19} />
-      <Hueso a={rA} b={tA} ra={20} rb={11} />
-      <Hueso a={tA} b={pA} ra={12} rb={8} />
-      <Hueso a={hombro} b={cA} ra={20} rb={15} />
-      <Hueso a={cA} b={mA} ra={15} rb={11} />
+      {corazon > 0 ? (
+        <g style={{ mixBlendMode: "screen" }} opacity={corazon}>
+          <defs>
+            <radialGradient id="luzPecho">
+              <stop offset="0" stopColor="#FFFDF5" />
+              <stop offset="0.13" stopColor="#FFF1C9" />
+              <stop offset="0.32" stopColor="#FFB43C" stopOpacity={0.6} />
+              <stop offset="1" stopColor="#FF8A1C" stopOpacity={0} />
+            </radialGradient>
+          </defs>
+          <circle
+            cx={pecho.x + 4}
+            cy={pecho.y + 8}
+            r={60 + 50 * corazon}
+            fill="url(#luzPecho)"
+          />
+        </g>
+      ) : null}
     </g>
   );
 };

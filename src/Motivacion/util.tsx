@@ -13,15 +13,18 @@ import {
 } from "remotion";
 
 // Anton (licencia OFL) va en public/ para renderizar sin conexión a Google Fonts.
-export const ANTON = "AntonLocal";
-const esperaFuente = delayRender("Fuente Anton");
-new FontFace(ANTON, `url(${staticFile("motivacion/Anton.woff2")})`)
-  .load()
-  .then((fuente) => {
-    document.fonts.add(fuente);
-    continueRender(esperaFuente);
-  })
-  .catch((e) => cancelRender(e));
+export const fuenteLocal = (nombre: string, archivo: string) => {
+  const espera = delayRender(`Fuente ${nombre}`);
+  new FontFace(nombre, `url(${staticFile(archivo)})`)
+    .load()
+    .then((fuente) => {
+      document.fonts.add(fuente);
+      continueRender(espera);
+    })
+    .catch((e) => cancelRender(e));
+  return nombre;
+};
+export const ANTON = fuenteLocal("AntonLocal", "motivacion/Anton.woff2");
 
 export const ORO = "#F5B93B";
 export const ORO_CLARO = "#FFE3A0";

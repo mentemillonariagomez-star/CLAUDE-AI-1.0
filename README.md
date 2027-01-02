@@ -18,6 +18,7 @@ El flujo [`.github/workflows/render-videos.yml`](.github/workflows/render-videos
 | `MesaLogo` · `MesaBanner` | 800×800 · 2560×1440 | [src/Mesa/Marca.tsx](src/Mesa/Marca.tsx) | PNG en [marca](marca) |
 | **Motivación** | | | |
 | `MotivacionDisciplina` | 9:16 · 47 s | [src/Motivacion](src/Motivacion) | [scripts/motivacion](scripts/motivacion) · [public/motivacion](public/motivacion) |
+| `FeCine` · `FeTipo` · `FeLuz` | 9:16 · 74 s | [src/Fe](src/Fe) | [scripts/fe](scripts/fe) (el audio no se sube) |
 | **Trucos de tiendas** | | | |
 | `TrucoPrecio999` | 9:16 · 33 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/precio999](scripts/serie/precio999) · [public/serie/precio999](public/serie/precio999) |
 | `TrucoSenuelo` | 9:16 · 35 s | [src/Serie/Trucos.tsx](src/Serie/Trucos.tsx) | [scripts/serie/senuelo](scripts/serie/senuelo) · [public/serie/senuelo](public/serie/senuelo) |
